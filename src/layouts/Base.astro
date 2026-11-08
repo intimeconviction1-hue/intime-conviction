@@ -18,6 +18,10 @@ const canonique = new URL(Astro.url.pathname, Astro.site);
 // fournir sa propre photographie sans illustration trompeuse.
 const imagePartage = image ? new URL(image, Astro.site).href : (accueil ? new URL(frontonAssises.src, Astro.site).href : null);
 const annee = new Date().getFullYear();
+// `accueil` pose la classe `avec-fond` sur le <body>. Elle ne pose plus de
+// photo derrière la page : l'ouverture de l'accueil est portée par le carrousel
+// plein cadre. La classe reste parce que `.avec-fond main.cadre` donne encore à
+// l'accueil sa pleine largeur, et `.avec-fond .pied` sa marge de pied.
 // Les pages-outils restent à leur adresse historique, mais relèvent d'une rubrique.
 const rattachement = {
   comprendre: 'le-banc-des-jures', annuaire: 'le-banc-des-jures', carte: 'le-banc-des-jures',
@@ -75,7 +79,6 @@ const menusRubriques = {
     {[policeSans].map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />)}
   </head>
   <body class:list={{'avec-fond':accueil}}>
-    <slot name="fond" />
     <a class="evitement" href="#contenu">Aller au contenu</a>
     <header class="entete">
       <div class="barre cadre">

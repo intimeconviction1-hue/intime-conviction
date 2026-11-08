@@ -294,7 +294,11 @@ const cartesCarrousel = await Promise.all(articlesCarrousel.map(async ({data}) =
       </ul>
     </section>
 
-    <nav class="archives-passerelle" aria-labelledby="titre-collections">
+    {/* id="actualites" : l'accueil n'héberge plus de fil de presse (décision
+        éditoriale, « ne publier que les articles de la rédaction »), mais les
+        liens /#actualites partagés du temps de WordPress continuent d'arriver.
+        Ils atterrissent ici, sur l'entrée de la revue de presse. */}
+    <nav class="archives-passerelle" id="actualites" aria-labelledby="titre-collections">
       <h2 id="titre-collections">Les collections</h2>
       <div class="archives-collections">
         <a href="/archives/">

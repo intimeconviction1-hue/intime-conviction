@@ -78,10 +78,16 @@ Le fonds reste dans le dépôt privé d’articles et est chargé par IC_ARTICLE
 
 ### Actualités automatiques
 
-L’accueil affiche les huit titres de suivi d’audience les plus récents de la recherche Google
+La revue de presse reprend les titres de suivi d’audience de la recherche Google
 Actualités « cour d’assises », avec média, date et lien. Aucun article intégral,
-image, résumé ou commentaire éditorial n’est recopié ou généré. Le fil est séparé
-du fonds d’articles d’Intime Conviction et identifié comme revue de presse automatique.
+image, résumé ou commentaire éditorial n’est recopié ou généré. Elle est séparée
+du fonds d’articles d’Intime Conviction et identifiée comme revue de presse automatique.
+
+**Elle n’est pas sur l’accueil.** L’accueil ne publie que les articles de la
+rédaction : c’est une décision éditoriale, et le contrôle de publication en CI a été
+aligné dessus. Le fil est servi par `src/components/Actualites.astro`, appelé par la
+seule page `/rubrique/cours-du-jour/` (première page, 24 titres, sous le titre
+« Dans la presse »). L’accueil y renvoie par le bloc « Les collections ».
 
 `npm run build` relève le flux avant de construire. `npm run actualites` permet un
 relevé manuel ; `npm test` vérifie le tri, le dédoublonnage et le repli sur panne.
@@ -96,11 +102,15 @@ Sans aucun relevé utilisable, la construction échoue et laisse le site publié
 
 ### Classement des nouvelles de presse
 
-Le fil de l’accueil porte le nom de la rubrique **Cours du Jour** et n’affiche
-que les procès et verdicts. Les nouvelles Google sont classées par genre dans
-les six rubriques existantes, puis affichées dans la première page de chacune,
-au-dessus des articles d’archives. Elles restent attribuées à leur média.
+`src/lib/classer-nouvelles.mjs` classe les nouvelles Google par genre dans les six
+rubriques existantes. Seules celles de **Cours du Jour** — procès et verdicts — sont
+aujourd’hui affichées, sur la première page de cette rubrique. Le classement des cinq
+autres est calculé et conservé, mais aucune page ne l’affiche : le rétablir est une
+décision éditoriale, pas un développement. Les titres restent attribués à leur média.
+
 Le lien historique `/#actualites` est conservé, sans rubrique « Actualités » en plus.
+Comme l’accueil n’héberge plus de fil, l’ancre est portée par le bloc « Les
+collections » de l’accueil, qui mène à la revue de presse et aux archives.
 
 Le classement est déterministe, d’après les indices explicites du titre
 (`src/lib/classer-nouvelles.mjs`) : règles et jurés → Le Banc des Jurés ;
