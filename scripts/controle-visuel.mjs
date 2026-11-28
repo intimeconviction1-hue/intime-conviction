@@ -165,8 +165,16 @@ try {
       }
       // Une requête manifestement absente ne doit ni afficher un dossier
       // précédent ni faire croire à un résultat du journal.
-      await requete.fill('zyxqvabsent987654321');
-      await page.waitForFunction(()=>document.querySelector('#compteur')?.textContent?.includes('Aucun article'),null,{timeout:15000});
+      const requeteAbsente='zyxqvabsent987654321';
+      await requete.fill(requeteAbsente);
+      // Attendre que la recherche différée ait effectivement traité la requête.
+      // Le message "Aucun article" pouvait appartenir à la recherche précédente.
+      await page.waitForFunction(q=>new URL(location.href).searchParams.get('q')===q,requeteAbsente,{timeout:15000});
+      await page.waitForFunction(()=>
+        document.querySelector('#dossiers-recherche')?.hidden===true &&
+        document.querySelectorAll('#resultats > li').length===0 &&
+        document.querySelector('#compteur')?.textContent?.includes('Aucun article')
+      ,null,{timeout:25000});
       if(await page.locator('#dossiers-recherche:not([hidden])').count()!==0)throw Error('Ancien dossier encore affiché pour zéro résultat.');
       if(await resultat.count()!==0)throw Error('Résultats affichés pour une requête absente.');
       console.log('Recherche validée : '+c.nom+', dossiers Jubillar/Péchier/Pelicot, archive '+ancien.annee+', illustration, filtres, URLs uniques et absence de résultats');
