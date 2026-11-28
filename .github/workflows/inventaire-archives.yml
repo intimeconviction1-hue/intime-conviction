@@ -1,0 +1,47 @@
+name: Inventaire documentaire - chantier 13
+on:
+  push:
+    branches:
+      - amelioration/chantier-13-archives
+    paths:
+      - scripts/inventorier-archives.mjs
+      - .github/workflows/inventaire-archives.yml
+permissions:
+  contents: read
+jobs:
+  inventaire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ref: main
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --check scripts/inventorier-archives.mjs
+      - name: Inventorier le fonds sans modification
+        run: node scripts/inventorier-archives.mjs
+        env:
+          IC_ARTICLES: articles-prives/articles
+          IC_INVENTORY_OUTPUT: rapports-prives/inventaire-archives.json
+      - name: Synthèse agrégée sans données nominatives
+        if: always()
+        run: |
+          if [ -f rapports-prives/inventaire-archives.json ]; then
+            node --input-type=module -e 'import fs from "node:fs"; const r=JSON.parse(fs.readFileSync("rapports-prives/inventaire-archives.json","utf8")); const flags={}; for(const a of r.articles) for(const f of a.signalements) flags[f]=(flags[f]??0)+1; fs.writeFileSync("synthese-inventaire.json",JSON.stringify({total:r.total,repartitionParAnnee:r.repartitionParAnnee,urlsDupliquees:r.urlsDupliquees.length,erreurs:r.erreurs.length,signalements:flags},null,2));'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthese-inventaire-archives
+          path: synthese-inventaire.json
+          retention-days: 7
+          if-no-files-found: error
