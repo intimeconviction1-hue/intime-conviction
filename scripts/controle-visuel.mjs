@@ -124,17 +124,38 @@ try {
           else usages.set(a.image,(usages.get(a.image)??0)+1);
         }
         const frequences=[...usages].sort((a,b)=>b[1]-a[1]);
+        const attribuees=entrees.filter(a=>a.illustrationAttribuee===true);
+        const replis=entrees.filter(a=>a.illustrationAttribuee===false);
+        const annees=[...new Set(entrees.map(a=>a.annee))].sort((a,b)=>a-b);
+        const parAnnee=annees.map(annee=>{
+          const lignes=entrees.filter(a=>a.annee===annee);
+          return {
+            annee,
+            articles:lignes.length,
+            photosAttribuees:lignes.filter(a=>a.illustrationAttribuee===true).length,
+            imagesDeRepli:lignes.filter(a=>a.illustrationAttribuee===false).length,
+            illustrationsDifferentes:new Set(lignes.map(a=>a.image)).size
+          };
+        });
         const rapport={
           articles:entrees.length,
           sansImage:sansImage.length,
           cheminsSansImage:sansImage.slice(0,20),
           illustrationsDifferentes:usages.size,
-          illustrationsLesPlusRepetees:frequences.slice(0,15).map(([image,articles])=>({image,articles})),
-          anciennete:[...new Set(entrees.map(a=>a.annee))].sort((a,b)=>a-b),
+          photosAttribuees:attribuees.length,
+          imagesDeRepli:replis.length,
+          attributionNonClassees:entrees.length-attribuees.length-replis.length,
+          parAnnee,
+          illustrationsLesPlusRepetees:frequences.slice(0,15).map(([image,articles])=>({
+            image,articles,
+            exemples:entrees.filter(a=>a.image===image).slice(0,5).map(a=>a.chemin)
+          })),
+          articlesDeRepliAExaminer:replis.slice(0,50).map(a=>({chemin:a.chemin,titre:a.titre,date:a.date,image:a.image})),
+          anciennete:annees
         };
         await writeFile(`${dossier}/audit-illustrations-recherche.json`,JSON.stringify(rapport,null,2)+'\n');
         console.log('Audit illustrations : '+JSON.stringify({
-          articles:rapport.articles,sansImage:rapport.sansImage,illustrationsDifferentes:rapport.illustrationsDifferentes,
+          articles:rapport.articles,sansImage:rapport.sansImage,illustrationsDifferentes:rapport.illustrationsDifferentes,photosAttribuees:rapport.photosAttribuees,imagesDeRepli:rapport.imagesDeRepli,
           cinqPlusRepetees:rapport.illustrationsLesPlusRepetees.slice(0,5)
         }));
         // Tester plusieurs véritables URL locales de visuels, sans interroger
