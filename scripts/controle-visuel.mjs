@@ -134,6 +134,12 @@ try {
         const img=lien?.closest('li')?.querySelector('img.photo-resultat');
         return img?.complete && img.naturalWidth>0;
       },ancien.chemin,{timeout:20000});
+      // Les filtres sont dans un <details> fermé par défaut.
+      // Simuler l'ouverture réelle du panneau avant toute interaction.
+      const panneauFiltres=page.locator('details.filtres-recherche');
+      if(!(await panneauFiltres.isVisible()))throw Error('Panneau de filtres introuvable.');
+      await panneauFiltres.locator('summary').click();
+      if(!(await panneauFiltres.evaluate(el=>el.open)))throw Error('Panneau de filtres inaccessible.');
       const annee=page.locator('#annee');
       await annee.selectOption(String(ancien.annee));
       await page.waitForFunction(y=>new URL(location.href).searchParams.get('annee')===y,String(ancien.annee));
