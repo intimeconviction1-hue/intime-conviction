@@ -16,6 +16,7 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <link rel="canonical" href={new URL('/', Astro.site)} />
 <link rel="manifest" href="/app.webmanifest" />
 <link rel="icon" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/app/icon-180.png" />
 <title>Intime Conviction | Application</title>
 </head>
 <body>
@@ -25,7 +26,7 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p>
 <h1>À la une</h1>
 {articles.map(({data},i) => {const photo=photoPourArticle(data);return <article class:list={[i===0 && 'lead']}>
-<a href={data.chemin}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a>
+<a href={data.chemin}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div></a>
 </article>})}
 <p><a href="/">Tout le journal</a></p>
 </main>
@@ -60,7 +61,7 @@ article.lead img{aspect-ratio:16/9}
 article.lead h2{font-size:30px}
 .rubrique{color:#a60c24;font-size:11px;font-weight:bold;text-transform:uppercase}
 h2{font:bold 20px/1.2 Georgia,serif;margin:6px 0}
-time{font-size:12px;color:#555}
+time{font-size:12px;color:#555}.credit{display:block;color:#555;font-size:10px;margin-top:5px}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#fffdf8;border-top:1px solid #d8d1c7;padding:6px 2px calc(6px + env(safe-area-inset-bottom));z-index:10}
 nav a{min-height:44px;display:grid;place-items:center;color:#17171a;text-decoration:none;font-size:12px;font-weight:600;padding:5px}
 nav a[aria-current]{color:#a60c24}
