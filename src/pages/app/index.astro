@@ -1,0 +1,68 @@
+---
+import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
+import { articleVisible } from '../../lib/article-visible.mjs';
+import { rubrique } from '../../lib/rubriques.mjs';
+import { photoPourArticle } from '../../lib/photos-articles.mjs';
+const now = Date.now();
+const articles = (await tousLesArticles()).filter(({data}) => articleVisible(data, now)).sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
+---
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#17171a" />
+<meta name="robots" content="noindex,follow" />
+<link rel="canonical" href={new URL('/', Astro.site)} />
+<link rel="manifest" href="/app.webmanifest" />
+<link rel="icon" href="/favicon.svg" />
+<title>Intime Conviction | Application</title>
+</head>
+<body>
+<header><a href="/app/" class="brand">INTIME CONVICTION</a><p>LE JOURNAL DES COURS D’ASSISES</p></header>
+<main id="contenu">
+<div class="edition"><span>LE JOURNAL</span><button id="install" hidden>Installer</button></div>
+<p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p>
+<h1>À la une</h1>
+{articles.map(({data},i) => {const photo=photoPourArticle(data);return <article class:list={[i===0 && 'lead']}>
+<a href={data.chemin}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a>
+</article>})}
+<p><a href="/">Tout le journal</a></p>
+</main>
+<nav aria-label="Navigation principale"><a href="/app/" aria-current="page">À la une</a><a href="/agenda/">Audiences</a><a href="/annuaire/#repertoire">Juridictions</a><a href="/recherche/">Recherche</a></nav>
+<script>
+let deferred: Event & {prompt?:()=>Promise<void>} | undefined;
+const btn = document.querySelector<HTMLButtonElement>('#install');
+const help = document.querySelector<HTMLElement>('#install-help');
+if (matchMedia('(display-mode: standalone)').matches && help) help.hidden=true;
+window.addEventListener('beforeinstallprompt', event => {event.preventDefault();deferred=event;if(btn)btn.hidden=false;if(help)help.hidden=true;});
+btn?.addEventListener('click',async()=>{await deferred?.prompt?.();deferred=undefined;btn.hidden=true;});
+window.addEventListener('appinstalled',()=>{if(btn)btn.hidden=true;if(help)help.hidden=true;});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js',{scope:'/'}).catch(()=>{});
+</script>
+</body></html>
+<style>
+:global(*){box-sizing:border-box}
+:global(body){margin:0;background:#fffdf8;color:#17171a;font:16px system-ui,sans-serif}
+header{background:#17171a;color:white;text-align:center;padding:calc(20px + env(safe-area-inset-top)) 12px 18px;border-bottom:5px solid #c8102e}
+.brand{font-family:Georgia,serif;font-weight:bold;font-size:clamp(23px,6vw,36px);color:inherit;text-decoration:none}
+header p{font-size:10px;letter-spacing:1.4px;margin:6px 0 0}
+main{max-width:760px;margin:auto;padding:20px 16px calc(90px + env(safe-area-inset-bottom))}
+.edition{display:flex;justify-content:space-between;align-items:center;color:#a60c24;font-weight:bold;font-size:12px;letter-spacing:1px}
+button{border:0;border-radius:4px;background:#a60c24;color:white;min-height:44px;padding:8px 14px;font:inherit}
+#install-help{font-size:13px;color:#555}
+h1{font: bold 32px Georgia,serif;margin:20px 0}
+article{border-bottom:1px solid #d8d1c7;padding:15px 0}
+article a{display:grid;grid-template-columns:110px 1fr;gap:14px;color:inherit;text-decoration:none}
+article img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+article.lead a{display:block}
+article.lead img{aspect-ratio:16/9}
+article.lead h2{font-size:30px}
+.rubrique{color:#a60c24;font-size:11px;font-weight:bold;text-transform:uppercase}
+h2{font:bold 20px/1.2 Georgia,serif;margin:6px 0}
+time{font-size:12px;color:#555}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#fffdf8;border-top:1px solid #d8d1c7;padding:6px 2px calc(6px + env(safe-area-inset-bottom));z-index:10}
+nav a{min-height:44px;display:grid;place-items:center;color:#17171a;text-decoration:none;font-size:12px;font-weight:600;padding:5px}
+nav a[aria-current]{color:#a60c24}
+a:focus-visible,button:focus-visible{outline:3px solid #a60c24;outline-offset:3px}
+</style>
