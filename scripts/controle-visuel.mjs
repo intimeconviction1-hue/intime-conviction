@@ -177,6 +177,20 @@ try {
       ,null,{timeout:25000});
       if(await page.locator('#dossiers-recherche:not([hidden])').count()!==0)throw Error('Ancien dossier encore affiché pour zéro résultat.');
       if(await resultat.count()!==0)throw Error('Résultats affichés pour une requête absente.');
+      // Vérifier également une archive plus ancienne si le fonds en contient.
+      const tresAncien=entrees.find(a=>a.annee<=2020 && a.annee>=2015 &&
+        a.titre?.length>=20 && a.titre.length<100 && typeof a.chemin==='string');
+      if(tresAncien){
+        await requete.fill(tresAncien.titre);
+        await page.waitForFunction(q=>new URL(location.href).searchParams.get('q')===q,tresAncien.titre,{timeout:15000});
+        await page.waitForFunction(chemin=>[...document.querySelectorAll('#resultats h3 a')].some(a=>a.getAttribute('href')===chemin),tresAncien.chemin,{timeout:25000});
+        const fiche=page.locator('#resultats > li').filter({has:page.locator('h3 a[href="'+tresAncien.chemin+'"]')}).first();
+        const meta=await fiche.locator('.meta').innerText();
+        if(!meta.includes(String(tresAncien.annee)))throw Error('Date de l’archive historique absente : '+tresAncien.chemin);
+        console.log('Archive ancienne contrôlée : '+tresAncien.annee+', '+tresAncien.chemin);
+      }else{
+        console.log('Pas de référence 2015–2020 dans l’index actuel, contrôle ancien ignoré.');
+      }
       console.log('Recherche validée : '+c.nom+', dossiers Jubillar/Péchier/Pelicot, archive '+ancien.annee+', illustration, filtres, URLs uniques et absence de résultats');
     }
     await page.screenshot({path:`${dossier}/${c.nom}.png`,fullPage:true});
