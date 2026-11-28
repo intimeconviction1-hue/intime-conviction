@@ -1,0 +1,20 @@
+{
+  "id": "/app/",
+  "name": "Intime Conviction",
+  "short_name": "Intime Conviction",
+  "description": "Le journal des cours d’assises",
+  "lang": "fr",
+  "start_url": "/app/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#17171a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
