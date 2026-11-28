@@ -116,6 +116,38 @@ try {
       const indexReponse=await page.request.get(new URL('/index-recherche.json',base).href);
       if(!indexReponse.ok())throw Error('Index du journal inaccessible.');
       const entrees=await indexReponse.json();
+      if(c.nom==='recherche-ordinateur'){
+        const usages=new Map();
+        const sansImage=[];
+        for(const a of entrees){
+          if(!a.image || typeof a.image!=='string')sansImage.push(a.chemin);
+          else usages.set(a.image,(usages.get(a.image)??0)+1);
+        }
+        const frequences=[...usages].sort((a,b)=>b[1]-a[1]);
+        const rapport={
+          articles:entrees.length,
+          sansImage:sansImage.length,
+          cheminsSansImage:sansImage.slice(0,20),
+          illustrationsDifferentes:usages.size,
+          illustrationsLesPlusRepetees:frequences.slice(0,15).map(([image,articles])=>({image,articles})),
+          anciennete:[...new Set(entrees.map(a=>a.annee))].sort((a,b)=>a-b),
+        };
+        await writeFile(`${dossier}/audit-illustrations-recherche.json`,JSON.stringify(rapport,null,2)+'\\n');
+        console.log('Audit illustrations : '+JSON.stringify({
+          articles:rapport.articles,sansImage:rapport.sansImage,illustrationsDifferentes:rapport.illustrationsDifferentes,
+          cinqPlusRepetees:rapport.illustrationsLesPlusRepetees.slice(0,5)
+        }));
+        // Tester plusieurs véritables URL locales de visuels, sans interroger
+        // les sites tiers de photographes et sans inventer de correspondance.
+        const exemples=[...usages.keys()].filter(src=>src.startsWith('/')).slice(0,5);
+        for(const src of exemples){
+          const imageReponse=await page.request.get(new URL(src,base).href,{timeout:15000});
+          if(!imageReponse.ok())throw Error('Illustration indisponible ('+imageReponse.status()+') : '+src);
+          const type=imageReponse.headers()['content-type']??'';
+          if(!type.startsWith('image/'))throw Error('Illustration retournant un contenu non image : '+src);
+        }
+        console.log('Illustrations locales contrôlées : '+exemples.length);
+      }
       const ancien=entrees.find(a=>a.annee<=2023 && a.annee>=2016 && a.titre?.length>=20 &&
         a.titre.length<100 && typeof a.chemin==='string' && a.image);
       if(!ancien)throw Error('Pas de référence historique pour tester la recherche.');
