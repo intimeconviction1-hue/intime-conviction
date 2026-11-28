@@ -154,7 +154,22 @@ try {
       if(urls.some(u=>!autorises.has(u)))throw Error('Filtres année et rubrique non respectés.');
       await page.locator('#effacer').click();
       await page.waitForFunction(()=>document.querySelector('#requete')?.value===''&&document.querySelector('#annee')?.value===''&&document.querySelector('#rubrique')?.value==='');
-      console.log('Recherche validée : '+c.nom+', dossier Jubillar, archive '+ancien.annee+', illustration, filtres et URLs uniques');
+      // D'autres dossiers déclarés doivent rester accessibles,
+      // même si aucun article propre n'est disponible pour leur nom.
+      for(const [nom,slug] of [['Péchier','affaire-pechier'],['Pelicot','viols-de-mazan']]){
+        await requete.fill(nom);
+        await page.waitForFunction(q=>new URL(location.href).searchParams.get('q')===q,nom,{timeout:15000});
+        await page.locator('#dossiers-recherche:not([hidden]) a[href="/dossiers/'+slug+'/"]').waitFor({timeout:15000});
+        const liens=await resultat.locator('h3 a').evaluateAll(elements=>elements.map(a=>a.getAttribute('href')));
+        if(new Set(liens).size!==liens.length)throw Error('Doublons de liens pour '+nom);
+      }
+      // Une requête manifestement absente ne doit ni afficher un dossier
+      // précédent ni faire croire à un résultat du journal.
+      await requete.fill('zyxqvabsent987654321');
+      await page.waitForFunction(()=>document.querySelector('#compteur')?.textContent?.includes('Aucun article'),null,{timeout:15000});
+      if(await page.locator('#dossiers-recherche:not([hidden])').count()!==0)throw Error('Ancien dossier encore affiché pour zéro résultat.');
+      if(await resultat.count()!==0)throw Error('Résultats affichés pour une requête absente.');
+      console.log('Recherche validée : '+c.nom+', dossiers Jubillar/Péchier/Pelicot, archive '+ancien.annee+', illustration, filtres, URLs uniques et absence de résultats');
     }
     await page.screenshot({path:`${dossier}/${c.nom}.png`,fullPage:true});
     const okHttp=response?.ok()??false;
