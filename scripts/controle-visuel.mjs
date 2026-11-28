@@ -132,7 +132,7 @@ try {
           illustrationsLesPlusRepetees:frequences.slice(0,15).map(([image,articles])=>({image,articles})),
           anciennete:[...new Set(entrees.map(a=>a.annee))].sort((a,b)=>a-b),
         };
-        await writeFile(`${dossier}/audit-illustrations-recherche.json`,JSON.stringify(rapport,null,2)+'\\n');
+        await writeFile(`${dossier}/audit-illustrations-recherche.json`,JSON.stringify(rapport,null,2)+'\n');
         console.log('Audit illustrations : '+JSON.stringify({
           articles:rapport.articles,sansImage:rapport.sansImage,illustrationsDifferentes:rapport.illustrationsDifferentes,
           cinqPlusRepetees:rapport.illustrationsLesPlusRepetees.slice(0,5)
