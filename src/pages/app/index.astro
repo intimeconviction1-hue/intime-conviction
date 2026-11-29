@@ -38,7 +38,11 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <details class="reglages"><summary>Réglages de lecture et installation</summary><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select></fieldset></details>
 <section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><p id="favoris-vides">Aucun article enregistré.</p></section>
 <section id="actualites"><h1>À la une</h1><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
-{articles.map(({data},i) => {const photo=photoPourArticle(data);return <article data-rubrique={data.rubrique} class:list={[i===0 && 'lead']}>
+<section id="carrousel-app" aria-label="Les articles à la une">
+<div class="carrousel-piste" id="piste-app" tabindex="0" aria-label="Faire défiler les articles">{articles.slice(0,3).map(({data},i)=>{const photo=photoPourArticle(data);return <div class="carrousel-slide" data-slide={i}><a href={data.chemin+"?lecture=mobile"}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} decoding="async"/><div class="carrousel-texte"><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div>})}</div>
+<div class="carrousel-controles"><button type="button" id="precedent-app" aria-label="Article précédent">‹</button><div class="carrousel-points">{articles.slice(0,3).map((_,i)=><button type="button" data-slide-cible={i} aria-label={'Afficher l’article '+(i+1)} aria-current={i===0?'true':undefined}>{i+1}</button>)}</div><button type="button" id="suivant-app" aria-label="Article suivant">›</button></div><p id="position-app" class="resultats" role="status"></p></section>
+<h2 class="titre-fil">Les derniers articles</h2>
+{articles.map(({data},i) => {const photo=photoPourArticle(data);return <article data-rubrique={data.rubrique} class:list={[]}>
 <a href={data.chemin + "?lecture=mobile"}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div></a>
 <button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button>
 </article>})}
@@ -108,13 +112,35 @@ controls.forEach(b => b.addEventListener('click', () => {
 const explorer = document.querySelector<HTMLElement>('#rubriques-app');
 const filters = [...document.querySelectorAll<HTMLButtonElement>('.filtre')];
 const cards = [...document.querySelectorAll<HTMLElement>('#actualites article')];
+const carousel=document.querySelector<HTMLElement>('#carrousel-app')!;
+const track=document.querySelector<HTMLElement>('#piste-app')!;
+const slides=[...track.querySelectorAll<HTMLElement>('[data-slide]')];
+const dots=[...document.querySelectorAll<HTMLButtonElement>('[data-slide-cible]')];
+const prev=document.querySelector<HTMLButtonElement>('#precedent-app')!;
+const next=document.querySelector<HTMLButtonElement>('#suivant-app')!;
+let position=0;
+function updatePosition(i:number){
+ position=Math.max(0,Math.min(slides.length-1,i));
+ dots.forEach((b,j)=>{if(j===position)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+ prev.disabled=position===0;next.disabled=position>=slides.length-1;
+ document.querySelector('#position-app')!.textContent=slides.length?'Article '+(position+1)+' sur '+slides.length:'Aucun article';
+}
+function goTo(i:number){
+ const target=Math.max(0,Math.min(slides.length-1,i));if(!slides[target])return;
+ track.scrollTo({left:slides[target].offsetLeft-track.offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ updatePosition(target);
+}
+track.addEventListener('scroll',()=>{if(!track.clientWidth)return;const x=track.scrollLeft;const closest=slides.reduce((best,slide,i)=>Math.abs(slide.offsetLeft-track.offsetLeft-x)<Math.abs(slides[best].offsetLeft-track.offsetLeft-x)?i:best,0);if(closest!==position)updatePosition(closest);},{passive:true});
+prev.addEventListener('click',()=>goTo(position-1));next.addEventListener('click',()=>goTo(position+1));dots.forEach((b,i)=>b.addEventListener('click',()=>goTo(i)));
+track.addEventListener('keydown',e=>{if(e.target!==track)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();goTo(position+(e.key==='ArrowRight'?1:-1));}});
+updatePosition(0);
 filters.forEach(button => button.addEventListener('click', () => {
   const value = button.dataset.rubrique;
   filters.forEach(x => x.setAttribute('aria-pressed',String(x===button)));
   cards.forEach(card => {card.hidden = value !== 'all' && card.dataset.rubrique !== value;});
   const visible = cards.filter(card=>!card.hidden);
   cards.forEach(card=>card.classList.remove('lead'));
-  visible[0]?.classList.add('lead');
+  carousel.hidden=value!=='all'||slides.length===0;
   const status=document.querySelector('#resultats-app'); if(status) status.textContent=visible.length+' articles dans cette sélection';
 }));
 const searchPanel=document.querySelector<HTMLElement>('#recherche-app');
@@ -304,4 +330,18 @@ main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 .juridictions-app-liste summary{cursor:pointer;min-height:44px;padding:10px 0}
 .juridictions-app-liste a,#juridictions-app>p a{color:#a60c24}
 .fiche-app{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+
+#carrousel-app{margin:8px 0 24px;min-width:0}
+.carrousel-piste{display:flex;position:relative;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:thin;gap:12px}
+.carrousel-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.carrousel-slide a{display:block;color:#17171a;text-decoration:none}
+.carrousel-slide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#e8e1d8}
+.carrousel-texte{padding:14px 0 6px;border-bottom:1px solid #d8d1c7}
+.carrousel-texte h2{font:bold clamp(1.45rem,5.5vw,2.1rem)/1.2 Georgia,serif;overflow-wrap:anywhere}
+.carrousel-controles{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.carrousel-points{display:flex;gap:6px;justify-content:center}
+.carrousel-controles button{min-width:44px;min-height:44px;padding:8px;background:transparent;color:#17171a;border:1px solid #bcb4aa;border-radius:4px}
+.carrousel-controles button[aria-current]{background:#a60c24;color:white;border-color:#a60c24}
+.carrousel-controles button:disabled{opacity:.45}
+.titre-fil{border-top:2px solid #a60c24;padding-top:14px;margin-top:22px}
 </style>
