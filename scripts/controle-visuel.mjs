@@ -9,6 +9,7 @@ const controles = [
   { nom:'dossiers-ordinateur', url:'/dossiers/', viewport:{width:1440,height:900} },
   { nom:'dossiers-mobile', url:'/dossiers/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'affaire-mobile', url:'/dossiers/affaire-jubillar/', viewport:{width:390,height:844}, isMobile:true },
+  { nom:'colonna-archive', url:'/yvan-colonna-acte-iii/11/2015/', viewport:{width:1440,height:900} },
   { nom:'agenda-ordinateur', url:'/agenda/', viewport:{width:1440,height:900} },
   { nom:'agenda-mobile', url:'/agenda/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'archives-mobile', url:'/archives/', viewport:{width:390,height:844}, isMobile:true },
@@ -57,6 +58,20 @@ try {
     const actualite=page.locator('header .navigation-entree').filter({has:page.locator('a[href="/rubrique/cours-du-jour/#articles-redaction"]')});
     if(await actualite.locator('a[href="/revue-de-presse/"]').count()!==1){
       throw Error('Revue de presse absente du menu Actualité.');
+    }
+    if(c.nom==='colonna-archive'){
+      const dessin=page.getByRole('img',{name:/Dessin d’archives classé dans la photothèque sous/});
+      await dessin.first().waitFor({timeout:15000});
+      const src=await dessin.first().getAttribute('src');
+      if(!src?.includes('/illustrations-articles/dessins_assises-procescolonna-8575d5a4d.webp'))
+        throw Error('Image Colonna non attribuée ou chemin inattendu : '+src);
+      await dessin.first().scrollIntoViewIfNeeded();
+      await dessin.first().evaluate(image=>image.decode());
+      const credit=page.getByText('Auteur du visuel non identifié',{exact:true});
+      if(await credit.count()===0)throw Error('Attribution auteur non établie absente.');
+      if(await page.getByText('Statut des droits non documenté',{exact:true}).count()===0)
+        throw Error('Statut des droits non documenté absent.');
+      console.log('Archive Colonna : dessin local chargé, légende et provenance prudente contrôlées');
     }
     if(c.nom.startsWith('agenda-')){
       if(await page.locator('header .navigation-acces').count()>0)throw Error('Ancien menu Infos pratiques en doublon.');
