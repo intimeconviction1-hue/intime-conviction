@@ -10,6 +10,8 @@ const controles = [
   { nom:'dossiers-mobile', url:'/dossiers/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'affaire-mobile', url:'/dossiers/affaire-jubillar/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'colonna-archive', url:'/yvan-colonna-acte-iii/11/2015/', viewport:{width:1440,height:900} },
+  { nom:'sauvage-archive', url:'/affaire-jacqueline-sauvage/01/2016/', viewport:{width:1440,height:900} },
+  { nom:'assesseurs-archive', url:'/assesseurs/12/2016/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'agenda-ordinateur', url:'/agenda/', viewport:{width:1440,height:900} },
   { nom:'agenda-mobile', url:'/agenda/', viewport:{width:390,height:844}, isMobile:true },
   { nom:'archives-mobile', url:'/archives/', viewport:{width:390,height:844}, isMobile:true },
@@ -72,6 +74,24 @@ try {
       if(await page.getByText('Statut des droits non documenté',{exact:true}).count()===0)
         throw Error('Statut des droits non documenté absent.');
       console.log('Archive Colonna : dessin local chargé, légende et provenance prudente contrôlées');
+    }
+    const imagesArchives={
+      'sauvage-archive':'dessins_assises-croquis-assises-proces-sauvage-1805339-aed1f6d0c.webp',
+      'assesseurs-archive':'dessins_assises-cour-d-assises-nievre-president-et-assesseurs-946155-38a05d72b.webp',
+    };
+    if(imagesArchives[c.nom]){
+      const nomFichier=imagesArchives[c.nom];
+      const image=page.locator('img[src*="'+nomFichier+'"]').first();
+      await image.waitFor({timeout:15000});
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate(el=>el.decode());
+      const alt=await image.getAttribute('alt');
+      if(!alt || !/archives/i.test(alt))throw Error('Légende d’archives absente : '+c.nom);
+      if(await page.getByText('Auteur du visuel non identifié',{exact:true}).count()===0)
+        throw Error('Auteur inconnu non signalé : '+c.nom);
+      if(await page.getByText('Statut des droits non documenté',{exact:true}).count()===0)
+        throw Error('Statut des droits non signalé : '+c.nom);
+      console.log('Illustration historique contrôlée : '+c.nom+', '+nomFichier);
     }
     if(c.nom.startsWith('agenda-')){
       if(await page.locator('header .navigation-acces').count()>0)throw Error('Ancien menu Infos pratiques en doublon.');
