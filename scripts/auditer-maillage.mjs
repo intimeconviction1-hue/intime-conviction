@@ -8,6 +8,8 @@ import { IMPLANTATIONS } from '../src/lib/geographie-judiciaire.mjs';
 const ORIGIN = 'https://www.intimeconviction.fr';
 
 const exclusionsNoindexDocumentees = new Map([
+  ['/app/', { nature: 'interface PWA', raison: 'Interface mobile alternative au journal, exclue de l’index pour éviter les doublons éditoriaux.' }],
+  ['/app/hors-connexion/', { nature: 'écran technique PWA', raison: 'Écran de secours hors connexion, sans contenu éditorial à indexer.' }],
   ...IMPLANTATIONS.map(v => ['/juridictions/' + v.id + '/', { nature: 'fiche territoriale provisoire', raison: 'Fiche institutionnelle accessible aux lecteurs, indexation différée jusqu’à validation de son enrichissement éditorial.' }]),
   ['/abonnement/', { nature: 'page utilitaire', raison: 'Espace abonnement non ouvert; la page explique la situation et indique le flux RSS.' }],
   ['/connexion/', { nature: 'page utilitaire', raison: 'Espace lecteur non ouvert; page de connexion sans contenu éditorial indexable.' }],
