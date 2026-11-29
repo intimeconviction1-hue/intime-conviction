@@ -1,0 +1,46 @@
+import { chromium, firefox, webkit } from 'playwright';
+import { mkdir, writeFile } from 'node:fs/promises';
+const base = process.env.IC_VISUAL_BASE_URL ?? 'http://127.0.0.1:4321';
+const dir = 'controle-inter-navigateurs';
+await mkdir(dir,{recursive:true});
+const resultats=[], erreurs=[];
+for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
+  const browser=await moteur.launch({headless:true});
+  try {
+    for (const width of [375,768,1440]) {
+      const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
+      try {
+        for(const route of ['/','/carte/','/annuaire/','/assister/','/agenda/','/archives/','/rechercher/','/archives/presse/']) {
+          const label=nom+'-'+width+'-'+(route.replaceAll('/','-').replace(/^-|-$/g,'')||'accueil');
+          const exceptions=[];
+          const listener=e=>exceptions.push(e.message);
+          page.on('pageerror',listener);
+          try {
+            const response=await page.goto(new URL(route,base).href,{waitUntil:'load',timeout:45000});
+            if(!response?.ok()) throw Error('HTTP '+response?.status());
+            const refus=page.getByRole('button',{name:'Tout refuser'});
+            if(await refus.isVisible()) await refus.click();
+            await page.evaluate(()=>document.fonts.ready);
+            const dimensions=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+            if(dimensions.scroll>dimensions.client+2) throw Error('Débordement horizontal');
+            const menu=page.locator('.navigation-bouton-rubriques');
+            if(await menu.isVisible()){
+              await menu.focus();
+              await page.keyboard.press('Enter');
+              if(await menu.getAttribute('aria-expanded')!=='true') throw Error('Menu clavier inactif');
+              await page.keyboard.press('Escape');
+              if(await menu.getAttribute('aria-expanded')!=='false') throw Error('Menu clavier non refermé');
+            }
+            await page.screenshot({path:dir+'/'+label+'.png',animations:'disabled'});
+            if(exceptions.length) throw Error(exceptions.join('; '));
+            resultats.push({label,ok:true,...dimensions});
+          }catch(e){erreurs.push(label+': '+e.message);resultats.push({label,ok:false});}
+          finally{page.off('pageerror',listener);}
+        }
+      }finally{await page.close();}
+    }
+  }finally{await browser.close();}
+}
+await writeFile(dir+'/rapport.json',JSON.stringify({resultats,erreurs},null,2));
+console.log(JSON.stringify({total:resultats.length,erreurs},null,2));
+if(erreurs.length)process.exitCode=1;
