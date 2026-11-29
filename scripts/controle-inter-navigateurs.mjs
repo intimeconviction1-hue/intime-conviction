@@ -41,6 +41,27 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
     }
   }finally{await browser.close();}
 }
+// Diagnostic indépendant : ne dispense jamais du test normal.
+if(erreurs.some(e=>e.startsWith('webkit-375-annuaire:'))){
+  const diagnostics=[];
+  for(const variante of ['normal','sans-js','sans-css','sans-polices','sans-images']){
+    const moteur=await webkit.launch({headless:true});
+    try{
+      const page=await moteur.newPage({viewport:{width:375,height:900},reducedMotion:'reduce',javaScriptEnabled:variante!=='sans-js'});
+      if(variante.startsWith('sans-')&&variante!=='sans-js'){
+        const type={'sans-css':'stylesheet','sans-polices':'font','sans-images':'image'}[variante];
+        await page.route('**/*',route=>route.request().resourceType()===type?route.abort():route.continue());
+      }
+      try{
+        const rep=await page.goto(new URL('/annuaire/',base).href,{waitUntil:'load',timeout:45000});
+        await page.screenshot({path:dir+'/diagnostic-'+variante+'.png'});
+        diagnostics.push({variante,ok:rep?.ok()??false});
+      }catch(e){diagnostics.push({variante,ok:false,erreur:e.message});}
+    }finally{await moteur.close().catch(()=>{});}
+  }
+  console.log('Diagnostic annuaire WebKit : '+JSON.stringify(diagnostics));
+  await writeFile(dir+'/diagnostic-annuaire.json',JSON.stringify(diagnostics,null,2));
+}
 await writeFile(dir+'/rapport.json',JSON.stringify({resultats,erreurs},null,2));
 console.log(JSON.stringify({total:resultats.length,erreurs},null,2));
 if(erreurs.length)process.exitCode=1;
