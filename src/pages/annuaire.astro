@@ -133,4 +133,11 @@ const troisEntrees = [
 .agenda-departement:hover{background:var(--action);color:var(--sur-action)}
 /* Sur mobile, une liste à flux normal évite une grille imbriquée de 100 lignes. */
 @media(max-width:48rem){.juridictions{display:block}.juridictions li{grid-template-columns:55px minmax(0,1fr);}.juridictions .lien-officiel{grid-column:2;justify-self:start}.ressources-departement{min-width:0}.liens-archives a{min-width:0;max-width:100%;overflow-wrap:anywhere}}
+/* Le calcul text-wrap:pretty global est coûteux dans les titres étroits
+   des fiches. Garder un retour à la ligne standard sur cette page mobile. */
+@media(max-width:48rem){
+  .annuaire-head h1,.notice h2,.methode h2,.methode h3,.intro-liste h2,
+  .fiche-texte h3,.cours-repertoire h2{ text-wrap:wrap; overflow-wrap:break-word; }
+  .acces-role>div{flex:0 1 auto;min-width:0;width:100%}
+}
 </style>
