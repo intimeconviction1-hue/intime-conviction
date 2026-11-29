@@ -238,7 +238,13 @@ function filterCourts(){
 courtsQuery.addEventListener('input',filterCourts);courtsRegion.addEventListener('change',filterCourts);
 courtsForm.addEventListener('submit',e=>{e.preventDefault();filterCourts();});
 courtsForm.addEventListener('reset',()=>requestAnimationFrame(filterCourts));
+let previousPanel: HTMLElement | null = null;
+const positions = new Map<string,number>();
+let currentRoute = location.hash;
 function route() {
+  const changed=previousPanel!==null&&currentRoute!==location.hash;
+  if(changed)positions.set(currentRoute,window.scrollY);
+  currentRoute=location.hash;
   const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app', searching=location.hash==='#recherche-app', audience=location.hash==='#audiences-app', courts=location.hash==='#juridictions-app';
   if (favorites) favorites.hidden = !active;
   if (news) news.hidden = active || explore || searching || audience || courts;
@@ -251,6 +257,15 @@ function route() {
   const links = [...document.querySelectorAll('nav a')];
   links.forEach(link=>link.removeAttribute('aria-current'));
   document.querySelector(active?'#nav-favoris':(explore||courts)?'#nav-rubriques':audience?'#nav-audiences':searching?'#nav-recherche':'nav a[href="/app/"]')?.setAttribute('aria-current','page');
+  const panel=active?favorites:explore?explorer:searching?searchPanel:audience?audiencePanel:courts?courtsPanel:news;
+  if(panel&&panel!==previousPanel){
+    if(previousPanel){
+      panel.classList.remove('app-entree');void panel.offsetWidth;panel.classList.add('app-entree');
+      const heading=panel.querySelector<HTMLElement>('h1');heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});
+      requestAnimationFrame(()=>window.scrollTo({top:positions.get(currentRoute)||0,behavior:'instant'}));
+    }
+    previousPanel=panel;
+  }
   if(searching)loadIndex().catch(()=>{searchStatus.textContent='Index indisponible. Réessayez lorsque vous êtes connecté.';});
 }
 window.addEventListener('hashchange',route); render(); route();
@@ -382,4 +397,8 @@ button:disabled{cursor:default}
 button:not(:disabled),.reglages summary{cursor:pointer}
 nav a:active,.carrousel-controles button:not(:disabled):active{transform:translateY(1px)}
 @media(prefers-reduced-motion:reduce){nav a:active,.carrousel-controles button:active{transform:none}}
+
+@media(prefers-reduced-motion:no-preference){.app-entree{animation:app-entree .18s ease-out}@keyframes app-entree{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}}
+#statut-recherche-app,#statut-audiences-app,#statut-juridictions-app{min-height:1.5em}
+:global(html){scroll-padding-bottom:100px}
 </style>
