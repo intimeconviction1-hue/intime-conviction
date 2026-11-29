@@ -8,11 +8,12 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
   const browser=await moteur.launch({headless:true});
   try {
     for (const width of [375,768,1440]) {
-      const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
-      try {
-        for(const route of ['/','/carte/','/annuaire/','/assister/','/agenda/','/archives/','/recherche/','/dossiers/','/archives/presse/']) {
+      for(const route of ['/','/carte/','/annuaire/','/assister/','/agenda/','/archives/','/recherche/','/dossiers/','/archives/presse/']) {
           const label=nom+'-'+width+'-'+(route.replaceAll('/','-').replace(/^-|-$/g,'')||'accueil');
+          // Un contexte neuf par URL empêche un plantage de contaminer les tests suivants.
+          const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
           const exceptions=[];
+          page.on('crash',()=>exceptions.push('Page crashed'));
           const listener=e=>exceptions.push(e.message);
           page.on('pageerror',listener);
           try {
@@ -35,9 +36,8 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
             if(exceptions.length) throw Error(exceptions.join('; '));
             resultats.push({label,ok:true,...dimensions});
           }catch(e){erreurs.push(label+': '+e.message);resultats.push({label,ok:false});}
-          finally{page.off('pageerror',listener);}
-        }
-      }finally{await page.close();}
+          finally{await page.close().catch(()=>{});}
+      }
     }
   }finally{await browser.close();}
 }
