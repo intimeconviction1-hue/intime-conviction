@@ -10,7 +10,7 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
     for (const width of [375,768,1440]) {
       const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
       try {
-        for(const route of ['/','/carte/','/annuaire/','/assister/','/agenda/','/archives/','/rechercher/','/archives/presse/']) {
+        for(const route of ['/','/carte/','/annuaire/','/assister/','/agenda/','/archives/','/recherche/','/dossiers/','/archives/presse/']) {
           const label=nom+'-'+width+'-'+(route.replaceAll('/','-').replace(/^-|-$/g,'')||'accueil');
           const exceptions=[];
           const listener=e=>exceptions.push(e.message);
