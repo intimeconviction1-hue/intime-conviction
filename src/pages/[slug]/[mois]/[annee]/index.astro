@@ -92,7 +92,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <p>{formatArchive.explication}</p>
       </aside>
     )}
-    <div class="outils-lecture"><span>Confort de lecture</span><button id="taille-texte" type="button" aria-pressed="false">Agrandir le texte</button>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
+    <div class="outils-lecture"><span>Confort de lecture</span><label for="taille-texte">Taille</label><select id="taille-texte"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><button id="mode-lecture" type="button" aria-pressed="false">Mode lecture</button><a href="/app/" id="retour-app" hidden>Retour au journal mobile</a>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
     {photo && (
       <figure class="photo-article">
         <img src={photo.image.src} width={photo.image.width} height={photo.image.height} alt={photo.lieu} fetchpriority="high" />
@@ -123,8 +123,25 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
 </Base>
 
 <script>
-const taille=document.querySelector<HTMLButtonElement>('#taille-texte')!;
-taille.addEventListener('click',()=>{const actif=taille.getAttribute('aria-pressed')!=='true';taille.setAttribute('aria-pressed',String(actif));document.querySelector('.corps')!.classList.toggle('texte-grand',actif);taille.textContent=actif?'Taille normale':'Agrandir le texte';});
+const taille = document.querySelector<HTMLSelectElement>('#taille-texte')!;
+const corps = document.querySelector<HTMLElement>('.corps')!;
+const mode = document.querySelector<HTMLButtonElement>('#mode-lecture')!;
+const retour = document.querySelector<HTMLElement>('#retour-app')!;
+const cleTaille = 'ic-taille-lecture-v1';
+function appliquerTaille(valeur: string) {
+  const valide = ['standard','grande','tres-grande'].includes(valeur) ? valeur : 'standard';
+  taille.value = valide; corps.dataset.lecture = valide;
+}
+try { appliquerTaille(localStorage.getItem(cleTaille) || 'standard'); } catch { appliquerTaille('standard'); }
+taille.addEventListener('change', () => { appliquerTaille(taille.value); try { localStorage.setItem(cleTaille, taille.value); } catch {} });
+function appliquerMode(actif: boolean) {
+  document.documentElement.classList.toggle('ic-mode-lecture', actif);
+  mode.setAttribute('aria-pressed', String(actif));
+  mode.textContent = actif ? 'Quitter le mode lecture' : 'Mode lecture';
+}
+mode.addEventListener('click', () => appliquerMode(mode.getAttribute('aria-pressed') !== 'true'));
+const depuisApp = matchMedia('(display-mode: standalone)').matches || new URLSearchParams(location.search).get('lecture') === 'mobile';
+if (depuisApp) { retour.hidden = false; appliquerMode(true); }
 document.querySelector('#copier-lien')!.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);document.querySelector('#partage-statut')!.textContent='Lien copié';}catch{document.querySelector('#partage-statut')!.textContent='Copiez l’adresse depuis votre navigateur.';}});
 const barre=document.querySelector<HTMLElement>('.lecture-progression')!;const article=document.querySelector('.article')!;
 function progression(){const r=article.getBoundingClientRect();barre.style.width=Math.max(0,Math.min(100,(-r.top/Math.max(1,r.height-innerHeight))*100))+'%';}addEventListener('scroll',progression,{passive:true});progression();
@@ -189,4 +206,16 @@ function progression(){const r=article.getBoundingClientRect();barre.style.width
 .corps :global(.dossier-chronologie p){font:450 .93rem/1.6 var(--sans);margin:.35rem 0 0}
 .corps :global(h2[id]){scroll-margin-top:1.5rem}
 @media(max-width:35rem){.corps :global(.dossier-reperes dl){grid-template-columns:1fr}.corps :global(.dossier-chronologie li){grid-template-columns:1fr;gap:.25rem}.corps :global(.dossier-sommaire){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.outils-lecture{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .8rem}
+.outils-lecture select,.outils-lecture button{min-height:44px;max-width:100%;font:inherit}
+.outils-lecture select{color:var(--encre);background:var(--papier-journal);border:1px solid currentColor;border-radius:4px;padding:.4rem}
+.outils-lecture select:focus-visible{outline:3px solid #a12c39}
+.corps[data-lecture="grande"]{font-size:1.3rem;line-height:1.8}
+.corps[data-lecture="tres-grande"]{font-size:1.5rem;line-height:1.8}
+:global(html.ic-mode-lecture .entete),:global(html.ic-mode-lecture .voisins),:global(html.ic-mode-lecture .fil-ariane){display:none}
+:global(html.ic-mode-lecture .article){max-width:44rem;margin:1.25rem auto 0}
+:global(html.ic-mode-lecture .article h1){font-size:clamp(2rem,7vw,3.8rem)}
+:global(html.ic-mode-lecture .corps){font-family:var(--serif);line-height:1.85}
+:global(html.ic-mode-lecture .outils-lecture){position:relative}
 </style>
