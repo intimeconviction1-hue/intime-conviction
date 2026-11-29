@@ -1,0 +1,4 @@
+# Serveur Web Push (prototype non activé)
+Déployer séparément le dossier notifications-server (Vercel ou autre hébergement Node compatible), créer une base Supabase privée et appliquer supabase.sql. Configurer SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT, PUSH_ADMIN_TOKEN en secrets serveur. Générer les clés via web-push generate-vapid-keys. Ne jamais les copier dans le dépôt. 
+Avant ouverture publique : limitation de débit et quota global à la passerelle, validation de la propriété des endpoints, politique de confidentialité, vérification des conditions d'utilisation et des quotas gratuits, tests de charge et des appareils réels. Envoi manuel authentifié uniquement ; identifiant de publication hexadécimal SHA-256, déduplication et plafond pilote de 100 destinataires (pas de pagination ni reprise automatique). Ne pas activer en production sans ces étapes. 
+Le serveur n'est pas déployé. Aucun abonnement ni envoi réel.
