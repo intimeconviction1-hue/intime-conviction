@@ -118,6 +118,18 @@ jobs:
         run: node scripts/controle-application-mobile.mjs
         env:
           IC_VISUAL_BASE_URL: http://127.0.0.1:4321
+      - name: Auditer les écrans de l’application sur six dimensions
+        run: node scripts/controle-visuel-application.mjs
+        env:
+          IC_VISUAL_BASE_URL: http://127.0.0.1:4321
+      - name: Conserver les captures et le rapport de l’application
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: controle-visuel-application
+          path: controle-visuel-application/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Contrôler le rendu et le clavier sur trois moteurs
         run: node scripts/controle-inter-navigateurs.mjs
         env:
