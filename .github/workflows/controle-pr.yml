@@ -72,6 +72,11 @@ jobs:
           retention-days: 7
       - name: Tester le dépôt
         run: npm test
+      - name: Installer ImageMagick pour les variantes responsives
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends imagemagick
+          convert -version
       - name: Préparer les illustrations du fonds
         run: node scripts/preparer-illustrations.mjs
         env:
