@@ -12,6 +12,7 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
           const label=nom+'-'+width+'-'+(route.replaceAll('/','-').replace(/^-|-$/g,'')||'accueil');
           // Un contexte neuf par URL empêche un plantage de contaminer les tests suivants.
           const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
+          const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
           const exceptions=[];
           page.on('crash',()=>exceptions.push('Page crashed'));
           const listener=e=>exceptions.push(e.message);
