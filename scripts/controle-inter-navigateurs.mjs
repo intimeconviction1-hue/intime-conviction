@@ -59,6 +59,21 @@ if(erreurs.some(e=>e.startsWith('webkit-375-annuaire:'))){
       }catch(e){diagnostics.push({variante,ok:false,erreur:e.message});}
     }finally{await moteur.close().catch(()=>{});}
   }
+  // Isoler chaque feuille externe, sans modifier les fichiers du site.
+  const html=await (await fetch(new URL('/annuaire/',base))).text();
+  const feuilles=[...new Set([...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>/\brel=["']stylesheet["']/i.test(t)).map(t=>t.match(/\bhref=["']([^"']+)["']/i)?.[1]).filter(Boolean).map(h=>new URL(h,base).href))];
+  for(const feuille of feuilles){
+    const moteur=await webkit.launch({headless:true});
+    try{
+      const page=await moteur.newPage({viewport:{width:375,height:900},reducedMotion:'reduce'});
+      await page.route('**/*',route=>route.request().url()===feuille?route.abort():route.continue());
+      try{
+        const rep=await page.goto(new URL('/annuaire/',base).href,{waitUntil:'load',timeout:45000});
+        await page.screenshot({path:dir+'/diagnostic-css-'+feuilles.indexOf(feuille)+'.png'});
+        diagnostics.push({variante:'sans-feuille',feuille,ok:rep?.ok()??false});
+      }catch(e){diagnostics.push({variante:'sans-feuille',feuille,ok:false,erreur:e.message});}
+    }finally{await moteur.close().catch(()=>{});}
+  }
   console.log('Diagnostic annuaire WebKit : '+JSON.stringify(diagnostics));
   await writeFile(dir+'/diagnostic-annuaire.json',JSON.stringify(diagnostics,null,2));
 }
