@@ -51,9 +51,10 @@ if (existsSync(source)) {
         height: details.hauteur_origine
       },
       lieu: attribution.legende || 'Illustration d’archives, sans lien avec cette audience',
-      auteur: 'Photothèque Intime Conviction',
+      // Posséder le fichier ne signifie pas en être l’auteur ni connaître sa licence.
+      auteur: attribution.auteur || (annee === '2026' ? 'Photothèque Intime Conviction' : 'Auteur du visuel non identifié'),
       source: '/illustrations-articles/' + fichier,
-      licence: 'Image de la photothèque du journal',
+      licence: attribution.licence || (annee === '2026' ? 'Image de la photothèque du journal' : 'Statut des droits non documenté'),
       lienLicence: '/ligne-editoriale/',
       croquis: false
     };
