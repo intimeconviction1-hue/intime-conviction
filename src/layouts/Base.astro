@@ -342,6 +342,10 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       </div>
       </>}
       <div class="bande-navigation">
+        <script is:inline>
+          // Activer le mode compact avant que les liens entrent dans le flux visuel.
+          document.currentScript?.parentElement?.classList.add("navigation-interactive");
+        </script>
         <div class="cadre bande-navigation-interieur">
           <button class="navigation-bouton navigation-bouton-rubriques" type="button" aria-expanded="false" aria-controls="navigation-rubriques">
             <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
