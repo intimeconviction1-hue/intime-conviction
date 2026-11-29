@@ -92,7 +92,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <p>{formatArchive.explication}</p>
       </aside>
     )}
-    <div class="outils-lecture"><span>Confort de lecture</span><label for="taille-texte">Taille</label><select id="taille-texte"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select>{data.verificationEnCours !== true && <><button id="telecharger-article" type="button">Lire hors connexion</button><span id="statut-hors-ligne" role="status"></span></>}<button id="reprendre-lecture" type="button" hidden>Reprendre la lecture</button><button id="mode-lecture" type="button" aria-pressed="false">Mode lecture</button><a href="/app/" id="retour-app" hidden>Retour au journal mobile</a>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
+    <div class="outils-lecture"><span>Confort de lecture</span><label for="taille-texte">Taille</label><select id="taille-texte"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select>{data.verificationEnCours !== true && <><button id="telecharger-article" type="button">Lire hors connexion</button><span id="statut-hors-ligne" role="status"></span></>}<button id="reprendre-lecture" type="button" hidden>Reprendre la lecture</button><button id="mode-lecture" type="button" aria-pressed="false">Mode lecture</button><a href="/app/" id="retour-app" hidden>Retour au journal mobile</a>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}{data.verificationEnCours !== true && <button id="partage-natif" type="button" hidden>Partager</button>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
     {photo && (
       <figure class="photo-article">
         <img src={photo.image.src} width={photo.image.width} height={photo.image.height} alt={photo.lieu} fetchpriority="high" />
@@ -168,7 +168,16 @@ function appliquerMode(actif: boolean) {
 mode.addEventListener('click', () => appliquerMode(mode.getAttribute('aria-pressed') !== 'true'));
 const depuisApp = matchMedia('(display-mode: standalone)').matches || new URLSearchParams(location.search).get('lecture') === 'mobile';
 if (depuisApp) { retour.hidden = false; appliquerMode(true); }
-document.querySelector('#copier-lien')!.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);document.querySelector('#partage-statut')!.textContent='Lien copié';}catch{document.querySelector('#partage-statut')!.textContent='Copiez l’adresse depuis votre navigateur.';}});
+const partageNatif=document.querySelector<HTMLButtonElement>('#partage-natif');
+const urlPartage=new URL(location.pathname,location.origin).href;
+if(partageNatif&&typeof navigator.share==='function'){
+ partageNatif.hidden=false;
+ partageNatif.addEventListener('click',async()=>{
+   try{await navigator.share({title:document.querySelector('.article h1')?.textContent?.trim()||'Intime Conviction',url:urlPartage});}
+   catch(e){if(!(e instanceof DOMException&&e.name==='AbortError'))document.querySelector('#partage-statut')!.textContent='Partage indisponible. Utilisez Copier le lien.';}
+ });
+}
+document.querySelector('#copier-lien')!.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(urlPartage);document.querySelector('#partage-statut')!.textContent='Lien copié';}catch{document.querySelector('#partage-statut')!.textContent='Copiez l’adresse depuis votre navigateur.';}});
 const barre=document.querySelector<HTMLElement>('.lecture-progression')!;const article=document.querySelector('.article')!;
 function progression(){const r=article.getBoundingClientRect();barre.style.width=Math.max(0,Math.min(100,(-r.top/Math.max(1,r.height-innerHeight))*100))+'%';}addEventListener('scroll',progression,{passive:true});progression();
 const reprise=document.querySelector<HTMLButtonElement>('#reprendre-lecture');
