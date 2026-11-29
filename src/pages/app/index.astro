@@ -1,7 +1,7 @@
 ---
 import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
 import { articleVisible } from '../../lib/article-visible.mjs';
-import { rubrique } from '../../lib/rubriques.mjs';
+import { RUBRIQUES, rubrique } from '../../lib/rubriques.mjs';
 import { photoPourArticle } from '../../lib/photos-articles.mjs';
 const now = Date.now();
 const articles = (await tousLesArticles()).filter(({data}) => articleVisible(data, now)).sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
@@ -32,9 +32,11 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button>
 </article>})}
 <p><a href="/">Tout le journal</a></p></section><section id="rubriques-app" hidden aria-labelledby="titre-rubriques"><h1 id="titre-rubriques">Explorer le journal</h1><ul class="explorer">{["cours-du-jour","le-banc-des-jures","la-cour-se-leve","delibere","l-expose","le-greffe"].map(r=><li><a href={`/rubrique/${r}/`}>{rubrique(r).libelle}</a></li>)}<li><a href="/agenda/">Audiences</a></li><li><a href="/carte/">Carte des juridictions</a></li><li><a href="/archives/">Archives</a></li><li><a href="/ligne-editoriale/">Ligne éditoriale</a></li></ul></section>
+<section id="recherche-app" hidden aria-labelledby="titre-recherche"><h1 id="titre-recherche">Rechercher une affaire</h1><form id="form-recherche-app" role="search"><label for="q-app">Un nom, une affaire, une ville</label><input id="q-app" type="search" enterkeyhint="search" autocomplete="off" placeholder="Rechercher dans le journal" /><label for="rubrique-recherche-app">Rubrique</label><select id="rubrique-recherche-app"><option value="">Toutes les rubriques</option>{RUBRIQUES.map(r=><option value={r.slug}>{r.libelle}</option>)}</select><label for="annee-app">Année</label><select id="annee-app"><option value="">Toutes les années</option></select><button type="submit">Rechercher</button><button type="reset" class="secondaire">Effacer</button></form><p id="statut-recherche-app" role="status">Saisissez une recherche ou choisissez un filtre.</p><ul id="liste-recherche-app"></ul><button id="suite-recherche-app" hidden type="button">Afficher plus de résultats</button><p><a href="/recherche/">Recherche complète : dossiers et revue de presse</a></p></section>
 </main>
-<nav aria-label="Navigation principale"><a href="/app/" aria-current="page"><span aria-hidden="true">▤</span>À la une</a><a href="#rubriques-app" id="nav-rubriques"><span aria-hidden="true">☰</span>Rubriques</a><a href="/agenda/"><span aria-hidden="true">▦</span>Audiences</a><a href="/recherche/"><span aria-hidden="true">⌕</span>Recherche</a><a href="#favoris" id="nav-favoris"><span aria-hidden="true">☆</span>Mon journal</a></nav>
+<nav aria-label="Navigation principale"><a href="/app/" aria-current="page"><span aria-hidden="true">▤</span>À la une</a><a href="#rubriques-app" id="nav-rubriques"><span aria-hidden="true">☰</span>Rubriques</a><a href="/agenda/"><span aria-hidden="true">▦</span>Audiences</a><a href="#recherche-app" id="nav-recherche"><span aria-hidden="true">⌕</span>Recherche</a><a href="#favoris" id="nav-favoris"><span aria-hidden="true">☆</span>Mon journal</a></nav>
 <script>
+import { preparerIndex, chercherArticles } from "../../lib/recherche.mjs";
 let deferred: Event & {prompt?:()=>Promise<void>} | undefined;
 const btn = document.querySelector<HTMLButtonElement>('#install');
 const help = document.querySelector<HTMLElement>('#install-help');
@@ -102,14 +104,71 @@ filters.forEach(button => button.addEventListener('click', () => {
   visible[0]?.classList.add('lead');
   const status=document.querySelector('#resultats-app'); if(status) status.textContent=visible.length+' articles dans cette sélection';
 }));
+const searchPanel=document.querySelector<HTMLElement>('#recherche-app');
+const searchForm=document.querySelector<HTMLFormElement>('#form-recherche-app')!;
+const query=document.querySelector<HTMLInputElement>('#q-app')!;
+const category=document.querySelector<HTMLSelectElement>('#rubrique-recherche-app')!;
+const year=document.querySelector<HTMLSelectElement>('#annee-app')!;
+const searchStatus=document.querySelector<HTMLElement>('#statut-recherche-app')!;
+const searchList=document.querySelector<HTMLElement>('#liste-recherche-app')!;
+const more=document.querySelector<HTMLButtonElement>('#suite-recherche-app')!;
+let searchIndex: any[] | undefined, indexPromise: Promise<any[]> | undefined, results: any[] = [], limit=20, request=0, timer: ReturnType<typeof setTimeout>;
+let bodies: Promise<Map<string,string>> | undefined;
+function loadIndex(){
+  indexPromise ??= fetch('/index-recherche.json').then(async response=>{
+    if(!response.ok) throw Error('Index indisponible');
+    const data=await response.json(); if(!Array.isArray(data))throw Error('Index invalide');
+    searchIndex=preparerIndex(data);
+    const years=[...new Set(searchIndex!.map(a=>String(a.annee)))].filter(y=>/^\d{4}$/.test(y)).sort().reverse();
+    for(const y of years){const o=document.createElement('option');o.value=y;o.textContent=y;year.append(o);}
+    return searchIndex!;
+  }).catch(error=>{indexPromise=undefined;throw error;});
+  return indexPromise;
+}
+function paint(approx=false){
+  searchList.replaceChildren();
+  for(const a of results.slice(0,limit)){
+    if(typeof a.chemin!=='string'||!a.chemin.startsWith('/')||a.chemin.startsWith('//')||a.chemin.includes('\\'))continue;
+    const li=document.createElement('li'), link=document.createElement('a'), meta=document.createElement('p'), excerpt=document.createElement('p');
+    link.href=a.chemin+'?lecture=mobile';link.textContent=a.titre;
+    meta.textContent=(a.rubriqueNom||'')+' · '+a.annee;
+    excerpt.textContent=a.extrait||'';
+    li.append(meta,link,excerpt);searchList.append(li);
+  }
+  searchStatus.textContent=results.length ? (approx?'Résultats proches · ':'')+results.length+' article(s) trouvé(s)' : 'Aucun article trouvé.';
+  more.hidden=results.length<=limit;
+}
+let approximate=false;
+async function search(){
+  clearTimeout(timer);
+  const id=++request, opts={q:query.value.trim(),rubrique:category.value,annee:year.value};limit=20;
+  searchList.replaceChildren();more.hidden=true;
+  if(!opts.q&&!opts.rubrique&&!opts.annee){searchStatus.textContent='Saisissez une recherche ou choisissez un filtre.';return;}
+  searchStatus.textContent='Recherche en cours…';
+  try{
+    const index=await loadIndex();if(id!==request)return;
+    const initial=chercherArticles(index,opts);results=initial.articles;approximate=initial.approximatif;paint(approximate);
+    if(opts.q){
+      bodies ??= fetch('/index-corps-recherche.json').then(async r=>{if(!r.ok)throw Error('Index indisponible');return new Map<string,string>(await r.json());}).catch(e=>{bodies=undefined;throw e;});
+      try{const bodyIndex=await bodies;if(id!==request)return;const full=chercherArticles(index,opts,bodyIndex);results=full.articles;approximate=full.approximatif;paint(approximate);}catch{if(id===request)searchStatus.textContent+=' Recherche dans le texte intégral indisponible.';}
+    }
+  }catch{if(id===request)searchStatus.textContent='Recherche indisponible. Réessayez lorsque vous êtes connecté.';}
+}
+searchForm.addEventListener('submit',e=>{e.preventDefault();search();});
+searchForm.addEventListener('reset',()=>{++request;clearTimeout(timer);setTimeout(search,0);});
+query.addEventListener('input',()=>{++request;clearTimeout(timer);timer=setTimeout(search,250);});
+category.addEventListener('change',search);year.addEventListener('change',search);
+more.addEventListener('click',()=>{limit+=20;paint(approximate);});
 function route() {
-  const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app';
+  const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app', searching=location.hash==='#recherche-app';
   if (favorites) favorites.hidden = !active;
-  if (news) news.hidden = active || explore;
+  if (news) news.hidden = active || explore || searching;
   if (explorer) explorer.hidden = !explore;
+  if(searchPanel)searchPanel.hidden=!searching;
   const links = [...document.querySelectorAll('nav a')];
   links.forEach(link=>link.removeAttribute('aria-current'));
-  document.querySelector(active?'#nav-favoris':explore?'#nav-rubriques':'nav a[href="/app/"]')?.setAttribute('aria-current','page');
+  document.querySelector(active?'#nav-favoris':explore?'#nav-rubriques':searching?'#nav-recherche':'nav a[href="/app/"]')?.setAttribute('aria-current','page');
+  if(searching)loadIndex().catch(()=>{searchStatus.textContent='Index indisponible. Réessayez lorsque vous êtes connecté.';});
 }
 window.addEventListener('hashchange',route); render(); route();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js',{scope:'/'}).catch(()=>{});
@@ -169,4 +228,15 @@ nav a[aria-current]{background:#f5e6e7;border-radius:6px}
 main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 @media(min-width:700px){#actualites article:not(.lead) a{grid-template-columns:180px minmax(0,1fr)}nav{max-width:760px;margin:auto;border-inline:1px solid #d8d1c7}}
 @media(prefers-reduced-motion:no-preference){.filtre,nav a{transition:background-color .15s,color .15s}}
+
+#form-recherche-app{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:end}
+#form-recherche-app label,#form-recherche-app input,#form-recherche-app select{grid-column:1/-1}
+#form-recherche-app label{font-size:.85rem;font-weight:650}
+#form-recherche-app :is(input,select){min-height:48px;width:100%;border:1px solid #827a70;border-radius:4px;padding:8px;background:#fff;color:#17171a;font:inherit}
+.secondaire{background:transparent;color:#a60c24;border:1px solid #a60c24}
+#liste-recherche-app{padding:0;list-style:none}
+:global(#liste-recherche-app li){border-bottom:1px solid #d8d1c7;padding:12px 0;overflow-wrap:anywhere}
+:global(#liste-recherche-app li a){font:bold 1.15rem/1.35 Georgia,serif;color:#17171a;text-decoration:underline;text-underline-offset:3px}
+:global(#liste-recherche-app li p){font-size:.85rem;line-height:1.55;margin:.35rem 0;color:#555}
+:global(#liste-recherche-app li p:first-child){color:#a60c24;font-weight:650}
 </style>
