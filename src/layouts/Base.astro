@@ -5,6 +5,7 @@ import '../styles/global.css';
 import { existsSync } from 'node:fs';
 import frontonAssises from '../assets/fronton-cour-dassises.jpg';
 import policeTitres from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
+import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2?url';
 import { tousLesArticles } from '../lib/articles.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
@@ -253,6 +254,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title="Intime Conviction" href={new URL('/feed.xml', Astro.site)} />
     <link rel="preload" as="font" type="font/woff2" href={policeTitres} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={policeNavigation} crossorigin />
   </head>
   <body class:list={{'avec-fond':accueil}}>
     <slot name="fond" />
