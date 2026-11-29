@@ -142,6 +142,41 @@ jobs:
           path: controle-inter-navigateurs/
           if-no-files-found: warn
           retention-days: 14
+      - name: Mesurer Lighthouse sur l’application PWA
+        run: |
+          mkdir -p lighthouse-application
+          for profil in mobile desktop; do
+            options=()
+            if [ "$profil" = desktop ]; then options+=(--preset=desktop); fi
+            for essai in 1 2 3; do
+              npx --yes lighthouse@12.8.2 "http://127.0.0.1:4321/app/" "${options[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-application/$profil-$essai.json" --quiet
+            done
+          done
+        timeout-minutes: 8
+      - name: Résumer Lighthouse application
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+          const rows = readdirSync('lighthouse-application').filter(f=>/^(mobile|desktop)-[123]\.json$/.test(f)).map(f=>{
+            const j=JSON.parse(readFileSync('lighthouse-application/'+f,'utf8'));
+            const a=j.audits;
+            return {f,url:j.finalDisplayedUrl,performance:j.categories.performance.score*100,accessibilite:j.categories.accessibility.score*100,pratiques:j.categories['best-practices'].score*100,lcp:a['largest-contentful-paint'].numericValue,cls:a['cumulative-layout-shift'].numericValue,tbt:a['total-blocking-time'].numericValue,fcp:a['first-contentful-paint'].numericValue,octets:a['total-byte-weight'].numericValue,opportunites:Object.values(a).filter(x=>x.details?.type==='opportunity'&&x.score!==null&&x.score<1).map(x=>({id:x.id,titre:x.title,ms:x.details.overallSavingsMs,octets:x.details.overallSavingsBytes}))};
+          });
+          if(rows.length!==6)throw Error('Six mesures attendues');
+          const median=(r,k)=>r.map(x=>x[k]).sort((a,b)=>a-b)[1];
+          const medianes=Object.fromEntries(['mobile','desktop'].map(p=>{const r=rows.filter(x=>x.f.startsWith(p));return [p,Object.fromEntries(['performance','accessibilite','pratiques','lcp','cls','tbt','fcp','octets'].map(k=>[k,median(r,k)]))]}));
+          const rapport={medianes,mesures:rows};
+          writeFileSync('lighthouse-application/rapport.json',JSON.stringify(rapport,null,2));
+          console.log(JSON.stringify(rapport,null,2));
+          JS
+      - name: Conserver les rapports Lighthouse application
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-application
+          path: lighthouse-application/
+          if-no-files-found: warn
+          retention-days: 30
       - name: Mesurer Lighthouse mobile et ordinateur avant et après
         run: |
           mkdir -p lighthouse-comparatif
