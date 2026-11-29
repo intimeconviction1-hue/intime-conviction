@@ -24,13 +24,15 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <main id="contenu">
 <div class="edition"><span>LE JOURNAL</span><button id="install" hidden>Installer</button></div>
 <p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p>
-<h1>À la une</h1>
+<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><ul id="liste-favoris"></ul><p id="favoris-vides">Aucun article enregistré.</p></section>
+<section id="actualites"><h1>À la une</h1>
 {articles.map(({data},i) => {const photo=photoPourArticle(data);return <article class:list={[i===0 && 'lead']}>
 <a href={data.chemin}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div></a>
+<button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button>
 </article>})}
-<p><a href="/">Tout le journal</a></p>
+<p><a href="/">Tout le journal</a></p></section>
 </main>
-<nav aria-label="Navigation principale"><a href="/app/" aria-current="page">À la une</a><a href="/agenda/">Audiences</a><a href="/annuaire/#repertoire">Juridictions</a><a href="/recherche/">Recherche</a></nav>
+<nav aria-label="Navigation principale"><a href="/app/" aria-current="page">À la une</a><a href="/agenda/">Audiences</a><a href="/annuaire/#repertoire">Juridictions</a><a href="/recherche/">Recherche</a><a href="#favoris" id="nav-favoris">Mon journal</a></nav>
 <script>
 let deferred: Event & {prompt?:()=>Promise<void>} | undefined;
 const btn = document.querySelector<HTMLButtonElement>('#install');
@@ -39,6 +41,51 @@ if (matchMedia('(display-mode: standalone)').matches && help) help.hidden=true;
 window.addEventListener('beforeinstallprompt', event => {event.preventDefault();deferred=event;if(btn)btn.hidden=false;if(help)help.hidden=true;});
 btn?.addEventListener('click',async()=>{await deferred?.prompt?.();deferred=undefined;btn.hidden=true;});
 window.addEventListener('appinstalled',()=>{if(btn)btn.hidden=true;if(help)help.hidden=true;});
+const key = 'ic-favoris-v1';
+type Favori = { url: string; titre: string };
+let saved: Favori[] = [];
+try {
+  const stored = JSON.parse(localStorage.getItem(key) || '[]');
+  if (Array.isArray(stored)) saved = stored.filter((x: Favori) => typeof x?.url === 'string' && x.url.startsWith('/') && !x.url.startsWith('//') && !x.url.includes('\\') && typeof x.titre === 'string');
+} catch {}
+const list = document.querySelector('#liste-favoris');
+const empty = document.querySelector<HTMLElement>('#favoris-vides');
+const favorites = document.querySelector<HTMLElement>('#favoris');
+const news = document.querySelector<HTMLElement>('#actualites');
+const controls = [...document.querySelectorAll<HTMLButtonElement>('.favori')];
+function render() {
+  controls.forEach(b => {
+    const active = saved.some(x => x.url === b.dataset.url);
+    b.setAttribute('aria-pressed', String(active)); b.textContent = active ? 'Retirer des favoris' : 'Enregistrer';
+  });
+  list?.replaceChildren();
+  if (empty) empty.hidden = saved.length > 0;
+  saved.forEach(x => {
+    const li = document.createElement('li');
+    const a = document.createElement('a'); a.href = x.url; a.textContent = x.titre;
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Retirer'; b.setAttribute('aria-label', 'Retirer : ' + x.titre);
+    b.addEventListener('click', () => { saved = saved.filter(y => y.url !== x.url); persist(); });
+    li.append(a,b); list?.append(li);
+  });
+}
+function persist() {
+  try { localStorage.setItem(key, JSON.stringify(saved)); } catch { /* session only */ }
+  render();
+}
+controls.forEach(b => b.addEventListener('click', () => {
+  const url = b.dataset.url, titre = b.dataset.title;
+  if (!url || !titre) return;
+  saved = saved.some(x => x.url === url) ? saved.filter(x => x.url !== url) : [{url,titre},...saved]; persist();
+}));
+function route() {
+  const active = location.hash === '#favoris';
+  if (favorites) favorites.hidden = !active;
+  if (news) news.hidden = active;
+  const nav = document.querySelector('#nav-favoris');
+  const home = document.querySelector('nav a[href="/app/"]');
+  if(active){nav?.setAttribute('aria-current','page');home?.removeAttribute('aria-current');}else{nav?.removeAttribute('aria-current');home?.setAttribute('aria-current','page');}
+}
+window.addEventListener('hashchange',route); render(); route();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js',{scope:'/'}).catch(()=>{});
 </script>
 </body></html>
@@ -52,6 +99,7 @@ main{max-width:760px;margin:auto;padding:20px 16px calc(90px + env(safe-area-ins
 .edition{display:flex;justify-content:space-between;align-items:center;color:#a60c24;font-weight:bold;font-size:12px;letter-spacing:1px}
 button{border:0;border-radius:4px;background:#a60c24;color:white;min-height:44px;padding:8px 14px;font:inherit}
 #install-help{font-size:13px;color:#555}
+.favori{background:transparent;color:#a60c24;border:1px solid #a60c24;margin-top:8px;font-size:13px;letter-spacing:0}.favori[aria-pressed="true"]{background:#a60c24;color:white}#liste-favoris{padding:0;list-style:none}#liste-favoris li{display:flex;align-items:center;gap:12px;justify-content:space-between;border-bottom:1px solid #d8d1c7;padding:12px 0}#liste-favoris a{color:inherit}#liste-favoris button{font-size:12px}nav a{min-width:0;text-align:center}
 h1{font: bold 32px Georgia,serif;margin:20px 0}
 article{border-bottom:1px solid #d8d1c7;padding:15px 0}
 article a{display:grid;grid-template-columns:110px 1fr;gap:14px;color:inherit;text-decoration:none}
