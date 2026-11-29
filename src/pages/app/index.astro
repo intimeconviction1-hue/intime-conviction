@@ -480,4 +480,32 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 :global(html[data-ic-theme="sombre"]) .journal-vide{background:#242427;border-color:#514b4c}
 :global(html[data-ic-theme="sombre"]) input::placeholder{color:#bdb5b0;opacity:1}
 :global(html[data-ic-theme="sombre"]) .reglages:not([open]){border-bottom-color:#514b4c}
+
+/* Composition adaptative : conserver le téléphone en colonne, déployer les grands écrans. */
+@media(min-width:768px){
+ #filtres-audiences-app{grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}
+ #filtres-audiences-app label{grid-row:1}
+ #filtres-audiences-app select{grid-row:2}
+ #filtres-audiences-app button{grid-column:1/-1;justify-self:start}
+ #form-juridictions-app{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #form-juridictions-app label{grid-row:1}
+ #form-juridictions-app :is(input,select){grid-row:2}
+ #form-juridictions-app button{grid-column:1/-1;justify-self:start}
+ #form-recherche-app label[for="rubrique-recherche-app"],#form-recherche-app label[for="annee-app"]{grid-column:auto;grid-row:3}
+ #rubrique-recherche-app,#annee-app{grid-column:auto!important;grid-row:4}
+ .journal-vide{max-width:660px}
+}
+@media(min-width:1024px){
+ main{max-width:1120px;padding-inline:32px}
+ nav{max-width:1120px}
+ .carrousel-slide a{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:24px}
+ .carrousel-texte{padding:10px 20px 10px 0;border-bottom:0}
+ .carrousel-texte h2{font-size:clamp(1.7rem,2.4vw,2.6rem)}
+ .carrousel-slide img{aspect-ratio:16/10}
+ .explorer{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .juridictions-app-liste{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #actualites article:not(.lead) a{grid-template-columns:180px minmax(0,1fr)}
+ #form-recherche-app{max-width:850px}
+ .lecture{max-width:680px}
+}
 </style>
