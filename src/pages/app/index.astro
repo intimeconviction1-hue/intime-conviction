@@ -60,7 +60,8 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 </main>
 <nav aria-label="Navigation principale"><a href="/app/" aria-current="page"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h3M14 15h2M8 18h8"/></svg>À la une</a><a href="#rubriques-app" id="nav-rubriques"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="7" height="7" rx="1"/><rect x="14" y="4" width="7" height="7" rx="1"/><rect x="3" y="15" width="7" height="5" rx="1"/><rect x="14" y="15" width="7" height="5" rx="1"/></svg>Rubriques</a><a href="#audiences-app" id="nav-audiences"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M17 14h1M7 17h2M12 17h2"/></svg>Audiences</a><a href="#recherche-app" id="nav-recherche"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>Recherche</a><a href="#favoris" id="nav-favoris"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Mon journal</a></nav>
 <script>
-import { preparerIndex, chercherArticles } from "../../lib/recherche.mjs";
+let moteurRecherche: Promise<typeof import("../../lib/recherche.mjs")> | undefined;
+function chargerMoteur(){return moteurRecherche ??= import("../../lib/recherche.mjs").catch(e=>{moteurRecherche=undefined;throw e;});}
 let deferred: Event & {prompt?:()=>Promise<void>} | undefined;
 const btn = document.querySelector<HTMLButtonElement>('#install');
 const help = document.querySelector<HTMLElement>('#install-help');
@@ -173,10 +174,10 @@ const more=document.querySelector<HTMLButtonElement>('#suite-recherche-app')!;
 let searchIndex: any[] | undefined, indexPromise: Promise<any[]> | undefined, results: any[] = [], limit=20, request=0, timer: ReturnType<typeof setTimeout>;
 let bodies: Promise<Map<string,string>> | undefined;
 function loadIndex(){
-  indexPromise ??= fetch('/index-recherche.json').then(async response=>{
+  indexPromise ??= Promise.all([chargerMoteur(),fetch('/index-recherche.json')]).then(async ([moteur,response])=>{
     if(!response.ok) throw Error('Index indisponible');
     const data=await response.json(); if(!Array.isArray(data))throw Error('Index invalide');
-    searchIndex=preparerIndex(data);
+    searchIndex=moteur.preparerIndex(data);
     const years=[...new Set(searchIndex!.map(a=>String(a.annee)))].filter(y=>/^\d{4}$/.test(y)).sort().reverse();
     for(const y of years){const o=document.createElement('option');o.value=y;o.textContent=y;year.append(o);}
     return searchIndex!;
@@ -195,27 +196,30 @@ function paint(approx=false){
   }
   searchStatus.textContent=results.length ? (approx?'Résultats proches · ':'')+results.length+' article(s) trouvé(s)' : 'Aucun article trouvé.';
   more.hidden=results.length<=limit;
+  if(resultatsPartiels)searchStatus.textContent+=' · Validez Rechercher pour inclure le texte intégral.';
 }
-let approximate=false;
-async function search(){
+let approximate=false, resultatsPartiels=false;
+async function search(texteIntegral=false){
   clearTimeout(timer);
   const id=++request, opts={q:query.value.trim(),rubrique:category.value,annee:year.value};limit=20;
   searchList.replaceChildren();more.hidden=true;
   if(!opts.q&&!opts.rubrique&&!opts.annee){searchStatus.textContent='Saisissez une recherche ou choisissez un filtre.';return;}
   searchStatus.textContent='Recherche en cours…';
   try{
-    const index=await loadIndex();if(id!==request)return;
-    const initial=chercherArticles(index,opts);results=initial.articles;approximate=initial.approximatif;paint(approximate);
-    if(opts.q){
+    const [index,moteur]=await Promise.all([loadIndex(),chargerMoteur()]);if(id!==request)return;
+    resultatsPartiels=!!opts.q&&!texteIntegral;
+    const initial=moteur.chercherArticles(index,opts);results=initial.articles;approximate=initial.approximatif;paint(approximate);
+    
+    if(opts.q&&texteIntegral){
       bodies ??= fetch('/index-corps-recherche.json').then(async r=>{if(!r.ok)throw Error('Index indisponible');return new Map<string,string>(await r.json());}).catch(e=>{bodies=undefined;throw e;});
-      try{const bodyIndex=await bodies;if(id!==request)return;const full=chercherArticles(index,opts,bodyIndex);results=full.articles;approximate=full.approximatif;paint(approximate);}catch{if(id===request)searchStatus.textContent+=' Recherche dans le texte intégral indisponible.';}
+      try{const bodyIndex=await bodies;if(id!==request)return;const full=moteur.chercherArticles(index,opts,bodyIndex);results=full.articles;approximate=full.approximatif;paint(approximate);}catch{if(id===request)searchStatus.textContent+=' Recherche dans le texte intégral indisponible.';}
     }
   }catch{if(id===request)searchStatus.textContent='Recherche indisponible. Réessayez lorsque vous êtes connecté.';}
 }
-searchForm.addEventListener('submit',e=>{e.preventDefault();search();});
+searchForm.addEventListener('submit',e=>{e.preventDefault();search(true);});
 searchForm.addEventListener('reset',()=>{++request;clearTimeout(timer);setTimeout(search,0);});
-query.addEventListener('input',()=>{++request;clearTimeout(timer);timer=setTimeout(search,250);});
-category.addEventListener('change',search);year.addEventListener('change',search);
+query.addEventListener('input',()=>{++request;clearTimeout(timer);timer=setTimeout(()=>search(false),350);});
+category.addEventListener('change',()=>search(false));year.addEventListener('change',()=>search(false));
 more.addEventListener('click',()=>{limit+=20;paint(approximate);});
 const audiencePanel=document.querySelector<HTMLElement>('#audiences-app');
 const audienceForm=document.querySelector<HTMLFormElement>('#filtres-audiences-app')!;
