@@ -270,13 +270,19 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
             if (sessionStorage.getItem('ic-ouverture-v1')) return;
           } catch { return; }
           const photo = new Image();
+          photo.fetchPriority = 'low';
+          photo.decoding = 'async';
           photo.src = '/illustrations/entree-assises.webp';
           const debut = performance.now();
           photo.decode().then(() => {
             if (performance.now() - debut > 450) return;
             try { sessionStorage.setItem('ic-ouverture-v1', '1'); } catch { return; }
             intro.hidden = false;
-            setTimeout(() => { intro.hidden = true; }, 2700);
+            const fermer = () => { intro.hidden = true; };
+            intro.addEventListener('animationend', event => {
+              if (event.target === intro && event.animationName === 'sortie-journal') fermer();
+            });
+            setTimeout(fermer, 2700);
           }).catch(() => {});
         })();
       </script>
@@ -420,7 +426,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       bande.classList.add('navigation-interactive');
 
       function fermerRubriques() {
-        bouton!.setAttribute('aria-expanded', 'false');
+        if (bouton!.getAttribute('aria-expanded') !== 'false') bouton!.setAttribute('aria-expanded', 'false');
         rubriques!.querySelectorAll<HTMLDetailsElement>('details[open]').forEach(menu => { menu.open = false; });
       }
 
@@ -692,6 +698,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .manchette-credit { font-size: .53rem; right: .6rem; bottom: .25rem; }
     }
 
+    #ouverture-journal[hidden] { display: none !important; }
     #ouverture-journal {
       position: fixed;
       inset: 0;
