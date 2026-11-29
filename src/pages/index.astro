@@ -189,7 +189,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
       <ul class="greffe-accueil-cartes">
         {CULTURE.map(({slug, genre, auteur, titre, extrait}) => (
           <li>
-            <a href={`/culture/${slug}/`} aria-labelledby={`greffe-accueil-${slug}`} aria-describedby={`greffe-extrait-${slug}`}>
+            <a href={`/culture/${slug}/`}>
               <p class="greffe-accueil-genre">{genre}</p>
               <h3 id={`greffe-accueil-${slug}`}>{titre}</h3>
               <p class="greffe-accueil-auteur">{auteur}</p>
