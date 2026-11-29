@@ -3,6 +3,13 @@ import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
 import { articleVisible } from '../../lib/article-visible.mjs';
 import { rubrique } from '../../lib/rubriques.mjs';
 import { photoPourArticle } from '../../lib/photos-articles.mjs';
+import { DATE_CONTROLE_AGENDA, SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER, sessionsAvenir, dateLocaleAgenda, provenancePeriode, contactCourAppel } from '../../lib/agenda-sessions.mjs';
+const dateAgenda=dateLocaleAgenda();
+const periodes=[...sessionsAvenir(SESSIONS_AGENDA,dateAgenda).map(s=>({...s,type:'session'})),...sessionsAvenir(AUDIENCES_A_RECONFIRMER,dateAgenda).map(s=>({...s,type:'role'}))].sort((a,b)=>a.debut.localeCompare(b.debut));
+const territoires=[...new Set(periodes.map(a=>a.departement))].sort((a,b)=>a.localeCompare(b,'fr'));
+const mois=new Set<string>();
+for(const p of periodes){let [y,m]=p.debut.split('-').map(Number);const [fy,fm]=p.fin.split('-').map(Number);while(y<fy||(y===fy&&m<=fm)){mois.add(y+'-'+String(m).padStart(2,'0'));if(++m>12){m=1;y++;}}}
+const fmt=(d:string)=>new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
 const now = Date.now();
 const articles = (await tousLesArticles()).filter(({data}) => articleVisible(data, now)).sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
 ---
@@ -32,8 +39,9 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button>
 </article>})}
 <p><a href="/">Tout le journal</a></p></section><section id="rubriques-app" hidden aria-labelledby="titre-rubriques"><h1 id="titre-rubriques">Explorer le journal</h1><ul class="explorer">{["cours-du-jour","le-banc-des-jures","la-cour-se-leve","delibere","l-expose","le-greffe"].map(r=><li><a href={`/rubrique/${r}/`}>{rubrique(r).libelle}</a></li>)}<li><a href="/agenda/">Audiences</a></li><li><a href="/carte/">Carte des juridictions</a></li><li><a href="/archives/">Archives</a></li><li><a href="/ligne-editoriale/">Ligne éditoriale</a></li></ul></section>
+<section id="audiences-app" hidden aria-labelledby="titre-audiences-app"><h1 id="titre-audiences-app">L’Agenda des assises</h1><p class="reserve-app">Les rôles peuvent changer. Une période de session ne confirme pas une audience individuelle. Vérifiez auprès du greffe avant tout déplacement.</p><p class="resultats">Sources vérifiées le {fmt(DATE_CONTROLE_AGENDA)}. Page générée le {fmt(dateAgenda)}.</p><form id="filtres-audiences-app"><label for="territoire-app">Département</label><select id="territoire-app"><option value="">Tous les départements</option>{territoires.map(t=><option value={t}>{t}</option>)}</select><label for="mois-app">Période</label><select id="mois-app"><option value="">Toutes les périodes</option>{[...mois].sort().map(m=><option value={m}>{new Intl.DateTimeFormat('fr-FR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T12:00:00Z'))}</option>)}</select><label for="type-audience-app">Type</label><select id="type-audience-app"><option value="">Toutes les informations</option><option value="session">Sessions</option><option value="role">Procès au rôle à reconfirmer</option></select><button type="reset">Effacer les filtres</button></form><p id="statut-audiences-app" role="status"></p><ol class="liste-audiences-app">{periodes.map(p=><li data-periode-app data-territoire={p.departement} data-debut={p.debut} data-fin={p.fin} data-type={p.type}><span class="rubrique">{p.type==='session'?'Période de session':'Inscrit au rôle · à reconfirmer'}</span><h2>{p.ville}</h2><p>{p.departement} · {p.juridiction}</p><p><time datetime={p.debut}>{fmt(p.debut)}</time> au <time datetime={p.fin}>{fmt(p.fin)}</time></p><p>{p.type==='session'?p.libelle:p.objet}</p><details><summary>Source et précisions</summary><p>{provenancePeriode(p).niveau}</p><a href={contactCourAppel(p.source)}>Coordonnées de la cour d’appel</a></details></li>)}</ol><p><a href="/agenda/">Calendrier complet</a> · <a href="/veille-roles/">Rôles officiels</a> · <a href="/annuaire/">Annuaire des juridictions</a></p></section>
 </main>
-<nav aria-label="Navigation principale"><a href="/app/" aria-current="page"><span aria-hidden="true">▤</span>À la une</a><a href="#rubriques-app" id="nav-rubriques"><span aria-hidden="true">☰</span>Rubriques</a><a href="/agenda/"><span aria-hidden="true">▦</span>Audiences</a><a href="/recherche/"><span aria-hidden="true">⌕</span>Recherche</a><a href="#favoris" id="nav-favoris"><span aria-hidden="true">☆</span>Mon journal</a></nav>
+<nav aria-label="Navigation principale"><a href="/app/" aria-current="page"><span aria-hidden="true">▤</span>À la une</a><a href="#rubriques-app" id="nav-rubriques"><span aria-hidden="true">☰</span>Rubriques</a><a href="#audiences-app" id="nav-audiences"><span aria-hidden="true">▦</span>Audiences</a><a href="/recherche/"><span aria-hidden="true">⌕</span>Recherche</a><a href="#favoris" id="nav-favoris"><span aria-hidden="true">☆</span>Mon journal</a></nav>
 <script>
 let deferred: Event & {prompt?:()=>Promise<void>} | undefined;
 const btn = document.querySelector<HTMLButtonElement>('#install');
@@ -102,14 +110,31 @@ filters.forEach(button => button.addEventListener('click', () => {
   visible[0]?.classList.add('lead');
   const status=document.querySelector('#resultats-app'); if(status) status.textContent=visible.length+' articles dans cette sélection';
 }));
+const audiencePanel=document.querySelector<HTMLElement>('#audiences-app');
+const audienceForm=document.querySelector<HTMLFormElement>('#filtres-audiences-app')!;
+function filtrerAudiences(){
+  const dep=document.querySelector<HTMLSelectElement>('#territoire-app')!.value;
+  const month=document.querySelector<HTMLSelectElement>('#mois-app')!.value;
+  const type=document.querySelector<HTMLSelectElement>('#type-audience-app')!.value;
+  const today=new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Paris'}).format(new Date());
+  let n=0;
+  document.querySelectorAll<HTMLElement>('[data-periode-app]').forEach(row=>{
+    row.hidden=!(row.dataset.fin!>=today&&(!dep||row.dataset.territoire===dep)&&(!month||(row.dataset.debut!<=month+'-31'&&row.dataset.fin!>=month+'-01'))&&(!type||row.dataset.type===type));if(!row.hidden)n++;
+  });
+  document.querySelector('#statut-audiences-app')!.textContent=n?n+' période(s) répertoriée(s)':'Aucune période non terminée ne correspond. Consultez les rôles officiels.';
+}
+audienceForm.addEventListener('change',filtrerAudiences);
+audienceForm.addEventListener('reset',()=>requestAnimationFrame(filtrerAudiences));
 function route() {
-  const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app';
+  const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app', audience=location.hash==='#audiences-app';
   if (favorites) favorites.hidden = !active;
-  if (news) news.hidden = active || explore;
+  if (news) news.hidden = active || explore || audience;
+  if(audiencePanel)audiencePanel.hidden=!audience;
+  if(audience)filtrerAudiences();
   if (explorer) explorer.hidden = !explore;
   const links = [...document.querySelectorAll('nav a')];
   links.forEach(link=>link.removeAttribute('aria-current'));
-  document.querySelector(active?'#nav-favoris':explore?'#nav-rubriques':'nav a[href="/app/"]')?.setAttribute('aria-current','page');
+  document.querySelector(active?'#nav-favoris':explore?'#nav-rubriques':audience?'#nav-audiences':'nav a[href="/app/"]')?.setAttribute('aria-current','page');
 }
 window.addEventListener('hashchange',route); render(); route();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js',{scope:'/'}).catch(()=>{});
@@ -169,4 +194,14 @@ nav a[aria-current]{background:#f5e6e7;border-radius:6px}
 main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 @media(min-width:700px){#actualites article:not(.lead) a{grid-template-columns:180px minmax(0,1fr)}nav{max-width:760px;margin:auto;border-inline:1px solid #d8d1c7}}
 @media(prefers-reduced-motion:no-preference){.filtre,nav a{transition:background-color .15s,color .15s}}
+
+.reserve-app{border-left:3px solid #a60c24;padding:10px 12px;background:#f5e6e7;font-size:.86rem;line-height:1.55}
+#filtres-audiences-app{display:grid;gap:8px;margin:18px 0}
+#filtres-audiences-app label{font-size:.85rem;font-weight:650}
+#filtres-audiences-app select{min-height:44px;width:100%;font:inherit;border:1px solid #827a70;background:white;color:#17171a;padding:8px;border-radius:4px}
+.liste-audiences-app{list-style:none;padding:0}
+.liste-audiences-app li{border-bottom:1px solid #d8d1c7;padding:15px 0;overflow-wrap:anywhere}
+.liste-audiences-app p{margin:5px 0;font-size:.9rem}
+.liste-audiences-app summary{min-height:44px;padding:10px 0;cursor:pointer}
+#audiences-app a{color:#a60c24}
 </style>
