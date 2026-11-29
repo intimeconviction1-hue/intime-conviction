@@ -146,6 +146,13 @@ boutonHorsLigne?.addEventListener('click', () => {
     if (statutHorsLigne) statutHorsLigne.textContent = 'Copie texte enregistrée pour 24 h. Retrouvez-la dans la bibliothèque hors connexion.';
   } catch { if(statutHorsLigne) statutHorsLigne.textContent = 'Enregistrement impossible sur cet appareil.'; }
 });
+const mediaTheme=matchMedia('(prefers-color-scheme: dark)');
+function actualiserThemeLecture(){
+ let theme='auto';try{theme=localStorage.getItem('ic-theme-v1')||'auto';}catch{}
+ const dark=theme==='sombre'||(theme==='auto'&&mediaTheme.matches);
+ document.documentElement.classList.toggle('ic-lecture-sombre',dark);
+}
+actualiserThemeLecture();mediaTheme.addEventListener('change',actualiserThemeLecture);
 const cleTaille = 'ic-taille-lecture-v1';
 function appliquerTaille(valeur: string) {
   const valide = ['standard','grande','tres-grande'].includes(valeur) ? valeur : 'standard';
@@ -237,4 +244,11 @@ function progression(){const r=article.getBoundingClientRect();barre.style.width
 :global(html.ic-mode-lecture .article h1){font-size:clamp(2rem,7vw,3.8rem)}
 :global(html.ic-mode-lecture .corps){font-family:var(--serif);line-height:1.85}
 :global(html.ic-mode-lecture .outils-lecture){position:relative}
+
+:global(html.ic-mode-lecture.ic-lecture-sombre){color-scheme:dark;background:#17171a;--encre:#f4f0e9;--encre-2:#c8c0bb;--filet:#514b4c;--encre-journal:#f4f0e9;--surface-journal:#242427;--rouge-journal:#ff9da9;--rouge:#ff9da9}
+:global(html.ic-mode-lecture.ic-lecture-sombre body){background:#17171a;color:#f4f0e9}
+:global(html.ic-mode-lecture.ic-lecture-sombre .article) :is(.credit-archive,.format-archive){background:#242427;color:#f4f0e9}
+:global(html.ic-mode-lecture.ic-lecture-sombre .article) :global(blockquote){background:#242427;color:#f4f0e9}
+:global(html.ic-mode-lecture.ic-lecture-sombre .article a){color:#ffb6bf}
+:global(html.ic-mode-lecture.ic-lecture-sombre .article select){background:#242427;color:#f4f0e9}
 </style>
