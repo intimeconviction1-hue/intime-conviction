@@ -92,7 +92,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <p>{formatArchive.explication}</p>
       </aside>
     )}
-    <div class="outils-lecture"><span>Confort de lecture</span><label for="taille-texte">Taille</label><select id="taille-texte"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><button id="mode-lecture" type="button" aria-pressed="false">Mode lecture</button><a href="/app/" id="retour-app" hidden>Retour au journal mobile</a>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
+    <div class="outils-lecture"><span>Confort de lecture</span><label for="taille-texte">Taille</label><select id="taille-texte"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select>{data.verificationEnCours !== true && <><button id="telecharger-article" type="button">Lire hors connexion</button><span id="statut-hors-ligne" role="status"></span></>}<button id="mode-lecture" type="button" aria-pressed="false">Mode lecture</button><a href="/app/" id="retour-app" hidden>Retour au journal mobile</a>{data.verificationEnCours !== true && <a class="partager-x" href={lienX.href} target="_blank" rel="noopener noreferrer" aria-label="Partager cet article sur X, nouvel onglet">Partager sur X</a>}{data.verificationEnCours !== true && <a class="partager-whatsapp" href={lienWhatsApp.href}>Partager sur WhatsApp</a>}<button id="copier-lien" type="button">Copier le lien</button><span id="partage-statut" role="status"></span></div>
     {photo && (
       <figure class="photo-article">
         <img src={photo.image.src} width={photo.image.width} height={photo.image.height} alt={photo.lieu} fetchpriority="high" />
@@ -127,6 +127,25 @@ const taille = document.querySelector<HTMLSelectElement>('#taille-texte')!;
 const corps = document.querySelector<HTMLElement>('.corps')!;
 const mode = document.querySelector<HTMLButtonElement>('#mode-lecture')!;
 const retour = document.querySelector<HTMLElement>('#retour-app')!;
+const boutonHorsLigne = document.querySelector<HTMLButtonElement>('#telecharger-article');
+const statutHorsLigne = document.querySelector<HTMLElement>('#statut-hors-ligne');
+boutonHorsLigne?.addEventListener('click', () => {
+  const key = 'ic-articles-hors-ligne-v1', now = Date.now(), ttl = 86400000;
+  try {
+    const title = document.querySelector('.article h1')?.textContent?.trim() || '';
+    const source = document.querySelector<HTMLElement>('.corps');
+    if (!title || !source) throw new Error('Article indisponible');
+    const article = document.querySelector<HTMLElement>('.article');
+    const sections = article?.querySelectorAll<HTMLElement>('.meta,.credit-archive,.format-archive,.photo-article figcaption,.corps') || [];
+    const texte = Array.from(sections, el => el.innerText).join('\n\n');
+    if (!texte || texte.length > 200000) throw new Error('Article trop volumineux');
+    const url = location.pathname;
+    const raw = JSON.parse(localStorage.getItem(key) || '[]');
+    const copies = Array.isArray(raw) ? raw.filter(x => x && Number.isFinite(x.date) && now >= x.date && now - x.date < ttl && x.url !== url) : [];
+    localStorage.setItem(key, JSON.stringify([{url,title,text:texte,date:now}, ...copies].slice(0,20)));
+    if (statutHorsLigne) statutHorsLigne.textContent = 'Copie texte enregistrée pour 24 h. Retrouvez-la dans la bibliothèque hors connexion.';
+  } catch { if(statutHorsLigne) statutHorsLigne.textContent = 'Enregistrement impossible sur cet appareil.'; }
+});
 const cleTaille = 'ic-taille-lecture-v1';
 function appliquerTaille(valeur: string) {
   const valide = ['standard','grande','tres-grande'].includes(valeur) ? valeur : 'standard';
