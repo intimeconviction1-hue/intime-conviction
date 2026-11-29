@@ -37,7 +37,7 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p>
 <details class="reglages"><summary>Réglages de lecture et installation</summary><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details>
 <section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><p id="favoris-vides">Aucun article enregistré.</p></section>
-<section id="actualites"><h1>À la une</h1><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
+<section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal">Actualiser</button></div><p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
 <section id="carrousel-app" aria-label="Les articles à la une">
 <div class="carrousel-piste" id="piste-app" tabindex="0" aria-label="Faire défiler les articles">{articles.slice(0,3).map(({data},i)=>{const photo=photoPourArticle(data);return <div class="carrousel-slide" data-slide={i}><a href={data.chemin+"?lecture=mobile"}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} decoding="async"/><div class="carrousel-texte"><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div>})}</div>
 <div class="carrousel-controles"><button type="button" id="precedent-app" aria-label="Article précédent"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg></button><div class="carrousel-points">{articles.slice(0,3).map((_,i)=><button type="button" data-slide-cible={i} aria-label={'Afficher l’article '+(i+1)} aria-current={i===0?'true':undefined}>{i+1}</button>)}</div><button type="button" id="suivant-app" aria-label="Article suivant"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></div><p id="position-app" class="resultats" role="status"></p></section>
@@ -269,6 +269,37 @@ function route() {
   if(searching)loadIndex().catch(()=>{searchStatus.textContent='Index indisponible. Réessayez lorsque vous êtes connecté.';});
 }
 window.addEventListener('hashchange',route); render(); route();
+const refreshButton=document.querySelector<HTMLButtonElement>('#actualiser-app')!;
+const refreshStatus=document.querySelector<HTMLElement>('#actualisation-statut')!;
+let refreshing=false;
+function refreshNews(){
+ if(refreshing)return;
+ refreshStatus.hidden=false;
+ if(!navigator.onLine){refreshStatus.textContent='Vous êtes hors connexion. Réessayez lorsque le réseau revient.';return;}
+ refreshing=true;refreshButton.disabled=true;refreshStatus.textContent='Actualisation du journal…';
+ location.reload();
+}
+refreshButton.addEventListener('click',refreshNews);
+// Le geste n'est actif que sur l'accueil installé, en haut de page, hors carrousel et contrôles.
+let gesture:{x:number,y:number}|null=null;
+document.addEventListener('touchstart',e=>{
+ gesture=null;
+ if(!matchMedia('(display-mode: standalone)').matches||news?.hidden||window.scrollY>2||e.touches.length!==1)return;
+ if(e.target instanceof Element&&e.target.closest('button,a,input,select,summary,#piste-app'))return;
+ gesture={x:e.touches[0].clientX,y:e.touches[0].clientY};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+ if(!gesture||e.touches.length!==1){gesture=null;return;}
+ const x=e.touches[0].clientX-gesture.x,y=e.touches[0].clientY-gesture.y;
+ if(Math.abs(x)>35||y<0){gesture=null;refreshStatus.hidden=true;return;}
+ if(y>45){refreshStatus.hidden=false;refreshStatus.textContent=y>=105?'Relâchez pour actualiser':'Tirez pour actualiser';}
+},{passive:true});
+document.addEventListener('touchend',e=>{
+ if(!gesture)return;
+ const t=e.changedTouches[0],ok=t&&t.clientY-gesture.y>=105&&Math.abs(t.clientX-gesture.x)<35&&window.scrollY<=2;
+ gesture=null;refreshStatus.hidden=true;if(ok)refreshNews();
+},{passive:true});
+document.addEventListener('touchcancel',()=>{gesture=null;if(!refreshing)refreshStatus.hidden=true;},{passive:true});
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js',{scope:'/'}).catch(()=>{});
 </script>
 </body></html>
@@ -401,4 +432,9 @@ nav a:active,.carrousel-controles button:not(:disabled):active{transform:transla
 @media(prefers-reduced-motion:no-preference){.app-entree{animation:app-entree .18s ease-out}@keyframes app-entree{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}}
 #statut-recherche-app,#statut-audiences-app,#statut-juridictions-app{min-height:1.5em}
 :global(html){scroll-padding-bottom:100px}
+
+.tete-fil-app{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#actualiser-app{font-size:.8rem;background:transparent;color:#a60c24;border:1px solid currentColor}
+#actualisation-statut{font-size:.82rem;padding:8px 0}
+:global(html[data-ic-theme="sombre"]) #actualiser-app{color:#ff9da9}
 </style>

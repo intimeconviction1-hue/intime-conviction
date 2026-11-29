@@ -19,8 +19,10 @@ for (const [name, engine, device] of [['Android', chromium, 'Pixel 7'], ['iPhone
     await page.locator('#liste-favoris li').first().waitFor();
     if (await page.locator('.reglages summary').count()) await page.locator('.reglages summary').click();
     await page.locator('#taille-lecture').selectOption('tres-grande');
+    await page.waitForFunction(() => localStorage.getItem('ic-taille-lecture-v1') === 'tres-grande');
     await page.locator('#liste-favoris li a').first().click();
     await page.locator('#mode-lecture').waitFor();
+    await page.waitForFunction(() => document.querySelector('#taille-texte')?.value === 'tres-grande');
     assert.equal(await page.locator('#taille-texte').inputValue(), 'tres-grande');
     assert.equal(await page.locator('#mode-lecture').getAttribute('aria-pressed'), 'true');
     await page.locator('#telecharger-article').click();
