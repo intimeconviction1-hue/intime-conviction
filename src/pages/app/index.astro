@@ -25,7 +25,7 @@ const articles = (await tousLesArticles()).filter(({data}) => articleVisible(dat
 <div class="edition"><span>LE JOURNAL</span><button id="install" hidden>Installer</button></div>
 <p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p>
 <fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select></fieldset>
-<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><ul id="liste-favoris"></ul><p id="favoris-vides">Aucun article enregistré.</p></section>
+<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><p id="favoris-vides">Aucun article enregistré.</p></section>
 <section id="actualites"><h1>À la une</h1>
 {articles.map(({data},i) => {const photo=photoPourArticle(data);return <article class:list={[i===0 && 'lead']}>
 <a href={data.chemin + "?lecture=mobile"}><img src={photo.image.src} alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} /><div><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small></div></a>
