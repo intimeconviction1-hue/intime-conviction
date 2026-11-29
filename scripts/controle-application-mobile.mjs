@@ -17,6 +17,7 @@ for (const [name, engine, device] of [['Android', chromium, 'Pixel 7'], ['iPhone
     assert.equal(await page.locator('#liste-favoris li a').first().textContent(), title);
     await page.reload();
     await page.locator('#liste-favoris li').first().waitFor();
+    if (await page.locator('.reglages summary').count()) await page.locator('.reglages summary').click();
     await page.locator('#taille-lecture').selectOption('tres-grande');
     await page.locator('#liste-favoris li a').first().click();
     await page.locator('#mode-lecture').waitFor();
