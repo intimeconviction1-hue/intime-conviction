@@ -114,6 +114,10 @@ jobs:
           retention-days: 30
       - name: Installer Firefox et WebKit
         run: npx playwright install --with-deps firefox webkit
+      - name: Tester les parcours de l’application mobile
+        run: node scripts/controle-application-mobile.mjs
+        env:
+          IC_VISUAL_BASE_URL: http://127.0.0.1:4321
       - name: Contrôler le rendu et le clavier sur trois moteurs
         run: node scripts/controle-inter-navigateurs.mjs
         env:
