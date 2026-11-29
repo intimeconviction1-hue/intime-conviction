@@ -144,5 +144,28 @@ for (const photo of documentaires) {
   } finally { await rm(temporaire, {recursive:true, force:true}); }
 }
 
+// Variantes locales des seules photos éditoriales déjà autorisées à la publication.
+// Le fichier original et ses crédits restent inchangés.
+for (const photo of Object.values(resultat)) {
+  const image = photo.image;
+  const fichier = basename(image.src);
+  const original = join(destination, fichier);
+  const variantes = [];
+  for (const width of [360, 480, 640, 768, 960, 1200]) {
+    if (width >= image.width) continue;
+    const nom = fichier.replace(/\.webp$/, '-ic-' + width + 'w.webp');
+    const cible = join(destination, nom);
+    try {
+      execFileSync('convert', [original, '-resize', width + 'x>', '-strip', '-quality', '82', cible], {timeout: 30000});
+      const largeur = Number(execFileSync('identify', ['-format', '%w', cible], {encoding:'utf8'}));
+      if (largeur !== width) throw new Error('Largeur inattendue');
+      variantes.push({src:'/illustrations-articles/' + nom, width});
+    } catch (erreur) {
+      await rm(cible, {force:true});
+      console.warn('Variante indisponible : ' + nom + ' : ' + erreur.message);
+    }
+  }
+  if (variantes.length) image.variants = [...variantes, {src:image.src, width:image.width}];
+}
 await writeFile(cache, JSON.stringify(resultat, null, 2) + '\n');
 console.log('Images retenues publiées : ' + Object.keys(resultat).length + ' ; autres images privées : non copiées.');
