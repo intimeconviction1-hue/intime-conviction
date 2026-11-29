@@ -5,6 +5,7 @@ import '../styles/global.css';
 import { existsSync } from 'node:fs';
 import frontonAssises from '../assets/fronton-cour-dassises.jpg';
 import policeTitres from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
+import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2?url';
 import { tousLesArticles } from '../lib/articles.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
@@ -254,6 +255,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title="Intime Conviction" href={new URL('/feed.xml', Astro.site)} />
     <link rel="preload" as="font" type="font/woff2" href={policeTitres} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={policeNavigation} crossorigin />
   </head>
   <body class:list={{'avec-fond':accueil}}>
     <slot name="fond" />
@@ -269,13 +271,19 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
             if (sessionStorage.getItem('ic-ouverture-v1')) return;
           } catch { return; }
           const photo = new Image();
+          photo.fetchPriority = 'low';
+          photo.decoding = 'async';
           photo.src = '/illustrations/entree-assises.webp';
           const debut = performance.now();
           photo.decode().then(() => {
             if (performance.now() - debut > 450) return;
             try { sessionStorage.setItem('ic-ouverture-v1', '1'); } catch { return; }
             intro.hidden = false;
-            setTimeout(() => { intro.hidden = true; }, 2700);
+            const fermer = () => { intro.hidden = true; };
+            intro.addEventListener('animationend', event => {
+              if (event.target === intro && event.animationName === 'sortie-journal') fermer();
+            });
+            setTimeout(fermer, 2700);
           }).catch(() => {});
         })();
       </script>
@@ -343,6 +351,10 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       </div>
       </>}
       <div class="bande-navigation">
+        <script is:inline>
+          // Activer le mode compact avant que les liens entrent dans le flux visuel.
+          document.currentScript?.parentElement?.classList.add("navigation-interactive");
+        </script>
         <div class="cadre bande-navigation-interieur">
           <button class="navigation-bouton navigation-bouton-rubriques" type="button" aria-expanded="false" aria-controls="navigation-rubriques">
             <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
@@ -415,7 +427,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       bande.classList.add('navigation-interactive');
 
       function fermerRubriques() {
-        bouton!.setAttribute('aria-expanded', 'false');
+        if (bouton!.getAttribute('aria-expanded') !== 'false') bouton!.setAttribute('aria-expanded', 'false');
         rubriques!.querySelectorAll<HTMLDetailsElement>('details[open]').forEach(menu => { menu.open = false; });
       }
 
@@ -687,6 +699,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .manchette-credit { font-size: .53rem; right: .6rem; bottom: .25rem; }
     }
 
+    #ouverture-journal[hidden] { display: none !important; }
     #ouverture-journal {
       position: fixed;
       inset: 0;

@@ -42,7 +42,7 @@ jobs:
 
   graphe-complet:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Lire le fonds éditorial privé de la branche de chantier
@@ -72,6 +72,11 @@ jobs:
           retention-days: 7
       - name: Tester le dépôt
         run: npm test
+      - name: Installer ImageMagick pour les variantes responsives
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends imagemagick
+          convert -version
       - name: Préparer les illustrations du fonds
         run: node scripts/preparer-illustrations.mjs
         env:
@@ -105,6 +110,53 @@ jobs:
         with:
           name: controle-stabilite-mobile
           path: controle-stabilite-mobile/rapport.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Installer Firefox et WebKit
+        run: npx playwright install --with-deps firefox webkit
+      - name: Contrôler le rendu et le clavier sur trois moteurs
+        run: node scripts/controle-inter-navigateurs.mjs
+        env:
+          IC_VISUAL_BASE_URL: http://127.0.0.1:4321
+      - name: Conserver les captures inter-navigateurs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: controle-inter-navigateurs
+          path: controle-inter-navigateurs/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Mesurer Lighthouse mobile et ordinateur avant et après
+        run: |
+          mkdir -p lighthouse-comparatif
+          for profil in mobile desktop; do
+            options=()
+            if [ "$profil" = desktop ]; then options+=(--preset=desktop); fi
+            for version in production branche; do
+              base=https://www.intimeconviction.fr
+              if [ "$version" = branche ]; then base=http://127.0.0.1:4321; fi
+              for essai in 1 2 3; do
+                npx --yes lighthouse@12.8.2 "$base/" "${options[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-comparatif/$version-$profil-$essai.json" --quiet
+              done
+            done
+          done
+        timeout-minutes: 12
+      - name: Résumer les mesures Lighthouse
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync, readdirSync } from 'node:fs';
+          const rows = readdirSync('lighthouse-comparatif').filter(f=>f.endsWith('.json')).map(f=>{
+            const j=JSON.parse(readFileSync('lighthouse-comparatif/'+f,'utf8'));
+            return {f, performance:j.categories.performance.score*100, accessibilite:j.categories.accessibility.score*100, seo:j.categories.seo.score*100, pratiques:j.categories['best-practices'].score*100, cls:j.audits['cumulative-layout-shift'].numericValue, lcp:j.audits['largest-contentful-paint'].numericValue};
+          });
+          console.log(JSON.stringify(rows,null,2));
+          JS
+      - name: Conserver les rapports Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-comparatif
+          path: lighthouse-comparatif/
           if-no-files-found: warn
           retention-days: 30
       - name: Auditer le graphe complet

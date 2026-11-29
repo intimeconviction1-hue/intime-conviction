@@ -4,6 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const base = process.env.IC_VISUAL_BASE_URL ?? 'http://127.0.0.1:4321';
 const routes = ['/', '/carte/', '/annuaire/', '/assister/'];
 const reportPath = 'controle-stabilite-mobile/rapport.json';
+const largeurs = [320, 375, 390, 430, 768, 1024, 1440];
 const resultats = [];
 const erreurs = [];
 
@@ -11,14 +12,16 @@ await mkdir('controle-stabilite-mobile', { recursive: true });
 const browser = await chromium.launch({ headless: true });
 
 try {
+  for (const largeur of largeurs) {
   for (const route of routes) {
     const page = await browser.newPage({
-      viewport: { width: 375, height: 812 },
+      viewport: { width: largeur, height: largeur >= 1024 ? 900 : 812 },
       deviceScaleFactor: 1,
-      isMobile: true,
-      hasTouch: true,
+      isMobile: largeur < 768,
+      hasTouch: largeur < 768,
       reducedMotion: 'reduce',
     });
+    page.on('pageerror', error => erreurs.push(route + ' @' + largeur + ': JavaScript : ' + error.message));
     await page.addInitScript(() => {
       window.__icStabilite = { cls: 0, lcp: null, shifts: [], interactionMaxMs: null };
       try {
@@ -80,14 +83,14 @@ try {
         largeurDocument: document.documentElement.scrollWidth,
         ...window.__icStabilite,
       }));
-      resultats.push({ route, ...mesure });
+      resultats.push({ route, viewport: largeur, ...mesure });
       console.log('Mesure mobile ' + route + ': ' + JSON.stringify({ cls: Number(mesure.cls.toFixed(3)), lcp: mesure.lcp, interactionMaxMs: mesure.interactionMaxMs }));
-      if (mesure.largeurDocument > 377) erreurs.push(route + ': débordement horizontal à 375 px (' + mesure.largeurDocument + ' px)');
+      if (mesure.largeurDocument > mesure.largeur + 2) erreurs.push(route + ': débordement horizontal à ' + largeur + ' px (' + mesure.largeurDocument + ' px)');
       if (mesure.cls > 0.10) erreurs.push(route + ': CLS ' + mesure.cls.toFixed(3) + ' supérieur à 0,10');
       if (mesure.lcp === null || mesure.lcp > 2500) erreurs.push(route + ': LCP ' + (mesure.lcp ?? 'non mesuré') + ' ms, cible 2 500 ms');
 
       const menu = page.locator('.navigation-bouton-rubriques');
-      if (await menu.count()) {
+      if (await menu.isVisible()) {
         await menu.click();
         if (await menu.getAttribute('aria-expanded') !== 'true') erreurs.push(route + ': menu mobile inactif');
         await menu.click();
@@ -99,13 +102,14 @@ try {
       await page.close();
     }
   }
+  }
 } finally {
   await browser.close();
-  await writeFile(reportPath, JSON.stringify({ largeur: 375, resultats, erreurs }, null, 2) + '\n');
+  await writeFile(reportPath, JSON.stringify({ largeurs, resultats, erreurs }, null, 2) + '\n');
 }
 if (erreurs.length) {
   console.error(erreurs.join('\n'));
   process.exitCode = 1;
 } else {
-  console.log('Accueil, carte, annuaire et page Assister : CLS ≤ 0,10, LCP ≤ 2 500 ms, menu mobile fonctionnel à 375 px.');
+  console.log('Accueil, carte, annuaire et page Assister : CLS ≤ 0,10, LCP ≤ 2 500 ms, menu mobile fonctionnel sur les résolutions testées.');
 }

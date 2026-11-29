@@ -91,6 +91,7 @@ const articlesUne = selectionUne.map(({data}) => ({
   titre: data.titre.replace(/ (?=[:;!?])/g, '\u00A0'),
 }));
 const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) => {
+  if (photo.image.variants?.length) return photo.image.variants.map(v => `${v.src} ${v.width}w`).join(', ');
   if (!photo.image.format) return undefined;
   const widths = [...new Set([480, 768, 1200].map(w => Math.min(w, photo.image.width)))];
   const versions = await Promise.all(widths.map(width => getImage({src:photo.image,width,format:'webp',quality:80})));
@@ -111,7 +112,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
               {articlesUne.map(({data, photo, repere, titre}, i) => (
                 <article class="article-redaction-une" id={`article-une-${i}`}>
                   <div class="une-couverture">
-                    <img src={photo.image.src} srcset={imagesResponsivesUne[i]} sizes="(max-width: 959px) 100vw, 70vw" width={photo.image.width} height={photo.image.height}
+                    <img src={photo.image.src} srcset={imagesResponsivesUne[i]} sizes={i === 0 ? "(max-width: 768px) 100vw, 62vw" : "(max-width: 480px) 100vw, (max-width: 768px) 50vw, 38vw"} width={photo.image.width} height={photo.image.height}
                       alt={photo.lieu} loading={i === 0 ? 'eager' : 'lazy'} decoding="async"
                       fetchpriority={i === 0 ? 'high' : undefined} />
                     <div class="une-edito">
@@ -189,7 +190,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
       <ul class="greffe-accueil-cartes">
         {CULTURE.map(({slug, genre, auteur, titre, extrait}) => (
           <li>
-            <a href={`/culture/${slug}/`} aria-labelledby={`greffe-accueil-${slug}`} aria-describedby={`greffe-extrait-${slug}`}>
+            <a href={`/culture/${slug}/`}>
               <p class="greffe-accueil-genre">{genre}</p>
               <h3 id={`greffe-accueil-${slug}`}>{titre}</h3>
               <p class="greffe-accueil-auteur">{auteur}</p>
