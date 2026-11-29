@@ -33,8 +33,12 @@ if (existsSync(source)) {
     if (!details) throw new Error('Illustration absente du catalogue : ' + fichier);
     if (utilisees.has(fichier)) throw new Error('Illustration déjà attribuée à ' + utilisees.get(fichier) + ' : ' + slug);
     utilisees.set(fichier, slug);
-    const cheminArticle = join(contenu, '2026', slug + '.json');
-    if (!existsSync(cheminArticle)) throw new Error('Attribution à un article inexistant : ' + slug);
+    // Attributions historiques : l'année est explicite et vérifiée.
+    // Les entrées existantes sans année continuent de viser 2026.
+    const annee = attribution.annee === undefined ? '2026' : String(attribution.annee);
+    if (!/^(?:19|20)\d{2}$/.test(annee)) throw new Error('Année d’attribution invalide : ' + slug);
+    const cheminArticle = join(contenu, annee, slug + '.json');
+    if (!existsSync(cheminArticle)) throw new Error('Attribution à un article inexistant : ' + annee + '/' + slug);
     const article = JSON.parse(await readFile(cheminArticle, 'utf8'));
     if (article.verificationEnCours === true || new Date(article.date) > new Date()) continue;
     // Ne pas rendre publique une image non sélectionnée, même si elle se trouve
