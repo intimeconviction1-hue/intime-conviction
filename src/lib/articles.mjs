@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { articlesNonProgrammes } from './article-visible.mjs';
+import { REDIRECTIONS_EDITORIALES } from './adresses-articles.mjs';
 
 let cache;
 
@@ -9,7 +10,7 @@ let cache;
 export async function tousLesArticles() {
   // Garde les publications futures exclusivement dans le dépôt privé,
   // sans routes publiques, recherche, archives, index ni sitemap.
-  cache ??= articlesNonProgrammes(await getCollection('articles')).sort((a, b) => b.data.date - a.data.date);
+  cache ??= articlesNonProgrammes(await getCollection('articles')).filter(a => !Object.hasOwn(REDIRECTIONS_EDITORIALES, a.data.chemin)).sort((a, b) => b.data.date - a.data.date);
   return cache;
 }
 
