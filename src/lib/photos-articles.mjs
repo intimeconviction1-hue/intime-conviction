@@ -4,6 +4,7 @@ import croquisCodeRosiers from '../assets/code-procedure-penale-croquis.webp';
 import photoCodePenal1810 from '../assets/code-penal-1810.webp';
 import croquisDigne from '../assets/assises-landru.webp';
 import croquisAudienceSarah from '../assets/croquis-audience-bandeau.webp';
+import croquisAudiencePanoramique from '../assets/croquis-audience-panoramique.webp';
 import croquisHeaulme from '../assets/croquis-manchette.webp';
 import photoTribunalParis from '../assets/tribunal-paris.webp';
 import photoLimoges from '../assets/palais-limoges.webp';
@@ -67,6 +68,15 @@ export const photosArticles = {
   '/dordogne-dimitri-camey-ouverture-assises/11/2026/': { ...illustrationNeutre, image: croquisHeaulme, source: croquisHeaulme.src, lienLicence: croquisHeaulme.src, lieu: 'Croquis judiciaire générique · Ne représente pas cette audience' },
   '/saint-denis-reunion-cour-criminelle-decembre-2026/11/2026/': illustrationNeutre,
   '/rennes-assises-viol-mineur-decembre-2026/11/2026/': { ...illustrationNeutre, image: croquisAudienceSarah, source: croquisAudienceSarah.src, lienLicence: croquisAudienceSarah.src, lieu: 'Illustration judiciaire générique · Ne représente pas cette audience' },
+  '/dimitri-camey-perigueux-photo-radar-preuves/11/2026/': {
+    ...illustrationNeutre,
+    image: croquisAudiencePanoramique,
+    lieu: 'Illustration générée d’une salle d’audience stylisée, sans lien avec le procès de Dimitri Camey.',
+    auteur: 'Illustration générée pour Intime Conviction',
+    source: croquisAudiencePanoramique.src,
+    licence: 'Visuel créé pour Intime Conviction',
+    lienLicence: croquisAudiencePanoramique.src,
+  },
   '/paris-arnould-depardieu-renvoi-partiel-deux-dates/11/2026/': { ...illustrationNeutre, image: photoCode, source: photoCode.src, lienLicence: photoCode.src, lieu: 'Code de procédure pénale. Illustration générée pour Intime Conviction.' },
   '/mons-falzone-indemnisation-solidarite-passager/11/2026/': { ...illustrationNeutre, image: croquisAudienceSarah, source: croquisAudienceSarah.src, lienLicence: croquisAudienceSarah.src, lieu: 'Illustration générée pour Intime Conviction. Le dessin ne représente pas l’audience de Mons.' },
   '/roanne-victor-marques-legitime-defense/11/2026/': {
