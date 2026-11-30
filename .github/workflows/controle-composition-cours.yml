@@ -1,0 +1,58 @@
+name: Contrôle visuel du dossier des assises
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - src/pages/composition-des-cours.astro
+      - public/images/archives-assises/**
+      - .github/workflows/controle-composition-cours.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Compiler Astro sans actualiser la revue de presse
+        run: npx --no-install astro build
+      - run: npm install --no-save --package-lock=false playwright@1.56.1 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - name: Captures et audit
+        run: |
+          mkdir -p audit-composition
+          npm run preview -- --host 127.0.0.1 > /tmp/astro-preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4321/composition-des-cours/ >/dev/null && break; sleep 2; done
+          node --input-type=module <<'JS'
+          import { chromium } from 'playwright';
+          import { createRequire } from 'node:module';
+          import { writeFile } from 'node:fs/promises';
+          const require=createRequire(import.meta.url);
+          const browser=await chromium.launch();
+          const reports=[];
+          for(const [width,height] of [[1440,1000],[1024,768],[768,1024],[390,844],[320,720]]) {
+            const page=await browser.newPage({viewport:{width,height},deviceScaleFactor:1});
+            await page.goto('http://127.0.0.1:4321/composition-des-cours/',{waitUntil:'networkidle'});
+            await page.evaluate(async()=>{await document.fonts.ready; for(const im of document.images) im.loading='eager'; await Promise.all([...document.images].map(im=>im.decode().catch(()=>{})));});
+            await page.screenshot({path:'audit-composition/'+width+'.png',fullPage:true});
+            const metrics=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,archives:[...document.querySelectorAll('img[src*="/archives-assises/"]')].map(i=>({src:i.getAttribute('src'),ok:i.complete&&i.naturalWidth>0,alt:i.alt}))}));
+            await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+            const axe=await page.evaluate(async()=>await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+            reports.push({width,...metrics,violations:axe.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>n.target)}))});
+            await page.close();
+          }
+          await browser.close();
+          await writeFile('audit-composition/rapport.json',JSON.stringify(reports,null,2));
+          console.log(JSON.stringify(reports,null,2));
+          if(reports.some(r=>r.overflow||r.archives.length<3||r.archives.some(i=>!i.ok||!i.alt)||r.violations.length)) process.exitCode=1;
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-composition-cours
+          path: audit-composition/
+          if-no-files-found: warn
