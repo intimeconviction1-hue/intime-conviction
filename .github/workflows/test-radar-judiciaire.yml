@@ -2,6 +2,8 @@ name: Tests radar judiciaire
 on:
   push:
     branches: [amelioration/a2-2-radar-judiciaire]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
