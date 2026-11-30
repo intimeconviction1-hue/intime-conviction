@@ -487,7 +487,9 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 .journal-vide h2{margin-top:0}
 .retour-une{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
 :global(html[data-ic-theme="sombre"]) main a{color:#ffb6bf}
-:global(html[data-ic-theme="sombre"]) :is(article a,.carrousel-slide a,.explorer a strong){color:#f4f0e9}
+:global(html[data-ic-theme="sombre"]) article a,:global(html[data-ic-theme="sombre"]) .carrousel-slide a{color:#f4f0e9}
+/* Sélecteur explicite : le strong doit rester lisible après compilation des styles scoped. */
+:global(html[data-ic-theme="sombre"] #rubriques-app .explorer a strong){color:#f4f0e9}
 :global(html[data-ic-theme="sombre"]) .explorer a small{color:#c8c0bb}
 :global(html[data-ic-theme="sombre"]) :is(#juridictions-app,#audiences-app) a{color:#ffb6bf}
 :global(html[data-ic-theme="sombre"]) .journal-vide{background:#242427;border-color:#514b4c}
