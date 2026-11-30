@@ -17,18 +17,11 @@ const dateEditoriale = data => {
   const maj = data.dateMiseAJour;
   return maj instanceof Date && Number.isFinite(maj.getTime()) && maj.getTime() <= maintenant && maj > data.date ? maj : data.date;
 };
-const prioriteActualiteUne = [
-  'dimitri-camey-perigueux-photo-radar-preuves',
-  'paris-emilie-konig-proces-assises',
-  'karen-baldi-proces-chambery-protection-premeditation',
-  'enver-hadri-nivelles-parties-civiles-dossier-draskovic',
-];
-const rangActualite = article => {
-  const rang = prioriteActualiteUne.indexOf(article.data.slug);
-  return rang < 0 ? prioriteActualiteUne.length : rang;
-};
+const jourParis = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris', year:'numeric', month:'2-digit', day:'2-digit'});
+const aujourdHui = jourParis.format(new Date(maintenant));
+const originalDuJour = ({data}) => /^rédaction d[’']intime conviction$/iu.test(String(data.auteur ?? '').trim()) && jourParis.format(data.date) === aujourdHui;
 const articlesVerifies = articles.filter(({data}) => articleVisible(data, maintenant))
-  .sort((a,b) => rangActualite(a) - rangActualite(b) || dateEditoriale(b.data) - dateEditoriale(a.data));
+  .sort((a,b) => Number(originalDuJour(b)) - Number(originalDuJour(a)) || dateEditoriale(b.data) - dateEditoriale(a.data));
 // La une éditoriale privilégie les articles des sept derniers jours.
 // Les archives historiques restent dans leur bloc dédié plus bas.
 const dateParis = new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -42,7 +35,7 @@ const articlesPourUne = articlesVerifies.filter(article => dateParis.format(date
 const affairesUne = [
   'zecler','heaulme','clement','safari','daubon','gomes','sollacaro',
   'ferreira','crepol','lourdes','inass','touloub','lyanna','piaget',
-  'vannes','saint-junien','chateauneuf','manosque','luca'
+  'vannes','saint-junien','chateauneuf','manosque','luca','camey'
 ];
 const etiquettesUne = article => {
   const texte = (article.data.titre + ' ' + article.data.slug).toLocaleLowerCase('fr')
@@ -73,7 +66,7 @@ const [articlesRecents, articlesArchives] = articlesVerifies.filter(article => !
   }, [[], []]);
 // Les chapeaux sont ceux de la rédaction : les cartes reprennent les extraits
 // des articles vérifiés, sans résumé automatique depuis les flux de presse.
-const dernieresPublications = articlesRecents.slice(0, 6);
+const dernieresPublications = articlesRecents.slice(0, Math.max(6, articlesRecents.filter(originalDuJour).length));
 const [archiveUne, ...derniers] = articlesArchives.slice(0, 4);
 const vus = new Set([...selectionUne, ...dernieresPublications, archiveUne, ...derniers].filter(Boolean).map(a => a.data.slug));
 const descriptionsRubriques = {
