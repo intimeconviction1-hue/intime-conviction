@@ -26,6 +26,42 @@ async function ouvrirAccueil(page) {
   throw new Error('La nouvelle une n’est pas disponible sur le site public.');
 }
 
+// Le défilement déclenche le lazy loading sans changer le comportement du site.
+// Chaque image possède une échéance propre ; une erreur n'empêche pas les autres contrôles.
+async function chargerImage(carte, nom) {
+  const img = carte.locator('img').first();
+  let src = null;
+  try {
+    if (!(await img.count())) throw new Error('élément img absent');
+    src = await img.getAttribute('src', {timeout: 2000});
+    await img.scrollIntoViewIfNeeded({timeout: 5000});
+    const diagnostic = await img.evaluate(async image => {
+      const debut = performance.now();
+      let timer;
+      try {
+        await Promise.race([
+          image.decode(),
+          new Promise((_, reject) => {timer = setTimeout(() => reject(new Error('décodage > 8 s')), 8000);})
+        ]);
+        if (!image.complete || !image.naturalWidth) throw new Error('image vide ou incomplète');
+        return {ok:true, src:image.currentSrc || image.src, dureeMs:Math.round(performance.now()-debut)};
+      } catch (e) {
+        return {ok:false, src:image.currentSrc || image.src, erreur:String(e.message || e), dureeMs:Math.round(performance.now()-debut)};
+      } finally {clearTimeout(timer);}
+    }, undefined, {timeout: 10000});
+    resultats.push({nom, type:'chargement-image', ...diagnostic});
+    if (!diagnostic.ok) erreurs.push(`${nom}: ${diagnostic.src} : ${diagnostic.erreur}`);
+    console.log(JSON.stringify({nom, ...diagnostic}));
+    return diagnostic.ok;
+  } catch (e) {
+    const diagnostic = {nom, type:'chargement-image', ok:false, src, erreur:String(e.message || e)};
+    resultats.push(diagnostic);
+    erreurs.push(`${nom}: ${src ?? 'URL absente'} : ${diagnostic.erreur}`);
+    console.error(JSON.stringify(diagnostic));
+    return false;
+  }
+}
+
 async function mesurer(article, nom, largeurAttendue) {
   const diagnostic = await article.evaluate(article => {
     const image = article?.querySelector('.une-couverture img');
@@ -69,7 +105,8 @@ try {
     await ouvrirAccueil(page);
     const refus = page.getByRole('button', { name: 'Tout refuser' });
     if (await refus.isVisible()) await refus.click();
-    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate(() => Promise.race([document.fonts.ready, new Promise(resolve => setTimeout(resolve, 5000))]));
+    if (!(await page.evaluate(() => document.fonts.status === 'loaded'))) erreurs.push(`Viewport ${largeur}: polices non chargées après 5 s`);
     const articles = page.locator('.une-reportages > article');
     const nombre = await articles.count();
     if (nombre !== 3) erreurs.push(`Viewport ${largeur}: ${nombre} articles au lieu de trois`);
@@ -78,16 +115,19 @@ try {
     for (let i = 0; i < nombre; i++) {
       const article = articles.nth(i);
       await article.waitFor();
-      await article.locator('img').evaluate(image => image.decode());
+      await chargerImage(article, `une-${largeur}-${i + 1}`);
       await mesurer(article, `une-${largeur}-${i + 1}`, largeur);
     }
-    await page.screenshot({ path: `${folder}/une-${largeur}.png` });
+    await articles.first().scrollIntoViewIfNeeded({timeout:5000});
+    await page.screenshot({ path: `${folder}/une-${largeur}.png`, timeout:15000 });
 
     const recentes = page.locator('.dernieres-publications .articles-illustres > li');
     const nombreRecentes = await recentes.count();
     if (!nombreRecentes) erreurs.push(`Accueil ${largeur}px : aucune publication récente`);
-    const cartes = await recentes.evaluateAll(async elements => {
-      await Promise.allSettled(elements.map(el => el.querySelector('img')?.decode()));
+    for (let i=0; i<nombreRecentes; i++) {
+      await chargerImage(recentes.nth(i), `recentes-${largeur}-${i+1}`);
+    }
+    const cartes = await recentes.evaluateAll(elements => {
       return elements.map(el => {
         const image = el.querySelector('img'), lien = el.querySelector('h3 a');
         return { rect: image?.getBoundingClientRect().toJSON(), chargee: image?.naturalWidth > 0,
@@ -124,6 +164,9 @@ try {
     await page.screenshot({path:`${folder}/presse-${largeur}.png`});
     await page.close();
   }
+} catch (e) {
+  erreurs.push(`Recette interrompue : ${String(e.stack || e)}`);
+  console.error(e);
 } finally {
   await browser.close();
   await writeFile(`${folder}/rapport.json`, JSON.stringify({ resultats, erreurs }, null, 2) + '\n');
