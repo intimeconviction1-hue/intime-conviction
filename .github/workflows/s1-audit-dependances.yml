@@ -1,0 +1,47 @@
+name: S1 - Audit des dépendances
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - package.json
+      - package-lock.json
+      - .github/workflows/s1-audit-dependances.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Installation reproductible
+        run: npm ci
+      - name: Audit complet
+        run: npm audit --json > audit-complet.json
+        continue-on-error: true
+      - name: Audit production
+        run: npm audit --omit=dev --json > audit-production.json
+        continue-on-error: true
+      - name: Résultats de sécurité
+        run: |
+          cat audit-complet.json
+          cat audit-production.json
+      - name: Tests de non-régression
+        run: npm test
+      # La compilation complète avec le fonds privé est réalisée par controle-pr.yml.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s1-correctifs
+          path: |
+            package.json
+            package-lock.json
+            audit-*.json
+      - name: Vérifier absence de vulnérabilités
+        if: always()
+        run: node -e "for(const f of ['audit-complet.json','audit-production.json']){const a=JSON.parse(require('fs').readFileSync(f)); if(a.error || !a.metadata?.vulnerabilities || a.metadata.vulnerabilities.total!==0) process.exitCode=1}"

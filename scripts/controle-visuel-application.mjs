@@ -43,7 +43,22 @@ try{
      await next.click();
      await page.waitForFunction(()=>document.querySelector('[data-slide-cible="1"]')?.getAttribute('aria-current')==='true');
     }
-    await page.locator('#nav-rubriques').click();await check('rubriques','#rubriques-app');
+    await page.locator('#nav-rubriques').click();
+    await check('rubriques','#rubriques-app');
+    const contrastes=await page.locator('#rubriques-app .explorer a strong').evaluateAll(nodes=>{
+      const rgb=value=>value.match(/[\d.]+/g).slice(0,3).map(Number);
+      const luminance=channels=>channels.map(c=>{const s=c/255;return s<=.04045?s/12.92:((s+.055)/1.055)**2.4;}).reduce((sum,c,i)=>sum+c*[.2126,.7152,.0722][i],0);
+      return nodes.map(el=>{
+        const fg=getComputedStyle(el).color;
+        let bg='rgb(255,255,255)';
+        for(let p=el;p;p=p.parentElement){const c=getComputedStyle(p).backgroundColor;if(c!=='transparent'&&!/^rgba\([^)]*,\s*0\)$/.test(c)){bg=c;break;}}
+        const a=luminance(rgb(fg)),b=luminance(rgb(bg));
+        return {titre:el.textContent,fg,bg,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
+      });
+    });
+    const scenario=report.at(-1);
+    scenario.contrastes=contrastes;
+    if(!contrastes.length||contrastes.some(c=>c.ratio<4.5))scenario.failures.push('Contraste des titres de rubrique inférieur à 4,5:1');
     await page.locator('a[href="#juridictions-app"]').first().click();await check('juridictions','#juridictions-app');
     await page.locator('#q-juridictions-app').fill('Paris');
     await page.waitForFunction(()=>[...document.querySelectorAll('[data-juridiction-app]')].some(x=>!x.hidden&&x.textContent.includes('Paris')));
