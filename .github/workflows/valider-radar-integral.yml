@@ -1,0 +1,47 @@
+name: Radar judiciaire interne - validation intégrale
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/radar-*.mjs'
+      - 'src/lib/radar-*'
+      - '.github/workflows/valider-radar-integral.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  radar:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: node --test tests/radar-*.test.mjs
+      - name: Collecter les actualités sans afficher les références
+        run: node scripts/actualites.mjs >/dev/null 2>&1 || echo 'Flux réseau indisponible'
+      - name: Générer le rapport et le tableau local
+        run: |
+          node scripts/radar-judiciaire.mjs
+          node scripts/radar-tableau-de-bord.mjs
+      - name: Vérifier le fonds et le rapport sans publier de données privées
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs';
+          const r=JSON.parse(readFileSync('.cache/radar-judiciaire.json','utf8'));
+          const fonds=r.etat.find(e=>e.flux==='fonds');
+          if(!fonds||fonds.indisponible||!fonds.nombre)throw Error('Fonds indisponible');
+          const actions={};for(const a of r.affaires)actions[a.action]=(actions[a.action]??0)+1;
+          console.log(JSON.stringify({articlesAnalyses:fonds.nombre,affaires:r.affaires.length,actions}));
+          if(!readFileSync('.cache/radar-tableau-de-bord.html','utf8').includes('Radar judiciaire'))throw Error('Tableau absent');
+          JS
