@@ -63,14 +63,30 @@
     catch { /* Choix valable sur cette page uniquement si le stockage est bloqué */ }
   }
 
+  // Limiter les paramètres transmis aux valeurs de campagne standard.
+  // Les recherches internes et les paramètres arbitraires restent exclus.
+  function adresseMesuree() {
+    const url = new URL(location.pathname, location.origin);
+    const params = new URLSearchParams(location.search);
+    for (const nom of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_id', 'utm_term', 'utm_content']) {
+      const valeur = params.get(nom);
+      if (valeur && /^[a-zA-Z0-9_.~ -]{1,100}$/.test(valeur) && !valeur.includes('@')) url.searchParams.set(nom, valeur);
+    }
+    return url.href;
+  }
+
+  // Format documenté par Google : empiler l'objet arguments, pas un tableau.
+  function gtag(..._args: unknown[]) {
+    const w = window as Window & { dataLayer?: unknown[] };
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push(arguments);
+  }
+
   // Cette fonction n'est appelée QUE pour une décision d'acceptation explicite.
   let charge = false;
   function chargerAnalytics() {
     if (charge) return;
     charge = true;
-    const w = window as Window & { dataLayer?: unknown[] };
-    w.dataLayer = w.dataLayer || [];
-    function gtag(...args: unknown[]) { w.dataLayer!.push(args); }
     gtag('consent', 'default', {
       analytics_storage: 'granted',
       ad_storage: 'denied',
@@ -84,11 +100,12 @@
       anonymize_ip: true,
       cookie_expires: 15552000,
       // La page vue est émise explicitement une seule fois après l'accord.
+      page_location: adresseMesuree(),
       send_page_view: false
     });
     gtag('event', 'page_view', {
       send_to: GA_ID,
-      page_location: location.origin + location.pathname,
+      page_location: adresseMesuree(),
       page_title: document.title
     });
     const script = document.createElement('script');
@@ -140,22 +157,20 @@
     const archiveToNews = target.closest('.passerelle-archives a[href]');
     if (!shareX && !shareWhatsApp && !archiveToNews) return;
     if (lireDecision() !== 'accepter') return;
-    const w = window as Window & { dataLayer?: unknown[] };
-    if (!Array.isArray(w.dataLayer)) return;
     // Ne transmettre que le chemin public de l'article, jamais les paramètres
     // de recherche, les données personnelles ou l'identité du lecteur.
     const item_id = location.pathname;
     if (shareX || shareWhatsApp) {
-      w.dataLayer.push(['event', 'share', {
+      gtag('event', 'share', {
         method: shareX ? 'x' : 'whatsapp',
         content_type: 'article',
         item_id
-      }]);
+      });
     } else {
-      w.dataLayer.push(['event', 'select_content', {
+      gtag('event', 'select_content', {
         content_type: 'archive_to_news',
         item_id
-      }]);
+      });
     }
   });
 
