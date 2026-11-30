@@ -8,7 +8,7 @@ export function recommander(groupes,{alias=[],articles=null,gsc=null,reference}=
  const valides=(articles??[]).map(a=>a.data??a).filter(a=>a.verificationEnCours!==true&&a.brouillon!==true&&a.draft!==true&&typeof a.chemin==='string'&&Number.isFinite(Date.parse(a.date))&&Date.parse(a.date)<=limite);
  return groupes.map(g=>{
   const termes=index.get(g.id)??[];
-  const candidats=valides.filter(a=>match([a.titre,a.chemin,...(Array.isArray(a.sujetsPresse)?a.sujetsPresse:[])].join(' '),termes)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+  const candidats=valides.filter(a=>{const texte=[a.titre,a.chemin,...(Array.isArray(a.sujetsPresse)?a.sujetsPresse:[])].join(' ');return match(texte,termes)&&alias.filter(x=>match(texte,x.termes)).length===1;}).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
   const editorial=candidats.filter(a=>/^rédaction d[’']intime conviction$/iu.test(String(a.auteur??'').trim()));
   const cible=editorial[0]??candidats[0];
   const lignes=(gsc?.rows??[]).filter(r=>typeof r.keys?.[0]==='string'&&match(r.keys[0],termes)&&alias.filter(a=>match(r.keys[0],a.termes)).length===1&&Number.isFinite(r.impressions)&&r.impressions>=0&&Number.isFinite(r.clicks)&&r.clicks>=0);
@@ -21,7 +21,7 @@ export function recommander(groupes,{alias=[],articles=null,gsc=null,reference}=
   const nouvelles=g.references.filter(r=>!liensConnus.has(r.lien)&&dateCible!==null&&Date.parse(r.date)>dateCible);
   let action='verification',motif='Alias non confirmé ou fonds incomplet';
   if(termes.length&&articles!==null){
-   if(!cible){action='creation';motif='Aucun rapprochement nominal dans le fonds fourni';}
+   if(!cible){const ambigu=valides.some(a=>match([a.titre,a.chemin,...(Array.isArray(a.sujetsPresse)?a.sujetsPresse:[])].join(' '),termes));action=ambigu?'verification':'creation';motif=ambigu?'Rapprochement ambigu entre plusieurs affaires':'Aucun rapprochement nominal dans le fonds fourni';}
    else if(!editorial.length||limite-dateCible>90*86400000){action='suivi';motif='Archive à réexaminer avant toute réactivation';}
    else if(nouvelles.length){action='enrichissement';motif='Références plus récentes à vérifier, nouveauté factuelle non établie';}
    else {action='suivi';motif='Pas de référence postérieure distincte détectée';}
