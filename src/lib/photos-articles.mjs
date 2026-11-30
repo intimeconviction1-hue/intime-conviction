@@ -4,6 +4,7 @@ import croquisCodeRosiers from '../assets/code-procedure-penale-croquis.webp';
 import photoCodePenal1810 from '../assets/code-penal-1810.webp';
 import croquisDigne from '../assets/assises-landru.webp';
 import croquisAudienceSarah from '../assets/croquis-audience-bandeau.webp';
+import croquisAudiencePanoramique from '../assets/croquis-audience-panoramique.webp';
 import croquisHeaulme from '../assets/croquis-manchette.webp';
 import photoTribunalParis from '../assets/tribunal-paris.webp';
 import photoLimoges from '../assets/palais-limoges.webp';
@@ -62,6 +63,15 @@ const photoAssisesParis = {
 
 // Lier les photos au lieu évoqué dans l’article, indépendamment de sa position.
 export const photosArticles = {
+  '/dimitri-camey-perigueux-photo-radar-preuves/11/2026/': {
+    ...illustrationNeutre,
+    image: croquisAudiencePanoramique,
+    lieu: 'Illustration générée d’une salle d’audience stylisée, sans lien avec le procès de Dimitri Camey.',
+    auteur: 'Illustration générée pour Intime Conviction',
+    source: croquisAudiencePanoramique.src,
+    licence: 'Visuel créé pour Intime Conviction',
+    lienLicence: croquisAudiencePanoramique.src,
+  },
   '/paris-arnould-depardieu-renvoi-partiel-deux-dates/11/2026/': { ...illustrationNeutre, image: photoCode, source: photoCode.src, lienLicence: photoCode.src, lieu: 'Code de procédure pénale. Illustration générée pour Intime Conviction.' },
   '/mons-falzone-indemnisation-solidarite-passager/11/2026/': { ...illustrationNeutre, image: croquisAudienceSarah, source: croquisAudienceSarah.src, lienLicence: croquisAudienceSarah.src, lieu: 'Illustration générée pour Intime Conviction. Le dessin ne représente pas l’audience de Mons.' },
   '/roanne-victor-marques-legitime-defense/11/2026/': {
