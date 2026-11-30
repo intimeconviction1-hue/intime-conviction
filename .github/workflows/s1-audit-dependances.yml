@@ -18,14 +18,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-      - name: Préparer les versions correctives ciblées
-        run: |
-          npm install --package-lock-only --ignore-scripts --save-exact astro@7.4.13 fast-xml-parser@5.12.1
-          git diff --stat
-          echo S1_LOCK_BEGIN
-          cat package-lock.json
-          echo S1_LOCK_END
+          node-version: '24'
       - name: Installation reproductible
         run: npm ci
       - name: Audit complet
@@ -40,9 +33,7 @@ jobs:
           cat audit-production.json
       - name: Tests de non-régression
         run: npm test
-      - name: Compilation du site
-        if: always()
-        run: npm run build
+      # La compilation complète avec le fonds privé est réalisée par controle-pr.yml.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
