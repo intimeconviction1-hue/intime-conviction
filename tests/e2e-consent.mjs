@@ -85,8 +85,9 @@ try {
       clickWithoutNavigation('a.partager-x');
       clickWithoutNavigation('a.partager-whatsapp');
       clickWithoutNavigation('.passerelle-archives a[href]');
-      return (window.dataLayer||[]).filter(v=>Array.isArray(v)&&v[0]==='event').map(v=>({name:v[1],parameters:v[2]}));
+      return (window.dataLayer||[]).filter(v=>Object.prototype.toString.call(v)==='[object Arguments]'&&v[0]==='event').map(v=>({name:v[1],parameters:v[2]}));
     });
+    assert.equal(observed.filter(x=>x.name==='page_view').length,1,name+': une seule page vue attendue après accord');
     const shares=observed.filter(x=>x.name==='share');
     const moves=observed.filter(x=>x.name==='select_content');
     assert.equal(shares.length,2,name+': attendus deux clics de partage suivis');
@@ -110,7 +111,7 @@ try {
       if(!x)throw new Error('Lien partage X absent après retrait');
       x.addEventListener('click',e=>e.preventDefault(),{capture:true,once:true});
       x.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
-      return (window.dataLayer||[]).some(v=>Array.isArray(v)&&v[0]==='event'&&v[1]==='share');
+      return (window.dataLayer||[]).some(v=>Object.prototype.toString.call(v)==='[object Arguments]'&&v[0]==='event'&&v[1]==='share');
     });
     assert.equal(ignored,false,name+': événement de partage envoyé après retrait du consentement');
 
