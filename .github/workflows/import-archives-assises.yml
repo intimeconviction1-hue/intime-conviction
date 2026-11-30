@@ -20,7 +20,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p public/images/archives-assises
-          gh run download 46376914321 --name archives-assises-verifiees --dir public/images/archives-assises
+          if [ ! -s public/images/archives-assises/carnavalet-assises.jpg ] || [ ! -s public/images/archives-assises/jury-gorguloff-1932.jpg ] || [ ! -s public/images/archives-assises/carnavalet-assises.jpg.json ] || [ ! -s public/images/archives-assises/jury-gorguloff-1932.jpg.json ]; then
+            tmp=$(mktemp -d)
+            gh run download 46376914321 --name archives-assises-verifiees --dir "$tmp"
+            cp -n "$tmp"/* public/images/archives-assises/
+          fi
       - name: Optimiser les photographies
         run: |
           python -m pip install Pillow==11.3.0
