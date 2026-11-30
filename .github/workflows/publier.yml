@@ -170,6 +170,38 @@ jobs:
         env:
           IC_ARTICLES: articles-prives/articles
 
+      - name: Préparer le contrôle des publications originales du jour
+        run: |
+          python3 - <<'PY'
+          import json, datetime, re
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          now = datetime.datetime.now(datetime.timezone.utc)
+          paris = ZoneInfo('Europe/Paris')
+          day = now.astimezone(paris).date()
+          paths = set()
+          for f in Path('articles-prives/articles').rglob('*.json'):
+              a = json.loads(f.read_text(encoding='utf-8'))
+              if not re.fullmatch(r"rédaction d[’']intime conviction", str(a.get('auteur','')).strip(), re.I):
+                  continue
+              if a.get('verificationEnCours') is True:
+                  continue
+              d = datetime.datetime.fromisoformat(a['date'].replace('Z','+00:00'))
+              if d.tzinfo is None: d = d.replace(tzinfo=datetime.timezone.utc)
+              p = a.get('chemin','')
+              if d <= now and d.astimezone(paris).date() == day and re.fullmatch(r'/[^/]+/\d{2}/\d{4}/', p):
+                  if (Path('dist') / p.strip('/') / 'index.html').is_file():
+                      paths.add(p)
+          Path('controle-quotidien').mkdir(exist_ok=True)
+          Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths)},ensure_ascii=False))
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manifeste-publications-${{ github.run_attempt }}
+          path: controle-quotidien/manifest.json
+          retention-days: 1
+
       - uses: actions/upload-pages-artifact@v5
         with:
           name: github-pages-${{ github.run_attempt }}
@@ -188,7 +220,12 @@ jobs:
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
 
-      - name: Vérifier les neuf articles sur le domaine public
+      - uses: actions/download-artifact@v4
+        with:
+          name: manifeste-publications-${{ github.run_attempt }}
+          path: controle-quotidien
+
+      - name: Vérifier les publications du jour sur le domaine public
         timeout-minutes: 8
         continue-on-error: true
         run: |
@@ -197,17 +234,8 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           base = 'https://www.intimeconviction.fr'
-          slugs = [
-              'chahinez-daoud-boutaa-perigueux-discernement',
-              'paris-emilie-konig-proces-assises',
-              'versailles-sadhana-verdict-assises',
-              'romain-schlick-metz-verdict-appel-strasbourg',
-              'charente-assises-romain-runel-ouverture-proces',
-              'sarah-sadani-temoin-rescapee-fusillade-proces-aix',
-              'karen-baldi-proces-chambery-protection-premeditation',
-              'sarthe-assises-programme-decembre-2026',
-              'coulommiers-melun-assises-intention-homicide',
-          ]
+          manifest = json.loads(Path('controle-quotidien/manifest.json').read_text())
+          paths = manifest['paths']
           def get(url):
               req = urllib.request.Request(url, headers={'User-Agent':'IntimeConviction-PublicationCheck/1.0','Cache-Control':'no-cache'})
               with urllib.request.urlopen(req, timeout=12) as res:
@@ -252,9 +280,20 @@ jobs:
               except Exception as e:
                   sitemap_error = str(e)
           report = []
-          for slug in slugs:
-              url = base+'/'+slug+'/11/2026/'
-              row = {'url':url,'sitemap':norm(url) in urls,'http':None,'title':None,'canonical_ok':False,'image_ok':False,'error':None}
+          _, _, _, accueil = get(base+'/')
+          class Accueil(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.links = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'a':
+                      href = dict(attrs).get('href','')
+                      if href: self.links.add(norm(urllib.parse.urljoin(base,href)))
+          home = Accueil()
+          home.feed(accueil.decode('utf-8',errors='replace'))
+          for path in paths:
+              url = base+path
+              row = {'url':url,'sitemap':norm(url) in urls,'http':None,'title':None,'canonical_ok':False,'image_ok':False,'error':None,'accueil':norm(url) in home.links}
               try:
                   status, final, typ, data = get(url)
                   row['http'] = status
@@ -271,16 +310,17 @@ jobs:
               except Exception as e:
                   row['error'] = str(e)
                   row['http'] = getattr(e,'code',row['http'])
-              row['ok'] = row['http']==200 and bool(row['title']) and row['canonical_ok'] and row['image_ok'] and row['sitemap']
+              row['ok'] = row['http']==200 and bool(row['title']) and row['canonical_ok'] and row['image_ok'] and row['sitemap'] and row['accueil']
               report.append(row)
           Path('controle-public').mkdir(exist_ok=True)
-          Path('controle-public/rapport.json').write_text(json.dumps({'sitemap_entries':len(urls),'sitemap_error':None if urls else sitemap_error,'articles':report},ensure_ascii=False,indent=2))
+          Path('controle-public/rapport.json').write_text(json.dumps({'date':manifest['date'],'objectif':5,'nombre':len(paths),'sitemap_entries':len(urls),'sitemap_error':None if urls else sitemap_error,'articles':report},ensure_ascii=False,indent=2))
           import os
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
-              f.write('### Contrôle public des neuf articles\n\n')
-              f.write('| Article | HTTP | Canonical | Image | Sitemap | Résultat |\n|---|---|---|---|---|---|\n')
+              f.write('### Contrôle public des publications du jour\n\n')
+              f.write('Objectif : 5 originaux ; publications recensées : '+str(len(paths))+' (bilan provisoire du jour).\\n\\n')
+              f.write('| Article | HTTP | Canonical | Image | Sitemap | Accueil | Résultat |\\n|---|---|---|---|---|---|---|\\n')
               for row in report:
-                  f.write('| {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],'OK' if row['ok'] else 'À vérifier'))
+                  f.write('| {} | {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],row['accueil'],'OK' if row['ok'] else 'À vérifier'))
           if not all(row['ok'] for row in report): raise SystemExit(1)
           PY
 
@@ -288,7 +328,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: controle-public-neuf-articles
+          name: controle-public-quotidien
           path: controle-public/rapport.json
           if-no-files-found: warn
           retention-days: 7
