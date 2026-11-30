@@ -1,4 +1,6 @@
-import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {readFile,mkdir,writeFile,readdir} from 'node:fs/promises';
+import {join} from 'node:path';
+import {recommander} from '../src/lib/radar-recommandations.mjs';
 import {regrouper} from '../src/lib/radar-flux.mjs';
 const chemins=[process.env.IC_VEILLE??'articles-prives/veille-alertes.json',process.env.IC_VEILLE_AJOUTS??'articles-prives/veille-alertes-ajouts.json','.cache/actualites.json','src/lib/actualites-verifiees.json'];
 const flux=[], etat=[];
@@ -6,7 +8,11 @@ for(const chemin of chemins){try{const d=JSON.parse(await readFile(chemin,'utf8'
 if(!flux.length)throw Error('Aucun flux accessible');
 const alias=JSON.parse(await readFile(process.env.IC_RADAR_ALIAS??'src/lib/radar-alias.json','utf8'));
 const reference=process.env.IC_RADAR_DATE??new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris'}).format(new Date());
-const affaires=regrouper(flux,{reference,alias});
+async function lireFonds(dir){const articles=[];for(const e of await readdir(dir,{withFileTypes:true})){const p=join(dir,e.name);if(e.isDirectory())articles.push(...await lireFonds(p));else if(e.isFile()&&p.endsWith('.json'))articles.push(JSON.parse(await readFile(p,'utf8')));}return articles;}
+let articles=null,gsc=null;
+try{articles=await lireFonds(process.env.IC_ARTICLES??'articles-prives/articles');if(!articles.length)throw Error('Fonds vide');etat.push({flux:'fonds',nombre:articles.length});}catch{articles=null;etat.push({flux:'fonds',indisponible:true});}
+try{const d=JSON.parse(await readFile(process.env.IC_RADAR_GSC??'.cache/radar-gsc.json','utf8'));if(!Array.isArray(d.rows)||!Array.isArray(d.dimensions)||d.dimensions.length!==1||d.dimensions[0]!=='query'||!d.startDate||!d.endDate||d.endDate>reference)throw Error('Export invalide');gsc=d;etat.push({flux:'gsc',nombre:d.rows.length,debut:d.startDate,fin:d.endDate});}catch{etat.push({flux:'gsc',indisponible:true});}
+const affaires=recommander(regrouper(flux,{reference,alias}),{alias,articles,gsc,reference});
 await mkdir('.cache',{recursive:true});
 await writeFile('.cache/radar-judiciaire.json',JSON.stringify({reference,etat,affaires},null,2),{mode:0o600});
 console.log(JSON.stringify({reference,fluxDisponibles:flux.length,groupes:affaires.length,prioritesValidees:affaires.filter(a=>a.priorite).length}));
