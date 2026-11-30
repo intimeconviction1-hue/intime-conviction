@@ -18,7 +18,8 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci
-      - run: npm run build
+      - name: Compiler Astro sans actualiser la revue de presse
+        run: npx --no-install astro build
       - run: npm install --no-save --package-lock=false playwright@1.56.1 axe-core@4.10.3
       - run: npx playwright install --with-deps chromium
       - name: Captures et audit
