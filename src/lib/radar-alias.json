@@ -12,7 +12,8 @@
     "titre": "Karen Baldi / Georges Damiano",
     "termes": [
       "Karen Baldi",
-      "Georges Damiano"
+      "Georges Damiano",
+      "meurtre d'une policière en Savoie"
     ]
   },
   {
@@ -52,6 +53,21 @@
     "titre": "Sarah Sadani",
     "termes": [
       "Sarah Sadani"
+    ]
+  },
+  {
+    "id": "pierrelatte",
+    "titre": "Affaire de Pierrelatte",
+    "termes": [
+      "violences infligées à une famille de Pierrelatte",
+      "famille de Pierrelatte"
+    ]
+  },
+  {
+    "id": "somme-sequestration",
+    "titre": "Séquestration et violences dans la Somme",
+    "termes": [
+      "homme paraplégique jugé pour séquestration"
     ]
   }
 ]
