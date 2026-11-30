@@ -1,0 +1,24 @@
+name: Import des archives historiques des assises
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/importer-archives-assises.mjs
+      - .github/workflows/import-archives-assises.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/importer-archives-assises.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archives-assises-verifiees
+          path: public/images/archives-assises/
+          if-no-files-found: error
