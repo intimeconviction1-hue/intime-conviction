@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {POIDS,noterAffaire,classerAffaires,noterImminence} from '../src/lib/radar-judiciaire.mjs';
+const a = {id:'test',perimetreConfirme:true,sourcesVerifiees:true};
+const all = n => Object.fromEntries(Object.keys(POIDS).map(k=>[k,n]));
+test('poids et seuils',()=>{assert.equal(Object.values(POIDS).reduce((a,b)=>a+b),100);for(const [n,p] of [[1,'P1'],[.8,'P1'],[.6,'P2'],[.4,'P3'],[0,'P4']]){const r=noterAffaire({...a,criteres:all(n)});assert.equal(r.score,n*100);assert.equal(r.priorite,p);assert.equal(r.validationEditoriale,true);}});
+test('absence distincte de zéro',()=>{const r=noterAffaire({...a,criteres:{imminence:1}});assert.equal(r.score,25);assert.equal(r.scoreMaximumPossible,100);assert.equal(r.priorite,null);assert.equal(r.couvertureDonnees,25);assert.equal(r.manquants.length,6);});
+test('sources et périmètre obligatoires',()=>{assert.equal(noterAffaire({...a,sourcesVerifiees:false,criteres:all(1)}).priorite,null);assert.equal(noterAffaire({...a,perimetreConfirme:false,criteres:all(1)}).priorite,null);});
+test('entrée invalide',()=>{for(const n of [-1,2,NaN,'1'])assert.throws(()=>noterAffaire({...a,criteres:{suivi:n}}));});
+test('tri et doublons',()=>{assert.deepEqual(classerAffaires([{...a,id:'b',criteres:all(.4)},{...a,id:'a',criteres:all(1)}]).map(r=>r.id),['a','b']);assert.throws(()=>classerAffaires([a,a]));});
+test('imminence et dates',()=>{assert.equal(noterImminence(null,'2026-11-30'),null);assert.equal(noterImminence('2026-12-01','2026-11-30'),1);assert.equal(noterImminence('2026-12-07','2026-11-30'),.8);assert.equal(noterImminence('2026-11-29','2026-11-30'),0);assert.throws(()=>noterImminence('2026-02-30','2026-11-30'));});
