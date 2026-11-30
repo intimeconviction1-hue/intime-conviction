@@ -5,6 +5,7 @@ on:
       - amelioration/chantier-13-archives
     paths:
       - scripts/inventorier-archives.mjs
+      - scripts/classer-archives.mjs
       - .github/workflows/inventaire-archives.yml
 permissions:
   contents: read
@@ -32,6 +33,11 @@ jobs:
         env:
           IC_ARTICLES: articles-prives/articles
           IC_INVENTORY_OUTPUT: rapports-prives/inventaire-archives.json
+      - name: Tester et classer les archives sans modification
+        run: |
+          node --check scripts/classer-archives.mjs
+          node scripts/classer-archives.mjs --self-test
+          node scripts/classer-archives.mjs
       - name: Synthèse agrégée sans données nominatives
         if: always()
         run: |
@@ -42,6 +48,8 @@ jobs:
         if: always()
         with:
           name: synthese-inventaire-archives
-          path: synthese-inventaire.json
+          path: |
+            synthese-inventaire.json
+            synthese-classification.json
           retention-days: 7
           if-no-files-found: error
