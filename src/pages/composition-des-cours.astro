@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+const formations = [
+{titre:'Assises · premier ressort',m:3,j:6,detail:'Formation de droit commun'},
+{titre:'Assises · appel',m:3,j:9,detail:'Formation de droit commun'},
+{titre:'Cour criminelle départementale',m:5,j:0,detail:'Formation de référence issue de la réforme de 2021'}
+];
+const histoire = [
+['1791','La naissance du jury criminel','La Révolution institue un jury de citoyens.'],
+['1808–1811','Les cours d’assises','Le Code d’instruction criminelle réorganise le jugement des crimes.'],
+['1941','Une délibération commune','Trois magistrats et six jurés statuent ensemble sur la culpabilité et la peine.'],
+['1945','Sept jurés','L’ordonnance du 20 avril porte leur nombre à sept.'],
+['1958','Neuf jurés','Le nouveau code de procédure pénale retient neuf jurés et trois magistrats.'],
+['2000','L’appel criminel','La loi du 15 juin crée un second examen devant une cour d’assises.'],
+['2012','Le jury réduit','Six jurés en premier ressort et neuf en appel.'],
+['2019–2023','Les cours criminelles départementales','Après expérimentation, la loi du 22 décembre 2021 généralise cette formation à compter de 2023, sous réserve des particularités territoriales.']
+];
+---
+<Base titre="Qui juge les crimes en France ?" description="Deux siècles d’évolution de la composition des cours d’assises et des cours criminelles départementales." rubriqueActive="comprendre">
+<main class="dossier">
+<a href="/comprendre/">← Comprendre les assises</a>
+<header><p class="kicker">INTIME CONVICTION / HISTOIRE DE LA JUSTICE</p><h1>Qui juge<br/>les crimes en France ?</h1><p class="intro">Deux siècles de transformations du jury populaire et de la place du citoyen dans le procès criminel.</p></header>
+<nav aria-label="Sommaire du dossier"><a href="#formations">Les formations</a><a href="#histoire">La chronologie</a><a href="#sources">Les textes</a></nav>
+<section id="formations"><p class="kicker">01 / LES FORMATIONS DE JUGEMENT</p><h2>Magistrats et citoyens</h2><p>Les schémas présentent les formations ordinaires de référence, hors jurés supplémentaires et formations spéciales.</p><div class="legend"><span>● Magistrats (rouge)</span><span>● Jurés (gris)</span></div><div class="cards">{formations.map(f=><article><h3>{f.titre}</h3><p>{f.detail}</p><div class="people" aria-hidden="true">{Array.from({length:f.m+f.j},(_,i)=><svg class={i<f.m?'magistrat':'jure'} viewBox="0 0 32 48" width="32" height="48"><circle cx="16" cy="10" r="8" fill="currentColor"/><rect x="4" y="21" width="24" height="26" rx="6" fill="currentColor"/></svg>)}</div><p class="nombre">{f.m} magistrats · {f.j} jurés</p></article>)}</div><p>Les cours criminelles départementales connaissent notamment, en premier ressort, de crimes punis de quinze ou vingt ans de réclusion commis par des majeurs hors récidive légale, dans les conditions fixées par la loi.</p><p>Les formations spécialement composées, notamment en matière terroriste, obéissent à des règles distinctes. Les évolutions législatives récentes doivent être lues en tenant compte de leur date d’entrée en vigueur.</p></section>
+<section id="histoire"><p class="kicker">02 / DE LA RÉVOLUTION À NOS JOURS</p><h2>Le jury au fil du temps</h2><ol class="timeline">{histoire.map(([date,titre,desc])=><li><span class="date">{date}</span><div><h3>{titre}</h3><p>{desc}</p></div></li>)}</ol><h3>Comparer les effectifs historiques</h3><div class="bars">{[['1941',3,6],['1945',3,7],['1958',3,9],['2012 · premier ressort',3,6],['2012 · appel',3,9],['2023 · CCD',5,0]].map(([date,m,j])=><div><p>{date} : {m} magistrats, {j} jurés</p><div class="bar" aria-hidden="true"><span style={`width:${Number(m)/12*100}%`}></span><span style={`width:${Number(j)/12*100}%`}></span></div></div>)}</div></section>
+<section id="sources"><p class="kicker">03 / LES RÉFÉRENCES</p><h2>Lire les textes</h2><ul><li><a href="https://www.senat.fr/rap/l96-275/l96-2755.html">Sénat : histoire de la composition des cours d’assises</a></li><li><a href="https://www.senat.fr/rap/l10-489/l10-4891.html">Sénat : participation des citoyens à la justice pénale</a></li><li><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044569124/">Code de procédure pénale, article 296</a></li><li><a href="https://www.justice.gouv.fr/annuaire/juridictions-judiciaires/cours-criminelles-departementales">Ministère de la Justice : cours criminelles départementales</a></li><li><a href="https://www.justice.gouv.fr/actualites/actualite/experimentation-cour-criminelle-departementale">Ministère de la Justice : expérimentation des CCD</a></li></ul></section>
+</main>
+</Base>
+<style>
+.dossier{max-width:1100px;margin:auto;padding:clamp(16px,4vw,48px);color:inherit}.dossier header{padding:clamp(24px,6vw,80px) 0;border-bottom:3px solid #ad252a}.kicker{color:#ad252a;font-size:.78rem;font-weight:800;letter-spacing:.12em}.dossier h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98;margin:.25em 0;letter-spacing:-.035em}.intro{font-size:clamp(1.1rem,2vw,1.5rem);max-width:65ch}.dossier nav{display:flex;flex-wrap:wrap;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid #999}.dossier section{padding:2.5rem 0;border-bottom:1px solid #999;scroll-margin-top:5rem}.dossier h2{font-size:clamp(1.8rem,4vw,3rem)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}.cards article{border:1px solid #aaa;padding:1.2rem;border-top:4px solid #ad252a}.people{display:flex;flex-wrap:wrap;gap:5px;max-width:220px;margin:1.5rem 0}.magistrat{color:#ad252a}.jure{color:#687785}.nombre{font-weight:800}.legend{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}.legend span:first-child{color:#ad252a}.timeline{list-style:none;padding:0;border-left:3px solid #ad252a;margin-left:.5rem}.timeline li{display:grid;grid-template-columns:minmax(90px,140px) 1fr;gap:1rem;padding:1rem 0 1rem 1rem;border-bottom:1px solid #aaa}.date{font-size:clamp(1.1rem,3vw,2rem);font-weight:800;color:#ad252a}.timeline h3,.timeline p{margin:0 0 .4rem}.bar{display:flex;height:22px;background:transparent}.bar span:first-child{background:#ad252a}.bar span:last-child{background:#687785}.bars{max-width:720px}.dossier a:focus-visible{outline:3px solid currentColor;outline-offset:4px}@media(max-width:480px){.timeline li{grid-template-columns:1fr;gap:.3rem}.dossier nav{gap:.8rem}}
+</style>
