@@ -190,8 +190,7 @@ jobs:
               if d.tzinfo is None: d = d.replace(tzinfo=datetime.timezone.utc)
               p = a.get('chemin','')
               if d <= now and d.astimezone(paris).date() == day and re.fullmatch(r'/[^/]+/\d{2}/\d{4}/', p):
-                  if (Path('dist') / p.strip('/') / 'index.html').is_file():
-                      paths.add(p)
+                  paths.add(p)
           Path('controle-quotidien').mkdir(exist_ok=True)
           Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths)},ensure_ascii=False))
           PY
@@ -317,8 +316,8 @@ jobs:
           import os
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write('### Contrôle public des publications du jour\n\n')
-              f.write('Objectif : 5 originaux ; publications recensées : '+str(len(paths))+' (bilan provisoire du jour).\\n\\n')
-              f.write('| Article | HTTP | Canonical | Image | Sitemap | Accueil | Résultat |\\n|---|---|---|---|---|---|---|\\n')
+              f.write('Objectif : 5 originaux ; publications recensées : '+str(len(paths))+' (bilan provisoire du jour).\n\n')
+              f.write('| Article | HTTP | Canonical | Image | Sitemap | Accueil | Résultat |\n|---|---|---|---|---|---|---|\n')
               for row in report:
                   f.write('| {} | {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],row['accueil'],'OK' if row['ok'] else 'À vérifier'))
           if not all(row['ok'] for row in report): raise SystemExit(1)
