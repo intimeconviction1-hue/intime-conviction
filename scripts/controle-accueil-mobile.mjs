@@ -6,7 +6,8 @@ const base = process.env.IC_VISUAL_BASE_URL ?? 'https://www.intimeconviction.fr'
 const folder = 'controle-mobile-accueil';
 const resultats = [];
 const erreurs = [];
-const attendus = process.env.IC_PUBLICATION_MANIFEST ? JSON.parse(await readFile(process.env.IC_PUBLICATION_MANIFEST, 'utf8')).paths : null;
+const manifeste = process.env.IC_PUBLICATION_MANIFEST ? JSON.parse(await readFile(process.env.IC_PUBLICATION_MANIFEST, 'utf8')) : null;
+const attendus = manifeste?.priorityPaths ?? manifeste?.paths ?? null;
 if (attendus && !Array.isArray(attendus)) throw new Error('Manifeste invalide');
 
 await mkdir(folder, { recursive: true });
@@ -150,13 +151,15 @@ try {
     const liensUne = await articles.locator('h3 a').evaluateAll(els => els.map(a => new URL(a.href).pathname));
     const chemins = [...liensUne, ...cartes.map(c => c.chemin)];
     const manquants = (attendus ?? []).filter(p => !chemins.includes(p));
+    const horsPriorite = attendus?.length ? chemins.slice(0, attendus.length).filter(p => !attendus.includes(p)) : [];
+    if (horsPriorite.length) erreurs.push(`Accueil ${largeur}px : articles hors dernière édition dans les premiers emplacements : ${horsPriorite.join(', ')}`);
     if (manquants.length) erreurs.push(`Accueil ${largeur}px : articles du manifeste absents : ${manquants.join(', ')}`);
     if (new Set(chemins).size !== chemins.length || chemins.some(p => !p)) erreurs.push(`Accueil ${largeur}px : liens absents ou répétés`);
     for (const [i,c] of cartes.entries()) {
       if (!c.chargee || !c.rect || c.rect.x < -2 || c.rect.right > largeur + 2 || Math.abs(c.rect.width / c.rect.height - 16/9) > .05)
         erreurs.push(`Accueil ${largeur}px : illustration récente ${i+1} non chargée ou mal dimensionnée`);
     }
-    resultats.push({nom:`recentes-${largeur}`, cartes, liensUne, manquants});
+    resultats.push({nom:`recentes-${largeur}`, cartes, liensUne, manquants, horsPriorite});
     if (nombreRecentes) await recentes.first().scrollIntoViewIfNeeded();
     await page.screenshot({path:`${folder}/recentes-${largeur}.png`});
     const lienPresse = page.locator('a[href="/revue-de-presse/"]').first();
