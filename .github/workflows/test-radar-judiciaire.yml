@@ -1,0 +1,16 @@
+name: Tests radar judiciaire
+on:
+  push:
+    branches: [amelioration/a2-2-radar-judiciaire]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test tests/radar-judiciaire.test.mjs tests/radar-flux.test.mjs
