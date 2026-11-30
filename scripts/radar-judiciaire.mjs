@@ -12,7 +12,9 @@ async function lireFonds(dir){const articles=[];for(const e of await readdir(dir
 let articles=null,gsc=null;
 try{articles=await lireFonds(process.env.IC_ARTICLES??'articles-prives/articles');if(!articles.length)throw Error('Fonds vide');etat.push({flux:'fonds',nombre:articles.length});}catch{articles=null;etat.push({flux:'fonds',indisponible:true});}
 try{const d=JSON.parse(await readFile(process.env.IC_RADAR_GSC??'.cache/radar-gsc.json','utf8'));if(!Array.isArray(d.rows)||!Array.isArray(d.dimensions)||d.dimensions.length!==1||d.dimensions[0]!=='query'||!d.startDate||!d.endDate||d.endDate>reference)throw Error('Export invalide');gsc=d;etat.push({flux:'gsc',nombre:d.rows.length,debut:d.startDate,fin:d.endDate});}catch{etat.push({flux:'gsc',indisponible:true});}
-const affaires=recommander(regrouper(flux,{reference,alias}),{alias,articles,gsc,reference});
+let validation={};
+if(process.env.IC_RADAR_VALIDATION){validation=JSON.parse(await readFile(process.env.IC_RADAR_VALIDATION,'utf8'));if(!validation||typeof validation!=='object'||Array.isArray(validation))throw Error('Validation invalide');}
+const affaires=recommander(regrouper(flux,{reference,alias}),{alias,articles,gsc,validation,reference});
 await mkdir('.cache',{recursive:true});
 await writeFile('.cache/radar-judiciaire.json',JSON.stringify({reference,etat,affaires},null,2),{mode:0o600});
 console.log(JSON.stringify({reference,fluxDisponibles:flux.length,groupes:affaires.length,prioritesValidees:affaires.filter(a=>a.priorite).length}));
