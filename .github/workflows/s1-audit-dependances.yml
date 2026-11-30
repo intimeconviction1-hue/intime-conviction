@@ -14,34 +14,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci --ignore-scripts
+      - name: Préparer les versions correctives ciblées
+        run: |
+          npm install --package-lock-only --ignore-scripts --save-exact astro@7.4.13 fast-xml-parser@5.12.1
+          git diff --stat
+          echo S1_LOCK_BEGIN
+          cat package-lock.json
+          echo S1_LOCK_END
+      - name: Installation reproductible
+        run: npm ci
       - name: Audit complet
         run: npm audit --json > audit-complet.json
         continue-on-error: true
       - name: Audit production
         run: npm audit --omit=dev --json > audit-production.json
         continue-on-error: true
-      - name: Afficher les avis et versions corrigées
+      - name: Résultats de sécurité
         run: |
           cat audit-complet.json
           cat audit-production.json
-      - name: Tester les correctifs compatibles sans force
-        run: |
-          npm audit fix --package-lock-only --ignore-scripts --json > audit-fix.json || true
-          cat audit-fix.json
-          git diff -- package.json package-lock.json > correctifs.patch
-          npm ci --ignore-scripts
-          npm audit --json > audit-apres.json || true
-          cat audit-apres.json
-        continue-on-error: true
+      - name: Tests de non-régression
+        run: npm test
+      - name: Compilation du site
+        if: always()
+        run: npm run build
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: s1-audit-npm
+          name: s1-correctifs
           path: |
+            package.json
+            package-lock.json
             audit-*.json
-            correctifs.patch
       - name: Vérifier absence de vulnérabilités
+        if: always()
         run: node -e "for(const f of ['audit-complet.json','audit-production.json']){const a=JSON.parse(require('fs').readFileSync(f)); if(a.error || !a.metadata?.vulnerabilities || a.metadata.vulnerabilities.total!==0) process.exitCode=1}"
