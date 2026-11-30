@@ -4,6 +4,7 @@
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { REDIRECTIONS_EDITORIALES } from '../src/lib/adresses-articles.mjs';
 
 // Indicateurs de relecture, non automates de réécriture : ils signalent, sans trancher, les textes à revoir.
 export function alertesEcriture(article) {
@@ -47,7 +48,7 @@ export function bilanEditorial(articles, { jours = 7, dateReference = new Date()
     if (!/^rédaction d[’']intime conviction$/iu.test(String(data.auteur ?? '').trim())) continue;
     const date = new Date(data.date);
     if (!Number.isFinite(date.getTime())) { anomalies.push({code:'date_invalide'});continue; }
-    if (date > dateReference || data.verificationEnCours === true) continue;
+    if (date > dateReference || data.verificationEnCours === true || Object.hasOwn(REDIRECTIONS_EDITORIALES, data.chemin ?? '')) continue;
     const jour = dateParis.format(date);
     if (!parJour.has(jour)) continue;
     const id=String(data.chemin ?? data.slug ?? a.fichier ?? '').trim();

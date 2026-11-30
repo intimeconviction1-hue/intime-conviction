@@ -1,3 +1,7 @@
+export const REDIRECTIONS_EDITORIALES = Object.freeze({
+  '/dordogne-dimitri-camey-ouverture-assises/11/2026/': '/dimitri-camey-perigueux-photo-radar-preuves/11/2026/',
+});
+
 // Les liens et le sitemap gardent le chemin WordPress. Astro attend le slug
 // décodé pour écrire le dossier que GitHub Pages cherchera sur le disque.
 export function routesArticles(articles) {
@@ -25,5 +29,10 @@ export function routesArticles(articles) {
     }
   }
 
+  for (const [ancien, cible] of Object.entries(REDIRECTIONS_EDITORIALES)) {
+    if (!articles.some(a => a.data.chemin === cible)) continue;
+    const [,slug,mois,annee] = ancien.split('/');
+    if (!routes.has(ancien)) redirections.set(ancien, {params:{slug,mois,annee},redirection:cible});
+  }
   return [...routes.values(), ...redirections.values()];
 }

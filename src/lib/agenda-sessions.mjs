@@ -68,7 +68,7 @@ export function dateLocaleAgenda(instant=new Date()) {
 // Sources pertinentes dont les dates précises ne sont PAS publiables dans l'agenda
 // tant que le rôle modificatif ou le PDF n'a pas été effectivement contrôlé.
 export const SOURCES_A_COMPLETER = Object.freeze([
-  {code:'19-23-87',ressort:'Ressort de Limoges (Corrèze, Creuse, Haute-Vienne)',statut:'Deux rôles d’assises d’octobre 2026, initial et modificatif, référencés. PDF non lus : différences et dates d’audience non établies.',
+  {code:'19-23-87',ressort:'Ressort de Limoges (Corrèze, Creuse, Haute-Vienne)',statut:'Rôles initial et modificatif d’octobre, rôles d’assises et de CCD de novembre et décembre 2026 référencés au 30 novembre ; PDF non lus, dates individuelles non confirmées.',
     source:'https://www.cours-appel.justice.fr/limoges/activite-des-cours-dassises-et-des-cours-criminelles-departementales'},
   {code:'01',ressort:'Ain',statut:'Rôle de décembre 2026 disponible ; dates exactes à relever dans le document',
     source:'https://www.cours-appel.justice.fr/lyon/la-cour-dassises-de-lain'},
