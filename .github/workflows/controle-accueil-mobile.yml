@@ -2,20 +2,18 @@ name: Contrôle mobile de l'accueil
 
 on:
   workflow_dispatch:
-  push:
+  workflow_run:
+    workflows: ["Publier le site"]
+    types: [completed]
     branches: [main]
-    paths:
-      - 'src/pages/index.astro'
-      - 'src/components/Actualites.astro'
-      - 'src/components/ListeArticles.astro'
-      - 'scripts/controle-accueil-mobile.mjs'
-      - '.github/workflows/controle-accueil-mobile.yml'
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   accueil:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -27,10 +25,19 @@ jobs:
         run: |
           npm install --no-save --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium
-      - name: Vérifier le carrousel et la presse à 375px et 1440px
+      - name: Récupérer le manifeste du déploiement
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: manifeste-publications-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: controle-quotidien
+      - name: Vérifier la Une, les articles du jour et la revue de presse à 375px et 1440px
         run: node scripts/controle-accueil-mobile.mjs
         env:
           IC_VISUAL_BASE_URL: https://www.intimeconviction.fr
+          IC_PUBLICATION_MANIFEST: ${{ github.event_name == 'workflow_run' && 'controle-quotidien/manifest.json' || '' }}
       - name: Conserver captures et rapport
         if: always()
         uses: actions/upload-artifact@v4
