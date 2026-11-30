@@ -14,8 +14,9 @@ for (const [name,title,licenses] of archives) {
   const info=Object.values(data.query.pages)[0]?.imageinfo?.[0];
   const license=info?.extmetadata?.LicenseShortName?.value;
   if(!info || !licenses.includes(license)) throw new Error('Licence non validée: '+title+' '+license);
-  const url=info.thumburl || info.url;
-  if(new URL(url).hostname!=='upload.wikimedia.org') throw new Error('Hôte non autorisé');
+  const allowed = value => { try { const u=new URL(value); return u.protocol==='https:' && u.hostname==='upload.wikimedia.org'; } catch { return false; } };
+  const url=[info.thumburl,info.url].find(allowed);
+  if(!url) throw new Error('Hôte non autorisé: '+[info.thumburl,info.url].filter(Boolean).map(v=>new URL(v).hostname).join(', '));
   const img=await fetch(url,{headers,signal:AbortSignal.timeout(60000)});
   if(!img.ok || !img.headers.get('content-type')?.includes('image/jpeg')) throw new Error('JPEG indisponible: '+title);
   const bytes=Buffer.from(await img.arrayBuffer());
