@@ -365,10 +365,10 @@
       "updatedAt": "2026-11-27T07:58:01.080Z"
     },
     "7f0dbcb6ffc423f787959527152f3e6007568da3cb105ddd2b1e81df7afa1926": {
-      "bufferPostId": "6b0c04027efd61abd32be027",
-      "queuedAt": "2026-11-29T10:52:50.309Z",
-      "fingerprint": "7c7ac67421ff720ac0e051e3b6997dcda0bea08b258ddf4db02739067ab5b7ac",
-      "updatedAt": "2026-11-29T08:13:21.000Z"
+      "bufferPostId": "6b0dcfcab616c948fb2062f7",
+      "queuedAt": "2026-11-30T19:34:34.184Z",
+      "fingerprint": "a99ce8ecb9fa2bfa1016cc992fa9f998f40277ade7ca45959788ef8bfe9cb65d",
+      "updatedAt": "2026-11-30T19:16:32.648Z"
     },
     "fcc7b7c39e899d42b4a63b961aacdec5fb6902f286dd5063f9257ba80ab93c54": {
       "bufferPostId": "6b0d33f815035160ec15c603",
@@ -411,6 +411,11 @@
       "bufferPostId": "6b0b000e8296eee1f18827df",
       "queuedAt": "2026-11-28T16:23:43.065Z",
       "fingerprint": "68e7b4e56b7e2a3e186504450314b2c5fd5b0ab0ca4ffc4bb26ae1da4751aac9"
+    },
+    "17f29580a8f9562cc5453af1cb714e9d8dca48fc1f855d57e6c3e6a01fc0f943": {
+      "bufferPostId": "6b0dcfca94bdb4cca7a27b16",
+      "queuedAt": "2026-11-30T19:34:34.759Z",
+      "fingerprint": "83f0349c541da7c5f60e1e79b1d67159a5841b88d43f69648db10f0e2f5a0c4f"
     }
   },
   "updatesSince": "2026-11-20T00:00:00+01:00"
