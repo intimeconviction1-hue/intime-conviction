@@ -17,8 +17,17 @@ const dateEditoriale = data => {
   const maj = data.dateMiseAJour;
   return maj instanceof Date && Number.isFinite(maj.getTime()) && maj.getTime() <= maintenant && maj > data.date ? maj : data.date;
 };
+const prioriteActualiteUne = [
+  'dimitri-camey-perigueux-photo-radar-preuves',
+  'paris-emilie-konig-proces-assises',
+  'karen-baldi-proces-chambery-protection-premeditation',
+];
+const rangActualite = article => {
+  const rang = prioriteActualiteUne.indexOf(article.data.slug);
+  return rang < 0 ? prioriteActualiteUne.length : rang;
+};
 const articlesVerifies = articles.filter(({data}) => articleVisible(data, maintenant))
-  .sort((a,b) => dateEditoriale(b.data) - dateEditoriale(a.data));
+  .sort((a,b) => rangActualite(a) - rangActualite(b) || dateEditoriale(b.data) - dateEditoriale(a.data));
 // La une éditoriale privilégie les articles des sept derniers jours.
 // Les archives historiques restent dans leur bloc dédié plus bas.
 const dateParis = new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' });
