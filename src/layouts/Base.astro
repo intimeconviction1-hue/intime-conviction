@@ -709,6 +709,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     }
 
 
+    /* Mobile : la manchette précède les services, sans changer l'ordre desktop. */
+    @media (max-width: 40rem) {
+      .entete-accueil { display: flex; flex-direction: column; }
+      .entete-accueil .manchette-accueil { order: -1; }
+      .entete-accueil .barre-services { border-top: 1px solid #ffffff25; }
+      .entete-accueil .services-interieur { padding-block: 0; }
+    }
+
     /* M01 — manchette mobile, indépendante de la mise en page ordinateur. */
     @media (max-width: 40rem) {
       .avec-fond .entete-accueil { border-top: 3px solid #971b2f; background: #19171a; }
