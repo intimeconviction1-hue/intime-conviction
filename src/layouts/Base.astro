@@ -382,7 +382,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
               </li>
             </ul>
           </nav>
-          <a class="navigation-acces-mobile" href="/agenda/">Agenda</a>
+          <a class="navigation-acces-mobile" href="/agenda/" aria-current={courant("/agenda/")}><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v15H4z M4 10h16 M8 3v6 M16 3v6"/></svg> Agenda</a>
         </div>
       </div>
     </header>
@@ -721,7 +721,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .espace-entete .edition-abonnement { border-radius: 4px; min-height: 36px; }
       .entete-accueil .manchette-accueil { background: #19171a; }
       .entete-accueil .manchette-accueil::before {
-        width: 100%; background-image: linear-gradient(180deg,#19171a66,#19171ab8 55%,#19171ae8),url('/illustrations/manchette-fronton.webp');
+        width: 100%; background-image: linear-gradient(180deg,#19171a12,#19171a40 55%,#19171a45),url('/illustrations/manchette-fronton.webp');
         background-position: center, center 30%;
       }
       .entete-accueil .manchette-interieur { min-height: 0; justify-content: center; padding-block: 1rem 1.1rem; }
@@ -753,6 +753,13 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .journal-mobile-tabs a[aria-current="page"] { color: #f39aa6; }
       .journal-mobile-tabs a:focus-visible { outline: 2px solid #f4efe7; outline-offset: -3px; }
       .entete-accueil .manchette-promesse::after { margin-top: .4rem; }
+    }
+    
+    @media (max-width: 40rem) {
+      .entete .bande-navigation .navigation-acces-mobile { display: flex; color: #971b2f; font-weight: 750; padding-inline: .8rem; }
+      .entete .navigation-principale a[href="/agenda/"] { font-weight: 750; }
+      .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow: 0 1px 3px #100d10, 0 0 8px #100d10, 0 0 2px #100d10; }
+      .entete-accueil .manchette-identite .marque a { text-shadow: 0 1px 3px #100d10, 0 0 9px #100d10, 0 0 2px #100d10; }
     }
     #ouverture-journal[hidden] { display: none !important; }
     #ouverture-journal {
