@@ -418,9 +418,10 @@
       "fingerprint": "83f0349c541da7c5f60e1e79b1d67159a5841b88d43f69648db10f0e2f5a0c4f"
     },
     "cf31581bb8bf568fa3de2d1e01711bac598c23898564dca8083bc8f0ea35d73e": {
-      "bufferPostId": "6b0de88a269695589720adab",
-      "queuedAt": "2026-11-30T21:20:11.005Z",
-      "fingerprint": "2c98b58b619542af754bb887fc9b2277118fdca66bd4bf4673517cc33e1426e9"
+      "bufferPostId": "6b0ecd0ea139f1630e5af8d4",
+      "queuedAt": "2026-12-01T13:35:10.282Z",
+      "fingerprint": "b7c9e53c51ba57e9b6c334edf26fba568eff7676550efbc786d28067446d5849",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
     },
     "8d0f1953a81f492da03a58bca42c1743e30bfc6aa06e03361bb82b79c3b8260c": {
       "bufferPostId": "6b0de88b5e19fb965a215cf7",
@@ -441,6 +442,26 @@
       "bufferPostId": "6b0de88d2128b55f6726084b",
       "queuedAt": "2026-11-30T21:20:13.501Z",
       "fingerprint": "f20bc695436a530ecb5c52992b6c283067d06741548046b2753cba8dfc6a0c1f"
+    },
+    "4b8f45f45f2f8c5a014055469a90ce222738d1f867e9a2f17271cc6f1bdb16c2": {
+      "bufferPostId": "6b0ecd0e52b43298554bc4ca",
+      "queuedAt": "2026-12-01T13:35:10.968Z",
+      "fingerprint": "c0fad3d619d2e8bd5942490ef098d5f09b38b9f60992edc6774b685870a3f334"
+    },
+    "ef3b272081ddcf0074c6c2f1137ec8ecd045d662975fa7f222cf0bdfa14dee51": {
+      "bufferPostId": "6b0ecd0f6fc94446976fe075",
+      "queuedAt": "2026-12-01T13:35:11.454Z",
+      "fingerprint": "6d539cfdd155c9e2dad7be54803fa7a0e5d945705655a204a7b314dc3061cfe8"
+    },
+    "cca6862fda416af5e8df2d96dbd8b4ce026d0c543d3e8ae45459f373d6bbea36": {
+      "bufferPostId": "6b0ecd0f6fc94446976fe0b1",
+      "queuedAt": "2026-12-01T13:35:12.016Z",
+      "fingerprint": "2fdedf24925adeef25ac34efb8c3f9fce87d5268fee64859a2b516e178542e64"
+    },
+    "5a67f70f9ef7804c0d36046b63734ab39a02f6235e8f21ba35468d7242a174bf": {
+      "bufferPostId": "6b0ecd10365055b85e9af1e0",
+      "queuedAt": "2026-12-01T13:35:12.529Z",
+      "fingerprint": "48a773594f943ac10546120f9b9caa4a0412ad1783b51b4405399234e1e7d234"
     }
   },
   "updatesSince": "2026-11-20T00:00:00+01:00"
