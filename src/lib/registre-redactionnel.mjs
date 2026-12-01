@@ -22,7 +22,7 @@ export function verifierDecisions(decisions, affaires) {
     return {...d};
   });
 }
-).test(d.chemin)) throw Error('Chemin invalide');
+      if (typeof d.chemin !== 'string' || !new RegExp('^/[^/]+/[0-9]{2}/[0-9]{4}/$').test(d.chemin)) throw Error('Chemin invalide');
       if (d.action === 'enrichissement' && d.chemin !== a.cible?.chemin) throw Error('Cible différente du radar');
       if (chemins.has(d.chemin)) throw Error('Cible dupliquée');
       chemins.add(d.chemin);
