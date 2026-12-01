@@ -38,6 +38,40 @@
   const KEY = 'ic:analytics:consent:v1';
   const DUREE = 180 * 24 * 60 * 60 * 1000;
   const GA_ID = 'G-LBH06QWG2R';
+  const INTERNE_KEY = 'ic:analytics:internal:v1';
+  const INTERNE_COOKIE = 'ic_internal_analytics';
+  const INTERNE_PARAM = 'ic-mode-interne';
+  const wInterne = window as Window & Record<string, unknown>;
+
+  // Activation volontaire sur chaque appareil, avant tout chargement de GA.
+  // Aucun identifiant personnel, aucune adresse IP, aucun paramètre envoyé.
+  const adresseInterne = new URL(location.href);
+  const demandeInterne = adresseInterne.searchParams.get(INTERNE_PARAM) === '1';
+  if (adresseInterne.searchParams.has(INTERNE_PARAM)) {
+    adresseInterne.searchParams.delete(INTERNE_PARAM);
+    history.replaceState(history.state, '', adresseInterne.pathname + adresseInterne.search + adresseInterne.hash);
+  }
+
+  function enregistrerInterne() {
+    try { localStorage.setItem(INTERNE_KEY, '1'); } catch { /* cookie de secours */ }
+    try {
+      const domaine = /(^|\.)intimeconviction\.fr$/.test(location.hostname) ? '; Domain=.intimeconviction.fr' : '';
+      document.cookie = INTERNE_COOKIE + '=1; Max-Age=34560000; Path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '') + domaine;
+    } catch { /* session courante protégée même si le stockage est bloqué */ }
+  }
+
+  function appareilInterne() {
+    if (demandeInterne || navigator.webdriver) return true;
+    try { if (localStorage.getItem(INTERNE_KEY) === '1') return true; } catch { /* cookie de secours */ }
+    try { return document.cookie.split(';').some(c => c.trim() === INTERNE_COOKIE + '=1'); } catch { return false; }
+  }
+
+  if (demandeInterne) enregistrerInterne();
+  const interne = appareilInterne();
+  if (interne) {
+    wInterne['ga-disable-' + GA_ID] = true;
+    if (!navigator.webdriver) enregistrerInterne();
+  }
 
   const boite = document.querySelector<HTMLElement>('#consentement-editorial');
   const details = document.querySelector<HTMLElement>('#consentement-details');
@@ -85,7 +119,7 @@
   // Cette fonction n'est appelée QUE pour une décision d'acceptation explicite.
   let charge = false;
   function chargerAnalytics() {
-    if (charge) return;
+    if (charge || interne || appareilInterne()) return;
     charge = true;
     gtag('consent', 'default', {
       analytics_storage: 'granted',
@@ -149,7 +183,7 @@
   // Signaux éditoriaux uniquement après consentement. Il s'agit de clics,
   // et non de preuves qu'un article a réellement été partagé sur le réseau.
   document.addEventListener('click', (event) => {
-    if (!charge) return;
+    if (!charge || interne || appareilInterne()) return;
     const target = event.target;
     if (!(target instanceof Element)) return;
     const shareX = target.closest('a.partager-x');
@@ -192,7 +226,18 @@
   });
 
   const choix = lireDecision();
-  if (choix === 'accepter') chargerAnalytics();
+  if (interne) {
+    effacerCookiesGA();
+    fermer();
+    if (demandeInterne) {
+      const confirmation = document.createElement('p');
+      confirmation.setAttribute('role', 'status');
+      confirmation.textContent = 'Mode interne activé sur ce navigateur : vos visites ne sont pas mesurées.';
+      Object.assign(confirmation.style, {position:'fixed',bottom:'1rem',left:'1rem',right:'1rem',zIndex:'10001',padding:'1rem',background:'#292125',color:'#fff',textAlign:'center',maxWidth:'36rem',margin:'auto'});
+      document.body.append(confirmation);
+      setTimeout(() => confirmation.remove(), 7000);
+    }
+  } else if (choix === 'accepter') chargerAnalytics();
   else if (choix === null && boite) boite.hidden = false;
   // Si l'internaute refuse, même la bibliothèque gtag n'est pas téléchargée.
 </script>
