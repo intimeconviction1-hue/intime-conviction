@@ -45,6 +45,13 @@ export function anomalies(html) {
 
 // Les archives anciennes peuvent conserver leurs visuels historiques. En revanche,
  // une même édition récente ne doit jamais recycler le même visuel entre deux articles.
+export function datePublicationArticle(html) {
+  // La date de l'en-tête du journal est celle de l'édition courante, pas celle de la page.
+  const article = html.match(/<article\b[^>]*\bclass="article"[^>]*>([\s\S]*?)<\/article>/u)?.[1];
+  const signature = article?.match(/<p\b[^>]*\bclass="meta"[^>]*>([\s\S]*?)<\/p>/u)?.[1];
+  return signature?.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})T/u)?.[1] ?? null;
+}
+
 export function doublonsEdition(articles, jour) {
   const dates = articles.map(a => a.date).filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date) && date <= jour).sort();
   const date = dates.at(-1);
@@ -92,7 +99,8 @@ if (process.argv[1]?.endsWith('controle-publication.mjs')) {
       const image = html.match(/<figure class="photo-article"[^>]*>\s*<img\b[^>]*\bsrc="(\/[^"]+)"/)?.[1];
       if (image) {
         images.add(image);
-        const date = html.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})/u)?.[1];
+        const date = datePublicationArticle(html);
+        if (!date) problemes.push('date-publication-article-absente');
         // Le fichier effectivement rendu est contrôlé, non l'image déclarée dans le JSON privé.
         if (date && !/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/iu.test(html))
           articlesEdition.push({date, chemin: relative(ROOT, fichier), image});
