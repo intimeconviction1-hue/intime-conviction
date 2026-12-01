@@ -180,6 +180,15 @@
     ouvertDepuisPied = false;
   }
 
+  // Une activation dans un onglet protège aussi les autres onglets ouverts.
+  window.addEventListener('storage', (event) => {
+    if (event.key === INTERNE_KEY && event.newValue === '1' && !interne) {
+      wInterne['ga-disable-' + GA_ID] = true;
+      effacerCookiesGA();
+      location.reload();
+    }
+  });
+
   // Signaux éditoriaux uniquement après consentement. Il s'agit de clics,
   // et non de preuves qu'un article a réellement été partagé sur le réseau.
   document.addEventListener('click', (event) => {
