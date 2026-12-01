@@ -14,7 +14,15 @@ export function verifierDecisions(decisions, affaires) {
       if (typeof d.validateur !== 'string' || !d.validateur.trim() || !Number.isFinite(Date.parse(d.valideLe)) || typeof d.justification !== 'string' || !d.justification.trim()) throw Error('Validation non documentée');
       const refs = new Set((a.references ?? []).map(r=>r.lien));
       if (!Array.isArray(d.references) || !d.references.length || d.references.some(r=>!refs.has(r))) throw Error('Références non rapprochées');
-      if (typeof d.chemin !== 'string' || !/^\\/[^/]+\\/\\d{2}\\/\\d{4}\\/$/.test(d.chemin)) throw Error('Chemin invalide');
+      if (typeof d.chemin !== 'string' || !new RegExp('^/[^/]+/[0-9]{2}/[0-9]{4}/
+      if (d.action === 'enrichissement' && d.chemin !== a.cible?.chemin) throw Error('Cible différente du radar');
+      if (chemins.has(d.chemin)) throw Error('Cible dupliquée');
+      chemins.add(d.chemin);
+    }
+    return {...d};
+  });
+}
+).test(d.chemin)) throw Error('Chemin invalide');
       if (d.action === 'enrichissement' && d.chemin !== a.cible?.chemin) throw Error('Cible différente du radar');
       if (chemins.has(d.chemin)) throw Error('Cible dupliquée');
       chemins.add(d.chemin);
