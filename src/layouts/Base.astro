@@ -416,6 +416,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           </nav><a href="#contenu">Retour au contenu <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
       </div>
     </footer>
+    <nav class="journal-mobile-tabs" aria-label="Accès rapides mobile">
+      {[
+        {href:'/',label:'Accueil',icon:'M3 10l9-7 9 7v11h-6v-7H9v7H3z'},
+        {href:'/rubrique/cours-du-jour/',label:'Procès',icon:'M4 4h16v16H4z M8 8h8 M8 12h8 M8 16h5'},
+        {href:'/agenda/',label:'Agenda',icon:'M4 6h16v15H4z M4 10h16 M8 3v6 M16 3v6'},
+        {href:'/recherche/',label:'Rechercher',icon:'M16 16l5 5 M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0'}
+      ].map(tab => <a href={tab.href} aria-current={courant(tab.href)}><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={tab.icon}/></svg><span>{tab.label}</span></a>)}
+    </nav>
     <ConsentementEditorial />
   <script>
     const bande = document.querySelector('.bande-navigation');
@@ -704,7 +712,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     @media (max-width: 40rem) {
       .avec-fond .entete-accueil { border-top: 3px solid #971b2f; background: #19171a; }
       .entete-accueil .services-interieur { display: flex; flex-wrap: wrap; gap: 0; padding-block: 0; }
-      .entete-accueil .services-edition { flex: 1 1 100%; min-height: 34px; }
+      .entete-accueil .services-edition { flex: 1 1 100%; min-height: 30px; }
       .entete-accueil .services-edition .edition-date { font-size: .68rem; }
       .entete-accueil .services-interieur .liens-entete { flex: 1 1 100%; gap: .5rem; border-top: 1px solid #ffffff20; }
       .entete-accueil .services-interieur .recherche-entete { max-width: none; border: 0; }
@@ -712,10 +720,10 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .espace-entete .edition-abonnement { border-radius: 4px; min-height: 36px; }
       .entete-accueil .manchette-accueil { background: #19171a; }
       .entete-accueil .manchette-accueil::before {
-        width: 100%; background-image: linear-gradient(180deg,#19171a99,#19171ab8 55%,#19171ae8),url('/illustrations/manchette-fronton.webp');
-        background-position: center, center 42%;
+        width: 100%; background-image: linear-gradient(180deg,#19171a66,#19171ab8 55%,#19171ae8),url('/illustrations/manchette-fronton.webp');
+        background-position: center, center 30%;
       }
-      .entete-accueil .manchette-interieur { min-height: 0; justify-content: center; padding-block: 1.35rem 1.6rem; }
+      .entete-accueil .manchette-interieur { min-height: 0; justify-content: center; padding-block: 1rem 1.1rem; }
       .entete-accueil .manchette-identite { width: 100%; text-align: center; }
       .entete-accueil .manchette-identite .marque a { color: #f4efe7; text-shadow: 0 2px 12px #100d10; width: auto; font-size: clamp(2.15rem, 9.5vw, 3.65rem); line-height: 1; letter-spacing: -.055em; }
       .entete-accueil .manchette-identite .marque a:hover { color: #fff; }
@@ -735,6 +743,16 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete:not(.entete-accueil) .reseaux-entete { margin-inline-start: 0; }
     }
 
+    
+    .journal-mobile-tabs { display: none; }
+    @media (max-width: 40rem) {
+      body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+      .journal-mobile-tabs { position: fixed; inset: auto 0 0; z-index: 25; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); background: #19171a; color: #f4efe7; border-top: 2px solid #971b2f; padding: 3px 4px env(safe-area-inset-bottom,0px); }
+      .journal-mobile-tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 56px; padding: 4px 1px; color: #f4efe7; font: 600 .65rem/1.2 var(--sans); text-decoration: none; }
+      .journal-mobile-tabs a[aria-current="page"] { color: #f39aa6; }
+      .journal-mobile-tabs a:focus-visible { outline: 2px solid #f4efe7; outline-offset: -3px; }
+      .entete-accueil .manchette-promesse::after { margin-top: .4rem; }
+    }
     #ouverture-journal[hidden] { display: none !important; }
     #ouverture-journal {
       position: fixed;
