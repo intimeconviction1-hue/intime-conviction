@@ -6,7 +6,8 @@ const base = process.env.IC_VISUAL_BASE_URL ?? 'https://www.intimeconviction.fr'
 const folder = 'controle-mobile-accueil';
 const resultats = [];
 const erreurs = [];
-const attendus = process.env.IC_PUBLICATION_MANIFEST ? JSON.parse(await readFile(process.env.IC_PUBLICATION_MANIFEST, 'utf8')).paths : null;
+const manifeste = process.env.IC_PUBLICATION_MANIFEST ? JSON.parse(await readFile(process.env.IC_PUBLICATION_MANIFEST, 'utf8')) : null;
+const attendus = manifeste?.priorityPaths ?? manifeste?.paths ?? null;
 if (attendus && !Array.isArray(attendus)) throw new Error('Manifeste invalide');
 
 await mkdir(folder, { recursive: true });
@@ -118,6 +119,19 @@ try {
       await chargerImage(article, `une-${largeur}-${i + 1}`);
       await mesurer(article, `une-${largeur}-${i + 1}`, largeur);
     }
+    // Vérifier le contraste réel de chaque libellé, pas seulement la géométrie.
+    const rubriques = await articles.locator('.une-rubrique').evaluateAll(elements => {
+      const luminance = rgb => {
+        const c = rgb.match(/[\d.]+/g).slice(0,3).map(v => Number(v)/255).map(v => v <= .04045 ? v/12.92 : ((v+.055)/1.055)**2.4);
+        return .2126*c[0]+.7152*c[1]+.0722*c[2];
+      };
+      return elements.map(el => {
+        const style = getComputedStyle(el), a=luminance(style.color), b=luminance(style.backgroundColor);
+        return {texte:el.textContent.trim(), couleur:style.color, fond:style.backgroundColor, contraste:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
+      });
+    });
+    resultats.push({nom:`rubriques-${largeur}`, rubriques});
+    if (rubriques.length !== nombre || rubriques.some(r => !r.texte || r.contraste < 4.5)) erreurs.push(`Accueil ${largeur}px : rubrique absente ou contraste inférieur à 4,5`);
     await articles.first().scrollIntoViewIfNeeded({timeout:5000});
     await page.screenshot({ path: `${folder}/une-${largeur}.png`, timeout:15000 });
 
@@ -137,13 +151,15 @@ try {
     const liensUne = await articles.locator('h3 a').evaluateAll(els => els.map(a => new URL(a.href).pathname));
     const chemins = [...liensUne, ...cartes.map(c => c.chemin)];
     const manquants = (attendus ?? []).filter(p => !chemins.includes(p));
+    const horsPriorite = attendus?.length ? chemins.slice(0, attendus.length).filter(p => !attendus.includes(p)) : [];
+    if (horsPriorite.length) erreurs.push(`Accueil ${largeur}px : articles hors dernière édition dans les premiers emplacements : ${horsPriorite.join(', ')}`);
     if (manquants.length) erreurs.push(`Accueil ${largeur}px : articles du manifeste absents : ${manquants.join(', ')}`);
     if (new Set(chemins).size !== chemins.length || chemins.some(p => !p)) erreurs.push(`Accueil ${largeur}px : liens absents ou répétés`);
     for (const [i,c] of cartes.entries()) {
       if (!c.chargee || !c.rect || c.rect.x < -2 || c.rect.right > largeur + 2 || Math.abs(c.rect.width / c.rect.height - 16/9) > .05)
         erreurs.push(`Accueil ${largeur}px : illustration récente ${i+1} non chargée ou mal dimensionnée`);
     }
-    resultats.push({nom:`recentes-${largeur}`, cartes, liensUne, manquants});
+    resultats.push({nom:`recentes-${largeur}`, cartes, liensUne, manquants, horsPriorite});
     if (nombreRecentes) await recentes.first().scrollIntoViewIfNeeded();
     await page.screenshot({path:`${folder}/recentes-${largeur}.png`});
     const lienPresse = page.locator('a[href="/revue-de-presse/"]').first();
@@ -162,6 +178,16 @@ try {
     if (await page.evaluate(() => document.documentElement.scrollWidth) > largeur+2) erreurs.push(`Presse ${largeur}px : débordement horizontal`);
     resultats.push({nom:`presse-${largeur}`, items});
     await page.screenshot({path:`${folder}/presse-${largeur}.png`});
+    const cibleCamey = '/dimitri-camey-perigueux-photo-radar-preuves/11/2026/';
+    await page.goto(new URL('/dordogne-dimitri-camey-ouverture-assises/11/2026/',base).href,{waitUntil:'domcontentloaded'});
+    try {
+      await page.waitForURL(u => u.pathname === cibleCamey,{timeout:10000});
+      await page.locator('h1').first().waitFor({state:'visible',timeout:10000});
+      resultats.push({nom:`redirection-camey-${largeur}`,ok:true,url:page.url()});
+    } catch (e) {
+      erreurs.push(`Redirection Camey ${largeur}px : ${page.url()}`);
+      resultats.push({nom:`redirection-camey-${largeur}`,ok:false,url:page.url()});
+    }
     await page.close();
   }
 } catch (e) {

@@ -180,6 +180,7 @@ jobs:
           paris = ZoneInfo('Europe/Paris')
           day = now.astimezone(paris).date()
           paths = set()
+          editions = {}
           # Les redirections éditoriales ne constituent pas de nouvelles publications.
           redirects = set(re.findall(r"^\s*'(/[^']+)':\s*'/[^']+',?\s*$", Path('src/lib/adresses-articles.mjs').read_text(encoding='utf-8'), re.M))
           for f in Path('articles-prives/articles').rglob('*.json'):
@@ -192,10 +193,12 @@ jobs:
               if d.tzinfo is None: d = d.replace(tzinfo=datetime.timezone.utc)
               p = a.get('chemin','')
               if p in redirects: continue
-              if d <= now and d.astimezone(paris).date() == day and re.fullmatch(r'/[^/]+/\d{2}/\d{4}/', p):
-                  paths.add(p)
+              if d <= now and re.fullmatch(r'/[^/]+/\d{2}/\d{4}/', p):
+                  edition = d.astimezone(paris).date()
+                  editions.setdefault(edition, set()).add(p)
+                  if edition == day: paths.add(p)
           Path('controle-quotidien').mkdir(exist_ok=True)
-          Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths)},ensure_ascii=False))
+          Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths),'priorityPaths':sorted(editions[max(editions)]) if editions else []},ensure_ascii=False))
           PY
 
       - uses: actions/upload-artifact@v4

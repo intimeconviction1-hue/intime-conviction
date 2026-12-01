@@ -19,7 +19,10 @@ const dateEditoriale = data => {
 };
 const jourParis = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris', year:'numeric', month:'2-digit', day:'2-digit'});
 const aujourdHui = jourParis.format(new Date(maintenant));
-const originalDuJour = ({data}) => /^rédaction d[’']intime conviction$/iu.test(String(data.auteur ?? '').trim()) && jourParis.format(data.date) === aujourdHui;
+const estOriginal = ({data}) => /^rédaction d[’']intime conviction$/iu.test(String(data.auteur ?? '').trim());
+// Conserver la dernière édition rédactionnelle en tête lors des republications après minuit.
+const derniereEdition = articles.filter(a => articleVisible(a.data, maintenant) && estOriginal(a)).map(a => jourParis.format(a.data.date)).filter(jour => jour <= aujourdHui).sort().at(-1);
+const originalDuJour = article => estOriginal(article) && jourParis.format(article.data.date) === derniereEdition;
 const articlesVerifies = articles.filter(({data}) => articleVisible(data, maintenant))
   .sort((a,b) => Number(originalDuJour(b)) - Number(originalDuJour(a)) || dateEditoriale(b.data) - dateEditoriale(a.data));
 // La une éditoriale privilégie les articles des sept derniers jours.
@@ -293,7 +296,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   .une-reportages .une-edito h3{font-size:clamp(1.35rem,2vw,2rem);color:var(--encre-journal)}
   .une-reportages article:first-child h3{font-size:clamp(1.8rem,3vw,3.35rem)}
   .une-reportages .une-edito a{color:inherit}
-  .une-reportages .une-rubrique{color:var(--rouge-journal)}
+  .une-reportages .une-rubrique{background:#a71925;color:#fff}
   .une-reportages .une-chapeau{color:var(--encre-2)}
   .une-reportages article:not(:first-child) .une-chapeau{display:none}
   @media(max-width:48rem){.une-reportages{grid-template-columns:repeat(2,minmax(0,1fr))}.une-reportages article:first-child{grid-column:1/-1}}
