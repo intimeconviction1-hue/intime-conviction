@@ -386,4 +386,14 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
     .une-reportages article:first-child .une-edito h3{font-size:clamp(1.55rem,6.6vw,2.2rem)}
     .une-reportages article:first-child .une-chapeau{font-size:.87rem;line-height:1.5}
   }
+  /* M03 : préserver la photographie au-dessus de la zone de lecture. */
+  @media(max-width:40rem){
+    .ouverture-interieur{padding-top:.6rem}
+    .une-entete{margin-bottom:.55rem}
+    .une-reportages article:first-child .une-couverture{min-height:21rem}
+    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518eb 30%,#18151880 49%,transparent 73%)}
+    .une-reportages article:first-child .une-edito{background:linear-gradient(0deg,#18151865,transparent);padding:clamp(12px,4vw,20px)}
+    .une-reportages article:first-child .une-edito h3{text-shadow:0 1px 3px #181518}
+    .une-reportages article:not(:first-child) .une-couverture img{aspect-ratio:4/3}
+  }
 </style>
