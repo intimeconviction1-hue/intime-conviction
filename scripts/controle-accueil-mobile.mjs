@@ -88,11 +88,23 @@ async function mesurer(article, nom, largeurAttendue) {
     erreurs.push(`${nom}: image, couverture ou lien absent`);
     return;
   }
-  if (Math.abs(image.width - couverture.width) > 2 || lien.x < -2 || lien.right > largeurAttendue + 2) {
-    erreurs.push(`${nom}: image ou titre mal aligné`);
+  const mobile = largeurAttendue <= 640;
+  const principale = nom.endsWith('-1');
+  const contient = (parent, enfant) => enfant.left >= parent.left - 2 && enfant.right <= parent.right + 2 && enfant.top >= parent.top - 2 && enfant.bottom <= parent.bottom + 2;
+  if (lien.x < -2 || lien.right > largeurAttendue + 2 || !contient(couverture, lien) || !contient(couverture, image) || image.width <= 0 || image.height <= 0) {
+    erreurs.push(`${nom}: image ou titre hors de la couverture`);
   }
-  if (Math.abs(image.width / image.height - 16 / 10) > .04 || lien.y < image.bottom - 2) {
-    erreurs.push(`${nom}: dimensions de la photo ou position du titre inattendues`);
+  if (mobile && principale) {
+    // Une mobile : titre superposé à la photo principale.
+    if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.height - couverture.height) > 2 || !contient(image, lien) || image.height < 350)
+      erreurs.push(`${nom}: couverture principale ou titre superposé incorrect`);
+  } else if (mobile) {
+    // Une mobile : vignette portrait à gauche du titre.
+    if (Math.abs(image.width / image.height - 4 / 5) > .04 || lien.left < image.right - 2 || Math.abs(image.width / couverture.width - .34) > .03)
+      erreurs.push(`${nom}: vignette portrait ou titre latéral incorrect`);
+  } else {
+    if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.width / image.height - 16 / 10) > .04 || lien.y < image.bottom - 2)
+      erreurs.push(`${nom}: dimensions de la photo ou position du titre inattendues`);
   }
 }
 
