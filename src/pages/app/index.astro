@@ -53,14 +53,14 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
     if(performance.now()-debut>900 || !intro) return;
     try{sessionStorage.setItem('ic-ouverture-v1','1')}catch{return}
     intro.hidden=false;
-    setTimeout(()=>{intro.hidden=true},1800);
+    setTimeout(()=>{intro.hidden=true},Math.max(0,1800-(performance.now()-debut)));
   }).catch(()=>{});
 })();
 </script>
 <main id="contenu" tabindex="-1">
-<details class="reglages"><summary>Réglages de lecture et installation</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details>
-<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
-<section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal">Actualiser</button></div><p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
+
+<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><details class="reglages"><summary>Préférences</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
+<section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal" title="Actualiser le journal"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div>{articles[0] && <p class="date-edition">Dernière publication : <time datetime={articles[0].data.date.toISOString()}>{dateLongue(articles[0].data.date)}</time></p>}<p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
 <section id="carrousel-app" aria-label="Les articles à la une">
 <div class="carrousel-piste" id="piste-app" tabindex="0" aria-label="Faire défiler les articles">{articles.slice(0,3).map(({data},i)=>{const photo=photosApp.get(data.chemin)!;return <div class="carrousel-slide" data-slide={i}><a href={data.chemin+"?lecture=mobile"}><img src={photo.image.src} srcset={photo.srcset || undefined} sizes="(min-width: 1024px) 600px, (min-width: 760px) 728px, calc(100vw - 32px)" alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} fetchpriority={i===0?'high':undefined} decoding="async"/><div class="carrousel-texte"><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small><button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button></div>})}</div>
 <div class="carrousel-controles"><button type="button" id="precedent-app" aria-label="Article précédent"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg></button><div class="carrousel-points">{articles.slice(0,3).map((_,i)=><button type="button" data-slide-cible={i} aria-label={'Afficher l’article '+(i+1)} aria-current={i===0?'true':undefined}>{i+1}</button>)}</div><button type="button" id="suivant-app" aria-label="Article suivant"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></div><p id="position-app" class="resultats" role="status"></p></section>
@@ -275,6 +275,7 @@ function route() {
   const active = location.hash === '#favoris', explore = location.hash === '#rubriques-app', searching=location.hash==='#recherche-app', audience=location.hash==='#audiences-app', courts=location.hash==='#juridictions-app';
   if (favorites) favorites.hidden = !active;
   if (news) news.hidden = active || explore || searching || audience || courts;
+  if(news && !news.hidden && previousPanel!==news) filters.find(b=>b.dataset.rubrique==="all")?.click();
   if(audiencePanel)audiencePanel.hidden=!audience;
   if(courtsPanel)courtsPanel.hidden=!courts;
   if(audience)filtrerAudiences();
@@ -296,7 +297,7 @@ function route() {
   if(searching)loadIndex().catch(()=>{searchStatus.textContent='Index indisponible. Réessayez lorsque vous êtes connecté.';});
 }
 const homeLink=document.querySelector<HTMLAnchorElement>('nav a[href="/app/"]');
-homeLink?.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(location.hash)location.hash='';else window.scrollTo({top:0,behavior:'instant'});});
+homeLink?.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(location.hash)location.hash='';else {filters.find(b=>b.dataset.rubrique==='all')?.click();window.scrollTo({top:0,behavior:'instant'});}});
 window.addEventListener('hashchange',route); render(); route();
 const refreshButton=document.querySelector<HTMLButtonElement>('#actualiser-app')!;
 const refreshStatus=document.querySelector<HTMLElement>('#actualisation-statut')!;
@@ -435,17 +436,17 @@ main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 :global(html[data-ic-theme="sombre"]){color-scheme:dark;background:#17171a}
 :global(html[data-ic-theme="sombre"] body){background:#17171a;color:#f4f0e9}
 :global(html[data-ic-theme="sombre"]) :is(nav,.explorer a,.filtre,.carrousel-controles button,.fiche-app,.carrousel-slide a){background:#242427;color:#f4f0e9;border-color:#514b4c}
-:global(html[data-ic-theme="sombre"]) :is(nav a,.rubrique,.edition,.favori,.secondaire,#audiences-app a,.juridictions-app-liste a,#juridictions-app>p a){color:#ff9da9}
-:global(html[data-ic-theme="sombre"]) :is(.filtre[aria-pressed="true"],.favori[aria-pressed="true"],.carrousel-controles button[aria-current],nav a[aria-current]){background:#79303c;color:#fff}
+:global(html[data-ic-theme="sombre"]) :is(nav a,.rubrique,.edition,.favori,.secondaire,#audiences-app a,.juridictions-app-liste a,#juridictions-app>p a){color:#C6B89F}
+:global(html[data-ic-theme="sombre"]) :is(.filtre[aria-pressed="true"],.favori[aria-pressed="true"],.carrousel-controles button[aria-current],nav a[aria-current]){background:#801D32;color:#fff}
 :global(html[data-ic-theme="sombre"]) :is(time,.credit,.resultats,#install-help){color:#c8c0bb}
 :global(html[data-ic-theme="sombre"]) :is(article,.reglages,.lecture,.carrousel-texte,.juridictions-app-liste li,.liste-audiences-app li){border-color:#514b4c}
 :global(html[data-ic-theme="sombre"]) :is(select,input){background:#262629!important;color:#f4f0e9!important;border-color:#817a7a!important}
-:global(html[data-ic-theme="sombre"]) .reserve-app{background:#36272b;color:#f4f0e9;border-color:#ff9da9}
+:global(html[data-ic-theme="sombre"]) .reserve-app{background:#36272b;color:#f4f0e9;border-color:#C6B89F}
 :global(html[data-ic-theme="sombre"] #liste-favoris a),:global(html[data-ic-theme="sombre"] #liste-recherche-app li a){color:#f4f0e9}
 :global(html[data-ic-theme="sombre"] #liste-recherche-app li p){color:#c8c0bb}
-:global(html[data-ic-theme="sombre"] #liste-recherche-app li p:first-child){color:#ff9da9}
-:global(html[data-ic-theme="sombre"] main a:not([class])){color:#ffb6bf}
-:global(html[data-ic-theme="sombre"]) :is(a,button,select,input):focus-visible{outline-color:#ffb6bf}
+:global(html[data-ic-theme="sombre"] #liste-recherche-app li p:first-child){color:#C6B89F}
+:global(html[data-ic-theme="sombre"] main a:not([class])){color:#C6B89F}
+:global(html[data-ic-theme="sombre"]) :is(a,button,select,input):focus-visible{outline-color:#C6B89F}
 
 /* Iconographie locale, indépendante des polices et des services externes. */
 .app-icon{display:block;width:24px;height:24px;flex-shrink:0}
@@ -465,7 +466,7 @@ nav a:active,.carrousel-controles button:not(:disabled):active{transform:transla
 .tete-fil-app{display:flex;align-items:center;justify-content:space-between;gap:12px}
 #actualiser-app{font-size:.8rem;background:transparent;color:#a60c24;border:1px solid currentColor}
 #actualisation-statut{font-size:.82rem;padding:8px 0}
-:global(html[data-ic-theme="sombre"]) #actualiser-app{color:#ff9da9}
+:global(html[data-ic-theme="sombre"]) #actualiser-app{color:#C6B89F}
 
 /* Balai UI : gabarits et contrastes communs, petits écrans et zones sûres. */
 main{padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right));line-height:1.55}
@@ -502,12 +503,12 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 .journal-vide{padding:22px 18px;margin:20px 0;border:1px solid #d8d1c7;border-radius:6px;background:#f5f0e9}
 .journal-vide h2{margin-top:0}
 .retour-une{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
-:global(html[data-ic-theme="sombre"]) main a{color:#ffb6bf}
+:global(html[data-ic-theme="sombre"]) main a{color:#C6B89F}
 :global(html[data-ic-theme="sombre"]) article a,:global(html[data-ic-theme="sombre"]) .carrousel-slide a{color:#f4f0e9}
 /* Sélecteur explicite : le strong doit rester lisible après compilation des styles scoped. */
 :global(html[data-ic-theme="sombre"] #rubriques-app .explorer a strong){color:#f4f0e9}
 :global(html[data-ic-theme="sombre"]) .explorer a small{color:#c8c0bb}
-:global(html[data-ic-theme="sombre"]) :is(#juridictions-app,#audiences-app) a{color:#ffb6bf}
+:global(html[data-ic-theme="sombre"]) :is(#juridictions-app,#audiences-app) a{color:#C6B89F}
 :global(html[data-ic-theme="sombre"]) .journal-vide{background:#242427;border-color:#514b4c}
 :global(html[data-ic-theme="sombre"]) input::placeholder{color:#bdb5b0;opacity:1}
 :global(html[data-ic-theme="sombre"]) .reglages:not([open]){border-bottom-color:#514b4c}
@@ -559,4 +560,28 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 @keyframes ic-app-sortie{0%,68%{opacity:1}100%{opacity:0;visibility:hidden}}
 @keyframes ic-app-porte{from{transform:scale(1.02)}to{transform:scale(1.25)}}
 @media(prefers-reduced-motion:reduce){#intro-app{display:none!important}}
+/* M03 — application uniquement, sans dépendance supplémentaire. */
+.date-edition{font-size:.75rem;color:#625b55;margin:-8px 0 8px}
+#actualiser-app{display:grid;place-items:center;width:44px;padding:8px;border-radius:50%}
+:global(html[data-ic-theme="sombre"] body){background:#141416;color:#F4EFE7}
+:global(html[data-ic-theme="sombre"]) :is(nav,.explorer a,.filtre,.journal-vide){background:#202023;color:#F4EFE7}
+:global(html[data-ic-theme="sombre"]) :is(.date-edition,time,.credit,.resultats){color:#B8B1AA}
+:global(html[data-ic-theme="sombre"]) :is(button:not(.favori):not(.filtre):not(.secondaire):not(#actualiser-app)){background:#801D32;color:#F4EFE7}
+:global(html[data-ic-theme="sombre"]) nav a[aria-current]{background:#801D32;color:#F4EFE7}
+@media(max-width:640px){
+ header{padding-top:calc(10px + env(safe-area-inset-top,0px));border-top:0;border-bottom:3px solid #801D32}
+ header .brand{font-size:clamp(30px,9vw,46px)}
+ .app-manchette-photo{height:clamp(96px,28vw,150px)}
+ .tete-fil-app h1{margin:8px 0 12px}
+ .carrousel-slide img{aspect-ratio:4/3;border-radius:5px}
+ .carrousel-texte{padding:10px 0 6px}
+ #actualites article a{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:12px}
+ nav{background:rgba(255,253,248,.97);box-shadow:none}
+ nav a{min-height:54px}
+ nav a[aria-current]{background:#801D32;color:#fff}
+ :global(html[data-ic-theme="sombre"]) header{background:#141416;color:#F4EFE7}
+ :global(html[data-ic-theme="sombre"]) header .brand{color:#F4EFE7}
+ :global(html[data-ic-theme="sombre"]) header .app-promesse{color:#C6B89F}
+}
+@media(max-width:640px) and (prefers-reduced-motion:no-preference){.app-manchette-photo{animation:m03-photo .65s ease-out both}@keyframes m03-photo{from{opacity:.7}to{opacity:1}}}
 </style>
