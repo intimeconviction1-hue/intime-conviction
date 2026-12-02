@@ -1,0 +1,33 @@
+name: Recette exclusion trafic interne
+on:
+  pull_request:
+    paths:
+      - src/components/ConsentementEditorial.astro
+      - tests/e2e-trafic-interne.mjs
+      - .github/workflows/recette-trafic-interne.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recette:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Tester sur la branche, sans trafic GA réel
+        run: |
+          npm run dev -- --host 127.0.0.1 > /tmp/astro.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; cat /tmp/astro.log' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:4321/ >/dev/null; then break; fi
+            sleep 2
+          done
+          curl -fsS http://localhost:4321/ >/dev/null
+          node tests/e2e-trafic-interne.mjs

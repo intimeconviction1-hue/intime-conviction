@@ -17,6 +17,8 @@ const browser = await chromium.launch({ headless:true, args:['--no-sandbox'] });
 try {
   for (const { name, viewport } of CASES) {
     const context = await browser.newContext({ viewport, locale:'fr-FR', timezoneId:'Europe/Paris', reducedMotion:'reduce' });
+    // Simuler un lecteur uniquement pour cette recette dont tout trafic Google est neutralisé.
+    await context.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
     let requestsGoogle = 0;
     // Aucune requête de test vers Google. Le tag d'analytics est remplacé
     // par une réponse inerte : on teste le chargement conditionnel, pas GA.
