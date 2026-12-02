@@ -15,6 +15,7 @@ const { titre, titreSeo, description = "Intime Conviction, journal consacré aux
 // ailleurs c'est un paragraphe, le h1 revenant au titre de la page.
 const Marque = 'p';
 const photoManchette = accueil && existsSync('public/illustrations-articles/manchette-accueil.webp');
+const photoManchetteMobile = accueil && existsSync('public/illustrations-articles/manchette-mobile-assises.webp');
 const titreComplet = titre ? `${titre} · Intime Conviction` : "Intime Conviction | Le journal des cours d'assises";
 // Titres de recherche distincts des titres éditoriaux, relus par affaire.
 const titresRecherche = {
@@ -315,14 +316,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
         </div>
           </div>
         </div>
-        <div class="manchette-accueil" style={photoManchette ? '--photo-manchette: url("/illustrations-articles/manchette-accueil.webp")' : '--photo-manchette: url("/illustrations/manchette-fronton.webp")'}>
+        <div class="manchette-accueil" style={`--photo-manchette: url("${photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'}")${photoManchetteMobile ? '; --photo-manchette-mobile: url("/illustrations-articles/manchette-mobile-assises.webp")' : ''}`}>
           <div class="cadre manchette-interieur">
             <div class="manchette-identite">
           <Marque class="marque"><a href="/" aria-label="Intime Conviction, accueil"><span class="marque-mot">Intime <span class="marque-conviction">Conviction</span></span></a></Marque>
               <p class="signature">Le journal des cours d’assises</p>
               <p class="manchette-promesse">Procès · Audiences · Verdicts</p>
             </div>
-            {photoManchette && <span class="manchette-credit">Photothèque Intime Conviction · Archives</span>}
+            {(photoManchette || photoManchetteMobile) && <span class:list={['manchette-credit', {'manchette-credit-mobile': !photoManchette}]}>Photothèque Intime Conviction · Archives</span>}
           </div>
         </div>
       </> : <>
@@ -827,6 +828,22 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     @media (max-width: 40rem) { #ouverture-journal, #ouverture-journal::before { animation-duration:1.8s; } }
     @media (prefers-reduced-motion: reduce) { #ouverture-journal { display: none; } }
 
+    .manchette-credit-mobile { display:none; }
+    /* M03 : finition mobile, sans incidence sur le bureau. */
+    @media (max-width: 40rem) {
+      .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow:none; }
+      .entete-accueil .manchette-identite .manchette-promesse { color:#801d32; letter-spacing:.12em; margin-top:.22rem; }
+      .entete-accueil .manchette-identite .signature { margin-top:.35rem; }
+      .entete-accueil .manchette-interieur { padding:12px 12px calc(clamp(104px,30vw,172px) + 8px); }
+      .entete-accueil .manchette-accueil::before { height:clamp(104px,30vw,172px); background-image:var(--photo-manchette-mobile,var(--photo-manchette)); background-position:center 42%; }
+      .entete-accueil .manchette-credit-mobile { display:block; }
+      .entete-accueil .manchette-promesse::after { margin-top:.3rem; background:#801d32; }
+      .entete-accueil .services-interieur { padding-block:0; }
+      .entete-accueil .services-edition { min-height:44px; }
+      .entete-accueil .bande-navigation-interieur > :is(button,a) { min-height:44px; }
+      .journal-mobile-tabs { box-shadow:none; }
+      .journal-mobile-tabs a[aria-current="page"] { color:#801d32; }
+    }
   </style>
   </body>
 </html>

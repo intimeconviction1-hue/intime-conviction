@@ -7,6 +7,7 @@
 import { readFile, copyFile, mkdir, writeFile, rm } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import { existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 
 const contenu = resolve(process.env.IC_ARTICLES ?? 'articles-prives/articles');
 const depot = resolve(contenu, '..');
@@ -95,6 +96,22 @@ if (existsSync(join(dossier, 'images', fichierManchette))) {
   await copyFile(join(dossier, 'images', fichierManchette), join(destination, 'manchette-accueil.webp'));
 }
 
+const fichierManchetteMobile = 'frontons-b9717694022z-1-20181122201218-000-g63cfpq87-1-0-a29834138.webp';
+const registreDroits = join(dossier, 'droits.json');
+if (existsSync(registreDroits)) {
+  const { images } = JSON.parse(await readFile(registreDroits, 'utf8'));
+  const droits = images?.[fichierManchetteMobile];
+  if (droits?.usageEditorial === true && droits.contexteGeneriqueAutorise === true &&
+      droits.creditCatalogue === 'Photothèque Intime Conviction') {
+    // Recadrer sur la voûte, le fronton et les colonnes, au-dessus du passage.
+    execFileSync('convert', [
+      join(dossier, 'images', fichierManchetteMobile),
+      '-crop', '1350x460+0+15', '+repage', '-resize', '1080x>', '-strip', '-quality', '82',
+      join(destination, 'manchette-mobile-assises.webp'),
+    ], {timeout: 30000});
+    console.log('Manchette mobile préparée avec les droits de la photothèque.');
+  }
+}
 
 /** Photographies documentaires Commons : téléchargement local, jamais de hotlink.
  * En cas d'indisponibilité, conserver le repli neutre existant.
@@ -110,7 +127,6 @@ const documentaires = [
   { slug: 'grenoble-henry-duffourd-tentative-meurtre-quatre-condamnations', fichier: 'Palais de Justice Grenoble.JPG', nom: 'palais-grenoble', lieu: 'Palais de justice de Grenoble', auteur: 'Rémih', licence: 'CC BY-SA 3.0', lienLicence: 'https://creativecommons.org/licenses/by-sa/3.0/' }
 ];
 const { createHash } = await import('node:crypto');
-const { execFileSync } = await import('node:child_process');
 const { mkdtemp } = await import('node:fs/promises');
 const { tmpdir } = await import('node:os');
 for (const photo of documentaires) {
