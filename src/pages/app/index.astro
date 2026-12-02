@@ -303,7 +303,17 @@ function route() {
   if(searching)loadIndex().catch(()=>{searchStatus.textContent='Index indisponible. Réessayez lorsque vous êtes connecté.';});
 }
 const homeLink=document.querySelector<HTMLAnchorElement>('nav a[href="/app/"]');
-homeLink?.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(location.hash)location.hash='';else {filters.find(b=>b.dataset.rubrique==='all')?.click();window.scrollTo({top:0,behavior:'instant'});}});
+homeLink?.addEventListener('click',event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  positions.set('',0);
+  if(location.hash){
+    location.hash='';
+  }else{
+    filters.find(button=>button.dataset.rubrique==='all')?.click();
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+});
 window.addEventListener('hashchange',route); render(); route();
 const refreshButton=document.querySelector<HTMLButtonElement>('#actualiser-app')!;
 const refreshStatus=document.querySelector<HTMLElement>('#actualisation-statut')!;

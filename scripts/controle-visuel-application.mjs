@@ -72,6 +72,9 @@ try{
     await page.waitForFunction(()=>document.documentElement.dataset.lecture==='tres-grande');
     await page.locator('nav a[href="/app/"]').click();
     await page.locator('#actualites').waitFor();
+    await page.waitForFunction(()=>window.scrollY<=1 &&
+      document.querySelector('header').getBoundingClientRect().top>=-1 &&
+      document.querySelector('nav a[href="/app/"]').getAttribute('aria-current')==='page');
     await check('texte-agrandi','#actualites');
    }catch(e){report.push({width,height,theme,failures:[String(e)]});}
    if(errors.length)report.push({width,height,theme,failures:errors});
