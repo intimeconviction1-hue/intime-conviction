@@ -375,4 +375,15 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
     .une-credit { flex-wrap: wrap; font-size: .7rem; }
     .une-credit summary { min-height: 32px; display: flex; align-items: center; justify-content: flex-end; }
   }
+
+  @media(max-width:40rem){
+    .ouverture-interieur,.journal-corps{width:100%;min-width:0;padding-inline:clamp(12px,4vw,22px)}
+    .une-editoriale,.une-editoriale-grille,.une-reportages,.article-redaction-une{min-width:0;max-width:100%}
+    .une-entete h2{font-size:clamp(2rem,8vw,2.5rem);letter-spacing:-.05em}
+    .une-reportages article:first-child .une-couverture{min-height:22rem;border-radius:8px}
+    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518e8 28%,#18151866 58%,transparent 86%)}
+    .une-reportages article:first-child .une-edito{padding:clamp(12px,4vw,20px)}
+    .une-reportages article:first-child .une-edito h3{font-size:clamp(1.55rem,6.6vw,2.2rem)}
+    .une-reportages article:first-child .une-chapeau{font-size:.87rem;line-height:1.5}
+  }
 </style>
