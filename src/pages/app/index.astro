@@ -40,7 +40,23 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 <title>Intime Conviction | Application</title>
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">INTIME CONVICTION</a><p>LE JOURNAL DES COURS D’ASSISES</p></header>
+<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">Intime Conviction</a><p>LE JOURNAL DES COURS D’ASSISES</p><p class="app-promesse">Procès · Audiences · Verdicts</p><div class="app-manchette-photo" role="img" aria-label="Architecture judiciaire, illustration d’archives"></div></header>
+<div id="intro-app" hidden aria-hidden="true"></div>
+<script is:inline>
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const intro=document.getElementById('intro-app');
+  try { if(sessionStorage.getItem('ic-ouverture-v1')) return; } catch { return; }
+  const image=new Image(); image.src='/illustrations/entree-assises.webp';
+  const debut=performance.now();
+  image.decode().then(()=>{
+    if(performance.now()-debut>900 || !intro) return;
+    try{sessionStorage.setItem('ic-ouverture-v1','1')}catch{return}
+    intro.hidden=false;
+    setTimeout(()=>{intro.hidden=true},1800);
+  }).catch(()=>{});
+})();
+</script>
 <main id="contenu" tabindex="-1">
 <details class="reglages"><summary>Réglages de lecture et installation</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details>
 <section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
@@ -523,4 +539,24 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
  #form-recherche-app{max-width:850px}
  .lecture{max-width:680px}
 }
+
+/* M02 : identité de presse, lancement immersif et interface autonome. */
+@media(max-width: 640px){
+ header{padding:calc(14px + env(safe-area-inset-top,0px)) 0 0;background:#f7f3ed;color:#291c20;border-top:3px solid #971b2f;border-bottom:1px solid #d5cec5}
+ header .brand{display:block;color:#291c20;font-family:Georgia,serif;font-size:clamp(28px,8.5vw,46px);font-weight:700;letter-spacing:-.055em;line-height:1.04;text-transform:none;text-decoration:none;padding-inline:12px}
+ header p{font-size:clamp(9px,2.4vw,12px);letter-spacing:.08em;margin:7px 12px}
+ header .app-promesse{color:#971b2f;text-transform:uppercase;font-weight:700;margin-bottom:12px}
+ .app-manchette-photo{height:clamp(105px,29vw,175px);background:url('/illustrations/manchette-fronton.webp') center 38%/cover no-repeat}
+ main{width:100%;min-width:0}
+ .carrousel-slide img{border-radius:8px;aspect-ratio:16/10}
+ .carrousel-texte h2{line-height:1.12;letter-spacing:-.025em}
+ nav{box-shadow:0 -4px 18px #24151c12}
+ nav a{min-width:0;min-height:48px}
+}
+#intro-app[hidden]{display:none!important}
+#intro-app{position:fixed;inset:0;z-index:120;pointer-events:none;overflow:hidden;background:#181518;animation:ic-app-sortie 1.8s ease-out both}
+#intro-app::before{content:'';position:absolute;inset:0;background:url('/illustrations/entree-assises.webp') 55% center/cover no-repeat;animation:ic-app-porte 1.8s ease-out both}
+@keyframes ic-app-sortie{0%,68%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes ic-app-porte{from{transform:scale(1.02)}to{transform:scale(1.25)}}
+@media(prefers-reduced-motion:reduce){#intro-app{display:none!important}}
 </style>
