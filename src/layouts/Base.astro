@@ -827,6 +827,20 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     @media (max-width: 40rem) { #ouverture-journal, #ouverture-journal::before { animation-duration:1.8s; } }
     @media (prefers-reduced-motion: reduce) { #ouverture-journal { display: none; } }
 
+    /* M03 : finition mobile, sans incidence sur le bureau. */
+    @media (max-width: 40rem) {
+      .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow:none; }
+      .entete-accueil .manchette-identite .manchette-promesse { color:#801d32; letter-spacing:.12em; margin-top:.22rem; }
+      .entete-accueil .manchette-identite .signature { margin-top:.35rem; }
+      .entete-accueil .manchette-interieur { padding:12px 12px calc(clamp(104px,30vw,172px) + 8px); }
+      .entete-accueil .manchette-accueil::before { height:clamp(104px,30vw,172px); background-position:center 36%; }
+      .entete-accueil .manchette-promesse::after { margin-top:.3rem; background:#801d32; }
+      .entete-accueil .services-interieur { padding-block:0; }
+      .entete-accueil .services-edition { min-height:44px; }
+      .entete-accueil .bande-navigation-interieur > :is(button,a) { min-height:44px; }
+      .journal-mobile-tabs { box-shadow:none; }
+      .journal-mobile-tabs a[aria-current="page"] { color:#801d32; }
+    }
   </style>
   </body>
 </html>
