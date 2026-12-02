@@ -26,6 +26,12 @@ jobs:
           node-version: 24
       - run: npm ci
       - run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - name: Tester le moteur documentaire
+        run: node --test tests/selection-documentaire.test.mjs
+      - name: Vérifier les registres privés
+        run: |
+          test -s articles-prives/phototheque/droits.json
+          test -s articles-prives/phototheque/historique-usages.json
       - run: node scripts/preparer-illustrations.mjs
       - run: npx astro build
         env:
