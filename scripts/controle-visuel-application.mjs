@@ -75,6 +75,15 @@ try{
     await page.waitForFunction(()=>window.scrollY<=1 &&
       document.querySelector('header').getBoundingClientRect().top>=-1 &&
       document.querySelector('nav a[href="/app/"]').getAttribute('aria-current')==='page');
+    if(width<=350){
+     const textes=await page.locator('#nav-rubriques,#nav-audiences,#nav-recherche').evaluateAll(liens=>liens.map(lien=>{
+      const texte=[...lien.childNodes].find(n=>n.nodeType===Node.TEXT_NODE&&n.textContent.trim());
+      const mesure=document.createRange();
+      mesure.selectNodeContents(texte);
+      return mesure.getClientRects().length;
+     }));
+     assert.deepEqual(textes,[1,1,1],'Libellés de navigation coupés au milieu d’un mot');
+    }
     await check('texte-agrandi','#actualites');
    }catch(e){report.push({width,height,theme,failures:[String(e)]});}
    if(errors.length)report.push({width,height,theme,failures:errors});
