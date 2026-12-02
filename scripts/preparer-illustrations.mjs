@@ -4,9 +4,11 @@
  * Copie uniquement ces fichiers dans l'artefact public du site.
  * Sans dépôt privé : aucune copie et maintien des photos historiques existantes.
  */
-import { readFile, copyFile, mkdir, writeFile, rm } from 'node:fs/promises';
+import { readFile, copyFile, mkdir, writeFile, rm, readdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import { existsSync } from 'node:fs';
+
+import { choisirPhotos } from '../src/lib/selection-documentaire.mjs';
 
 const contenu = resolve(process.env.IC_ARTICLES ?? 'articles-prives/articles');
 const depot = resolve(contenu, '..');
@@ -143,6 +145,47 @@ for (const photo of documentaires) {
     console.warn('Photo documentaire indisponible : ' + photo.nom + ' ; repli existant conservé : ' + erreur.message);
   } finally { await rm(temporaire, {recursive:true, force:true}); }
 }
+
+
+// Sélection automatique sur le catalogue vérifié. Les attributions existantes
+// restent des exceptions conservées jusqu'à la recette de migration.
+const registreDroits = join(dossier, 'droits.json');
+const registreHistorique = join(dossier, 'historique-usages.json');
+if (existsSync(registreDroits) && existsSync(registreHistorique)) {
+  const {images: droits}=JSON.parse(await readFile(registreDroits,'utf8'));
+  const {affectations: ancien}=JSON.parse(await readFile(registreHistorique,'utf8'));
+  const {images: catalogue}=JSON.parse(await readFile(join(dossier,'inventaire.json'),'utf8'));
+  const articles=[];
+  async function parcourir(dir){
+    for(const e of await readdir(dir,{withFileTypes:true})){
+      const p=join(dir,e.name);
+      if(e.isDirectory())await parcourir(p);
+      else if(e.isFile()&&e.name.endsWith('.json')){
+        const a=JSON.parse(await readFile(p,'utf8'));
+        if(typeof a.chemin==='string'&&a.date&&Number.isFinite(Date.parse(a.date))&&new Date(a.date)<=new Date()&&a.verificationEnCours!==true&&a.brouillon!==true&&a.draft!==true)articles.push(a);
+      }
+    }
+  }
+  await parcourir(contenu);
+  const historique={...ancien};
+  for(const a of articles){
+    const cle=String(a.date).slice(0,4)+'/'+a.slug;
+    if(ancien[cle]&&!historique[a.chemin]){historique[a.chemin]=ancien[cle];delete historique[cle];}
+  }
+  const reserves=[...Object.values(resultat).map(x=>basename(x.image.src)),...visuelsPresse.map(x=>basename(x.image.src)),fichierManchette];
+  const selection=choisirPhotos(articles.filter(a=>!resultat[a.chemin]&&(!a.image||/croquis|code-penal|code-procedure|delibere/.test(a.image))),catalogue,droits,historique,reserves);
+  const index=new Map(catalogue.map(x=>[x.image,x]));
+  for(const [chemin,s] of Object.entries(selection.selections)){
+    if(!/^[a-z0-9._-]+\.webp$/.test(s.image)||basename(s.image)!==s.image)throw Error('Nom image invalide');
+    const d=index.get(s.image);
+    await copyFile(join(dossier,'images',s.image),join(destination,s.image));
+    resultat[chemin]={image:{src:'/illustrations-articles/'+s.image,width:d.largeur_origine,height:d.hauteur_origine},lieu:s.legende,auteur:s.auteur,source:s.source,licence:s.licence,lienLicence:s.lienLicence,croquis:false};
+    if(historique[chemin]?.image!==s.image)historique[chemin]={image:s.image,origine:'selection documentaire',date:new Date().toISOString()};
+  }
+  // Le workflow de publication ne doit jamais écrire ce registre privé dans le dépôt public.
+  await writeFile(resolve('.cache/historique-usages-propose.json'),JSON.stringify({version:1,affectations:historique},null,2),{mode:0o600});
+  console.log(JSON.stringify({selectionDocumentaire:Object.keys(selection.selections).length,articlesSansCandidat:selection.manquants.length}));
+} else console.warn('Registres documentaires privés absents : sélection automatique non activée.');
 
 // Variantes locales des seules photos éditoriales déjà autorisées à la publication.
 // Le fichier original et ses crédits restent inchangés.
