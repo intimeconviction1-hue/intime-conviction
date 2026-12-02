@@ -2,7 +2,7 @@
 export function choisirPhotos(articles, catalogue, droits, historique={}, reserves=[]){
  const normal=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  const valide=s=>typeof s==='string'&&s.trim().length>0;
- const autorise=x=>{const d=droits[x.image];return x.statut==='unique'&&d?.statut==='verifie'&&d?.usageEditorial===true&&['juridiction','generique'].includes(d.portee)&&[d.auteur,d.licence,d.source,d.lienLicence,d.legende].every(valide)&& (d.portee==='generique'?d.sansPersonneIdentifiable===true:Array.isArray(d.juridictions)&&d.juridictions.length>0);};
+ const autorise=x=>{const d=droits[x.image];if(x.statut==='unique'&&d?.statut==='autorise_responsable'&&d.usageEditorial===true&&d.portee==='generique'&&d.contexteGeneriqueAutorise===true&&['frontons','architecture'].includes(x.categorie)&&valide(d.legende)&&valide(d.creditCatalogue))return true;return x.statut==='unique'&&d?.statut==='verifie'&&d?.usageEditorial===true&&['juridiction','generique'].includes(d.portee)&&[d.auteur,d.licence,d.source,d.lienLicence,d.legende].every(valide)&& (d.portee==='generique'?d.sansPersonneIdentifiable===true:Array.isArray(d.juridictions)&&d.juridictions.length>0);};
  const candidats=catalogue.filter(autorise).filter(x=>!reserves.includes(x.image));
  const counts=new Map(), selections={}, manquants=[];
  // Les affectations historiques sont réservées même si la page disparaît.
@@ -16,7 +16,7 @@ export function choisirPhotos(articles, catalogue, droits, historique={}, reserv
   const meilleur=Math.max(0,...eligibles.map(pertinence));
   const choisi=precedent&&pertinence(precedent)===meilleur?precedent:eligibles.sort((x,y)=>pertinence(y)-pertinence(x)||(counts.get(x.image)??0)-(counts.get(y.image)??0)||x.image.localeCompare(y.image))[0];
   if(!choisi){manquants.push(a.chemin);continue;}
-  selections[a.chemin]={image:choisi.image,...droits[choisi.image]};
+  const d=droits[choisi.image];selections[a.chemin]={...d,image:choisi.image,auteur:d.auteur??'Auteur individuel non renseigné',source:d.source??'/ligne-editoriale/',licence:d.licence??'Autorisation déclarée par le responsable du fonds',lienLicence:d.lienLicence??'/ligne-editoriale/',creditCatalogue:d.creditCatalogue};
   if(historique[a.chemin]?.image!==choisi.image)counts.set(choisi.image,(counts.get(choisi.image)??0)+1);
  }
  return {selections,manquants,usages:Object.fromEntries(counts)};
