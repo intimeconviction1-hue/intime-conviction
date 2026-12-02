@@ -1,4 +1,5 @@
 ---
+import { existsSync } from 'node:fs';
 import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
 import { articleVisible } from '../../lib/article-visible.mjs';
 import { RUBRIQUES, rubrique } from '../../lib/rubriques.mjs';
@@ -16,9 +17,14 @@ import institutionnel from '../../data/structures-justice.json';
 const villes=[...IMPLANTATIONS].sort((a,b)=>a.ville.localeCompare(b.ville,'fr'));
 const regions=[...new Set(villes.map(v=>v.region))].sort((a,b)=>a.localeCompare(b,'fr'));
 const now = Date.now();
-const articles = (await tousLesArticles()).filter(({data}) => articleVisible(data, now)).sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
+const articlesVisibles = (await tousLesArticles()).filter(({data}) => articleVisible(data, now));
+const dernierePublication = new Date(articlesVisibles.reduce((date, {data}) => Math.max(date, +data.date), 0));
+const articles = articlesVisibles.sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
+const photoManchetteMobile = existsSync('public/illustrations-articles/manchette-mobile-assises.webp');
+const imagesApp = new Set<string>();
 const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
-  const photo = photoPourArticle(data);
+  const photo = photoPourArticle(data, imagesApp);
+  imagesApp.add(photo.image.src);
   const image = photo.image;
   const variants = image.variants?.length ? image.variants : image.format
     ? await Promise.all([...new Set([180,360,640,960].map(w=>Math.min(w,image.width)))].filter(w=>w>0).map(async width=>({width,src:(await getImage({src:image,width,format:'webp',quality:84})).src})))
@@ -40,7 +46,7 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 <title>Intime Conviction | Application</title>
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">Intime Conviction</a><p>LE JOURNAL DES COURS D’ASSISES</p><p class="app-promesse">Procès · Audiences · Verdicts</p><div class="app-manchette-photo" role="img" aria-label="Architecture judiciaire, illustration d’archives"></div></header>
+<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">Intime Conviction</a><p>LE JOURNAL DES COURS D’ASSISES</p><p class="app-promesse">Procès · Audiences · Verdicts</p><div class="app-manchette"><div class="app-manchette-photo" role="img" aria-label={photoManchetteMobile ? "Voûte et colonnes à l’entrée d’une salle d’assises" : "Architecture judiciaire, illustration d’archives"} style={photoManchetteMobile ? '--photo-app: url("/illustrations-articles/manchette-mobile-assises.webp")' : undefined}></div>{photoManchetteMobile && <small class="app-manchette-credit">Photothèque Intime Conviction · Archives</small>}</div></header>
 <div id="intro-app" hidden aria-hidden="true"></div>
 <script is:inline>
 (() => {
@@ -60,7 +66,7 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 <main id="contenu" tabindex="-1">
 
 <section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><details class="reglages"><summary>Préférences</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
-<section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal" title="Actualiser le journal"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div>{articles[0] && <p class="date-edition">Dernière publication : <time datetime={articles[0].data.date.toISOString()}>{dateLongue(articles[0].data.date)}</time></p>}<p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
+<section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal" title="Actualiser le journal"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div>{articles.length > 0 && <p class="date-edition">Dernière publication : <time datetime={dernierePublication.toISOString()}>{dateLongue(dernierePublication)}</time></p><p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
 <section id="carrousel-app" aria-label="Les articles à la une">
 <div class="carrousel-piste" id="piste-app" tabindex="0" aria-label="Faire défiler les articles">{articles.slice(0,3).map(({data},i)=>{const photo=photosApp.get(data.chemin)!;return <div class="carrousel-slide" data-slide={i}><a href={data.chemin+"?lecture=mobile"}><img src={photo.image.src} srcset={photo.srcset || undefined} sizes="(min-width: 1024px) 600px, (min-width: 760px) 728px, calc(100vw - 32px)" alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} fetchpriority={i===0?'high':undefined} decoding="async"/><div class="carrousel-texte"><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small><button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button></div>})}</div>
 <div class="carrousel-controles"><button type="button" id="precedent-app" aria-label="Article précédent"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg></button><div class="carrousel-points">{articles.slice(0,3).map((_,i)=><button type="button" data-slide-cible={i} aria-label={'Afficher l’article '+(i+1)} aria-current={i===0?'true':undefined}>{i+1}</button>)}</div><button type="button" id="suivant-app" aria-label="Article suivant"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></div><p id="position-app" class="resultats" role="status"></p></section>
@@ -542,12 +548,15 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 }
 
 /* M02 : identité de presse, lancement immersif et interface autonome. */
+.app-manchette{display:none}
 @media(max-width: 640px){
  header{padding:calc(14px + env(safe-area-inset-top,0px)) 0 0;background:#f7f3ed;color:#291c20;border-top:3px solid #971b2f;border-bottom:1px solid #d5cec5}
  header .brand{display:block;color:#291c20;font-family:Georgia,serif;font-size:clamp(28px,8.5vw,46px);font-weight:700;letter-spacing:-.055em;line-height:1.04;text-transform:none;text-decoration:none;padding-inline:12px}
  header p{font-size:clamp(9px,2.4vw,12px);letter-spacing:.08em;margin:7px 12px}
  header .app-promesse{color:#971b2f;text-transform:uppercase;font-weight:700;margin-bottom:12px}
- .app-manchette-photo{height:clamp(105px,29vw,175px);background:url('/illustrations/manchette-fronton.webp') center 38%/cover no-repeat}
+ .app-manchette{display:block;position:relative}
+ .app-manchette-photo{height:clamp(96px,28vw,150px);background:var(--photo-app,url('/illustrations/manchette-fronton.webp')) center 42%/cover no-repeat}
+ .app-manchette-credit{position:absolute;inset:auto 8px 5px auto;padding:2px 5px;background:#211b1b;color:#f4efe7;font-size:.625rem}
  main{width:100%;min-width:0}
  .carrousel-slide img{border-radius:8px;aspect-ratio:16/10}
  .carrousel-texte h2{line-height:1.12;letter-spacing:-.025em}
@@ -562,16 +571,15 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
 @media(prefers-reduced-motion:reduce){#intro-app{display:none!important}}
 /* M03 — application uniquement, sans dépendance supplémentaire. */
 .date-edition{font-size:.75rem;color:#625b55;margin:-8px 0 8px}
-#actualiser-app{display:grid;place-items:center;width:44px;padding:8px;border-radius:50%}
+#actualiser-app{display:grid;place-items:center;width:44px;min-height:44px;padding:8px;border-radius:50%}
 :global(html[data-ic-theme="sombre"] body){background:#141416;color:#F4EFE7}
-:global(html[data-ic-theme="sombre"]) :is(nav,.explorer a,.filtre,.journal-vide){background:#202023;color:#F4EFE7}
+:global(html[data-ic-theme="sombre"]) :is(nav,.explorer a,.filtre:not([aria-pressed="true"]),.journal-vide){background:#202023;color:#F4EFE7}
 :global(html[data-ic-theme="sombre"]) :is(.date-edition,time,.credit,.resultats){color:#B8B1AA}
 :global(html[data-ic-theme="sombre"]) :is(button:not(.favori):not(.filtre):not(.secondaire):not(#actualiser-app)){background:#801D32;color:#F4EFE7}
 :global(html[data-ic-theme="sombre"]) nav a[aria-current]{background:#801D32;color:#F4EFE7}
 @media(max-width:640px){
  header{padding-top:calc(10px + env(safe-area-inset-top,0px));border-top:0;border-bottom:3px solid #801D32}
  header .brand{font-size:clamp(30px,9vw,46px)}
- .app-manchette-photo{height:clamp(96px,28vw,150px)}
  .tete-fil-app h1{margin:8px 0 12px}
  .carrousel-slide img{aspect-ratio:4/3;border-radius:5px}
  .carrousel-texte{padding:10px 0 6px}
@@ -583,5 +591,4 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
  :global(html[data-ic-theme="sombre"]) header .brand{color:#F4EFE7}
  :global(html[data-ic-theme="sombre"]) header .app-promesse{color:#C6B89F}
 }
-@media(max-width:640px) and (prefers-reduced-motion:no-preference){.app-manchette-photo{animation:m03-photo .65s ease-out both}@keyframes m03-photo{from{opacity:.7}to{opacity:1}}}
 </style>
