@@ -24,6 +24,8 @@ jobs:
           import assert from 'node:assert/strict';
           const browser = await chromium.launch({headless:true,args:['--no-sandbox']});
           const context = await browser.newContext({locale:'fr-FR'});
+          // Simuler un lecteur pour le diagnostic ; les requêtes de collecte sont bloquées ci-dessous.
+          await context.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
           const page = await context.newPage();
           const log = [];
           const errors = [];

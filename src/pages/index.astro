@@ -352,4 +352,45 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
     .accueil-dossiers-grille,.greffe-accueil-cartes,.rubriques,.guide-assises,.selection-grille,.outils-accueil{grid-template-columns:minmax(0,1fr)}
     .guide-assises img{height:auto;min-height:0;aspect-ratio:16/9}
   }
+
+  /* M02 — Une mobile : couverture immersive et cartes secondaires lisibles. */
+  @media (max-width: 40rem) {
+    .ouverture-interieur { padding-top: .8rem; }
+    .une-entete { margin-bottom: .65rem; }
+    .une-entete h2 { font-size: 2.4rem; }
+    .une-reportages { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; }
+    .une-reportages article:first-child { grid-column: auto; grid-row: auto; }
+    .une-reportages article:first-child .une-couverture { position: relative; display: flex; align-items: flex-end; min-height: 22rem; background: #19171a; color: #fff; border-radius: 6px; }
+    .une-reportages article:first-child .une-couverture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+    .une-reportages article:first-child .une-couverture::after { display: block; background: linear-gradient(0deg,#19171a 0%,#19171af0 20%,#19171a70 65%,#19171a10 100%); }
+    .une-reportages article:first-child .une-edito { padding: 1rem; }
+    .une-reportages article:first-child .une-edito h3 { font-size: clamp(1.7rem,7vw,2.4rem); line-height: 1.06; color: #fff; overflow-wrap: anywhere; }
+    .une-reportages article:first-child .une-chapeau { color: #f4efe7; font-size: .9rem; }
+    .une-reportages .une-rubrique { background: #971b2f; color: #fff; }
+    .une-reportages article:not(:first-child) .une-couverture { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: .75rem; align-items: start; }
+    .une-reportages article:not(:first-child) .une-couverture img { aspect-ratio: 4/5; border-radius: 4px; }
+    .une-reportages article:not(:first-child) .une-edito { padding: 0; }
+    .une-reportages article:not(:first-child) .une-edito h3 { font-size: clamp(1.15rem,4.7vw,1.55rem); overflow-wrap: anywhere; }
+    .une-reportages article:not(:first-child) .une-rubrique { font-size: .6rem; padding: .3rem .4rem; }
+    .une-credit { flex-wrap: wrap; font-size: .7rem; }
+    .une-credit summary { min-height: 32px; display: flex; align-items: center; justify-content: flex-end; }
+  }
+
+  @media(max-width:40rem){
+    .ouverture-interieur,.journal-corps{width:100%;min-width:0;padding-inline:clamp(12px,4vw,22px)}
+    .une-editoriale,.une-editoriale-grille,.une-reportages,.article-redaction-une{min-width:0;max-width:100%}
+    .une-entete h2{font-size:clamp(2rem,8vw,2.5rem);letter-spacing:-.05em}
+    .une-reportages article:first-child .une-couverture{min-height:22rem;border-radius:8px}
+    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518e8 28%,#18151866 58%,transparent 86%)}
+    .une-reportages article:first-child .une-edito{padding:clamp(12px,4vw,20px)}
+    .une-reportages article:first-child .une-edito h3{font-size:clamp(1.55rem,6.6vw,2.2rem)}
+    .une-reportages article:first-child .une-chapeau{font-size:.87rem;line-height:1.5}
+  }
+  /* M03 : préserver la photographie au-dessus de la zone de lecture. */
+  @media(max-width:40rem){
+    .ouverture-interieur{padding-top:.6rem}
+    .une-entete{margin-bottom:.55rem}
+    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518eb 30%,#18151880 49%,transparent 73%)}
+    .une-reportages article:first-child .une-edito{background:linear-gradient(0deg,#18151865,transparent);padding:clamp(12px,4vw,20px)}
+  }
 </style>
