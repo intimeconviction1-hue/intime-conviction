@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ github.ref_name == 'main' && 'main' || 'amelioration/chantier-11-bis-diagnostics' }}
+          ref: ${{ (github.ref_name == 'main' || startsWith(github.head_ref || github.ref_name, 'amelioration/m03-')) && 'main' || 'amelioration/chantier-11-bis-diagnostics' }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
@@ -100,6 +100,10 @@ jobs:
           done
           cat /tmp/astro-preview.log
           exit 1
+      - name: Contrôler la Une à 375 et 1440 pixels
+        run: node scripts/controle-accueil-mobile.mjs
+        env:
+          IC_VISUAL_BASE_URL: http://127.0.0.1:4321
       - name: Mesurer la stabilité mobile des quatre pages prioritaires
         run: node scripts/controle-stabilite-mobile.mjs
         env:
@@ -114,6 +118,18 @@ jobs:
           retention-days: 30
       - name: Installer Firefox et WebKit
         run: npx playwright install --with-deps firefox webkit
+      - name: Contrôler manchette et introduction sur site et application
+        run: node scripts/controle-header-mobile.mjs
+        env:
+          IC_VISUAL_BASE_URL: http://127.0.0.1:4321
+      - name: Conserver les captures et mesures de la manchette
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: controle-header-mobile
+          path: controle-header-mobile/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Tester les parcours de l’application mobile
         run: node scripts/controle-application-mobile.mjs
         env:

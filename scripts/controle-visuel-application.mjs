@@ -7,7 +7,7 @@ await mkdir(dir,{recursive:true});
 const report=[];
 const browser=await chromium.launch();
 try{
- for(const [width,height] of [[320,568],[390,844],[430,932],[768,1024],[1024,768],[1440,900]]){
+ for(const [width,height] of [[320,568],[360,800],[375,812],[390,844],[411,891],[430,932],[768,1024],[1024,768],[1440,900]]){
   for(const theme of ['clair','sombre']){
    const context=await browser.newContext({viewport:{width,height},reducedMotion:'reduce',colorScheme:theme==='sombre'?'dark':'light'});
    const page=await context.newPage();
@@ -67,11 +67,23 @@ try{
     await page.locator('#q-app').fill('assises');
     await page.waitForFunction(()=>document.querySelector('#liste-recherche-app li')||document.querySelector('#statut-recherche-app')?.textContent.includes('Aucun article trouvé'),{},{timeout:20000});
     await page.locator('#nav-favoris').click();await check('mon-journal','#favoris');
-    await page.locator('nav a[href="/app/"]').click();
-    await page.locator('#actualites').waitFor();
-    await page.locator('.reglages summary').click();
+    await page.locator('#favoris .reglages summary').click();
     await page.locator('#taille-lecture').selectOption('tres-grande');
     await page.waitForFunction(()=>document.documentElement.dataset.lecture==='tres-grande');
+    await page.locator('nav a[href="/app/"]').click();
+    await page.locator('#actualites').waitFor();
+    await page.waitForFunction(()=>window.scrollY<=1 &&
+      document.querySelector('header').getBoundingClientRect().top>=-1 &&
+      document.querySelector('nav a[href="/app/"]').getAttribute('aria-current')==='page');
+    if(width<=350){
+     const textes=await page.locator('#nav-rubriques,#nav-audiences,#nav-recherche').evaluateAll(liens=>liens.map(lien=>{
+      const texte=[...lien.childNodes].find(n=>n.nodeType===Node.TEXT_NODE&&n.textContent.trim());
+      const mesure=document.createRange();
+      mesure.selectNodeContents(texte);
+      return mesure.getClientRects().length;
+     }));
+     assert.deepEqual(textes,[1,1,1],'Libellés de navigation coupés au milieu d’un mot');
+    }
     await check('texte-agrandi','#actualites');
    }catch(e){report.push({width,height,theme,failures:[String(e)]});}
    if(errors.length)report.push({width,height,theme,failures:errors});

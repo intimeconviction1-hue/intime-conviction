@@ -15,6 +15,7 @@ const { titre, titreSeo, description = "Intime Conviction, journal consacré aux
 // ailleurs c'est un paragraphe, le h1 revenant au titre de la page.
 const Marque = 'p';
 const photoManchette = accueil && existsSync('public/illustrations-articles/manchette-accueil.webp');
+const photoManchetteMobile = accueil && existsSync('public/illustrations-articles/manchette-mobile-assises.webp');
 const titreComplet = titre ? `${titre} · Intime Conviction` : "Intime Conviction | Le journal des cours d'assises";
 // Titres de recherche distincts des titres éditoriaux, relus par affaire.
 const titresRecherche = {
@@ -251,6 +252,8 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       ...(article ? {mainEntity:{'@id':canonique.href+'#article'}} : {})
     })} />
     <meta name="theme-color" content="#fcfaf6" />
+    <link rel="manifest" href="/app.webmanifest" />
+    <link rel="apple-touch-icon" href="/app/icon-180.png" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title="Intime Conviction" href={new URL('/feed.xml', Astro.site)} />
@@ -276,14 +279,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           photo.src = '/illustrations/entree-assises.webp';
           const debut = performance.now();
           photo.decode().then(() => {
-            if (performance.now() - debut > 450) return;
+            if (performance.now() - debut > (matchMedia('(max-width: 40rem)').matches ? 900 : 450)) return;
             try { sessionStorage.setItem('ic-ouverture-v1', '1'); } catch { return; }
             intro.hidden = false;
             const fermer = () => { intro.hidden = true; };
             intro.addEventListener('animationend', event => {
               if (event.target === intro && event.animationName === 'sortie-journal') fermer();
             });
-            setTimeout(fermer, 2700);
+            setTimeout(fermer, matchMedia('(max-width: 40rem)').matches ? 1800 : 2700);
           }).catch(() => {});
         })();
       </script>
@@ -313,14 +316,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
         </div>
           </div>
         </div>
-        <div class="manchette-accueil" style={photoManchette ? '--photo-manchette: url("/illustrations-articles/manchette-accueil.webp")' : '--photo-manchette: url("/illustrations/manchette-fronton.webp")'}>
+        <div class="manchette-accueil" style={`--photo-manchette: url("${photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'}")${photoManchetteMobile ? '; --photo-manchette-mobile: url("/illustrations-articles/manchette-mobile-assises.webp")' : ''}`}>
           <div class="cadre manchette-interieur">
             <div class="manchette-identite">
           <Marque class="marque"><a href="/" aria-label="Intime Conviction, accueil"><span class="marque-mot">Intime <span class="marque-conviction">Conviction</span></span></a></Marque>
               <p class="signature">Le journal des cours d’assises</p>
               <p class="manchette-promesse">Procès · Audiences · Verdicts</p>
             </div>
-            {photoManchette && <span class="manchette-credit">Photothèque Intime Conviction · Archives</span>}
+            {(photoManchette || photoManchetteMobile) && <span class:list={['manchette-credit', {'manchette-credit-mobile': !photoManchette}]}>Photothèque Intime Conviction · Archives</span>}
           </div>
         </div>
       </> : <>
@@ -769,28 +772,38 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow: 0 1px 3px #100d10, 0 0 8px #100d10, 0 0 2px #100d10; }
       .entete-accueil .manchette-identite .marque a { text-shadow: 0 1px 3px #100d10, 0 0 9px #100d10, 0 0 2px #100d10; }
     }
-
-    /* Recette mobile : contraintes intrinsèques et crédits dans le flux. */
+    /* M02 : manchette mobile, photo distincte du texte, services papier. */
     @media (max-width: 40rem) {
-      .entete-accueil, .entete-accueil .cadre { min-width: 0; max-width: 100%; }
-      .entete-accueil .manchette-accueil { flex: 0 0 auto; width: 100%; }
-      .entete-accueil .manchette-accueil::before { inset: 0; width: 100%; background-size: cover; background-image: linear-gradient(180deg,#17141918,#17141950 48%,#17141958),var(--photo-manchette); }
-      .entete-accueil .manchette-interieur { min-height: 184px; flex-direction: column; justify-content: center; padding: 18px 12px 8px; gap: 8px; }
-      .entete-accueil .manchette-identite { min-width: 0; max-width: 100%; }
-      .entete-accueil .manchette-identite .marque a { display: block; max-width: 100%; white-space: normal; font-size: clamp(1.85rem,8vw,3rem); line-height: 1.06; letter-spacing: -.045em; overflow-wrap: normal; }
-      .entete-accueil .manchette-credit { position: static; align-self: flex-end; max-width: 100%; white-space: normal; overflow-wrap: anywhere; font-size: .58rem; }
-      .entete-accueil .services-interieur { display: grid; grid-template-columns: minmax(0,1fr); padding-inline: 12px; }
-      .entete-accueil .services-edition { flex-wrap: wrap; justify-content: space-between; gap: 6px; padding-block: 6px; }
-      .entete-accueil .services-edition .edition-date { white-space: normal; font-size: .7rem; }
-      .entete-accueil .services-interieur .liens-entete { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px; padding-block: 6px; }
-      .entete-accueil .recherche-entete, .entete-accueil .recherche-entete input { width: 100%; min-width: 0; }
-      .entete-accueil .espace-entete { flex-wrap: wrap; justify-content: flex-end; gap: 4px; font-size: .72rem; }
-      .entete-accueil .espace-entete .edition-abonnement { padding-inline: .5rem; }
-      .journal-mobile-tabs { padding-bottom: max(4px,env(safe-area-inset-bottom,0px)); }
-      .journal-mobile-tabs a { min-height: 58px; gap: 3px; }
-      .journal-mobile-tabs a span { white-space: normal; text-align: center; line-height: 1.2; }
+      .avec-fond .entete-accueil { width:100%; min-width:0; background:#f7f3ed; border-top:3px solid #971b2f; }
+      .entete-accueil .manchette-accueil { background:#f7f3ed; }
+      .entete-accueil .manchette-accueil::before { inset:auto 0 0; width:100%; height:clamp(112px,32vw,185px); background-image:var(--photo-manchette); background-position:center 36%; background-size:cover; }
+      .entete-accueil .manchette-interieur { width:100%; min-width:0; display:block; padding:16px 12px calc(clamp(112px,32vw,185px) + 10px); }
+      .entete-accueil .manchette-identite .marque a { color:#291c20; font-size:clamp(1.75rem,8.5vw,3rem); text-shadow:none; line-height:1.04; letter-spacing:-.055em; }
+      .entete-accueil .manchette-identite .marque a:hover { color:#971b2f; }
+      .entete-accueil .manchette-identite .signature { color:#33272a; text-shadow:none; font-size:clamp(.55rem,2.25vw,.72rem); letter-spacing:.09em; }
+      .entete-accueil .manchette-promesse { color:#971b2f; text-shadow:none; }
+      .entete-accueil .manchette-credit { right:8px; bottom:5px; background:#211b1bd9; }
+      .entete-accueil .barre-services { background:#fcfaf6; color:#33272a; --encre-journal:#33272a; --encre-2:#55474a; --surface-journal:#eee7df; border-top:1px solid #d5cec5; }
+      .entete-accueil .services-interieur { display:grid; grid-template-columns:minmax(0,1fr); gap:0; padding-inline:12px; }
+      .entete-accueil .services-edition { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px; min-width:0; }
+      .entete-accueil .edition-date time { white-space:normal; }
+      .entete-accueil .services-edition .edition-date { font-size:.65rem; line-height:1.4; overflow-wrap:anywhere; }
+      .entete-accueil .reseaux-entete { gap:0; margin:0; }
+      .entete-accueil .reseaux-entete a { width:32px; min-height:44px; }
+      .entete-accueil .services-interieur .liens-entete { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px; border-top:1px solid #ded5ce; min-width:0; }
+      .entete-accueil .recherche-entete { width:100%; min-width:0; }
+      .entete-accueil .recherche-entete input { font-size:.85rem; }
+      .entete-accueil .recherche-entete button { flex-basis:32px; }
+      .entete-accueil .espace-entete { gap:2px; }
+      .entete-accueil .espace-entete a { padding-inline:5px; font-size:.68rem; min-height:44px; }
+      .entete-accueil .espace-entete .edition-abonnement { min-height:44px; padding-inline:8px; }
+      .entete-accueil .barre-services :is(a,input,button):focus-visible { outline-color:#971b2f; }
+      .entete-accueil .bande-navigation-interieur { padding-inline:12px; }
+      .journal-mobile-tabs { background:#fcfaf6; color:#33272a; border-top:1px solid #d5cec5; box-shadow:0 -4px 18px #24151c12; }
+      .journal-mobile-tabs a { color:#51434a; }
+      .journal-mobile-tabs a[aria-current="page"] { color:#971b2f; font-weight:750; }
+      .journal-mobile-tabs a:focus-visible { outline-color:#971b2f; }
     }
-
     #ouverture-journal[hidden] { display: none !important; }
     #ouverture-journal {
       position: fixed;
@@ -812,8 +825,34 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     }
     @keyframes franchir-porte { from { transform: scale(1.02); } to { transform: scale(1.25); } }
     @keyframes sortie-journal { 0%, 70% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+    @media (max-width: 40rem) { #ouverture-journal, #ouverture-journal::before { animation-duration:1.8s; } }
     @media (prefers-reduced-motion: reduce) { #ouverture-journal { display: none; } }
 
-  </style>
+    .manchette-credit-mobile { display:none; }
+    /* M03 : finition mobile, sans incidence sur le bureau. */
+    @media (max-width: 40rem) {
+      .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow:none; }
+      .entete-accueil .manchette-identite .manchette-promesse { color:#801d32; letter-spacing:.12em; margin-top:.22rem; }
+      .entete-accueil .manchette-identite .signature { margin-top:.35rem; }
+      .entete-accueil .manchette-interieur { padding:12px 12px calc(clamp(104px,30vw,172px) + 8px); }
+      .entete-accueil .manchette-accueil::before { height:clamp(104px,30vw,172px); background-image:var(--photo-manchette-mobile,var(--photo-manchette)); background-position:center 42%; }
+      .entete-accueil .manchette-credit-mobile { display:block; }
+      .entete-accueil .manchette-promesse::after { margin-top:.3rem; background:#801d32; }
+      .entete-accueil .services-interieur { padding-block:0; }
+      .entete-accueil .services-edition { min-height:44px; }
+      .entete-accueil .bande-navigation-interieur > :is(button,a) { min-height:44px; }
+      .journal-mobile-tabs { box-shadow:none; }
+      .journal-mobile-tabs a[aria-current="page"] { color:#801d32; }
+    }
+      /* Contraintes intrinsèques mobiles, sans modifier la manchette M03. */
+    @media (max-width: 40rem) {
+      .entete-accueil, .entete-accueil .cadre { min-width: 0; max-width: 100%; }
+      .entete-accueil .manchette-identite { min-width: 0; max-width: 100%; }
+      .entete-accueil .manchette-identite .marque a { max-width: 100%; white-space: normal; }
+      .entete-accueil .manchette-credit { max-width: calc(100% - 16px); white-space: normal; overflow-wrap: anywhere; }
+      .entete-accueil .recherche-entete, .entete-accueil .recherche-entete input { width: 100%; min-width: 0; }
+      .journal-mobile-tabs a span { white-space: normal; text-align: center; line-height: 1.2; }
+    }
+</style>
   </body>
 </html>
