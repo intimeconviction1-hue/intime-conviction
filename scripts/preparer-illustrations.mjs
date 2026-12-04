@@ -190,7 +190,25 @@ if (existsSync(registreDroits) && existsSync(registreHistorique)) {
     if(ancien[cle]&&!historique[a.chemin]){historique[a.chemin]=ancien[cle];delete historique[cle];}
   }
   const reserves=[...Object.values(resultat).map(x=>basename(x.image.src)),...visuelsPresse.map(x=>basename(x.image.src)),fichierManchette,fichierManchetteMobile];
-  const selection=choisirPhotos(articles.filter(a=>!resultat[a.chemin]&&(!a.image||/croquis|code-penal|code-procedure|delibere/.test(a.image))),catalogue,droits,historique,reserves);
+  // Vérifier une seule fois les originaux candidats avant toute affectation.
+  // Une entrée autorisée peut néanmoins être tronquée ou absente.
+  const catalogueLisible = catalogue.filter(x => {
+    const d = droits[x.image];
+    if (x.statut !== 'unique' || d?.usageEditorial !== true || reserves.includes(x.image)) return false;
+    if (typeof x.image !== 'string' || !/^[a-z0-9._-]+\.webp$/.test(x.image) || basename(x.image) !== x.image) return false;
+    try {
+      const fichier = join(dossier, 'images', x.image);
+      execFileSync('convert', [fichier, 'null:'], {timeout: 30000, stdio: 'ignore'});
+      const [largeur, hauteur] = execFileSync('identify', ['-format', '%w %h', fichier], {timeout: 30000, encoding: 'utf8'}).trim().split(/\s+/).map(Number);
+      if (!(largeur > 0 && hauteur > 0)) return false;
+      x.largeur_origine = largeur; x.hauteur_origine = hauteur;
+      return true;
+    } catch {
+      console.warn('Candidat documentaire illisible, exclu de la sélection : ' + x.image);
+      return false;
+    }
+  });
+  const selection=choisirPhotos(articles.filter(a=>!resultat[a.chemin]&&(!a.image||/croquis|code-penal|code-procedure|delibere/.test(a.image))),catalogueLisible,droits,historique,reserves);
   const index=new Map(catalogue.map(x=>[x.image,x]));
   for(const [chemin,s] of Object.entries(selection.selections)){
     if(!/^[a-z0-9._-]+\.webp$/.test(s.image)||basename(s.image)!==s.image)throw Error('Nom image invalide');
@@ -207,9 +225,15 @@ if (existsSync(registreDroits) && existsSync(registreHistorique)) {
 
 // Variantes locales des seules photos éditoriales déjà autorisées à la publication.
 // Le fichier original et ses crédits restent inchangés.
+const variantesParFichier = new Map();
 for (const photo of Object.values(resultat)) {
   const image = photo.image;
   const fichier = basename(image.src);
+  if (variantesParFichier.has(fichier)) {
+    const variantes = variantesParFichier.get(fichier);
+    if (variantes.length) image.variants = [...variantes, {src:image.src, width:image.width}];
+    continue;
+  }
   const original = join(destination, fichier);
   const variantes = [];
   for (const width of [360, 480, 640, 768, 960, 1200]) {
@@ -226,6 +250,7 @@ for (const photo of Object.values(resultat)) {
       console.warn('Variante indisponible : ' + nom + ' : ' + erreur.message);
     }
   }
+  variantesParFichier.set(fichier, variantes);
   if (variantes.length) image.variants = [...variantes, {src:image.src, width:image.width}];
 }
 await writeFile(cache, JSON.stringify(resultat, null, 2) + '\n');
