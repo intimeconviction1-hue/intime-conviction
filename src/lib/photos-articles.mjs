@@ -63,6 +63,7 @@ const photoAssisesParis = {
 
 // Lier les photos au lieu évoqué dans l’article, indépendamment de sa position.
 export const photosArticles = {
+  '/salon-provence-nassim-el-hani-assises/12/2026/': photoPalaisAix,
   '/bordeaux-saint-genes-proces-delignac/11/2026/': illustrationAssises,
   '/ardennes-bernard-pallot-acquittement-appel/11/2026/': { ...illustrationNeutre, image: croquisCodeRosiers, source: croquisCodeRosiers.src, lienLicence: croquisCodeRosiers.src, lieu: 'Code de procédure pénale · Illustration générique, hors audience' },
   '/dordogne-dimitri-camey-ouverture-assises/11/2026/': { ...illustrationNeutre, image: croquisHeaulme, source: croquisHeaulme.src, lienLicence: croquisHeaulme.src, lieu: 'Croquis judiciaire générique · Ne représente pas cette audience' },

@@ -9,6 +9,7 @@
  */
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, relative } from 'node:path';
+import { createHash } from 'node:crypto';
 
 const ROOT = process.argv[2] ?? 'dist';
 const exclusions = [
@@ -42,6 +43,29 @@ export function anomalies(html) {
   return exclusions.filter(regle => regle.pattern.test(publicTexte)).map(regle => regle.id);
 }
 
+// Les archives anciennes peuvent conserver leurs visuels historiques. En revanche,
+ // une même édition récente ne doit jamais recycler le même visuel entre deux articles.
+export function datePublicationArticle(html) {
+  // La date de l'en-tête du journal est celle de l'édition courante, pas celle de la page.
+  const article = html.match(/<article\b[^>]*\bclass="article"[^>]*>([\s\S]*?)<\/article>/u)?.[1];
+  const signature = article?.match(/<p\b[^>]*\bclass="meta"[^>]*>([\s\S]*?)<\/p>/u)?.[1];
+  return signature?.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})T/u)?.[1] ?? null;
+}
+
+export function doublonsEdition(articles, jour) {
+  const dates = articles.map(a => a.date).filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date) && date <= jour).sort();
+  const date = dates.at(-1);
+  if (!date) return { date: null, doublons: [] };
+  const vues = new Map(), doublons = [];
+  for (const article of articles.filter(a => a.date === date)) {
+    const cle = article.empreinte || article.image;
+    if (!cle) continue; // L'absence de photo est déjà bloquée par le contrôle existant.
+    if (vues.has(cle)) doublons.push({ date, premier: vues.get(cle), second: article.chemin, image: article.image });
+    else vues.set(cle, article.chemin);
+  }
+  return { date, doublons };
+}
+
 async function parcours(dossier) {
   const fichiers = [];
   for (const element of await readdir(dossier, { withFileTypes: true })) {
@@ -56,6 +80,7 @@ if (process.argv[1]?.endsWith('controle-publication.mjs')) {
   let erreurs = 0;
   let articles = 0;
   const images = new Set();
+  const articlesEdition = [];
   for (const fichier of await parcours(ROOT)) {
     const html = await readFile(fichier, 'utf8');
     const problemes = anomalies(html);
@@ -72,8 +97,14 @@ if (process.argv[1]?.endsWith('controle-publication.mjs')) {
     if (/\/\d{2}\/\d{4}\/index\.html$/.test(fichier) && /<article class="article"(?: |>)/.test(html)) {
       articles++;
       const image = html.match(/<figure class="photo-article"[^>]*>\s*<img\b[^>]*\bsrc="(\/[^"]+)"/)?.[1];
-      if (image) images.add(image);
-      else problemes.push('illustration-article-absente');
+      if (image) {
+        images.add(image);
+        const date = datePublicationArticle(html);
+        if (!date) problemes.push('date-publication-article-absente');
+        // Le fichier effectivement rendu est contrôlé, non l'image déclarée dans le JSON privé.
+        if (date && !/<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/iu.test(html))
+          articlesEdition.push({date, chemin: relative(ROOT, fichier), image});
+      } else problemes.push('illustration-article-absente');
     }
     if (problemes.length) {
       console.error('PAGE REFUSÉE :', relative(ROOT, fichier), '(', problemes.join(', '), ')');
@@ -87,6 +118,18 @@ if (process.argv[1]?.endsWith('controle-publication.mjs')) {
     }
     catch { erreurs++; console.error('IMAGE INTROUVABLE OU VIDE :', image); }
   }
+  const jour = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const derniereDate = articlesEdition.map(a => a.date).filter(d => d <= jour).sort().at(-1);
+  for (const article of articlesEdition.filter(a => a.date === derniereDate)) {
+    try { article.empreinte = createHash('sha256').update(await readFile(join(ROOT, article.image))).digest('hex'); }
+    catch { /* Le contrôle d'existence a déjà signalé les fichiers manquants. */ }
+  }
+  const edition = doublonsEdition(articlesEdition, jour);
+  for (const d of edition.doublons) {
+    erreurs++;
+    console.error(`IMAGE RÉPÉTÉE DANS L’ÉDITION ${d.date} : ${d.premier} / ${d.second} : ${d.image}`);
+  }
+  if (edition.date) console.log(`Contrôle des visuels distincts de l’édition du ${edition.date} : ${edition.doublons.length} doublon(s).`);
   console.log(`Couverture des articles : ${articles} pages contrôlées, ${images.size} visuels référencés.`);
   if (erreurs) {
     console.error(`Publication bloquée : ${erreurs} anomalie(s) éditoriale(s) ou d’illustration.`);
