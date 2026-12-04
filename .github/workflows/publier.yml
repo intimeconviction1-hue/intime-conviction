@@ -232,7 +232,6 @@ jobs:
 
       - name: Vérifier les publications du jour sur le domaine public
         timeout-minutes: 8
-        continue-on-error: true
         run: |
           python3 - <<'PY'
           import json, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
@@ -327,7 +326,9 @@ jobs:
               f.write('| Article | HTTP | Canonical | Image | Sitemap | Accueil | Résultat |\n|---|---|---|---|---|---|---|\n')
               for row in report:
                   f.write('| {} | {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],row['accueil'],'OK' if row['ok'] else 'À vérifier'))
-          if not all(row['ok'] for row in report): raise SystemExit(1)
+          if len(manifest['paths']) < 5:
+              print('::warning::Objectif rédactionnel quotidien non atteint : '+str(len(manifest['paths']))+'/5')
+          if not report or not all(row['ok'] for row in report): raise SystemExit(1)
           PY
 
       - name: Conserver le rapport de vérification publique
