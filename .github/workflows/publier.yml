@@ -240,7 +240,8 @@ jobs:
           from pathlib import Path
           base = 'https://www.intimeconviction.fr'
           manifest = json.loads(Path('controle-quotidien/manifest.json').read_text())
-          paths = manifest['paths']
+          # Contrôler aussi la dernière édition lors d’un rattrapage après minuit.
+          paths = sorted(set(manifest['paths']) | set(manifest.get('priorityPaths', [])))
           def get(url):
               req = urllib.request.Request(url, headers={'User-Agent':'IntimeConviction-PublicationCheck/1.0','Cache-Control':'no-cache'})
               with urllib.request.urlopen(req, timeout=12) as res:
@@ -322,7 +323,7 @@ jobs:
           import os
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write('### Contrôle public des publications du jour\n\n')
-              f.write('Objectif : 5 originaux ; publications recensées : '+str(len(paths))+' (bilan provisoire du jour).\n\n')
+              f.write('Objectif : 5 originaux ; publications du jour : '+str(len(manifest['paths']))+' ; dernières publications contrôlées : '+str(len(paths))+'.\n\n')
               f.write('| Article | HTTP | Canonical | Image | Sitemap | Accueil | Résultat |\n|---|---|---|---|---|---|---|\n')
               for row in report:
                   f.write('| {} | {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],row['accueil'],'OK' if row['ok'] else 'À vérifier'))
