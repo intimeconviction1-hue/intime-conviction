@@ -844,6 +844,15 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .journal-mobile-tabs { box-shadow:none; }
       .journal-mobile-tabs a[aria-current="page"] { color:#801d32; }
     }
-  </style>
+      /* Contraintes intrinsèques mobiles, sans modifier la manchette M03. */
+    @media (max-width: 40rem) {
+      .entete-accueil, .entete-accueil .cadre { min-width: 0; max-width: 100%; }
+      .entete-accueil .manchette-identite { min-width: 0; max-width: 100%; }
+      .entete-accueil .manchette-identite .marque a { max-width: 100%; white-space: normal; }
+      .entete-accueil .manchette-credit { max-width: calc(100% - 16px); white-space: normal; overflow-wrap: anywhere; }
+      .entete-accueil .recherche-entete, .entete-accueil .recherche-entete input { width: 100%; min-width: 0; }
+      .journal-mobile-tabs a span { white-space: normal; text-align: center; line-height: 1.2; }
+    }
+</style>
   </body>
 </html>

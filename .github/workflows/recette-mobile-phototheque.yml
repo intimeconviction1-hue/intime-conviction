@@ -1,0 +1,56 @@
+name: Recette mobile et photothèque globale
+on:
+  pull_request:
+    branches: [main]
+    paths: ['src/**','scripts/**','.github/workflows/recette-mobile-phototheque.yml']
+permissions:
+  contents: read
+jobs:
+  recette:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'amelioration/mobile-phototheque-globale'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ref: main
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y imagemagick
+      - name: Tester le moteur documentaire
+        run: node --test tests/selection-documentaire.test.mjs
+      - name: Vérifier les registres privés
+        run: |
+          test -s articles-prives/phototheque/droits.json
+          test -s articles-prives/phototheque/historique-usages.json
+      - run: node scripts/preparer-illustrations.mjs
+      - run: npx astro build
+        env:
+          IC_ARTICLES: articles-prives/articles
+          IC_VEILLE: articles-prives/veille-alertes.json
+          IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Audit global, agrégats uniquement
+        run: node scripts/auditer-phototheque-globale.mjs dist
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - name: Recette visuelle de la manchette
+        run: |
+          nohup npx astro preview --host 127.0.0.1 >/tmp/astro-preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:4321/ >/dev/null && break; sleep 2; done
+          node scripts/recette-manchette-mobile.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recette-manchette
+          path: recette-manchette/
+          retention-days: 7
+          if-no-files-found: warn
