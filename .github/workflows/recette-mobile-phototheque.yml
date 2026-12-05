@@ -49,18 +49,6 @@ jobs:
           node scripts/recette-manchette-mobile.mjs
       - name: Profil CPU et recette PWA
         run: node scripts/recette-cpu-pwa.mjs
-      - name: Lighthouse mobile et desktop (3 mesures par profil)
-        run: |
-          npm install --no-save --package-lock=false --ignore-scripts lighthouse@12.8.2
-          mkdir -p recette-lighthouse
-          export CHROME_PATH="$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")"
-          for profil in mobile desktop; do
-            for mesure in 1 2 3; do
-              preset=()
-              if [ "$profil" = desktop ]; then preset=(--preset=desktop); fi
-              npx lighthouse http://127.0.0.1:4321/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/$profil-$mesure.json" --quiet
-            done
-          done
       - name: Construire la référence historique
         run: |
           git fetch --depth=1 origin f1338bb10d4df6bd6b51200d064b0cc6db665f44
@@ -77,14 +65,37 @@ jobs:
           IC_ARTICLES: articles-prives/articles
           IC_VEILLE: articles-prives/veille-alertes.json
           IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
-      - name: Six mesures de référence et comparaison
+      - name: Douze mesures alternées et télémétrie runner
         run: |
+          npm install --no-save --package-lock=false --ignore-scripts lighthouse@12.8.2
+          mkdir -p recette-lighthouse
           export CHROME_PATH="$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")"
           for profil in mobile desktop; do
             for mesure in 1 2 3; do
               preset=()
               if [ "$profil" = desktop ]; then preset=(--preset=desktop); fi
-              npx lighthouse http://127.0.0.1:4322/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/reference-$profil-$mesure.json" --quiet
+              versions=(reference optimise)
+              if { [ "$profil" = mobile ] && [ $((mesure % 2)) -eq 0 ]; } || { [ "$profil" = desktop ] && [ $((mesure % 2)) -eq 1 ]; }; then versions=(optimise reference); fi
+              for version in "${versions[@]}"; do
+                port=4321
+                prefix=""
+                if [ "$version" = reference ]; then port=4322; prefix=reference-; fi
+                base="recette-lighthouse/$prefix$profil-$mesure"
+                (
+                  while true; do
+                    date -u +%FT%TZ
+                    cat /proc/loadavg /proc/stat /proc/pressure/cpu /proc/pressure/memory
+                    free -b
+                    sleep 1
+                  done
+                ) >"$base.runner.log" &
+                monitor=$!
+                status=0
+                npx lighthouse "http://127.0.0.1:$port/" "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --save-assets --additional-trace-categories=disabled-by-default-v8.cpu_profiler --output=json --output-path="$base.json" --quiet || status=$?
+                kill "$monitor" 2>/dev/null || true
+                wait "$monitor" 2>/dev/null || true
+                if [ "$status" -ne 0 ]; then exit "$status"; fi
+              done
             done
           done
           node --input-type=module -e '
@@ -107,7 +118,7 @@ jobs:
               const r=JSON.parse(fs.readFileSync("recette-lighthouse/"+p+"-"+i+".json"));
               const score=r.categories.performance.score*100;
               console.log(p,i,score);
-              if(score<98) ok=false;
+              if(score<98 || r.audits["cumulative-layout-shift"].numericValue>0.05) ok=false;
             }
             if(!ok) process.exitCode=1;
           '
