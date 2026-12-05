@@ -7,13 +7,14 @@ import frontonAssises from '../assets/fronton-cour-dassises.jpg';
 import policeTitres from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2?url';
 import { tousLesArticles } from '../lib/articles.mjs';
+import { sectionActive } from '../lib/navigation-premium.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
 import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
 import { prioritesSEO } from '../lib/priorites-seo.mjs';
 import { seoLocal } from '../lib/seo-lot2.mjs';
 
-const { titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
+const { rubriqueActive, titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
 // ailleurs c'est un paragraphe, le h1 revenant au titre de la page.
 const Marque = 'p';
@@ -155,6 +156,7 @@ const navigation = [
     {titre:'Les acteurs du procès',href:'/rubrique/le-banc-des-jures/'},
     {titre:'Débats sur la justice',href:'/rubrique/delibere/'},
     {titre:'Jurisprudence',href:'/jurisprudence/'},
+    {titre:'Ligne éditoriale',href:'/ligne-editoriale/'},
   ] },
   { titre: 'Archives', href: '/archives/', liens: [
     {titre:'Archives par année',href:'/archives/'},
@@ -357,14 +359,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           </button>
           <nav id="navigation-rubriques" class="navigation-principale" aria-label="Navigation principale">
             <ul>
-              {navigation.map(lien=><li class="navigation-entree">
+              {navigation.map(lien=><li class="navigation-entree" data-section-active={sectionActive(lien, Astro.url.pathname, rubriqueActive) ? "true" : undefined}>
                 <a href={lien.href} aria-current={courant(lien.href)}>{lien.titre}</a>
                 {lien.liens.length > 0 && <details name="navigation-principale" class="navigation-rubriques navigation-sous-menu">
                   <summary aria-label={`Sous-menu ${lien.titre}`}><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></summary>
-                  <ul>{lien.liens.map(l=> <li><a href={l.href}>{l.titre}</a></li>)}</ul>
+                  <ul>{lien.liens.map(l=> <li><a href={l.href} aria-current={l.href.includes("#") ? undefined : courant(l.href)}>{l.titre}</a></li>)}</ul>
                 </details>}
               </li>)}
-              <li class="navigation-entree">
+              <li class="navigation-entree" data-section-active={sectionActive({titre:"Culture",href:"/rubrique/le-greffe/",liens:[{href:"/culture/"},{href:"/boutique/"}]}, Astro.url.pathname, rubriqueActive) ? "true" : undefined}>
                 <a href="/rubrique/le-greffe/" aria-current={courant("/rubrique/le-greffe/")}>Culture</a>
                 <details name="navigation-principale" class="navigation-rubriques navigation-sous-menu">
                   <summary aria-label="Sous-menu Culture"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></summary>
@@ -844,6 +846,19 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .manchette-credit { max-width: calc(100% - 16px); white-space: normal; overflow-wrap: anywhere; }
       .entete-accueil .recherche-entete, .entete-accueil .recherche-entete input { width: 100%; min-width: 0; }
       .journal-mobile-tabs a span { white-space: normal; text-align: center; line-height: 1.2; }
+    }
+
+    /* V11.6 : repérage du parcours, sans changer les destinations ni le clavier natif. */
+    .bande-navigation .navigation-entree[data-section-active="true"] > a {
+      color: var(--action-survol); box-shadow: inset 0 -3px var(--rouge-journal);
+      background: var(--surface-journal); font-weight: 780;
+    }
+    .bande-navigation .navigation-rubriques > ul { border-top: 3px solid var(--rouge-journal); }
+    .bande-navigation .navigation-rubriques > ul li + li { border-top: 1px solid var(--filet-journal); }
+    .navigation-sous-menu[open] > summary svg { transform: rotate(180deg); }
+    @media(max-width:63.99rem){
+      .navigation-principale .navigation-entree[data-section-active="true"] > a { box-shadow: inset 3px 0 var(--rouge-journal); }
+      .navigation-principale .navigation-rubriques > ul { border-top-width:1px; }
     }
 </style>
   </body>

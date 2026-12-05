@@ -65,7 +65,7 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 </script>
 <main id="contenu" tabindex="-1">
 
-<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><details class="reglages"><summary>Préférences</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
+<section id="favoris" hidden aria-labelledby="titre-favoris"><h1 id="titre-favoris">Mon journal</h1><p>Vos articles enregistrés sur cet appareil.</p><p><a href="/app/hors-connexion.html">Bibliothèque hors connexion</a></p><ul id="liste-favoris"></ul><details class="reglages"><summary>Préférences</summary><div class="edition"><span>Installer le journal</span><button id="install" hidden>Installer</button></div><p id="install-help">Sur iPhone : dans Safari, utilisez Partager puis Sur l’écran d’accueil. Sur Android : ouvrez le menu du navigateur et choisissez Installer l’application ou Ajouter à l’écran d’accueil.</p><fieldset class="lecture"><legend>Confort de lecture</legend><label for="taille-lecture">Taille du texte</label><select id="taille-lecture"><option value="standard">Standard</option><option value="grande">Grande</option><option value="tres-grande">Très grande</option></select><label for="theme-app">Apparence</label><select id="theme-app"><option value="auto">Automatique</option><option value="clair">Clair</option><option value="sombre">Sombre</option></select></fieldset></details><div id="favoris-vides" class="journal-vide"><h2>Votre sélection personnelle</h2><p>Enregistrez les articles que vous souhaitez retrouver ici.</p><a href="/app/" class="retour-une">Découvrir les articles à la une</a></div></section>
 <section id="actualites"><div class="tete-fil-app"><h1>À la une</h1><button type="button" id="actualiser-app" aria-label="Actualiser le journal" title="Actualiser le journal"><svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button></div>{articles[0] && <p class="date-edition">Dernière publication : <time datetime={dernierePublication.toISOString()}>{dateLongue(dernierePublication)}</time></p>}<p id="actualisation-statut" role="status" hidden></p><div class="rubriques-app" aria-label="Rubriques du journal"><button type="button" class="filtre" data-rubrique="all" aria-pressed="true">Tout</button>{[...new Set(articles.map(({data})=>data.rubrique))].map(r=><button type="button" class="filtre" data-rubrique={r} aria-pressed="false">{rubrique(r).libelle}</button>)}</div><p id="resultats-app" role="status" class="resultats"></p>
 <section id="carrousel-app" aria-label="Les articles à la une">
 <div class="carrousel-piste" id="piste-app" tabindex="0" aria-label="Faire défiler les articles">{articles.slice(0,3).map(({data},i)=>{const photo=photosApp.get(data.chemin)!;return <div class="carrousel-slide" data-slide={i}><a href={data.chemin+"?lecture=mobile"}><img src={photo.image.src} srcset={photo.srcset || undefined} sizes="(min-width: 1024px) 600px, (min-width: 760px) 728px, calc(100vw - 32px)" alt={photo.lieu} width={photo.image.width} height={photo.image.height} loading={i===0?'eager':'lazy'} fetchpriority={i===0?'high':undefined} decoding="async"/><div class="carrousel-texte"><span class="rubrique">{rubrique(data.rubrique).libelle}</span><h2>{data.titre}</h2><time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></div></a><small class="credit">{photo.lieu} · {photo.auteur} · {photo.licence}</small><button type="button" class="favori" data-url={data.chemin} data-title={data.titre} aria-pressed="false">Enregistrer</button></div>})}</div>
@@ -89,7 +89,7 @@ const btn = document.querySelector<HTMLButtonElement>('#install');
 const help = document.querySelector<HTMLElement>('#install-help');
 if (matchMedia('(display-mode: standalone)').matches && help) help.hidden=true;
 window.addEventListener('beforeinstallprompt', event => {event.preventDefault();deferred=event;if(btn)btn.hidden=false;if(help)help.hidden=true;});
-btn?.addEventListener('click',async()=>{await deferred?.prompt?.();deferred=undefined;btn.hidden=true;});
+btn?.addEventListener('click',async()=>{try{await deferred?.prompt?.();}catch{if(help)help.hidden=false;}finally{deferred=undefined;btn.hidden=true;}});
 window.addEventListener('appinstalled',()=>{if(btn)btn.hidden=true;if(help)help.hidden=true;});
 const themeControl=document.querySelector<HTMLSelectElement>('#theme-app')!;
 const themeMedia=matchMedia('(prefers-color-scheme: dark)');
@@ -172,7 +172,8 @@ function goTo(i:number){
  track.scrollTo({left:slides[target].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
  updatePosition(target);
 }
-track.addEventListener('scroll',()=>{if(!track.clientWidth)return;const x=track.scrollLeft;const closest=slides.reduce((best,slide,i)=>Math.abs(slide.offsetLeft-x)<Math.abs(slides[best].offsetLeft-x)?i:best,0);if(closest!==position)updatePosition(closest);},{passive:true});
+let scrollFrame=0;
+track.addEventListener('scroll',()=>{if(scrollFrame)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;if(!track.clientWidth)return;const x=track.scrollLeft;const closest=slides.reduce((best,slide,i)=>Math.abs(slide.offsetLeft-x)<Math.abs(slides[best].offsetLeft-x)?i:best,0);if(closest!==position)updatePosition(closest);});},{passive:true});
 prev.addEventListener('click',()=>goTo(position-1));next.addEventListener('click',()=>goTo(position+1));dots.forEach((b,i)=>b.addEventListener('click',()=>goTo(i)));
 track.addEventListener('keydown',e=>{if(e.target!==track)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();goTo(position+(e.key==='ArrowRight'?1:-1));}});
 updatePosition(0);
@@ -600,5 +601,20 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
  :global(html[data-ic-theme="sombre"]) header{background:#141416;color:#F4EFE7}
  :global(html[data-ic-theme="sombre"]) header .brand{color:#F4EFE7}
  :global(html[data-ic-theme="sombre"]) header .app-promesse{color:#C6B89F}
+}
+/* V11.7 : lecture et navigation tactile, sans dépendance supplémentaire. */
+header .brand{font-family:'Newsreader Variable',Georgia,serif}
+.credit{font-size:.75rem;line-height:1.45}
+nav a{min-height:60px;touch-action:manipulation}
+button,summary{touch-action:manipulation}
+:is(input,select,summary):focus-visible{outline:3px solid #801D32;outline-offset:3px}
+:global(html[data-ic-theme="sombre"]) summary:focus-visible{outline-color:#C6B89F}
+@media(max-width:640px){
+ .app-manchette-photo{background-position:center 42%}
+ .app-manchette-credit{max-width:calc(100% - 16px);line-height:1.3}
+ nav a{min-height:60px;font-size:clamp(10px,2.8vw,12px)}
+ nav a[aria-current="page"]{box-shadow:inset 0 3px 0 #C6B89F}
+ main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+ .filtre{min-height:44px}
 }
 </style>
