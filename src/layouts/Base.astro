@@ -7,10 +7,14 @@ import frontonAssises from '../assets/fronton-cour-dassises.jpg';
 import policeTitres from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2?url';
 import { tousLesArticles } from '../lib/articles.mjs';
+import { sectionActive } from '../lib/navigation-premium.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
+import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
+import { prioritesSEO } from '../lib/priorites-seo.mjs';
+import { seoLocal } from '../lib/seo-lot2.mjs';
 
-const { titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
+const { rubriqueActive, titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
 // ailleurs c'est un paragraphe, le h1 revenant au titre de la page.
 const Marque = 'p';
@@ -53,7 +57,9 @@ const titresRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "Basse-Terre : Yordan Arron retire son appel à l’audience"
 };
 const cleArticle = cheminCanonique.split('/').filter(Boolean)[0];
-const titreRecherche = titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
+const prioriteSEO = article && !noindex ? prioritesSEO[cleArticle] : undefined;
+const prioriteLot2 = article && !noindex ? seoLocal(cheminCanonique) : null;
+const titreRecherche = prioriteSEO?.titre || prioriteLot2?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
 // Ne jamais couper une phrase judiciaire au milieu : garder un extrait complet
 // si aucune phrase autonome suffisamment informative ne tient dans la cible.
 const descriptionsRecherche = {
@@ -93,6 +99,8 @@ const descriptionsRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "À Basse-Terre, Yordan Arron retire son appel à l’ouverture de l’audience prévue pour rejuger deux séries de violences sur des nourrissons."
 };
 const descriptionRecherche = (() => {
+  if (prioriteSEO) return prioriteSEO.description;
+  if (prioriteLot2) return prioriteLot2.description;
   if (descriptionSeo) return descriptionSeo;
   if (Object.hasOwn(descriptionsRecherche, cleArticle) && (article || cheminCanonique === '/' + cleArticle + '/')) return descriptionsRecherche[cleArticle];
   if (description.length <= 160) return description;
@@ -148,6 +156,7 @@ const navigation = [
     {titre:'Les acteurs du procès',href:'/rubrique/le-banc-des-jures/'},
     {titre:'Débats sur la justice',href:'/rubrique/delibere/'},
     {titre:'Jurisprudence',href:'/jurisprudence/'},
+    {titre:'Ligne éditoriale',href:'/ligne-editoriale/'},
   ] },
   { titre: 'Archives', href: '/archives/', liens: [
     {titre:'Archives par année',href:'/archives/'},
@@ -207,22 +216,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     {imagePartage && dimensionsImage?.width && <meta property="og:image:width" content={String(dimensionsImage.width)} />}
     {imagePartage && dimensionsImage?.height && <meta property="og:image:height" content={String(dimensionsImage.height)} />}
     {imagePartage && <meta property="og:image:alt" content={image ? imageAlt : "Fronton d'une cour d'assises"} />}
-    {article && <script type="application/ld+json" set:html={JSON.stringify({
-      '@context':'https://schema.org',
-      '@type':article.type,
-      '@id':canonique.href+'#article',
-      headline:article.headline,
-      description,
-      datePublished:article.datePublished,
-      ...(article.dateModified ? { dateModified:article.dateModified } : {}),
-      ...(article.author ? { author:{'@type':article.authorType,name:article.author,...(article.authorType === 'Organization' ? {url:new URL('/ligne-editoriale/',Astro.site).href} : {})} } : {}),
-      publisher:{'@id':'https://www.intimeconviction.fr/#organisation'},
-      ...(imageStructuree ? {image:[imageStructuree]} : {}),
-      ...(article.section ? {articleSection:article.section} : {}),
-      mainEntityOfPage:canonique.href,
-      isAccessibleForFree:true,
-      inLanguage:'fr-FR'
-    })} />}
+    {article && !noindex && <script type="application/ld+json" set:html={jsonLd(donneesArticle({article,canonique:canonique.href,image:imageStructuree,description,site:Astro.site,noindex}))} />}
     <meta name="twitter:site" content="@IntimeConv" />
     <meta name="twitter:card" content={imagePartage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={titreComplet} />
@@ -249,7 +243,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       description,
       inLanguage:'fr-FR',
       isPartOf:{'@type':'WebSite','@id':'https://www.intimeconviction.fr/#site',name:'Intime Conviction',url:'https://www.intimeconviction.fr/'},
-      ...(article ? {mainEntity:{'@id':canonique.href+'#article'}} : {})
+      ...(article && !noindex ? {mainEntity:{'@id':canonique.href+'#article'}} : {})
     })} />
     <meta name="theme-color" content="#fcfaf6" />
     <link rel="manifest" href="/app.webmanifest" />
@@ -365,14 +359,14 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           </button>
           <nav id="navigation-rubriques" class="navigation-principale" aria-label="Navigation principale">
             <ul>
-              {navigation.map(lien=><li class="navigation-entree">
+              {navigation.map(lien=><li class="navigation-entree" data-section-active={sectionActive(lien, Astro.url.pathname, rubriqueActive) ? "true" : undefined}>
                 <a href={lien.href} aria-current={courant(lien.href)}>{lien.titre}</a>
                 {lien.liens.length > 0 && <details name="navigation-principale" class="navigation-rubriques navigation-sous-menu">
                   <summary aria-label={`Sous-menu ${lien.titre}`}><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></summary>
-                  <ul>{lien.liens.map(l=> <li><a href={l.href}>{l.titre}</a></li>)}</ul>
+                  <ul>{lien.liens.map(l=> <li><a href={l.href} aria-current={l.href.includes("#") ? undefined : courant(l.href)}>{l.titre}</a></li>)}</ul>
                 </details>}
               </li>)}
-              <li class="navigation-entree">
+              <li class="navigation-entree" data-section-active={sectionActive({titre:"Culture",href:"/rubrique/le-greffe/",liens:[{href:"/culture/"},{href:"/boutique/"}]}, Astro.url.pathname, rubriqueActive) ? "true" : undefined}>
                 <a href="/rubrique/le-greffe/" aria-current={courant("/rubrique/le-greffe/")}>Culture</a>
                 <details name="navigation-principale" class="navigation-rubriques navigation-sous-menu">
                   <summary aria-label="Sous-menu Culture"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6" /></svg></summary>
@@ -852,6 +846,19 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .manchette-credit { max-width: calc(100% - 16px); white-space: normal; overflow-wrap: anywhere; }
       .entete-accueil .recherche-entete, .entete-accueil .recherche-entete input { width: 100%; min-width: 0; }
       .journal-mobile-tabs a span { white-space: normal; text-align: center; line-height: 1.2; }
+    }
+
+    /* V11.6 : repérage du parcours, sans changer les destinations ni le clavier natif. */
+    .bande-navigation .navigation-entree[data-section-active="true"] > a {
+      color: var(--action-survol); box-shadow: inset 0 -3px var(--rouge-journal);
+      background: var(--surface-journal); font-weight: 780;
+    }
+    .bande-navigation .navigation-rubriques > ul { border-top: 3px solid var(--rouge-journal); }
+    .bande-navigation .navigation-rubriques > ul li + li { border-top: 1px solid var(--filet-journal); }
+    .navigation-sous-menu[open] > summary svg { transform: rotate(180deg); }
+    @media(max-width:63.99rem){
+      .navigation-principale .navigation-entree[data-section-active="true"] > a { box-shadow: inset 3px 0 var(--rouge-journal); }
+      .navigation-principale .navigation-rubriques > ul { border-top-width:1px; }
     }
 </style>
   </body>

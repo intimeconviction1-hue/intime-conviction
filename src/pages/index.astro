@@ -289,7 +289,6 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   .une-credit details a { text-decoration: underline; }
   .une-reportages{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(1rem,2.5vw,2rem);align-items:start}
   .une-reportages article:first-child{grid-row:span 2}
-  @media(min-width:48.01rem){.une-reportages article:first-child .une-couverture img{aspect-ratio:4/3}.une-reportages article:not(:first-child) .une-couverture{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:1rem;align-items:start}.une-reportages article:not(:first-child) .une-couverture img{aspect-ratio:4/3}.une-reportages article:not(:first-child) .une-edito{padding:0}.une-reportages article:not(:first-child) .une-edito h3{font-size:clamp(1.15rem,1.55vw,1.65rem);line-height:1.12}}
   .une-reportages .une-couverture{display:block;min-height:0;background:none;color:var(--encre-journal)}
   .une-reportages .une-couverture::after{display:none}
   .une-reportages .une-couverture img{position:static;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
