@@ -251,6 +251,8 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title="Intime Conviction" href={new URL('/feed.xml', Astro.site)} />
+    {accueil && <link rel="preload" as="image" href={photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'} media="(width > 40rem)" fetchpriority="high" />}
+    {accueil && <link rel="preload" as="image" href={photoManchetteMobile ? '/illustrations-articles/manchette-mobile-assises.webp' : photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'} media="(width <= 40rem)" fetchpriority="high" />}
     <link rel="preload" as="font" type="font/woff2" href={policeTitres} crossorigin />
     <link rel="preload" as="font" type="font/woff2" href={policeNavigation} crossorigin />
   </head>
