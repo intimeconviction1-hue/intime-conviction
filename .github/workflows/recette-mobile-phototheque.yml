@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   recette:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'amelioration/mobile-phototheque-globale'
+    if: github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/v11-8-agenda-carte-premium')
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
