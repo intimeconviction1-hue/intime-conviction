@@ -1,4 +1,5 @@
 import { tousLesArticles } from './articles.mjs';
+import { REDIRECTIONS_EDITORIALES } from './adresses-articles.mjs';
 
 export function signatureRedaction(auteur) {
   return /^rédaction d[’']intime conviction$/iu.test(auteur.trim());
@@ -9,6 +10,7 @@ export async function articlesADiffuser() {
   const articles = await tousLesArticles();
   return articles.map(({ data }) => data).filter(article =>
     article.verificationEnCours !== true &&
+    !Object.hasOwn(REDIRECTIONS_EDITORIALES, article.chemin) &&
     article.date.getTime() <= maintenant &&
     signatureRedaction(article.auteur)
   );
