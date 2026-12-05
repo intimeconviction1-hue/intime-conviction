@@ -109,6 +109,10 @@ jobs:
           convert -version
           identify -version
 
+      - name: Prévalider les droits et fichiers photographiques réservés
+        run: node scripts/prevalider-phototheque.mjs
+        env:
+          IC_ARTICLES: articles-prives/articles
       - name: Copier exclusivement les images attribuées aux articles publiés
         run: node scripts/preparer-illustrations.mjs
         env:
