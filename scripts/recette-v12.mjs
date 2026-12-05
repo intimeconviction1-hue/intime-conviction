@@ -20,6 +20,7 @@ try {
    } catch(error) { check(width+path+' axe',false,String(error)); }
    await page.keyboard.press('Tab');
    check(width+path+' clavier',await page.evaluate(()=>document.activeElement!==document.body));
+   check(width+path+' focus visible',await page.evaluate(()=>{const e=document.activeElement;return !!e && e!==document.body && e.getBoundingClientRect().width>0;}));
    if(path==='/agenda/'){
     await page.locator('#filtre-nature').selectOption('session');
     check(width+' agenda filtre',await page.locator('[data-agenda-ligne][data-nature="role"]:visible').count()===0);
@@ -27,6 +28,9 @@ try {
    if(path==='/carte/'){
     check(width+' carte répertoire',await page.locator('#geo-list [data-geo-id]').count()>0);
     check(width+' carte statut',await page.locator('#geo-map-status').count()===1);
+    const region=page.locator('.geo-controls select').first();
+    const options=await region.locator('option').evaluateAll(os=>os.map(o=>o.value).filter(Boolean));
+    if(options.length){await region.selectOption(options[0]);check(width+' filtre territorial',await page.locator('#geo-list [data-geo-id]:visible').count()>0);await region.selectOption('');}else check(width+' filtre territorial',false);
    }
    if(path==='/'){
     check(width+' canonical',await page.locator('link[rel=canonical]').count()===1);
@@ -40,6 +44,20 @@ try {
   const body=await r.text();
   check(path,r.ok && (path.endsWith('.xml')? /<(urlset|sitemapindex)\b/.test(body):/User-agent:/i.test(body)));
  }
+ const news=await fetch(base+'/news-sitemap.xml');
+ const xml=await news.text();
+ const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+ check('Google Actualités URLs',news.ok && urls.length>0);
+ const page=await browser.newPage();
+ for(const url of urls.slice(0,5)){
+  await page.goto(base+new URL(url).pathname);
+  const data=await page.locator('script[type="application/ld+json"]').allTextContents();
+  const nodes=data.flatMap(t=>{try{const x=JSON.parse(t);return x['@graph']||[x];}catch{return [];}});
+  check('NewsArticle '+new URL(url).pathname,nodes.some(n=>[n['@type']].flat().includes('NewsArticle')&&n.headline&&n.datePublished&&n.image));
+ }
+ await page.close();
+ const headers=(await fetch(base)).headers;
+ results.push({name:'En-têtes sécurité preview (informatif)',ok:true,details:Object.fromEntries(['content-security-policy','x-content-type-options','referrer-policy','strict-transport-security','permissions-policy'].map(k=>[k,headers.get(k)]))});
 } finally {
  await browser.close();
  await writeFile('recette-v12/resultats.json',JSON.stringify(results,null,2));
