@@ -1,4 +1,8 @@
 ---
+import { seoLocal } from '../../../../lib/seo-lot2.mjs';
+import { DEPARTEMENTS_ASSISES } from '../../../../lib/guide-assises.mjs';
+import { SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER } from '../../../../lib/agenda-sessions.mjs';
+import { liensRepere } from '../../../../lib/parcours-seo.mjs';
 import { signatureRedaction } from '../../../../lib/diffusion.mjs';
 import { DOSSIERS, dossiersPourArticle, referencesPourDossier } from '../../../../lib/dossiers.mjs';
 import { lireVeille } from '../../../../lib/veille.mjs';
@@ -55,9 +59,12 @@ lienX.searchParams.set('via', 'IntimeConv');
 const archiveHistorique = data.date.getTime() < Date.now() - 365 * 86400000;
 
 const auteurIdentifie = provenance?.auteur ?? (signatureArchive.toLocaleLowerCase('fr') === 'intime conviction' ? null : (signatureArchive || null));
+const territoireSEO = seoLocal(data.chemin);
+const depSEO = DEPARTEMENTS_ASSISES.find(d=>d.code===territoireSEO?.departement);
+const agendaSEO = depSEO && [...SESSIONS_AGENDA,...AUDIENCES_A_RECONFIRMER].some(x=>x.departement===depSEO.departement);
 const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
 ---
-<Base cheminCanonique={data.chemin} image={photo?.image.src} imageAlt={photo?.lieu} titre={data.titre} titreSeo={data.titreSeo} description={data.extrait} descriptionSeo={data.descriptionSeo} rubriqueActive={data.rubrique} noindex={data.verificationEnCours === true} article={{ headline:data.titre,section:r.libelle,imageDimensions:photo ? {width:photo.image.width,height:photo.image.height} : undefined,datePublished:data.date.toISOString(),dateModified:data.dateMiseAJour?.toISOString(),author:auteurIdentifie, authorType:redaction ? 'Organization' : 'Person', type:redaction && data.rubrique === 'cours-du-jour' ? 'NewsArticle' : 'Article' }}>
+<Base cheminCanonique={data.chemin} image={photo?.image.src} imageAlt={photo?.lieu} titre={data.titre} titreSeo={data.titreSeo} description={data.extrait} descriptionSeo={data.descriptionSeo} rubriqueActive={data.rubrique} noindex={data.verificationEnCours === true} article={{ headline:data.titre,section:r.libelle,imageDimensions:photo ? {width:photo.image.width,height:photo.image.height} : undefined,imageCredit:photo?.auteur,imageLicence:photo?.lienLicence,datePublished:data.date.toISOString(),dateModified:data.dateMiseAJour?.toISOString(),author:auteurIdentifie, authorType:redaction ? 'Organization' : 'Person', type:redaction && data.rubrique === 'cours-du-jour' ? 'NewsArticle' : 'Article' }}>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context':'https://schema.org',
     '@type':'BreadcrumbList',
@@ -106,6 +113,8 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <a href="/rubrique/cours-du-jour/#articles-redaction">Découvrir les dernières actualités judiciaires du journal</a>
       </aside>
     )}
+    {data.verificationEnCours !== true && liensRepere(data.slug).length > 0 && <nav class="retour-archives" aria-label="Repères pour comprendre la justice">{liensRepere(data.slug).map(lien => <a href={lien.href}>{lien.label}</a>)}</nav>}
+    {territoireSEO && data.verificationEnCours !== true && <nav class="retour-archives" aria-label="Repères judiciaires territoriaux"><a href="/annuaire/">Annuaire des juridictions judiciaires</a>{agendaSEO ? <a href={`/agenda/${depSEO.code}/`}>Calendrier judiciaire · {depSEO.departement}</a> : <a href="/agenda/">Calendrier judiciaire national</a>}</nav>}
     <nav class="retour-archives" aria-label="Parcourir les dossiers et les archives">
       {redaction && data.rubrique === 'l-expose' && <a href="/dossiers/">Les dossiers de la rédaction</a>}
       {dossiers.map(dossier => <a href={`/dossiers/${dossier.slug}/`}>Suivre le dossier · {dossier.titre}</a>)}
