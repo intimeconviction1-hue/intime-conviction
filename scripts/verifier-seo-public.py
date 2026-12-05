@@ -1,0 +1,64 @@
+import json, urllib.request, urllib.parse, concurrent.futures, re
+from html.parser import HTMLParser
+from pathlib import Path
+ORIGIN = "https://www.intimeconviction.fr"
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.title=""; self.meta={}; self.canon=[]; self.ids=set(); self.links=[]; self.nav=None; self.in_title=False; self.ld=False; self.buf=""; self.schemas=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if a.get("id"): self.ids.add(a["id"])
+        if tag=="title": self.in_title=True
+        if tag=="meta": self.meta[a.get("name","").lower()]=a.get("content","")
+        if tag=="link" and "canonical" in a.get("rel","").split(): self.canon.append(a.get("href"))
+        if tag=="nav": self.nav=a.get("aria-label")
+        if tag=="a" and self.nav and a.get("href"): self.links.append((self.nav,a["href"]))
+        if tag=="script" and a.get("type")=="application/ld+json": self.ld=True; self.buf=""
+    def handle_data(self,data):
+        if self.in_title: self.title+=data
+        if self.ld: self.buf+=data
+    def handle_endtag(self,tag):
+        if tag=="title": self.in_title=False
+        if tag=="nav": self.nav=None
+        if tag=="script" and self.ld:
+            self.ld=False
+            try: self.schemas.append(json.loads(self.buf))
+            except ValueError: self.schemas.append({"invalid":True})
+def fetch(url):
+    with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
+        p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
+def check(row):
+    url=ORIGIN+row["path"]; out={"url":url,"lot":row["lot"],"errors":[]}; errors=out["errors"]
+    try:
+        status,final,p=fetch(url); out.update(status=status,final=final,title=p.title,description=p.meta.get("description"),canonical=p.canon)
+        if status!=200 or final!=url: errors.append("HTTP ou redirection")
+        if p.title.strip()!=row["titre"]: errors.append("titre")
+        if p.meta.get("description")!=row["description"]: errors.append("description")
+        if p.canon!=[url]: errors.append("canonical")
+        if "noindex" in p.meta.get("robots","").lower(): errors.append("noindex")
+        articles=[s for s in p.schemas if isinstance(s,dict) and s.get("@type") in ("Article","NewsArticle")]
+        out["article_types"]=[s.get("@type") for s in articles]
+        if len(articles)!=1: errors.append("JSON-LD Article")
+        elif any(not articles[0].get(k) for k in ("headline","datePublished","author","publisher","image")): errors.append("JSON-LD champs")
+        if any(isinstance(s,dict) and s.get("invalid") for s in p.schemas): errors.append("JSON-LD invalide")
+        label="Repères pour comprendre la justice" if row["lot"]==1 else "Repères judiciaires territoriaux"
+        out["links"]=[href for nav,href in p.links if nav==label]
+        if not out["links"]: errors.append("maillage absent")
+        for href in out["links"]:
+            dest=urllib.parse.urljoin(url,href); target,fragment=urllib.parse.urldefrag(dest)
+            if not target.startswith(ORIGIN+"/"): errors.append("maillage externe"); continue
+            try:
+                code,_,linked=fetch(target)
+                if code!=200 or (fragment and fragment not in linked.ids): errors.append("lien ou ancre: "+href)
+            except Exception as e: errors.append("lien: "+href+" "+str(e))
+    except Exception as e: errors.append("fetch: "+str(e))
+    return out
+rows=json.loads(Path("scripts/seo-public-60.json").read_text())
+assert len(rows)==len({r["path"] for r in rows})==60
+with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,rows))
+report={"total":len(results),"ok":sum(not r["errors"] for r in results),"results":results}
+Path("audit-seo-public.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+for r in results: print(r["url"], "OK" if not r["errors"] else "; ".join(r["errors"]))
+print("BILAN",report["ok"],"/",report["total"])
+raise SystemExit(0 if report["ok"]==60 else 1)
