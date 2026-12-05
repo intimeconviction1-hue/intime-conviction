@@ -389,15 +389,15 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
-      - name: Auditer les 60 URL SEO après publication et les 40 archives
+      - name: Auditer les 60 URL SEO après publication et les 90 archives
         timeout-minutes: 12
-        run: python3 scripts/verifier-seo-public.py --all
+        run: python3 scripts/verifier-seo-public.py --150
 
       - name: Conserver le rapport SEO public
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: audit-seo-public-100
+          name: audit-seo-public-150
           path: audit-seo-public.json
           if-no-files-found: warn
           retention-days: 30

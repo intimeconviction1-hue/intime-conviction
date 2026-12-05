@@ -28,7 +28,7 @@ class Page(HTMLParser):
 def fetch(url):
     if "--local" in sys.argv:
         path = urllib.parse.urlsplit(url).path
-        p = Page(); p.feed((Path("dist") / path.lstrip("/") / "index.html").read_text(encoding="utf-8"))
+        p = Page(); p.feed((Path("dist") / urllib.parse.unquote(path).lstrip("/") / "index.html").read_text(encoding="utf-8"))
         return 200, url, p
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
         p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
@@ -40,7 +40,7 @@ def check_schema(article, lot):
         if article.get(field):
             continue
         message = "JSON-LD champ absent: " + field
-        if lot == 3 and article.get("@type") == "Article" and field in ("author", "image") and field not in article:
+        if lot in (3, 4) and article.get("@type") == "Article" and field in ("author", "image") and field not in article:
             warnings.append(message)
         else:
             errors.append(message)
@@ -70,13 +70,13 @@ def check(row):
             schema_errors, schema_warnings = check_schema(articles[0], row["lot"])
             errors.extend(schema_errors)
             out["warnings"] = schema_warnings
-            if row["lot"] == 3 and articles[0].get("description") != row["description"]:
+            if row["lot"] in (3, 4) and articles[0].get("description") != row["description"]:
                 errors.append("JSON-LD description historique")
         if any(isinstance(s,dict) and s.get("invalid") for s in p.schemas): errors.append("JSON-LD invalide")
         label="Repères pour comprendre la justice" if row["lot"]==1 else ("Repères judiciaires territoriaux" if row["lot"]==2 else "Repères de lecture des archives")
         out["links"]=[href for nav,href in p.links if nav==label]
         if not out["links"]: errors.append("maillage absent")
-        if row["lot"]==3 and set(out["links"])!={"/comprendre/","/jurisprudence/"}: errors.append("maillage archives incomplet")
+        if row["lot"] in (3, 4) and set(out["links"])!={"/comprendre/","/jurisprudence/"}: errors.append("maillage archives incomplet")
         for href in out["links"]:
             dest=urllib.parse.urljoin(url,href); target,fragment=urllib.parse.urldefrag(dest)
             if not target.startswith(ORIGIN+"/"): errors.append("maillage externe"); continue
@@ -91,8 +91,9 @@ if "--self-test" in sys.argv:
     print("5 contrôles de régression réussis")
     raise SystemExit(0)
 rows=json.loads(Path("scripts/seo-public-60.json").read_text())
-expected=100 if "--all" in sys.argv else 60
-if expected==100: rows+=json.loads(Path("src/lib/seo-lot3-metadonnees.json").read_text())
+expected=150 if "--150" in sys.argv else (100 if "--all" in sys.argv else 60)
+if expected>=100: rows+=json.loads(Path("src/lib/seo-lot3-metadonnees.json").read_text())
+if expected==150: rows+=json.loads(Path("src/lib/seo-lot4-metadonnees.json").read_text())
 assert len(rows)==len({r["path"] for r in rows})==expected
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,rows))
 report={"total":len(results),"ok":sum(not r["errors"] for r in results),"results":results}
