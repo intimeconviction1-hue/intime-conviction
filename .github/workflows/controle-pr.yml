@@ -91,6 +91,14 @@ jobs:
         run: node scripts/preparer-illustrations.mjs
         env:
           IC_ARTICLES: articles-prives/articles
+      - name: Confirmer les trois nouvelles photos documentaires
+        if: github.head_ref == 'redaction/photos-documentaires-5-decembre'
+        run: |
+          set -euo pipefail
+          for photo in dijon-palais-justice-2014 rennes-cite-judiciaire-2010 vesoul-palais-justice-2011; do
+            test -s "public/illustrations-articles/${photo}.webp"
+            identify "public/illustrations-articles/${photo}.webp"
+          done
       - name: Construire le site complet sans publication ni collecte externe
         run: npx astro build
         env:
