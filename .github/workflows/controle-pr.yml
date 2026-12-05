@@ -76,6 +76,8 @@ jobs:
           retention-days: 7
       - name: Tester le dépôt
         run: npm test
+      - name: Tester les règles SEO des archives
+        run: python3 scripts/verifier-seo-public.py --self-test
       - name: Installer ImageMagick pour les variantes responsives
         run: |
           sudo apt-get update
