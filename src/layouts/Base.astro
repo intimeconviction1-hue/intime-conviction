@@ -254,7 +254,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     {accueil && <link rel="preload" as="image" href={photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'} media="(width > 40rem)" fetchpriority="high" />}
     {accueil && <link rel="preload" as="image" href={photoManchetteMobile ? '/illustrations-articles/manchette-mobile-assises.webp' : photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'} media="(width <= 40rem)" fetchpriority="high" />}
     <link rel="preload" as="font" type="font/woff2" href={policeTitres} crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href={policeNavigation} crossorigin fetchpriority="low" />
+    <link rel="preload" as="font" type="font/woff2" href={policeNavigation} crossorigin />
   </head>
   <body class:list={{'avec-fond':accueil}}>
     <slot name="fond" />
