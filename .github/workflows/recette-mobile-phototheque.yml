@@ -9,7 +9,7 @@ jobs:
   recette:
     if: github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/v11-8-agenda-carte-premium')
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,6 +61,43 @@ jobs:
               npx lighthouse http://127.0.0.1:4321/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/$profil-$mesure.json" --quiet
             done
           done
+      - name: Construire la référence historique
+        run: |
+          git fetch --depth=1 origin f1338bb10d4df6bd6b51200d064b0cc6db665f44
+          git worktree add --detach /tmp/ic-reference FETCH_HEAD
+          ln -s "$GITHUB_WORKSPACE/articles-prives" /tmp/ic-reference/articles-prives
+          cd /tmp/ic-reference
+          npm ci
+          node scripts/preparer-illustrations.mjs
+          npx astro build
+          nohup npx astro preview --host 127.0.0.1 --port 4322 >/tmp/ic-reference.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:4322/ >/dev/null && exit 0; sleep 2; done
+          exit 1
+        env:
+          IC_ARTICLES: articles-prives/articles
+          IC_VEILLE: articles-prives/veille-alertes.json
+          IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Six mesures de référence et comparaison
+        run: |
+          export CHROME_PATH="$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")"
+          for profil in mobile desktop; do
+            for mesure in 1 2 3; do
+              preset=()
+              if [ "$profil" = desktop ]; then preset=(--preset=desktop); fi
+              npx lighthouse http://127.0.0.1:4322/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/reference-$profil-$mesure.json" --quiet
+            done
+          done
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const result={};
+            for(const p of ["mobile","desktop"]){
+              const read=prefix=>[1,2,3].map(i=>JSON.parse(fs.readFileSync("recette-lighthouse/"+prefix+p+"-"+i+".json")));
+              const median=a=>a.sort((x,y)=>x-y)[1];
+              const metrics=rs=>({score:median(rs.map(r=>r.categories.performance.score*100)),lcp:median(rs.map(r=>r.audits["largest-contentful-paint"].numericValue)),tbt:median(rs.map(r=>r.audits["total-blocking-time"].numericValue)),cls:median(rs.map(r=>r.audits["cumulative-layout-shift"].numericValue))});
+              result[p]={before:metrics(read("reference-")),after:metrics(read(""))};
+            }
+            fs.writeFileSync("recette-lighthouse/comparaison.json",JSON.stringify(result,null,2));
+          '
       - name: Seuil strict Lighthouse 98 sur les six essais
         run: |
           node --input-type=module -e '
