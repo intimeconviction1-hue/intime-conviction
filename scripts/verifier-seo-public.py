@@ -28,6 +28,28 @@ class Page(HTMLParser):
 def fetch(url):
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
         p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
+def check_schema(article, lot):
+    errors, warnings = [], []
+    # Archives: ne jamais inventer une signature ou une photographie.
+    # Les exigences des articles récents restent inchangées.
+    for field in ("headline", "datePublished", "publisher", "author", "image"):
+        if article.get(field):
+            continue
+        message = "JSON-LD champ absent: " + field
+        if lot == 3 and article.get("@type") == "Article" and field in ("author", "image") and field not in article:
+            warnings.append(message)
+        else:
+            errors.append(message)
+    return errors, warnings
+
+def self_test():
+    archive = {"@type":"Article","headline":"Archive","datePublished":"2009-01-01","publisher":{"name":"Journal"}}
+    assert check_schema(archive, 3) == ([], ["JSON-LD champ absent: author", "JSON-LD champ absent: image"])
+    assert len(check_schema(archive, 1)[0]) == 2
+    assert len(check_schema(dict(archive, **{"@type":"NewsArticle"}), 3)[0]) == 2
+    assert check_schema(dict(archive, author={}), 3)[0] == ["JSON-LD champ absent: author"]
+    assert check_schema(dict(archive, datePublished=""), 3)[0] == ["JSON-LD champ absent: datePublished"]
+
 def check(row):
     url=ORIGIN+row["path"]; out={"url":url,"lot":row["lot"],"errors":[]}; errors=out["errors"]
     try:
@@ -40,7 +62,10 @@ def check(row):
         articles=[s for s in p.schemas if isinstance(s,dict) and s.get("@type") in ("Article","NewsArticle")]
         out["article_types"]=[s.get("@type") for s in articles]
         if len(articles)!=1: errors.append("JSON-LD Article")
-        elif any(not articles[0].get(k) for k in ("headline","datePublished","author","publisher","image")): errors.append("JSON-LD champs")
+        else:
+            schema_errors, schema_warnings = check_schema(articles[0], row["lot"])
+            errors.extend(schema_errors)
+            out["warnings"] = schema_warnings
         if any(isinstance(s,dict) and s.get("invalid") for s in p.schemas): errors.append("JSON-LD invalide")
         label="Repères pour comprendre la justice" if row["lot"]==1 else ("Repères judiciaires territoriaux" if row["lot"]==2 else "Repères de lecture des archives")
         out["links"]=[href for nav,href in p.links if nav==label]
@@ -55,6 +80,10 @@ def check(row):
             except Exception as e: errors.append("lien: "+href+" "+str(e))
     except Exception as e: errors.append("fetch: "+str(e))
     return out
+self_test()
+if "--self-test" in sys.argv:
+    print("5 contrôles de régression réussis")
+    raise SystemExit(0)
 rows=json.loads(Path("scripts/seo-public-60.json").read_text())
 expected=100 if "--all" in sys.argv else 60
 if expected==100: rows+=json.loads(Path("src/lib/seo-lot3-metadonnees.json").read_text())
@@ -64,4 +93,5 @@ report={"total":len(results),"ok":sum(not r["errors"] for r in results),"results
 Path("audit-seo-public.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
 for r in results: print(r["url"], "OK" if not r["errors"] else "; ".join(r["errors"]))
 print("BILAN",report["ok"],"/",report["total"])
+print("Archives avec renseignements non documentés:",sum(bool(r.get("warnings")) for r in results))
 raise SystemExit(0 if report["ok"]==expected else 1)
