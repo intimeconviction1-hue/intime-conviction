@@ -46,3 +46,7 @@ export function liensArchivesSEO(path) {
   if (!selection.has(path)) return [];
   return [{href:'/comprendre/',label:'Comprendre la justice criminelle aujourd’hui'},{href:'/jurisprudence/',label:'Consulter les repères de jurisprudence'}];
 }
+
+import {readFileSync} from 'node:fs';
+const metadata = new Map(JSON.parse(readFileSync(new URL('./seo-lot3-metadonnees.json',import.meta.url),'utf8')).map(row=>[row.path,row]));
+export const seoArchive = path => metadata.get(path) ?? null;
