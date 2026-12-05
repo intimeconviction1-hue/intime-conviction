@@ -1,0 +1,26 @@
+name: Audit SEO public 60 articles
+on:
+  pull_request:
+    paths:
+      - 'scripts/auditer-seo-public.mjs'
+      - '.github/workflows/audit-seo-public.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node --test tests/auditer-seo-public.test.mjs
+      - run: node scripts/auditer-seo-public.mjs --public
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-seo-public
+          path: audit-seo-public.json
