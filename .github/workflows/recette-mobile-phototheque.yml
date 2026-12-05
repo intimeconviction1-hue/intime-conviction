@@ -47,6 +47,8 @@ jobs:
           nohup npx astro preview --host 127.0.0.1 >/tmp/astro-preview.log 2>&1 &
           for i in $(seq 1 30); do curl -fs http://127.0.0.1:4321/ >/dev/null && break; sleep 2; done
           node scripts/recette-manchette-mobile.mjs
+      - name: Profil CPU et recette PWA
+        run: node scripts/recette-cpu-pwa.mjs
       - name: Lighthouse mobile et desktop (3 mesures par profil)
         run: |
           npm install --no-save --package-lock=false --ignore-scripts lighthouse@12.8.2
@@ -59,6 +61,19 @@ jobs:
               npx lighthouse http://127.0.0.1:4321/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/$profil-$mesure.json" --quiet
             done
           done
+      - name: Seuil strict Lighthouse 98 sur les six essais
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            let ok=true;
+            for(const p of ["mobile","desktop"]) for(let i=1;i<=3;i++){
+              const r=JSON.parse(fs.readFileSync("recette-lighthouse/"+p+"-"+i+".json"));
+              const score=r.categories.performance.score*100;
+              console.log(p,i,score);
+              if(score<98) ok=false;
+            }
+            if(!ok) process.exitCode=1;
+          '
       - uses: actions/upload-artifact@v4
         if: always()
         with:
