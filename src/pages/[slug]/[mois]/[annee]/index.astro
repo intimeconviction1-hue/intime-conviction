@@ -1,4 +1,5 @@
 ---
+import { liensRepere } from '../../../../lib/parcours-seo.mjs';
 import { signatureRedaction } from '../../../../lib/diffusion.mjs';
 import { DOSSIERS, dossiersPourArticle, referencesPourDossier } from '../../../../lib/dossiers.mjs';
 import { lireVeille } from '../../../../lib/veille.mjs';
@@ -106,6 +107,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <a href="/rubrique/cours-du-jour/#articles-redaction">Découvrir les dernières actualités judiciaires du journal</a>
       </aside>
     )}
+    {data.verificationEnCours !== true && liensRepere(data.slug).length > 0 && <nav class="retour-archives" aria-label="Repères pour comprendre la justice">{liensRepere(data.slug).map(lien => <a href={lien.href}>{lien.label}</a>)}</nav>}
     <nav class="retour-archives" aria-label="Parcourir les dossiers et les archives">
       {redaction && data.rubrique === 'l-expose' && <a href="/dossiers/">Les dossiers de la rédaction</a>}
       {dossiers.map(dossier => <a href={`/dossiers/${dossier.slug}/`}>Suivre le dossier · {dossier.titre}</a>)}
