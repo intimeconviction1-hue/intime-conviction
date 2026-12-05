@@ -41,12 +41,13 @@ export const archivesSEO = Object.freeze([
   "/proces-des-braquages-30-ans-requis-contre-boulahfa-il-en-ecope-de-la-moitie/05/2009/",
   "/le-jeune-homme-de-bonne-famille-juge-pour-assassinat/04/2009/"
 ]);
-const selection = new Set(archivesSEO);
+import lot4 from './seo-lot4-metadonnees.json' with { type: 'json' };
+const selection = new Set([...archivesSEO,...lot4.map(r=>r.path)]);
 export function liensArchivesSEO(path) {
   if (!selection.has(path)) return [];
   return [{href:'/comprendre/',label:'Comprendre la justice criminelle aujourd’hui'},{href:'/jurisprudence/',label:'Consulter les repères de jurisprudence'}];
 }
 
 import rows from './seo-lot3-metadonnees.json' with { type: 'json' };
-const metadata = new Map(rows.map(row=>[row.path,row]));
+const metadata = new Map([...rows,...lot4].map(row=>[row.path,row]));
 export const seoArchive = path => metadata.get(path) ?? null;
