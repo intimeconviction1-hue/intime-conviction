@@ -36,6 +36,7 @@ jobs:
           repository: intimeconviction1-hue/intime-conviction-articles
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
+          ref: main
 
       - name: Identifier la version éditoriale publiée
         run: |
