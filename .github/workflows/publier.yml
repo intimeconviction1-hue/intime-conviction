@@ -48,6 +48,10 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Prévalider le fonds rédactionnel avant compilation
+        run: node scripts/prevalider-articles.mjs
+        env:
+          IC_ARTICLES: articles-prives/articles
 
       - run: npm test
 
