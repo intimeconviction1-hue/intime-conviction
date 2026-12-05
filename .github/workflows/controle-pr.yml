@@ -97,6 +97,15 @@ jobs:
           IC_ARTICLES: articles-prives/articles
           IC_VEILLE: articles-prives/veille-alertes.json
           IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Préparer les 50 archives SEO supplémentaires
+        run: python3 scripts/preparer-seo-lot4.py
+      - name: Conserver la sélection du lot 4
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-candidats-50
+          path: seo-candidats-50.json
+          if-no-files-found: warn
       - name: Auditer les 100 URL SEO dans le site construit
         run: python3 scripts/verifier-seo-public.py --all --local
       - name: Conserver le rapport SEO local
