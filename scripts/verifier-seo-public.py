@@ -1,4 +1,4 @@
-import json, urllib.request, urllib.parse, concurrent.futures, re
+import sys, json, urllib.request, urllib.parse, concurrent.futures, re
 from html.parser import HTMLParser
 from pathlib import Path
 ORIGIN = "https://www.intimeconviction.fr"
@@ -42,9 +42,10 @@ def check(row):
         if len(articles)!=1: errors.append("JSON-LD Article")
         elif any(not articles[0].get(k) for k in ("headline","datePublished","author","publisher","image")): errors.append("JSON-LD champs")
         if any(isinstance(s,dict) and s.get("invalid") for s in p.schemas): errors.append("JSON-LD invalide")
-        label="Repères pour comprendre la justice" if row["lot"]==1 else "Repères judiciaires territoriaux"
+        label="Repères pour comprendre la justice" if row["lot"]==1 else ("Repères judiciaires territoriaux" if row["lot"]==2 else "Repères de lecture des archives")
         out["links"]=[href for nav,href in p.links if nav==label]
         if not out["links"]: errors.append("maillage absent")
+        if row["lot"]==3 and set(out["links"])!={"/comprendre/","/jurisprudence/"}: errors.append("maillage archives incomplet")
         for href in out["links"]:
             dest=urllib.parse.urljoin(url,href); target,fragment=urllib.parse.urldefrag(dest)
             if not target.startswith(ORIGIN+"/"): errors.append("maillage externe"); continue
@@ -55,10 +56,12 @@ def check(row):
     except Exception as e: errors.append("fetch: "+str(e))
     return out
 rows=json.loads(Path("scripts/seo-public-60.json").read_text())
-assert len(rows)==len({r["path"] for r in rows})==60
+expected=100 if "--all" in sys.argv else 60
+if expected==100: rows+=json.loads(Path("src/lib/seo-lot3-metadonnees.json").read_text())
+assert len(rows)==len({r["path"] for r in rows})==expected
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,rows))
 report={"total":len(results),"ok":sum(not r["errors"] for r in results),"results":results}
 Path("audit-seo-public.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
 for r in results: print(r["url"], "OK" if not r["errors"] else "; ".join(r["errors"]))
 print("BILAN",report["ok"],"/",report["total"])
-raise SystemExit(0 if report["ok"]==60 else 1)
+raise SystemExit(0 if report["ok"]==expected else 1)
