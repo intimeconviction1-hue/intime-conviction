@@ -219,7 +219,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     {imagePartage && dimensionsImage?.width && <meta property="og:image:width" content={String(dimensionsImage.width)} />}
     {imagePartage && dimensionsImage?.height && <meta property="og:image:height" content={String(dimensionsImage.height)} />}
     {imagePartage && <meta property="og:image:alt" content={image ? imageAlt : "Fronton d'une cour d'assises"} />}
-    {article && !noindex && <script type="application/ld+json" set:html={jsonLd(donneesArticle({article,canonique:canonique.href,image:imageStructuree,description,site:Astro.site,noindex}))} />}
+    {article && !noindex && <script type="application/ld+json" set:html={jsonLd(donneesArticle({article,canonique:canonique.href,image:imageStructuree,description:prioriteLot3 ? descriptionRecherche : description,site:Astro.site,noindex}))} />}
     <meta name="twitter:site" content="@IntimeConv" />
     <meta name="twitter:card" content={imagePartage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={titreComplet} />
