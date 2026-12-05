@@ -260,6 +260,10 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   .ouverture, .surface-lecture { background: var(--papier-journal); color: var(--encre-journal); }
   .ouverture-interieur { padding-top: clamp(1.2rem, 3vw, 2.75rem); }
   .journal-corps { padding-bottom: 3rem; }
+  /* Limiter le calcul de mise en page initial des sections éloignées de la Une. */
+  @supports (content-visibility: auto) {
+    .greffe-accueil, .videos-accueil, .univers, .outils-accueil { content-visibility: auto; contain-intrinsic-size: auto 420px; }
+  }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
   .une-entete { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: .9rem; border-bottom: 1px solid var(--filet-journal); }
   .une-entete h2 { margin: 0; padding: 0 0 .2rem; font: 630 clamp(2.55rem, 5.6vw, 5rem)/1 var(--serif); letter-spacing: -.065em; }
