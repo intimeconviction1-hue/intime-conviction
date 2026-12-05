@@ -97,6 +97,15 @@ jobs:
           IC_ARTICLES: articles-prives/articles
           IC_VEILLE: articles-prives/veille-alertes.json
           IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Auditer les 100 URL SEO dans le site construit
+        run: python3 scripts/verifier-seo-public.py --all --local
+      - name: Conserver le rapport SEO local
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-seo-local-100
+          path: audit-seo-local.json
+          if-no-files-found: warn
       - name: Contrôler les illustrations de la dernière édition réellement construite
         if: github.head_ref == 'amelioration/mobile-phototheque-globale' || github.ref_name == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'main'
         run: node scripts/controle-publication.mjs dist
