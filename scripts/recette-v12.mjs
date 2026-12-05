@@ -8,13 +8,16 @@ await mkdir('recette-v12',{recursive:true});
 const browser=await chromium.launch({args:['--no-sandbox']});
 try {
  for(const width of [360,390,768,1024,1440,1920]){
-  const page=await browser.newPage({viewport:{width,height:900}});
+  const context=await browser.newContext({viewport:{width,height:900}});
+  const page=await context.newPage();
   for(const path of ['/','/agenda/','/carte/','/app/']){
    const response=await page.goto(base+path,{waitUntil:'load'});
    check(width+path+' HTTP',response?.ok());
    check(width+path+' overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   try {
    const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
    check(width+path+' axe',!axe.violations.length,axe.violations.map(v=>({id:v.id,impact:v.impact,targets:v.nodes.map(n=>n.target)})));
+   } catch(error) { check(width+path+' axe',false,String(error)); }
    await page.keyboard.press('Tab');
    check(width+path+' clavier',await page.evaluate(()=>document.activeElement!==document.body));
    if(path==='/agenda/'){
@@ -30,7 +33,7 @@ try {
     check(width+' images alt',await page.locator('img:not([alt])').count()===0);
    }
   }
-  await page.close();
+  await context.close();
  }
  for(const path of ['/robots.txt','/sitemap.xml','/news-sitemap.xml']){
   const r=await fetch(base+path);
