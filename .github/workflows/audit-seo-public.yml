@@ -1,0 +1,19 @@
+name: Audit SEO public 60 URL
+on:
+  push:
+    branches: [amelioration/a3-5-9-audit-public]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/verifier-seo-public.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-seo-public-60
+          path: audit-seo-public.json
