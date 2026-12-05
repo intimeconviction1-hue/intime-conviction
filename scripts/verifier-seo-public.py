@@ -26,6 +26,10 @@ class Page(HTMLParser):
             try: self.schemas.append(json.loads(self.buf))
             except ValueError: self.schemas.append({"invalid":True})
 def fetch(url):
+    if "--local" in sys.argv:
+        path = urllib.parse.urlsplit(url).path
+        p = Page(); p.feed((Path("dist") / path.lstrip("/") / "index.html").read_text(encoding="utf-8"))
+        return 200, url, p
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
         p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
 def check_schema(article, lot):
@@ -66,6 +70,8 @@ def check(row):
             schema_errors, schema_warnings = check_schema(articles[0], row["lot"])
             errors.extend(schema_errors)
             out["warnings"] = schema_warnings
+            if row["lot"] == 3 and articles[0].get("description") != row["description"]:
+                errors.append("JSON-LD description historique")
         if any(isinstance(s,dict) and s.get("invalid") for s in p.schemas): errors.append("JSON-LD invalide")
         label="Repères pour comprendre la justice" if row["lot"]==1 else ("Repères judiciaires territoriaux" if row["lot"]==2 else "Repères de lecture des archives")
         out["links"]=[href for nav,href in p.links if nav==label]
@@ -90,7 +96,7 @@ if expected==100: rows+=json.loads(Path("src/lib/seo-lot3-metadonnees.json").rea
 assert len(rows)==len({r["path"] for r in rows})==expected
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,rows))
 report={"total":len(results),"ok":sum(not r["errors"] for r in results),"results":results}
-Path("audit-seo-public.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+Path("audit-seo-local.json" if "--local" in sys.argv else "audit-seo-public.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
 for r in results: print(r["url"], "OK" if not r["errors"] else "; ".join(r["errors"]))
 print("BILAN",report["ok"],"/",report["total"])
 print("Archives avec renseignements non documentés:",sum(bool(r.get("warnings")) for r in results))
