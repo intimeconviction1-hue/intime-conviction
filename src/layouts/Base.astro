@@ -9,6 +9,7 @@ import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-fr
 import { tousLesArticles } from '../lib/articles.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
+import { seoLocal } from '../lib/seo-lot2.mjs';
 
 const { titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
@@ -53,7 +54,8 @@ const titresRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "Basse-Terre : Yordan Arron retire son appel à l’audience"
 };
 const cleArticle = cheminCanonique.split('/').filter(Boolean)[0];
-const titreRecherche = titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
+const prioriteLot2 = article && !noindex ? seoLocal(cheminCanonique) : null;
+const titreRecherche = prioriteLot2?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
 // Ne jamais couper une phrase judiciaire au milieu : garder un extrait complet
 // si aucune phrase autonome suffisamment informative ne tient dans la cible.
 const descriptionsRecherche = {
@@ -93,6 +95,7 @@ const descriptionsRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "À Basse-Terre, Yordan Arron retire son appel à l’ouverture de l’audience prévue pour rejuger deux séries de violences sur des nourrissons."
 };
 const descriptionRecherche = (() => {
+  if (prioriteLot2) return prioriteLot2.description;
   if (descriptionSeo) return descriptionSeo;
   if (Object.hasOwn(descriptionsRecherche, cleArticle) && (article || cheminCanonique === '/' + cleArticle + '/')) return descriptionsRecherche[cleArticle];
   if (description.length <= 160) return description;
