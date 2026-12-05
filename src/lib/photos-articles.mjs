@@ -63,6 +63,10 @@ const photoAssisesParis = {
 
 // Lier les photos au lieu évoqué dans l’article, indépendamment de sa position.
 export const photosArticles = {
+  '/monceaux-extorsion-verdict-assises-oise/12/2026/': { ...photoAssisesParis, lieu: 'Illustration générique : salle Voltaire à Paris, hors audience de Beauvais' },
+  '/rennes-assises-meurtre-tentative-decembre-2026/12/2026/': { ...photoPalaisBlois, lieu: 'Illustration générique : palais de justice de Blois, et non de Rennes' },
+  '/dijon-assises-appel-decembre-2026/12/2026/': { ...photoPalaisAix, lieu: 'Illustration générique : palais Verdun à Aix-en-Provence, et non de Dijon' },
+
   '/salon-provence-nassim-el-hani-assises/12/2026/': photoPalaisAix,
   '/bordeaux-saint-genes-proces-delignac/11/2026/': illustrationAssises,
   '/ardennes-bernard-pallot-acquittement-appel/11/2026/': { ...illustrationNeutre, image: croquisCodeRosiers, source: croquisCodeRosiers.src, lienLicence: croquisCodeRosiers.src, lieu: 'Code de procédure pénale · Illustration générique, hors audience' },
