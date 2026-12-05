@@ -106,13 +106,13 @@ jobs:
           name: seo-candidats-50
           path: seo-candidats-50.json
           if-no-files-found: warn
-      - name: Auditer les 100 URL SEO dans le site construit
-        run: python3 scripts/verifier-seo-public.py --all --local
+      - name: Auditer les 150 URL SEO dans le site construit
+        run: python3 scripts/verifier-seo-public.py --150 --local
       - name: Conserver le rapport SEO local
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: audit-seo-local-100
+          name: audit-seo-local-150
           path: audit-seo-local.json
           if-no-files-found: warn
       - name: Contrôler les illustrations de la dernière édition réellement construite
