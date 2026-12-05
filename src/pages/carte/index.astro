@@ -61,8 +61,8 @@ const cartouche="CARTE ÉDITORIALE / FRANCE MÉTROPOLITAINE";
           <path d={contours} fill="#fff" stroke="#151718" strokeWidth=".85" strokeLinejoin="round"/>
           <g class="map-points">
             {points.map((p,i)=>(
-              <a href={'#lieu-'+p.id} data-dossier={p.dossier} class="map-point" aria-labelledby={'point-num-'+p.id+' point-ville-'+p.id}>
-                <title>{p.ville} · {p.juridiction} · {p.dossierTitre}</title>
+              <a href={'#lieu-'+p.id} data-dossier={p.dossier} class="map-point" aria-label={p.ville+' · '+p.juridiction+' · '+p.dossierTitre+' '+String(i+1).padStart(2,'0')+' '+p.ville.toUpperCase()}>
+                
                 <line class="liaison-point" x1={p.x} y1={p.y} x2={p.x+etiquettes[p.id].dx*.75} y2={p.y+etiquettes[p.id].dy*.75}/>
                 <circle class="cible-point" cx={p.x} cy={p.y} r="5.4"/>
                 <circle class="halo" cx={p.x} cy={p.y} r="3.1" fill="#a12c39" stroke="#151718" strokeWidth=".5"/>
