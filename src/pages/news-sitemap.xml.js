@@ -6,6 +6,8 @@ export async function GET({ site }) {
   const limite = Date.now() - DEUX_JOURS;
   const articles = (await articlesADiffuser())
     .filter(article => article.rubrique === 'cours-du-jour' && article.date.getTime() >= limite)
+    .sort((a,b) => b.date.getTime() - a.date.getTime())
+    .filter((article, index, liste) => liste.findIndex(a => a.chemin === article.chemin) === index)
     .slice(0, 1000);
   const urls = articles.map(article => `<url>
     <loc>${xml(new URL(article.chemin, site).href)}</loc>
