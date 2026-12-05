@@ -544,6 +544,31 @@
       "bufferPostId": "6b135aec553e4aa09cd1fdf2",
       "queuedAt": "2026-12-05T00:29:32.657Z",
       "fingerprint": "eeb7fb4647dea39699a54ed30b7f9e4f407aa2d4fd4bdd322e5d86bce76e6bd8"
+    },
+    "ea7099feca9a69c4a69fccf46db096ecf282a42f10f2225d7f6f71b126dd693c": {
+      "bufferPostId": "6b135ce37dfe7571aa13bbd5",
+      "queuedAt": "2026-12-05T00:37:55.854Z",
+      "fingerprint": "15e1c23163831163fa6cd03618e4559cd0fc73979412e1476f7cc83347ad704b"
+    },
+    "274c1c8562e34472e95898be7737e62fbe047fba894ca9c3c21fb54461d44370": {
+      "bufferPostId": "6b135ce4553e4aa09cd2e8d0",
+      "queuedAt": "2026-12-05T00:37:56.527Z",
+      "fingerprint": "325d9b699716fe138542f302e990fa841f3b5aab979b3452c138d93b6f3be3d7"
+    },
+    "73c0655e92fe7e5bd4cb4f22e819994b66b278b422d7eb1ea3d00471acc7f53c": {
+      "bufferPostId": "6b135ce5553e4aa09cd2e92d",
+      "queuedAt": "2026-12-05T00:37:57.272Z",
+      "fingerprint": "78d34d775c9a1f4f09653c1a7a87fe701459d462a160f85daa4f850b8e61ab0c"
+    },
+    "c8710d90038700f2eac9eb211d29c797d0fe15a7031e472c8dffd9224cb1eea6": {
+      "bufferPostId": "6b135ce5a9e9f3efc0e8bcee",
+      "queuedAt": "2026-12-05T00:37:57.964Z",
+      "fingerprint": "018de10f7bf5a224847a55eb6460e42112819709669f8b598f8fadf3b8b0fe85"
+    },
+    "a97c39306c0722fb2b53c143609980e2048667b7ea90597416b4427bb25c17fc": {
+      "bufferPostId": "6b135ce6791eaf0af2388c00",
+      "queuedAt": "2026-12-05T00:37:58.628Z",
+      "fingerprint": "34809c3cf87afc19cc9e6c7aa2b008dc462000e4309564e60c820aee7adfea6b"
     }
   },
   "updatesSince": "2026-11-20T00:00:00+01:00"
