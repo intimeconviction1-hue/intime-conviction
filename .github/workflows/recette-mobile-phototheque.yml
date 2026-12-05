@@ -109,7 +109,21 @@ jobs:
             }
             fs.writeFileSync("recette-lighthouse/comparaison.json",JSON.stringify(result,null,2));
           '
+      - name: Recette générale V12
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2 @axe-core/playwright
+          node scripts/recette-v12.mjs
+      - name: Audit des dépendances de production
+        if: always()
+        run: npm audit --omit=dev --audit-level=high
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recette-v12
+          path: recette-v12/
+          if-no-files-found: warn
       - name: Seuil strict Lighthouse 98 sur les six essais
+        if: always()
         run: |
           node --input-type=module -e '
             import fs from "node:fs";
