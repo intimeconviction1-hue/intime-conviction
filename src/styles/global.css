@@ -141,8 +141,8 @@ button,input,select { font:inherit; }button { cursor:pointer; min-height:44px; b
   --pied-texte:#f8f8f4;
   --pied-2:#b4b7b5;
   --pied-survol:#ffe100;
-  --serif:'Libre Franklin Variable','Arial Black',Arial,sans-serif;
-  --sans:'Libre Franklin Variable','Arial Black',Arial,sans-serif;
+  --serif:'Newsreader Variable',Georgia,'Times New Roman',serif;
+  --sans:'Libre Franklin Variable','Helvetica Neue',Arial,sans-serif;
   --mesure:47rem;
   --large:94rem;
   color-scheme:light;
@@ -310,17 +310,18 @@ a.pied-nom{padding-block:1px}
 .passerelle-archives a,.sous-titre>a{padding-block:3px}
 
 :root {
-  --papier-journal: #fcfaf6;
-  --surface-journal: #f1efeb;
-  --anthracite-journal: #252628;
-  --encre-journal: #242426;
-  --rouge-journal: #c31824;
+  --papier-journal: #F7F3ED;
+  --surface-journal: #EEE8DF;
+  --anthracite-journal: #17171A;
+  --encre-journal: #291C20;
+  --rouge-journal: #801D32;
+  --pierre-journal: #C6B89F;
   --filet-journal: #d9d5ce;
   --papier: var(--papier-journal);
   --encre: var(--encre-journal);
   --rouge: var(--rouge-journal);
   --action: var(--rouge-journal);
-  --action-survol: #a30d18;
+  --action-survol: #68172A;
   --filet: var(--filet-journal);
 }
 
