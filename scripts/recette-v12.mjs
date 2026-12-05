@@ -16,7 +16,7 @@ try {
    check(width+path+' overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    try {
    const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
-   check(width+path+' axe',!axe.violations.length,axe.violations.map(v=>({id:v.id,impact:v.impact,targets:v.nodes.map(n=>n.target)})));
+   check(width+path+' axe',!axe.violations.length,axe.violations.map(v=>({id:v.id,impact:v.impact,targets:v.nodes.map(n=>n.target),nodes:v.nodes.map(n=>({html:n.html,any:n.any,all:n.all,none:n.none,failureSummary:n.failureSummary}))})));
    } catch(error) { check(width+path+' axe',false,String(error)); }
    await page.keyboard.press('Tab');
    check(width+path+' clavier',await page.evaluate(()=>document.activeElement!==document.body));
@@ -26,6 +26,11 @@ try {
     check(width+' agenda filtre',await page.locator('[data-agenda-ligne][data-nature="role"]:visible').count()===0);
    }
    if(path==='/carte/'){
+    const session=await context.newCDPSession(page);
+    const tree=await session.send('Accessibility.getFullAXTree');
+    const points=await page.locator('.map-point').evaluateAll(es=>es.map(e=>({html:e.outerHTML,text:e.textContent,aria:e.getAttribute('aria-label'),labels:[...e.querySelectorAll('text')].map(t=>t.textContent)})));
+    await writeFile('recette-v12/axe-svg-'+width+'.json',JSON.stringify({points,links:tree.nodes.filter(n=>n.role?.value==='link').map(n=>({name:n.name,backendDOMNodeId:n.backendDOMNodeId}))},null,2));
+    await session.detach();
     check(width+' carte répertoire',await page.locator('#geo-list [data-geo-id]').count()>0);
     check(width+' carte statut',await page.locator('#geo-map-status').count()===1);
     const region=page.locator('.geo-controls select').first();
