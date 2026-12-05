@@ -13,7 +13,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: read
@@ -22,10 +22,44 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  version:
+    runs-on: ubuntu-24.04
+    outputs:
+      editorial: ${{ steps.version.outputs.editorial }}
+      cache_key: ${{ steps.version.outputs.cache_key }}
+      deja_publie: ${{ steps.memoire.outputs.cache-hit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          ref: main
+      - name: Identifier le couple de versions
+        id: version
+        shell: bash
+        run: |
+          set -euo pipefail
+          editorial="$(git -C articles-prives rev-parse HEAD)"
+          [[ "$editorial" =~ ^[0-9a-f]{40}$ ]]
+          echo "editorial=$editorial" >> "$GITHUB_OUTPUT"
+          echo "cache_key=publication-validee-v1-${GITHUB_SHA}-$editorial" >> "$GITHUB_OUTPUT"
+      - name: Vérifier si ce couple a déjà passé la recette publique
+        id: memoire
+        uses: actions/cache/restore@v4
+        with:
+          path: .publication-validee
+          key: ${{ steps.version.outputs.cache_key }}
+          lookup-only: true
+      - name: Résumer la décision
+        run: |
+          echo "Couple déjà validé : ${{ steps.memoire.outputs.cache-hit }}" >> "$GITHUB_STEP_SUMMARY"
   construire:
+    needs: version
+    if: needs.version.outputs.deja_publie != 'true'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
@@ -36,7 +70,7 @@ jobs:
           repository: intimeconviction1-hue/intime-conviction-articles
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
-          ref: main
+          ref: ${{ needs.version.outputs.editorial }}
 
       - name: Identifier la version éditoriale publiée
         run: |
@@ -223,7 +257,8 @@ jobs:
           retention-days: 1
 
   publier:
-    needs: construire
+    needs: [version, construire]
+    if: needs.construire.result == 'success'
     runs-on: ubuntu-24.04
     environment:
       name: github-pages
@@ -348,3 +383,11 @@ jobs:
           path: controle-public/rapport.json
           if-no-files-found: warn
           retention-days: 7
+
+      - name: Mémoriser uniquement une publication intégralement vérifiée
+        run: |
+          printf '%s\n' 'validation publique réussie' > .publication-validee
+      - uses: actions/cache/save@v4
+        with:
+          path: .publication-validee
+          key: ${{ needs.version.outputs.cache_key }}
