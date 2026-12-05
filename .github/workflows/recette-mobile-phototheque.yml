@@ -47,6 +47,25 @@ jobs:
           nohup npx astro preview --host 127.0.0.1 >/tmp/astro-preview.log 2>&1 &
           for i in $(seq 1 30); do curl -fs http://127.0.0.1:4321/ >/dev/null && break; sleep 2; done
           node scripts/recette-manchette-mobile.mjs
+      - name: Lighthouse mobile et desktop (3 mesures par profil)
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts lighthouse@12.8.2
+          mkdir -p recette-lighthouse
+          export CHROME_PATH="$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")"
+          for profil in mobile desktop; do
+            for mesure in 1 2 3; do
+              preset=()
+              if [ "$profil" = desktop ]; then preset=(--preset=desktop); fi
+              npx lighthouse http://127.0.0.1:4321/ "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --output=json --output-path="recette-lighthouse/$profil-$mesure.json" --quiet
+            done
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recette-lighthouse
+          path: recette-lighthouse/
+          retention-days: 7
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
