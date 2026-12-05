@@ -10,3 +10,21 @@ test('la rotation équilibre les illustrations de même pertinence',()=>{const r
 test('conserve les affectations déjà valides',()=>assert.equal(choisirPhotos([article('/1/')],catalogue,droits,{'/1/':{image:'b'}}).selections['/1/'].image,'b'));
 test('exclut les droits non vérifiés et les images réservées',()=>assert.deepEqual(choisirPhotos([article('/1/')],catalogue,droits,{},['a','b']).manquants,['/1/']));
 test('une photo de juridiction ne sert pas à une affaire située ailleurs',()=>assert.deepEqual(choisirPhotos([article('/1/','Paris')],catalogue,{c:droits.c}).manquants,['/1/']));
+
+test('évite une utilisation récente à pertinence égale même si le total historique est inférieur',()=>{
+ const h={'/recent/':{image:'a',date:'2026-11-25'},'/ancien1/':{image:'b',date:'2025-01-01'},'/ancien2/':{image:'b',date:'2025-02-01'}};
+ assert.equal(choisirPhotos([article('/1/')],catalogue,droits,h).selections['/1/'].image,'b');
+});
+test('la pertinence exacte demeure prioritaire malgré une utilisation récente',()=>{
+ assert.equal(choisirPhotos([article('/1/','Douai')],catalogue,droits,{'/recent/':{image:'c',date:'2026-11-25'}}).selections['/1/'].image,'c');
+});
+test('diversifie les catégories à pertinence et fréquence égales',()=>{
+ const photos=[{image:'a',statut:'unique',categorie:'frontons'},{image:'b',statut:'unique',categorie:'frontons'},{image:'e',statut:'unique',categorie:'architecture'}];
+ const r=choisirPhotos([article('/1/'),article('/2/')],photos,{a:droit,b:droit,e:droit});
+ assert.equal(r.selections['/1/'].image,'a');
+ assert.equal(r.selections['/2/'].image,'e');
+});
+test('préserve une attribution explicite déjà admissible malgré la rotation',()=>{
+ const h={'/1/':{image:'a',date:'2026-11-25'}};
+ assert.equal(choisirPhotos([article('/1/')],catalogue,droits,h).selections['/1/'].image,'a');
+});
