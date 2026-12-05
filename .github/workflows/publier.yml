@@ -391,3 +391,37 @@ jobs:
         with:
           path: .publication-validee
           key: ${{ needs.version.outputs.cache_key }}
+
+  bilan:
+    if: always()
+    needs: [version, construire, publier]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: bilan-production-editoriale
+          path: audit-production
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: manifeste-publications-${{ github.run_attempt }}
+          path: controle-quotidien
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: controle-public-quotidien
+          path: controle-public
+      - name: Consolider les résultats sans exposer les articles privés
+        run: node scripts/bilan-quotidien.mjs
+        env:
+          IC_ETAPES: '{"version":"${{ needs.version.result }}","construction":"${{ needs.construire.result }}","publication":"${{ needs.publier.result }}"}'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tableau-de-bord-quotidien
+          path: bilan-quotidien/rapport.json
+          retention-days: 30

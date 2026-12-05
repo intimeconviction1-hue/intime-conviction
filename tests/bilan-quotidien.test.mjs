@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {consolider} from '../scripts/bilan-quotidien.mjs';
+const date='2026-12-05';
+const paths=Array.from({length:5},(_,i)=>'/a'+i+'/');
+const production={jours:[{date,nombre:5}]};
+const manifest={date,paths};
+const publications={date,articles:paths.map(p=>({url:'https://www.intimeconviction.fr'+p,http:200,ok:true,canonical_ok:true,image_ok:true,sitemap:true,accueil:true}))};
+test('cinq publications vérifiées',()=>{const r=consolider({date,production,manifest,publications});assert.equal(r.publiesVerifies,5);assert.equal(r.objectifConfirme,true);});
+test('rapport absent ne vaut pas zéro',()=>assert.equal(consolider({date,production}).publiesVerifies,null));
+test('image inaccessible',()=>{const p=structuredClone(publications);p.articles[0].image_ok=false;const r=consolider({date,production,manifest,publications:p});assert.equal(r.publiesVerifies,4);assert.ok(r.anomalies.some(a=>a.code==='image_ok_invalide'));});
+test('doublon ne gonfle pas le total',()=>{const p=structuredClone(publications);p.articles.push(p.articles[0]);assert.equal(consolider({date,production,manifest,publications:p}).publiesVerifies,5);});
+test('édition précédente exclue',()=>assert.equal(consolider({date,production,manifest,publications:{...publications,date:'2026-12-04'}}).publiesVerifies,null));
+test('échec de construction signalé',()=>assert.ok(consolider({date,etapes:{construction:'failure'}}).anomalies.some(a=>a.code==='etape_failure')));
