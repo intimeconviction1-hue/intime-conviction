@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { verifierArticle, verifierFonds } from '../scripts/prevalider-articles.mjs';
+import { RUBRIQUES } from '../src/lib/rubriques.mjs';
+const a={titre:'Article',titreSeo:'Titre',descriptionSeo:'Description',slug:'article',date:'2026-12-05',chemin:'/article/12/2026/',rubrique:RUBRIQUES[0].slug,anciennesCategories:[],auteur:'Rédaction',extrait:'Extrait',mots:12,html:'<p>Texte</p>'};
+test('article valide',()=>assert.deepEqual(verifierArticle(a),[]));
+test('limites SEO',()=>{assert.equal(verifierArticle({...a,titreSeo:'x'.repeat(70)}).length,0);assert.match(verifierArticle({...a,titreSeo:'x'.repeat(71)}).join(),/titreSeo/);assert.match(verifierArticle({...a,descriptionSeo:'x'.repeat(201)}).join(),/descriptionSeo/);});
+test('date impossible',()=>assert.match(verifierArticle({...a,date:'2026-02-30'}).join(),/date/));
+test('champs requis et slug',()=>{assert.match(verifierArticle({...a,html:undefined,slug:'a/b'}).join(),/html/);assert.match(verifierArticle({...a,slug:'a/b'}).join(),/slug/);});
+test('doublons et JSON illisible',async()=>{const d=await mkdtemp(join(tmpdir(),'ic-prevalidation-'));try{await writeFile(join(d,'a.json'),JSON.stringify(a));await writeFile(join(d,'b.json'),JSON.stringify(a));await writeFile(join(d,'c.json'),'{');const r=await verifierFonds(d);assert.equal(r.nombre,3);assert.equal(r.erreurs.length,3);}finally{await rm(d,{recursive:true,force:true});}});
+test('fonds vide',async()=>{const d=await mkdtemp(join(tmpdir(),'ic-prevalidation-'));try{assert.equal((await verifierFonds(d)).erreurs.length,1);}finally{await rm(d,{recursive:true,force:true});}});

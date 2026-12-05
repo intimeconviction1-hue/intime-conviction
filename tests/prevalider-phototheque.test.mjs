@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { verifierRegistres, verifierPhototheque } from '../scripts/prevalider-phototheque.mjs';
+import { mkdtemp, mkdir, writeFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+const fixture=()=>({attributions:{attributions:{article:{image:'a.webp',legende:'Archives'}}},selection:{images:[]},inventaire:{images:[{image:'a.webp',statut:'unique',largeur_origine:800,hauteur_origine:500}]},droits:{images:{'a.webp':{usageEditorial:true,creditCatalogue:'Fonds',autorisation:'Autorisation'}}}});
+test('registre valide',()=>assert.equal(verifierRegistres(fixture()).erreurs.length,0));
+test('droits refusés et crédit absent',()=>{const f=fixture();f.droits.images['a.webp']={usageEditorial:false};assert.equal(verifierRegistres(f).erreurs.length,3);});
+test('doublon rédaction presse',()=>{const f=fixture();f.selection.images=['a.webp'];assert.match(verifierRegistres(f).erreurs[0].message,/déjà réservée/);});
+test('dimensions invalides',()=>{const f=fixture();f.inventaire.images[0].largeur_origine=0;assert.match(verifierRegistres(f).erreurs[0].message,/dimensions/);});
+test('traversée de chemin',()=>{const f=fixture();f.attributions.attributions.article.image='../a.webp';assert.match(verifierRegistres(f).erreurs[0].message,/nom de fichier/);});
+test('fichier manquant',async()=>{const d=await mkdtemp(join(tmpdir(),'ic-photo-'));try{await mkdir(join(d,'images'));const f=fixture();for(const [k,v] of Object.entries(f))await writeFile(join(d,(k==='selection'?'selection-presse':k)+'.json'),JSON.stringify(v));const r=await verifierPhototheque(d,{decoder:false});assert.equal(r.erreurs.length,1);assert.match(r.erreurs[0].message,/non publiable/);}finally{await rm(d,{recursive:true,force:true});}});
