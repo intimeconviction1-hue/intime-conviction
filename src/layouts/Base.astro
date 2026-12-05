@@ -9,6 +9,9 @@ import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-fr
 import { tousLesArticles } from '../lib/articles.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
+import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
+import { prioritesSEO } from '../lib/priorites-seo.mjs';
+import { seoLocal } from '../lib/seo-lot2.mjs';
 
 const { titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
@@ -53,7 +56,9 @@ const titresRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "Basse-Terre : Yordan Arron retire son appel à l’audience"
 };
 const cleArticle = cheminCanonique.split('/').filter(Boolean)[0];
-const titreRecherche = titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
+const prioriteSEO = article && !noindex ? prioritesSEO[cleArticle] : undefined;
+const prioriteLot2 = article && !noindex ? seoLocal(cheminCanonique) : null;
+const titreRecherche = prioriteSEO?.titre || prioriteLot2?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
 // Ne jamais couper une phrase judiciaire au milieu : garder un extrait complet
 // si aucune phrase autonome suffisamment informative ne tient dans la cible.
 const descriptionsRecherche = {
@@ -93,6 +98,8 @@ const descriptionsRecherche = {
   "yordan-arron-basse-terre-desistement-appel": "À Basse-Terre, Yordan Arron retire son appel à l’ouverture de l’audience prévue pour rejuger deux séries de violences sur des nourrissons."
 };
 const descriptionRecherche = (() => {
+  if (prioriteSEO) return prioriteSEO.description;
+  if (prioriteLot2) return prioriteLot2.description;
   if (descriptionSeo) return descriptionSeo;
   if (Object.hasOwn(descriptionsRecherche, cleArticle) && (article || cheminCanonique === '/' + cleArticle + '/')) return descriptionsRecherche[cleArticle];
   if (description.length <= 160) return description;
@@ -207,22 +214,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     {imagePartage && dimensionsImage?.width && <meta property="og:image:width" content={String(dimensionsImage.width)} />}
     {imagePartage && dimensionsImage?.height && <meta property="og:image:height" content={String(dimensionsImage.height)} />}
     {imagePartage && <meta property="og:image:alt" content={image ? imageAlt : "Fronton d'une cour d'assises"} />}
-    {article && <script type="application/ld+json" set:html={JSON.stringify({
-      '@context':'https://schema.org',
-      '@type':article.type,
-      '@id':canonique.href+'#article',
-      headline:article.headline,
-      description,
-      datePublished:article.datePublished,
-      ...(article.dateModified ? { dateModified:article.dateModified } : {}),
-      ...(article.author ? { author:{'@type':article.authorType,name:article.author,...(article.authorType === 'Organization' ? {url:new URL('/ligne-editoriale/',Astro.site).href} : {})} } : {}),
-      publisher:{'@id':'https://www.intimeconviction.fr/#organisation'},
-      ...(imageStructuree ? {image:[imageStructuree]} : {}),
-      ...(article.section ? {articleSection:article.section} : {}),
-      mainEntityOfPage:canonique.href,
-      isAccessibleForFree:true,
-      inLanguage:'fr-FR'
-    })} />}
+    {article && !noindex && <script type="application/ld+json" set:html={jsonLd(donneesArticle({article,canonique:canonique.href,image:imageStructuree,description,site:Astro.site,noindex}))} />}
     <meta name="twitter:site" content="@IntimeConv" />
     <meta name="twitter:card" content={imagePartage ? 'summary_large_image' : 'summary'} />
     <meta name="twitter:title" content={titreComplet} />
@@ -249,7 +241,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       description,
       inLanguage:'fr-FR',
       isPartOf:{'@type':'WebSite','@id':'https://www.intimeconviction.fr/#site',name:'Intime Conviction',url:'https://www.intimeconviction.fr/'},
-      ...(article ? {mainEntity:{'@id':canonique.href+'#article'}} : {})
+      ...(article && !noindex ? {mainEntity:{'@id':canonique.href+'#article'}} : {})
     })} />
     <meta name="theme-color" content="#fcfaf6" />
     <link rel="manifest" href="/app.webmanifest" />
