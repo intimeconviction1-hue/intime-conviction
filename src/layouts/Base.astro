@@ -11,6 +11,7 @@ import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
 import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
 import { prioritesSEO } from '../lib/priorites-seo.mjs';
+import { seoLocal } from '../lib/seo-lot2.mjs';
 
 const { titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
@@ -56,7 +57,8 @@ const titresRecherche = {
 };
 const cleArticle = cheminCanonique.split('/').filter(Boolean)[0];
 const prioriteSEO = article && !noindex ? prioritesSEO[cleArticle] : undefined;
-const titreRecherche = prioriteSEO?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
+const prioriteLot2 = article && !noindex ? seoLocal(cheminCanonique) : null;
+const titreRecherche = prioriteSEO?.titre || prioriteLot2?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
 // Ne jamais couper une phrase judiciaire au milieu : garder un extrait complet
 // si aucune phrase autonome suffisamment informative ne tient dans la cible.
 const descriptionsRecherche = {
@@ -97,6 +99,7 @@ const descriptionsRecherche = {
 };
 const descriptionRecherche = (() => {
   if (prioriteSEO) return prioriteSEO.description;
+  if (prioriteLot2) return prioriteLot2.description;
   if (descriptionSeo) return descriptionSeo;
   if (Object.hasOwn(descriptionsRecherche, cleArticle) && (article || cheminCanonique === '/' + cleArticle + '/')) return descriptionsRecherche[cleArticle];
   if (description.length <= 160) return description;
