@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.ref_name == 'main' || startsWith(github.head_ref || github.ref_name, 'amelioration/v11-') || startsWith(github.head_ref || github.ref_name, 'amelioration/m03-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-3-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-4-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-5-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-6-') || (github.head_ref || github.ref_name) == 'amelioration/mobile-phototheque-globale' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-anti-doublons' || (github.head_ref || github.ref_name) == 'amelioration/controle-production-quotidienne' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-5-decembre') && 'main' || 'amelioration/chantier-11-bis-diagnostics' }}
+          ref: ${{ ((github.head_ref || github.ref_name) == 'redaction/photos-documentaires-5-decembre') && 'redaction/reecriture-5-decembre-2026' || (github.ref_name == 'main' || startsWith(github.head_ref || github.ref_name, 'amelioration/v11-') || startsWith(github.head_ref || github.ref_name, 'amelioration/m03-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-3-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-4-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-5-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-6-') || (github.head_ref || github.ref_name) == 'amelioration/mobile-phototheque-globale' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-anti-doublons' || (github.head_ref || github.ref_name) == 'amelioration/controle-production-quotidienne' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-5-decembre') && 'main' || 'amelioration/chantier-11-bis-diagnostics' }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
@@ -91,6 +91,14 @@ jobs:
         run: node scripts/preparer-illustrations.mjs
         env:
           IC_ARTICLES: articles-prives/articles
+      - name: Confirmer les trois nouvelles photos documentaires
+        if: github.head_ref == 'redaction/photos-documentaires-5-decembre'
+        run: |
+          set -euo pipefail
+          for photo in dijon-palais-justice-2014 rennes-cite-judiciaire-2010 vesoul-palais-justice-2011; do
+            test -s "public/illustrations-articles/${photo}.webp"
+            identify "public/illustrations-articles/${photo}.webp"
+          done
       - name: Construire le site complet sans publication ni collecte externe
         run: npx astro build
         env:
