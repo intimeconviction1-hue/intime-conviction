@@ -1,4 +1,8 @@
 ---
+import { seoLocal } from '../../../../lib/seo-lot2.mjs';
+import { DEPARTEMENTS_ASSISES } from '../../../../lib/guide-assises.mjs';
+import { SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER } from '../../../../lib/agenda-sessions.mjs';
+import { liensRepere } from '../../../../lib/parcours-seo.mjs';
 import { signatureRedaction } from '../../../../lib/diffusion.mjs';
 import { DOSSIERS, dossiersPourArticle, referencesPourDossier } from '../../../../lib/dossiers.mjs';
 import { lireVeille } from '../../../../lib/veille.mjs';
@@ -8,6 +12,7 @@ import { photoPourArticle } from '../../../../lib/photos-articles.mjs';
 import { allouerVisuels, indexerMaillage, relierAuGuide } from '../../../../lib/maillage.mjs';
 import ListeArticles from '../../../../components/ListeArticles.astro';
 import { rubrique } from '../../../../lib/rubriques.mjs';
+import { chapeauArticle, signalerSources } from '../../../../lib/presentation-article.mjs';
 import { corpsAffiche } from '../../../../lib/corps-article.mjs';
 import { provenanceVerifiee } from '../../../../lib/provenance-archives.mjs';
 import { formatArchiveVerifie } from '../../../../lib/formats-archives.mjs';
@@ -55,9 +60,14 @@ lienX.searchParams.set('via', 'IntimeConv');
 const archiveHistorique = data.date.getTime() < Date.now() - 365 * 86400000;
 
 const auteurIdentifie = provenance?.auteur ?? (signatureArchive.toLocaleLowerCase('fr') === 'intime conviction' ? null : (signatureArchive || null));
+const territoireSEO = seoLocal(data.chemin);
+const depSEO = DEPARTEMENTS_ASSISES.find(d=>d.code===territoireSEO?.departement);
+const agendaSEO = depSEO && [...SESSIONS_AGENDA,...AUDIENCES_A_RECONFIRMER].some(x=>x.departement===depSEO.departement);
+const chapeau = chapeauArticle(data);
+const contenu = signalerSources(data.verificationEnCours ? corpsAffiche(data.html, data.date) : relierAuGuide(corpsAffiche(data.html, data.date)));
 const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
 ---
-<Base cheminCanonique={data.chemin} image={photo?.image.src} imageAlt={photo?.lieu} titre={data.titre} titreSeo={data.titreSeo} description={data.extrait} descriptionSeo={data.descriptionSeo} rubriqueActive={data.rubrique} noindex={data.verificationEnCours === true} article={{ headline:data.titre,section:r.libelle,imageDimensions:photo ? {width:photo.image.width,height:photo.image.height} : undefined,datePublished:data.date.toISOString(),dateModified:data.dateMiseAJour?.toISOString(),author:auteurIdentifie, authorType:redaction ? 'Organization' : 'Person', type:redaction && data.rubrique === 'cours-du-jour' ? 'NewsArticle' : 'Article' }}>
+<Base cheminCanonique={data.chemin} image={photo?.image.src} imageAlt={photo?.lieu} titre={data.titre} titreSeo={data.titreSeo} description={data.extrait} descriptionSeo={data.descriptionSeo} rubriqueActive={data.rubrique} noindex={data.verificationEnCours === true} article={{ headline:data.titre,section:r.libelle,imageDimensions:photo ? {width:photo.image.width,height:photo.image.height} : undefined,imageCredit:photo?.auteur,imageLicence:photo?.lienLicence,datePublished:data.date.toISOString(),dateModified:data.dateMiseAJour?.toISOString(),author:auteurIdentifie, authorType:redaction ? 'Organization' : 'Person', type:redaction && data.rubrique === 'cours-du-jour' ? 'NewsArticle' : 'Article' }}>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context':'https://schema.org',
     '@type':'BreadcrumbList',
@@ -74,10 +84,11 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
   <article class="article">
     <p class="etiquette"><a href={`/rubrique/${r.slug}/`}>{r.libelle}</a></p>
     <h1>{data.titre}</h1>
+    {chapeau && <p class="chapeau-article">{chapeau}</p>}
     <p class="meta">
       <time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time>
       {/* Les corrections sont tracées dans dateModified des données structurées, sans second horodatage dans la signature éditoriale. */}
-      {auteurIdentifie && <> · {auteurIdentifie}</>}
+      {auteurIdentifie && <> · <span class="signature-article">{auteurIdentifie}</span></>}
       · {minutesDeLecture(data.mots)} min de lecture
     </p>
     {provenance && (
@@ -99,13 +110,15 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
         <figcaption>{photo.lieu} · <a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></figcaption>
       </figure>
     )}
-    <div class="corps" set:html={data.verificationEnCours ? corpsAffiche(data.html, data.date) : relierAuGuide(corpsAffiche(data.html, data.date))} />
+    <div class="corps" set:html={contenu} />
     {archiveHistorique && data.verificationEnCours !== true && (
       <aside class="passerelle-archives" aria-label="Actualité du journal">
         <span>POURSUIVRE LA LECTURE</span>
         <a href="/rubrique/cours-du-jour/#articles-redaction">Découvrir les dernières actualités judiciaires du journal</a>
       </aside>
     )}
+    {data.verificationEnCours !== true && liensRepere(data.slug).length > 0 && <nav class="retour-archives" aria-label="Repères pour comprendre la justice">{liensRepere(data.slug).map(lien => <a href={lien.href}>{lien.label}</a>)}</nav>}
+    {territoireSEO && data.verificationEnCours !== true && <nav class="retour-archives" aria-label="Repères judiciaires territoriaux"><a href="/annuaire/">Annuaire des juridictions judiciaires</a>{agendaSEO ? <a href={`/agenda/${depSEO.code}/`}>Calendrier judiciaire · {depSEO.departement}</a> : <a href="/agenda/">Calendrier judiciaire national</a>}</nav>}
     <nav class="retour-archives" aria-label="Parcourir les dossiers et les archives">
       {redaction && data.rubrique === 'l-expose' && <a href="/dossiers/">Les dossiers de la rédaction</a>}
       {dossiers.map(dossier => <a href={`/dossiers/${dossier.slug}/`}>Suivre le dossier · {dossier.titre}</a>)}
@@ -116,7 +129,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
 
   {modulesVisuels.map(({ titre, description, articles, imagesExclues }, index) => (
     <aside class="voisins" aria-labelledby={`maillage-${index}`}>
-      <div class="titre-section"><h2 id={`maillage-${index}`}>{titre}</h2>{description && <p>{description}</p>}</div>
+      <div class="titre-section"><span class="repere-lecture">À lire également</span><h2 id={`maillage-${index}`}>{titre}</h2>{description && <p>{description}</p>}</div>
       <ListeArticles articles={articles} rubriqueVisible={false} extraits={false} imagesExclues={imagesExclues} maillage={true} />
     </aside>
   ))}
@@ -136,7 +149,7 @@ boutonHorsLigne?.addEventListener('click', () => {
     const source = document.querySelector<HTMLElement>('.corps');
     if (!title || !source) throw new Error('Article indisponible');
     const article = document.querySelector<HTMLElement>('.article');
-    const sections = article?.querySelectorAll<HTMLElement>('.meta,.credit-archive,.format-archive,.photo-article figcaption,.corps') || [];
+    const sections = article?.querySelectorAll<HTMLElement>('.chapeau-article,.meta,.credit-archive,.format-archive,.photo-article figcaption,.corps') || [];
     const texte = Array.from(sections, el => el.innerText).join('\n\n');
     if (!texte || texte.length > 200000) throw new Error('Article trop volumineux');
     const url = location.pathname;
@@ -280,4 +293,16 @@ if(depuisApp&&reprise){
 :global(html.ic-mode-lecture.ic-lecture-sombre .article) :global(blockquote){background:#242427;color:#f4f0e9}
 :global(html.ic-mode-lecture.ic-lecture-sombre .article a){color:#ffb6bf}
 :global(html.ic-mode-lecture.ic-lecture-sombre .article select){background:#242427;color:#f4f0e9}
+
+/* V11.5 — lecture éditoriale : aucun contenu, crédit ni lien ajouté artificiellement. */
+.chapeau-article{margin:0 0 1.5rem;font:500 clamp(1.25rem,2.4vw,1.65rem)/1.42 var(--serif);color:var(--encre);text-wrap:pretty}
+.signature-article{font-weight:750;color:var(--encre)}
+.photo-article{margin:1.8rem 0 1.25rem}
+.photo-article figcaption{font-size:.8rem;line-height:1.5;padding:.35rem 0;border-bottom:1px solid var(--filet);overflow-wrap:anywhere}
+.corps :global([data-section="sources"]){border-top:1px solid var(--filet);padding-top:1.15rem;font:750 1.05rem/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--rouge)}
+.corps :global([data-section="sources"] + ul){font:450 .95rem/1.65 var(--sans)}
+.voisins{border-top:3px solid var(--rouge-journal);padding-top:1rem}
+.voisins .titre-section{display:block;margin-top:0}
+.repere-lecture{display:block;margin:0 0 .4rem;color:var(--rouge);font:750 .7rem/1.4 var(--sans);text-transform:uppercase;letter-spacing:.07em}
+@media(max-width:47.99rem){.chapeau-article{font-size:1.24rem;margin-bottom:1rem}.photo-article{margin:1.15rem 0}.voisins{margin-top:2.4rem}}
 </style>
