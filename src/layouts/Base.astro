@@ -692,7 +692,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       font: 650 clamp(.65rem, 1.1vw, .9rem)/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase;
     }
     .manchette-promesse { margin: .3rem 0 0; color: #a4121d; font: 700 .66rem/1.4 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
-    .manchette-credit { position: absolute; right: clamp(1.25rem,4vw,4rem); bottom: .45rem; color: #fff; background: #17191cdd; padding: .18rem .38rem; font: 500 .6rem/1.4 var(--sans); }
+    .manchette-credit { position: absolute; right: clamp(1.25rem,4vw,4rem); bottom: .45rem; color: #fff; background: #17191cdd; padding: .18rem .38rem; font: 500 .75rem/1.4 var(--sans); }
     .entete-accueil .bande-navigation { --rouge-journal: #c31824; --action-survol: #a4121d; border-top: 1px solid #d5cec5; background: #fcfaf6; }
     @media (max-width: 63.99rem) {
       .services-interieur { flex-wrap: wrap; gap: 0 .75rem; padding-block: .15rem; }
@@ -708,7 +708,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .manchette-identite { width: 77%; }
       .entete-accueil .manchette-identite .marque a { font-size: clamp(2rem, 7.7vw, 3rem); }
       .manchette-accueil::before { width: 62%; background-image: linear-gradient(90deg,#f3efe9 0%,#f3efe9f5 15%,#f3efe9bd 36%,transparent 82%),var(--photo-manchette); background-position: center, 53% 24%; }
-      .manchette-credit { font-size: .53rem; right: .6rem; bottom: .25rem; }
+      .manchette-credit { font-size: .75rem; right: .6rem; bottom: .25rem; }
     }
 
 
@@ -742,7 +742,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .manchette-identite .signature { color: #f4efe7; font-size: clamp(.59rem, 2.45vw, .76rem); letter-spacing: .095em; margin-top: .55rem; }
       .entete-accueil .manchette-promesse { color: #e5d8c8; font-size: .63rem; letter-spacing: .13em; }
       .entete-accueil .manchette-promesse::after { content: ''; display: block; width: 2rem; height: 2px; margin: .65rem auto 0; background: #b3263b; }
-      .entete-accueil .manchette-credit { display: block; font-size: .53rem; background: #19171a99; }
+      .entete-accueil .manchette-credit { display: block; font-size: .75rem; background: #19171a99; }
       .entete-accueil .barre-services { background: #19171a; }
       .entete-accueil .barre-services .edition-abonnement { background: #971b2f; color: #fff; }
       .entete-accueil .bande-navigation { background: #f7f3ed; --rouge-journal: #971b2f; --action-survol: #8c1f2d; }
@@ -832,7 +832,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     /* M03 : finition mobile, sans incidence sur le bureau. */
     @media (max-width: 40rem) {
       .entete-accueil .manchette-identite :is(.signature,.manchette-promesse) { text-shadow:none; }
-      .entete-accueil .manchette-identite .manchette-promesse { color:#801d32; letter-spacing:.12em; margin-top:.22rem; }
+      .entete-accueil .manchette-identite .manchette-promesse { color:var(--rouge-journal); letter-spacing:.12em; margin-top:.22rem; }
       .entete-accueil .manchette-identite .signature { margin-top:.35rem; }
       .entete-accueil .manchette-interieur { padding:12px 12px calc(clamp(104px,30vw,172px) + 8px); }
       .entete-accueil .manchette-accueil::before { height:clamp(104px,30vw,172px); background-image:var(--photo-manchette-mobile,var(--photo-manchette)); background-position:center 42%; }
