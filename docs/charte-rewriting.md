@@ -13,7 +13,7 @@ Les chroniques d’Intime Conviction s’adressent au grand public. Elles privil
 ## Suivi et contrôle
 
 - Consigner les articles relus dans le registre éditorial privé, distinguer la réécriture stylistique des enrichissements factuels et signaler les textes trop courts nécessitant des sources supplémentaires.
-- Préserver les mentions de transparence concernant les conditions de collecte du récit, notamment lorsque la rédaction n’a pas assisté aux débats. Les placer en fin d’article si elles interrompent la narration.
+- Ne pas commenter dans le corps de l’article ce que les sources ne disent pas (règle « Pas d’autocommentaire sur les sources » de la charte d’écriture judiciaire). La provenance figure dans le bloc final « Sources et vérification » ; une seule phrase y signale, le cas échéant, une divergence entre sources ou une limite qui change le sens d’un fait.
 - Vérifier le résultat public après construction du site ; ne pas assimiler un commit à une publication réussie.
 
 - Lorsqu’un verdict est intervenu, intégrer les anciennes actualisations à une chronologie cohérente, sans conserver des annonces de verdict au futur comme si le procès était encore en cours. Ne pas anticiper les recours non confirmés.
