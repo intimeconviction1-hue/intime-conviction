@@ -45,11 +45,11 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - name: Lire le fonds éditorial privé de la branche de chantier
+      - name: Lire le fonds éditorial privé (édition candidate ou main)
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.ref_name == 'main' || startsWith(github.head_ref || github.ref_name, 'amelioration/v11-') || startsWith(github.head_ref || github.ref_name, 'amelioration/m03-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-3-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-4-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-5-') || startsWith(github.head_ref || github.ref_name, 'amelioration/a3-6-') || (github.head_ref || github.ref_name) == 'amelioration/mobile-phototheque-globale' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-anti-doublons' || (github.head_ref || github.ref_name) == 'amelioration/controle-production-quotidienne' || (github.head_ref || github.ref_name) == 'amelioration/illustrations-edition-5-decembre') && 'main' || 'amelioration/chantier-11-bis-diagnostics' }}
+          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
