@@ -41,14 +41,25 @@
   const INTERNE_KEY = 'ic:analytics:internal:v1';
   const INTERNE_COOKIE = 'ic_internal_analytics';
   const INTERNE_PARAM = 'ic-mode-interne';
+  const AUDIT_PARAM = 'ic-mode-audit';
+  const AUDIT_KEY = 'ic:analytics:audit:v1';
   const wInterne = window as Window & Record<string, unknown>;
 
   // Activation volontaire sur chaque appareil, avant tout chargement de GA.
   // Aucun identifiant personnel, aucune adresse IP, aucun paramètre envoyé.
   const adresseInterne = new URL(location.href);
   const demandeInterne = adresseInterne.searchParams.get(INTERNE_PARAM) === '1';
-  if (adresseInterne.searchParams.has(INTERNE_PARAM)) {
+  const demandeAudit = adresseInterne.searchParams.get(AUDIT_PARAM) === '1';
+  if (demandeAudit) {
+    try { sessionStorage.setItem(AUDIT_KEY, '1'); } catch { /* protection de la page courante */ }
+  }
+  function estAuditTechnique() {
+    if (demandeAudit || /\.vercel\.app$/i.test(location.hostname)) return true;
+    try { return sessionStorage.getItem(AUDIT_KEY) === '1'; } catch { return false; }
+  }
+  if (adresseInterne.searchParams.has(INTERNE_PARAM) || adresseInterne.searchParams.has(AUDIT_PARAM)) {
     adresseInterne.searchParams.delete(INTERNE_PARAM);
+    adresseInterne.searchParams.delete(AUDIT_PARAM);
     history.replaceState(history.state, '', adresseInterne.pathname + adresseInterne.search + adresseInterne.hash);
   }
 
@@ -61,7 +72,7 @@
   }
 
   function appareilInterne() {
-    if (demandeInterne || navigator.webdriver) return true;
+    if (demandeInterne || navigator.webdriver || estAuditTechnique()) return true;
     try { if (localStorage.getItem(INTERNE_KEY) === '1') return true; } catch { /* cookie de secours */ }
     try { return document.cookie.split(';').some(c => c.trim() === INTERNE_COOKIE + '=1'); } catch { return false; }
   }
@@ -70,7 +81,7 @@
   const interne = appareilInterne();
   if (interne) {
     wInterne['ga-disable-' + GA_ID] = true;
-    if (!navigator.webdriver) enregistrerInterne();
+    if (!navigator.webdriver && !estAuditTechnique()) enregistrerInterne();
   }
 
   const boite = document.querySelector<HTMLElement>('#consentement-editorial');
