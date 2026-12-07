@@ -46,7 +46,9 @@ jobs:
           editorial="$(git -C articles-prives rev-parse HEAD)"
           [[ "$editorial" =~ ^[0-9a-f]{40}$ ]]
           echo "editorial=$editorial" >> "$GITHUB_OUTPUT"
-          echo "cache_key=publication-validee-v1-${GITHUB_SHA}-$editorial" >> "$GITHUB_OUTPUT"
+          jour="$(TZ=Europe/Paris date +%F)"
+          jour_utc="$(date -u +%F)"
+          echo "cache_key=publication-validee-v2-${GITHUB_SHA}-$editorial-$jour-$jour_utc" >> "$GITHUB_OUTPUT"
       - name: Vérifier si ce couple a déjà passé la recette publique
         id: memoire
         uses: actions/cache/restore@v4
@@ -59,7 +61,7 @@ jobs:
           echo "Couple déjà validé : ${{ steps.memoire.outputs.cache-hit }}" >> "$GITHUB_STEP_SUMMARY"
   construire:
     needs: version
-    if: needs.version.outputs.deja_publie != 'true'
+    if: needs.version.outputs.deja_publie != 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
@@ -223,6 +225,7 @@ jobs:
           paris = ZoneInfo('Europe/Paris')
           day = now.astimezone(paris).date()
           paths = set()
+          news_paths = set()
           editions = {}
           # Les redirections éditoriales ne constituent pas de nouvelles publications.
           redirects = set(re.findall(r"^\s*'(/[^']+)':\s*'/[^']+',?\s*$", Path('src/lib/adresses-articles.mjs').read_text(encoding='utf-8'), re.M))
@@ -240,8 +243,9 @@ jobs:
                   edition = d.astimezone(paris).date()
                   editions.setdefault(edition, set()).add(p)
                   if edition == day: paths.add(p)
+                  if a.get('rubrique') == 'cours-du-jour' and now-d <= datetime.timedelta(hours=48): news_paths.add(p)
           Path('controle-quotidien').mkdir(exist_ok=True)
-          Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths),'priorityPaths':sorted(editions[max(editions)]) if editions else []},ensure_ascii=False))
+          Path('controle-quotidien/manifest.json').write_text(json.dumps({'date':str(day),'paths':sorted(paths),'priorityPaths':sorted(editions[max(editions)]) if editions else [],'newsPaths':sorted(news_paths)},ensure_ascii=False))
           PY
 
       - uses: actions/upload-artifact@v4
@@ -278,7 +282,7 @@ jobs:
         timeout-minutes: 8
         run: |
           python3 - <<'PY'
-          import json, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          import datetime, json, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
           from html.parser import HTMLParser
           from pathlib import Path
           base = 'https://www.intimeconviction.fr'
@@ -328,6 +332,29 @@ jobs:
                   urls.update(sitemap(base+name, set()))
               except Exception as e:
                   sitemap_error = str(e)
+          news_error = None
+          news_urls = set()
+          news_perimees = []
+          try:
+              status, final, typ, data = get(base+'/news-sitemap.xml')
+              if status != 200 or urllib.parse.urlsplit(final).hostname != urllib.parse.urlsplit(base).hostname:
+                  raise ValueError('News sitemap HTTP/hôte invalide')
+              root = ET.fromstring(data)
+              if root.tag != '{http://www.sitemaps.org/schemas/sitemap/0.9}urlset':
+                  raise ValueError('News sitemap XML invalide')
+              for node in root.findall('{*}url'):
+                  loc = node.find('{*}loc')
+                  news = node.find('{http://www.google.com/schemas/sitemap-news/0.9}news')
+                  if loc is not None and loc.text and news is not None and urllib.parse.urlsplit(loc.text).hostname == urllib.parse.urlsplit(base).hostname:
+                      date = news.findtext('{http://www.google.com/schemas/sitemap-news/0.9}publication_date')
+                      d = datetime.datetime.fromisoformat(date.replace('Z','+00:00'))
+                      now = datetime.datetime.now(datetime.timezone.utc)
+                      if d > now or now-d > datetime.timedelta(hours=48): news_perimees.append(norm(loc.text))
+                      news_urls.add(norm(loc.text))
+          except Exception as e:
+              news_error = str(e)
+          news_expected = {norm(p) for p in manifest.get('newsPaths', [])}
+          missing_news = sorted(news_expected - news_urls)
           report = []
           _, _, _, accueil = get(base+'/')
           class Accueil(HTMLParser):
@@ -349,7 +376,7 @@ jobs:
                   p = Meta()
                   p.feed(data.decode('utf-8',errors='replace'))
                   row['title'] = p.title.strip()
-                  row['canonical_ok'] = bool(p.canonical) and norm(p.canonical)==norm(url) and norm(final)==norm(url)
+                  row['canonical_ok'] = p.canonical == url and final == url
                   if p.image:
                       img = urllib.parse.urljoin(url,p.image)
                       row['image'] = img
@@ -359,10 +386,11 @@ jobs:
               except Exception as e:
                   row['error'] = str(e)
                   row['http'] = getattr(e,'code',row['http'])
-              row['ok'] = row['http']==200 and bool(row['title']) and row['canonical_ok'] and row['image_ok'] and row['sitemap'] and row['accueil']
+              row['news_sitemap'] = norm(path) in news_urls if norm(path) in news_expected else None
+              row['ok'] = row['news_sitemap'] is not False and row['http']==200 and bool(row['title']) and row['canonical_ok'] and row['image_ok'] and row['sitemap'] and row['accueil']
               report.append(row)
           Path('controle-public').mkdir(exist_ok=True)
-          Path('controle-public/rapport.json').write_text(json.dumps({'date':manifest['date'],'objectif':5,'nombre':len(paths),'sitemap_entries':len(urls),'sitemap_error':None if urls else sitemap_error,'articles':report},ensure_ascii=False,indent=2))
+          Path('controle-public/rapport.json').write_text(json.dumps({'date':manifest['date'],'objectif':5,'nombre':len(paths),'sitemap_entries':len(urls),'sitemap_error':None if urls else sitemap_error,'news_sitemap_error':news_error,'news_sitemap_missing':missing_news,'news_sitemap_perimees':news_perimees,'publications_du_jour':len(manifest['paths']),'articles':report},ensure_ascii=False,indent=2))
           import os
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
               f.write('### Contrôle public des publications du jour\n\n')
@@ -372,7 +400,7 @@ jobs:
                   f.write('| {} | {} | {} | {} | {} | {} | {} |\n'.format(row['url'],row['http'],row['canonical_ok'],row['image_ok'],row['sitemap'],row['accueil'],'OK' if row['ok'] else 'À vérifier'))
           if len(manifest['paths']) < 5:
               print('::warning::Objectif rédactionnel quotidien non atteint : '+str(len(manifest['paths']))+'/5')
-          if not report or not all(row['ok'] for row in report): raise SystemExit(1)
+          if news_error or missing_news or news_perimees or not report or not all(row['ok'] for row in report): raise SystemExit(1)
           PY
 
       - name: Conserver le rapport de vérification publique
@@ -406,6 +434,7 @@ jobs:
         run: |
           printf '%s\n' 'validation publique réussie' > .publication-validee
       - uses: actions/cache/save@v4
+        if: needs.version.outputs.deja_publie != 'true'
         with:
           path: .publication-validee
           key: ${{ needs.version.outputs.cache_key }}
@@ -420,25 +449,33 @@ jobs:
         with:
           node-version: 24
       - uses: actions/download-artifact@v4
+        if: needs.construire.result != 'skipped'
         continue-on-error: true
         with:
           name: bilan-production-editoriale
           path: audit-production
       - uses: actions/download-artifact@v4
+        if: needs.construire.result != 'skipped'
         continue-on-error: true
         with:
           name: manifeste-publications-${{ github.run_attempt }}
           path: controle-quotidien
       - uses: actions/download-artifact@v4
+        if: needs.publier.result != 'skipped'
         continue-on-error: true
         with:
           name: controle-public-quotidien
           path: controle-public
+      - name: Signaler la réutilisation du résultat du jour
+        if: needs.version.outputs.deja_publie == 'true' && needs.construire.result == 'skipped'
+        run: echo 'Couple déjà contrôlé aujourd’hui ; aucune nouvelle recette ni publication.' >> "$GITHUB_STEP_SUMMARY"
       - name: Consolider les résultats sans exposer les articles privés
+        if: needs.construire.result != 'skipped' || needs.version.outputs.deja_publie != 'true'
         run: node scripts/bilan-quotidien.mjs
         env:
           IC_ETAPES: '{"version":"${{ needs.version.result }}","construction":"${{ needs.construire.result }}","publication":"${{ needs.publier.result }}"}'
       - uses: actions/upload-artifact@v4
+        if: needs.construire.result != 'skipped' || needs.version.outputs.deja_publie != 'true'
         with:
           name: tableau-de-bord-quotidien
           path: bilan-quotidien/rapport.json
