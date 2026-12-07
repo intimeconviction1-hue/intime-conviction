@@ -53,6 +53,41 @@ try {
       await page.goto(url.href);
       await assertExcluded(page,requests);
     });
+    if (process.env.TEST_EXISTING_PRODUCTION !== '1') {
+      // Audit : même si webdriver est masqué, la collecte est neutralisée.
+      await scenario(viewport,false,async(page,requests)=>{
+        await page.addInitScript(({consent})=>localStorage.setItem(consent,JSON.stringify({value:'accepter',at:Date.now()})),{consent});
+        const activate = new URL(url); activate.searchParams.set('ic-mode-audit','1');
+        await page.goto(activate.href);
+        await assertExcluded(page,requests);
+        assert(!new URL(page.url()).searchParams.has('ic-mode-audit'));
+        assert.equal(await page.evaluate(()=>sessionStorage.getItem('ic:analytics:audit:v1')),'1');
+        assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null,'Un audit ne doit pas rendre le navigateur interne durablement');
+        await page.reload();
+        await assertExcluded(page,requests);
+        await page.goto(new URL('/agenda/',url).href);
+        await assertExcluded(page,requests);
+        await page.evaluate(()=>sessionStorage.removeItem('ic:analytics:audit:v1'));
+        await page.reload();
+        await page.waitForFunction(()=>!!document.querySelector('script[src*="googletagmanager.com/gtag/js"]'));
+        assert.notEqual(await page.evaluate(id=>window['ga-disable-'+id],GA),true,'Le mode audit doit être réversible en fin de session');
+      });
+      // Aperçu Vercel synthétique : aucun réseau vers l'hôte fictif ni vers GA.
+      await scenario(viewport,false,async(page,requests)=>{
+        await page.addInitScript(({consent})=>localStorage.setItem(consent,JSON.stringify({value:'accepter',at:Date.now()})),{consent});
+        const preview = 'https://ic-audience-preview.vercel.app';
+        await page.context().route(preview+'/**',async route=>{
+          const u = new URL(route.request().url());
+          const local = new URL(u.pathname+u.search,url);
+          const response = await route.fetch({url:local.href});
+          await route.fulfill({response});
+        });
+        await page.goto(preview+'/');
+        await assertExcluded(page,requests);
+        assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);
+      });
+      console.log('OK '+viewport.width+' : audit explicite réversible, persistance de session, aperçu Vercel exclu.');
+    }
     // Lecteur ordinaire : le consentement est toujours nécessaire et fonctionne.
     await scenario(viewport,false,async(page,requests)=>{
       await page.goto(url.href);
