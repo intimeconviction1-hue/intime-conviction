@@ -31,3 +31,9 @@ jobs:
           done
           curl -fsS http://localhost:4321/ >/dev/null
           node tests/e2e-trafic-interne.mjs
+
+      - name: Contrôler la production publique existante (collecte GA bloquée)
+        env:
+          TEST_SITE_URL: https://www.intimeconviction.fr/
+          TEST_EXISTING_PRODUCTION: '1'
+        run: node tests/e2e-trafic-interne.mjs
