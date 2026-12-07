@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
+          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-7-decembre' && 'redaction/edition-7-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
@@ -113,12 +113,37 @@ jobs:
             identify "public/illustrations-articles/$nom.webp"
           done
           test "$(sha256sum public/illustrations-articles/{colmar-cour-appel-2010,paris-palais-cite-2016,strasbourg-palais-facade,toulouse-palais-2011,toulouse-palais-cujas}.webp | cut -d' ' -f1 | sort -u | wc -l)" -eq 5
+      - name: Vérifier les cinq WebP de l’édition du 7 décembre
+        if: github.head_ref == 'redaction/photos-edition-7-decembre'
+        run: |
+          set -euo pipefail
+          for nom in agen-palais-justice besancon-palais-justice-2026 poitiers-feuillants-2012 saint-brieuc-palais-archives nimes-palais-justice-01; do
+            test -s "public/illustrations-articles/$nom.webp"
+            identify "public/illustrations-articles/$nom.webp"
+          done
+          test "$(sha256sum public/illustrations-articles/{agen-palais-justice,besancon-palais-justice-2026,poitiers-feuillants-2012,saint-brieuc-palais-archives,nimes-palais-justice-01}.webp | cut -d' ' -f1 | sort -u | wc -l)" -eq 5
       - name: Construire le site complet sans publication ni collecte externe
         run: npx astro build
         env:
           IC_ARTICLES: articles-prives/articles
           IC_VEILLE: articles-prives/veille-alertes.json
           IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Vérifier les cinq articles, la Une et le sitemap de l’édition du 7 décembre
+        if: github.head_ref == 'redaction/photos-edition-7-decembre'
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          slugs = ["agen-aiguillon-bebe-deces-assises-decembre-2026","besancon-pontarlier-osteopathe-cour-criminelle-decembre-2026","poitiers-jaylann-enfant-deces-assises-decembre-2026","saint-brieuc-tregueux-rond-point-tentatives-meurtre-assises","nimes-gard-accusations-violences-sexuelles-famille-assises"]
+          homepage = Path('dist/index.html').read_text()
+          sitemap = Path('dist/news-sitemap.xml').read_text()
+          ET.fromstring(sitemap)
+          for slug in slugs:
+              chemin = f'/{slug}/12/2026/'
+              assert Path('dist'+chemin+'index.html').is_file(), chemin
+              assert chemin in homepage, f'Une : {chemin}'
+              assert chemin in sitemap, f'News-sitemap : {chemin}'
+          PY
       - name: Préparer les 50 archives SEO supplémentaires
         run: python3 scripts/preparer-seo-lot4.py
       - name: Conserver la sélection du lot 4
