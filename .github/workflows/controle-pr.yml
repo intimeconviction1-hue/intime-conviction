@@ -12,6 +12,7 @@ on:
     branches:
       - main
       - 'amelioration/**'
+      - 'redaction/photos-edition-*'
     paths:
       - 'src/**'
       - 'scripts/**'
@@ -45,11 +46,26 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Déterminer le fonds éditorial candidat
+        id: edition
+        shell: bash
+        env:
+          BRANCHE: ${{ github.head_ref || github.ref_name }}
+        run: |
+          set -euo pipefail
+          case "$BRANCHE" in
+            redaction/photos-edition-*)
+              ref="redaction/edition-${BRANCHE#redaction/photos-edition-}"
+              [[ "$ref" =~ -[0-9]{4}$ ]] || ref="$ref-$(TZ=Europe/Paris date +%Y)"
+              echo "ref=$ref" >> "$GITHUB_OUTPUT"
+              echo 'candidate=true' >> "$GITHUB_OUTPUT" ;;
+            *) echo 'ref=main' >> "$GITHUB_OUTPUT" ;;
+          esac
       - name: Lire le fonds éditorial privé (édition candidate ou main)
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-7-decembre' && 'redaction/edition-7-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
+          ref: ${{ steps.edition.outputs.ref }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
@@ -87,62 +103,54 @@ jobs:
         run: node scripts/prevalider-phototheque.mjs
         env:
           IC_ARTICLES: articles-prives/articles
-      - name: Préparer localement les cinq candidats du 6 décembre pour la recette
-        if: github.head_ref == 'redaction/photos-edition-6-decembre'
-        run: |
-          node --input-type=module <<'JS'
-          import {readFileSync, writeFileSync} from 'node:fs';
-          const slugs = ['colmar-saint-louis-renvoi-assises-mai-2027','paris-attentat-basilique-nice-appel-decembre-2026','strasbourg-bischheim-requalification-verdict-decembre-2026','toulouse-beauzelle-meurtre-recidive-verdict-decembre-2026','toulouse-boussens-extorsion-faux-policiers-assises'];
-          for (const slug of slugs) {
-            const p = 'articles-prives/articles/2026/'+slug+'.json';
-            const article = JSON.parse(readFileSync(p,'utf8'));
-            if(article.slug !== slug || article.date !== '2026-12-06') throw Error('Candidat inattendu');
-            article.verificationEnCours = false;
-            writeFileSync(p, JSON.stringify(article,null,2));
-          }
-          JS
       - name: Préparer les illustrations du fonds
         run: node scripts/preparer-illustrations.mjs
         env:
           IC_ARTICLES: articles-prives/articles
-      - name: Vérifier les cinq photographies réellement générées
-        if: github.head_ref == 'redaction/photos-edition-6-decembre'
-        run: |
-          for nom in colmar-cour-appel-2010 paris-palais-cite-2016 strasbourg-palais-facade toulouse-palais-2011 toulouse-palais-cujas; do
-            test -s "public/illustrations-articles/$nom.webp"
-            identify "public/illustrations-articles/$nom.webp"
-          done
-          test "$(sha256sum public/illustrations-articles/{colmar-cour-appel-2010,paris-palais-cite-2016,strasbourg-palais-facade,toulouse-palais-2011,toulouse-palais-cujas}.webp | cut -d' ' -f1 | sort -u | wc -l)" -eq 5
-      - name: Vérifier les cinq WebP de l’édition du 7 décembre
-        if: github.head_ref == 'redaction/photos-edition-7-decembre'
-        run: |
-          set -euo pipefail
-          for nom in agen-palais-justice besancon-palais-justice-2026 poitiers-feuillants-2012 saint-brieuc-palais-archives nimes-palais-justice-01; do
-            test -s "public/illustrations-articles/$nom.webp"
-            identify "public/illustrations-articles/$nom.webp"
-          done
-          test "$(sha256sum public/illustrations-articles/{agen-palais-justice,besancon-palais-justice-2026,poitiers-feuillants-2012,saint-brieuc-palais-archives,nimes-palais-justice-01}.webp | cut -d' ' -f1 | sort -u | wc -l)" -eq 5
       - name: Construire le site complet sans publication ni collecte externe
         run: npx astro build
         env:
           IC_ARTICLES: articles-prives/articles
           IC_VEILLE: articles-prives/veille-alertes.json
           IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
-      - name: Vérifier les cinq articles, la Une et le sitemap de l’édition du 7 décembre
-        if: github.head_ref == 'redaction/photos-edition-7-decembre'
+      - name: Vérifier les cinq articles et cinq photographies de chaque édition candidate
+        if: steps.edition.outputs.candidate == 'true'
+        env:
+          EDITION_REF: ${{ steps.edition.outputs.ref }}
         run: |
           python3 - <<'PY'
+          import datetime, hashlib, json, re, subprocess
           from pathlib import Path
           import xml.etree.ElementTree as ET
-          slugs = ["agen-aiguillon-bebe-deces-assises-decembre-2026","besancon-pontarlier-osteopathe-cour-criminelle-decembre-2026","poitiers-jaylann-enfant-deces-assises-decembre-2026","saint-brieuc-tregueux-rond-point-tentatives-meurtre-assises","nimes-gard-accusations-violences-sexuelles-famille-assises"]
-          homepage = Path('dist/index.html').read_text()
-          sitemap = Path('dist/news-sitemap.xml').read_text()
-          ET.fromstring(sitemap)
-          for slug in slugs:
-              chemin = f'/{slug}/12/2026/'
-              assert Path('dist'+chemin+'index.html').is_file(), chemin
-              assert chemin in homepage, f'Une : {chemin}'
-              assert chemin in sitemap, f'News-sitemap : {chemin}'
+          import unicodedata
+          def sans_accents(s):
+              return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
+          mois = 'janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre'.split()
+          m = re.fullmatch(r'redaction/edition-(\d{1,2})-([^-]+)-(\d{4})', __import__('os').environ['EDITION_REF'])
+          assert m, 'Nom de branche éditoriale invalide'
+          jour = datetime.date(int(m[3]), mois.index(sans_accents(m[2]))+1, int(m[1]))
+          articles = []
+          for p in Path('articles-prives/articles', str(jour.year)).glob('*.json'):
+              a = json.loads(p.read_text())
+              if str(a.get('date',''))[:10] == jour.isoformat():
+                  articles.append(a)
+          assert len(articles) == 5, f'{jour}: {len(articles)} articles au lieu de 5'
+          accueil = Path('dist/index.html').read_text()
+          sitemap = ET.parse('dist/news-sitemap.xml')
+          urls = {e.text for e in sitemap.iter() if e.tag.split('}')[-1] == 'loc'}
+          empreintes = set()
+          for a in articles:
+              assert not a.get('verificationEnCours'), 'Article non validé'
+              chemin = f"/{a['slug']}/{jour.month:02d}/{jour.year}/"
+              html = Path('dist'+chemin+'index.html').read_text()
+              assert chemin in accueil and any(u and u.endswith(chemin) for u in urls), chemin
+              photo = re.search(r'<figure class="photo-article"[^>]*>\s*<img\b[^>]*\bsrc="(/[^"]+)"', html)
+              assert photo, f'Photo absente: {chemin}'
+              fichier = Path('dist'+photo[1])
+              assert fichier.suffix.lower() == '.webp' and fichier.stat().st_size > 0, fichier
+              subprocess.run(['identify', str(fichier)], check=True)
+              empreintes.add(hashlib.sha256(fichier.read_bytes()).hexdigest())
+          assert len(empreintes) == 5, 'Photographies non distinctes'
           PY
       - name: Préparer les 50 archives SEO supplémentaires
         run: python3 scripts/preparer-seo-lot4.py
@@ -163,7 +171,6 @@ jobs:
           path: audit-seo-local.json
           if-no-files-found: warn
       - name: Contrôler les illustrations de la dernière édition réellement construite
-        if: github.head_ref == 'amelioration/mobile-phototheque-globale' || github.ref_name == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'main'
         run: node scripts/controle-publication.mjs dist
       - name: Installer Chromium pour les mesures mobiles
         run: |
