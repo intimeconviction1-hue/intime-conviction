@@ -122,10 +122,13 @@ jobs:
           import datetime, hashlib, json, re, subprocess
           from pathlib import Path
           import xml.etree.ElementTree as ET
-          mois = 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
+          import unicodedata
+          def sans_accents(s):
+              return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
+          mois = 'janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre'.split()
           m = re.fullmatch(r'redaction/edition-(\d{1,2})-([^-]+)-(\d{4})', __import__('os').environ['EDITION_REF'])
           assert m, 'Nom de branche éditoriale invalide'
-          jour = datetime.date(int(m[3]), mois.index(m[2])+1, int(m[1]))
+          jour = datetime.date(int(m[3]), mois.index(sans_accents(m[2]))+1, int(m[1]))
           articles = []
           for p in Path('articles-prives/articles', str(jour.year)).glob('*.json'):
               a = json.loads(p.read_text())
