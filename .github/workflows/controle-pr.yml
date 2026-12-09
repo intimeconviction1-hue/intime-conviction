@@ -12,7 +12,7 @@ on:
     branches:
       - main
       - 'amelioration/**'
-      - 'redaction/photos-edition-8-decembre-2026'
+      - 'redaction/photos-edition-*'
     paths:
       - 'src/**'
       - 'scripts/**'
@@ -46,11 +46,26 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Déterminer le fonds éditorial candidat
+        id: edition
+        shell: bash
+        env:
+          BRANCHE: ${{ github.head_ref || github.ref_name }}
+        run: |
+          set -euo pipefail
+          case "$BRANCHE" in
+            redaction/photos-edition-*)
+              ref="redaction/edition-${BRANCHE#redaction/photos-edition-}"
+              [[ "$ref" == *-2026 ]] || ref="$ref-2026"
+              echo "ref=$ref" >> "$GITHUB_OUTPUT"
+              echo 'candidate=true' >> "$GITHUB_OUTPUT" ;;
+            *) echo 'ref=main' >> "$GITHUB_OUTPUT" ;;
+          esac
       - name: Lire le fonds éditorial privé (édition candidate ou main)
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-8-decembre-2026' && 'redaction/edition-8-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-7-decembre' && 'redaction/edition-7-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
+          ref: ${{ steps.edition.outputs.ref }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
@@ -164,7 +179,6 @@ jobs:
           path: audit-seo-local.json
           if-no-files-found: warn
       - name: Contrôler les illustrations de la dernière édition réellement construite
-        if: github.head_ref == 'amelioration/mobile-phototheque-globale' || github.ref_name == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'amelioration/illustrations-edition-anti-doublons' || github.ref_name == 'main'
         run: node scripts/controle-publication.mjs dist
       - name: Installer Chromium pour les mesures mobiles
         run: |
