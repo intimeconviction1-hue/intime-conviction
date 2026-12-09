@@ -41,3 +41,10 @@ test('la date exacte autorise la génération, mais une seconde plus tard doit a
   assert.equal(datePublicationAtteinte({date:new Date(maintenant)},maintenant), true);
   assert.equal(datePublicationAtteinte({date:new Date(maintenant+1000)},maintenant), false);
 });
+
+ test('les listes publiques excluent les brouillons sans supprimer les routes historiques', () => {
+ const articles = [{id:'public',data:{date:new Date(maintenant-1)}},{id:'archive',data:{date:new Date(maintenant-1),verificationEnCours:true}},{id:'futur',data:{date:new Date(maintenant+1)}}];
+ const routes = articlesNonProgrammes(articles, maintenant);
+ assert.deepEqual(routes.map(a=>a.id), ['public','archive']);
+ assert.deepEqual(routes.filter(a=>articleVisible(a.data, maintenant)).map(a=>a.id), ['public']);
+ });
