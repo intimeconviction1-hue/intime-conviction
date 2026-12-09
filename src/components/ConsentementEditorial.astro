@@ -29,6 +29,7 @@
       </div>
       <button type="button" id="consentement-enregistrer" class="consentement-enregistrer">Enregistrer mon choix</button>
     </div>
+    <p class="consentement-note"><a href="?ic-mode-interne=1" id="ic-interne-activer">Exclure mes visites sur ce navigateur</a> · <a href="?ic-mode-interne=0" id="ic-interne-retirer">Rétablir la mesure normale</a></p>
     <p class="consentement-note">Choix conservé 6 mois, modifiable dans «&nbsp;Gérer mes cookies&nbsp;». <a href="/confidentialite/">Confidentialité</a></p>
   </div>
 </section>
@@ -49,6 +50,7 @@
   // Aucun identifiant personnel, aucune adresse IP, aucun paramètre envoyé.
   const adresseInterne = new URL(location.href);
   const demandeInterne = adresseInterne.searchParams.get(INTERNE_PARAM) === '1';
+  const retraitInterne = adresseInterne.searchParams.get(INTERNE_PARAM) === '0';
   const demandeAudit = adresseInterne.searchParams.get(AUDIT_PARAM) === '1';
   if (demandeAudit) {
     try { sessionStorage.setItem(AUDIT_KEY, '1'); } catch { /* protection de la page courante */ }
@@ -71,12 +73,21 @@
     } catch { /* session courante protégée même si le stockage est bloqué */ }
   }
 
+  function retirerInterne() {
+    try { localStorage.removeItem(INTERNE_KEY); } catch { /* stockage indisponible */ }
+    const expiration = INTERNE_COOKIE + '=; Max-Age=0; Path=/; SameSite=Lax';
+    document.cookie = expiration;
+    if (/(^|\.)intimeconviction\.fr$/.test(location.hostname)) document.cookie = expiration + '; Domain=.intimeconviction.fr; Secure';
+  }
+
   function appareilInterne() {
     if (demandeInterne || navigator.webdriver || estAuditTechnique()) return true;
+    if (retraitInterne) return false;
     try { if (localStorage.getItem(INTERNE_KEY) === '1') return true; } catch { /* cookie de secours */ }
     try { return document.cookie.split(';').some(c => c.trim() === INTERNE_COOKIE + '=1'); } catch { return false; }
   }
 
+  if (retraitInterne) retirerInterne();
   if (demandeInterne) enregistrerInterne();
   const interne = appareilInterne();
   if (interne) {
@@ -193,6 +204,9 @@
 
   // Une activation dans un onglet protège aussi les autres onglets ouverts.
   window.addEventListener('storage', (event) => {
+    if (event.key === INTERNE_KEY && event.newValue === null && interne && !estAuditTechnique() && !navigator.webdriver) {
+      location.reload();
+    }
     if (event.key === INTERNE_KEY && event.newValue === '1' && !interne) {
       wInterne['ga-disable-' + GA_ID] = true;
       effacerCookiesGA();
