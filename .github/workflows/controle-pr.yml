@@ -12,6 +12,7 @@ on:
     branches:
       - main
       - 'amelioration/**'
+      - 'redaction/photos-edition-8-decembre-2026'
     paths:
       - 'src/**'
       - 'scripts/**'
@@ -49,7 +50,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-7-decembre' && 'redaction/edition-7-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
+          ref: ${{ (github.head_ref || github.ref_name) == 'redaction/photos-edition-8-decembre-2026' && 'redaction/edition-8-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-7-decembre' && 'redaction/edition-7-decembre-2026' || (github.head_ref || github.ref_name) == 'redaction/photos-edition-6-decembre' && 'redaction/edition-6-decembre-2026' || 'main' }}
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
       - uses: actions/setup-node@v4
