@@ -153,6 +153,15 @@ jobs:
           name: seo-candidats-50
           path: seo-candidats-50.json
           if-no-files-found: warn
+      - name: Préparer les 50 candidats du lot 5
+        run: python3 scripts/preparer-seo-lot5.py
+      - name: Conserver la sélection du lot 5
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-candidats-lot5-50
+          path: seo-candidats-lot5-50.json
+          if-no-files-found: warn
       - name: Auditer les 150 URL SEO dans le site construit
         run: python3 scripts/verifier-seo-public.py --150 --local
       - name: Conserver le rapport SEO local
