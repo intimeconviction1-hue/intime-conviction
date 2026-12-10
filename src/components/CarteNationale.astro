@@ -27,10 +27,14 @@ const villes=IMPLANTATIONS.flatMap(v=>{
  const ns='http://www.w3.org/2000/svg';
  const points=new Map<string,{id:string;el:Element}>();
  function sync(){
+  const visibles=new Set<string>();
   for(const {id,el:point} of points.values()){
    const card=document.querySelector<HTMLElement>('[data-geo-id="'+id+'"]');
    point.toggleAttribute('data-masked',!!card?.hidden);
+   if(!card?.hidden)visibles.add(id);
   }
+  const status=document.querySelector('#geo-map-status');
+  if(status)status.textContent=visibles.size+' implantation(s) localisée(s) dans la sélection ; les autres restent accessibles dans le répertoire textuel.';
  }
  function draw(v:Ville,lat:number,lon:number){
   const a=document.createElementNS(ns,'a');a.setAttribute('href','/juridictions/'+v.id+'/');a.setAttribute('aria-label',v.ville+' : fiche territoriale');a.setAttribute('tabindex','0');a.setAttribute('class','geo-pin');
@@ -49,7 +53,7 @@ const villes=IMPLANTATIONS.flatMap(v=>{
  for(const v of villes)draw(v,v.lat,v.lon);
  sync();
  const list=document.querySelector('#geo-list');
- if(list)new MutationObserver(sync).observe(list,{subtree:true,attributes:true,attributeFilter:['hidden']});
+ if(list)document.addEventListener('ic-geo-filter',sync);
 </script>
 <style>
 .geo-map{border:1px solid #d7d1cb;padding:1rem;margin:1.5rem 0}.geo-map h3{font:650 2rem/1.1 var(--serif)}.geo-map p{font:450 .85rem/1.5 var(--sans)}.geo-map button{min-height:44px;background:var(--action);color:var(--sur-action);border:0;padding:.6rem 1rem;cursor:pointer}.geo-map-panels{display:grid;grid-template-columns:2fr 1fr;gap:1rem}.geo-map-panels[hidden],:global([data-masked]){display:none!important}.geo-map svg{width:100%;height:auto}.geo-overseas{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.5rem}.geo-map :global(.geo-inset){padding:.5rem;background:#f3f0eb;color:#202427}.geo-map :global(.geo-pin circle){fill:#a12c39;stroke:#fff;stroke-width:1.5}.geo-map :global(.geo-pin:hover circle),.geo-map :global(.geo-pin:focus circle){fill:#202427;stroke:#a12c39;stroke-width:3}.geo-map :global(.geo-inset small){font-size:.7rem}@media(max-width:700px){.geo-map-panels{grid-template-columns:1fr}}

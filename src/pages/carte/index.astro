@@ -50,7 +50,7 @@ const cartouche="CARTE ÉDITORIALE / FRANCE MÉTROPOLITAINE";
     <p class="consigne-navigation">Sur la carte ou dans le répertoire, sélectionnez une ville pour accéder à sa fiche et à la chronologie judiciaire associée.</p>
     <div class="carto-grille">
       <div class="carte-dessin">
-        <svg class="france-svg" viewBox="0 0 100 100" role="img" aria-labelledby="titre-svg description-svg">
+        <svg class="france-svg" viewBox="0 0 100 100" role="group" aria-labelledby="titre-svg description-svg">
           <title id="titre-svg">Carte schématique des juridictions des dossiers</title>
           <desc id="description-svg">Positions indicatives des villes d’Albi, Besançon, Avignon, Nîmes et Blois. Les cinq lieux sont détaillés dans la liste associée.</desc>
           <defs>
@@ -61,13 +61,13 @@ const cartouche="CARTE ÉDITORIALE / FRANCE MÉTROPOLITAINE";
           <path d={contours} fill="#fff" stroke="#151718" strokeWidth=".85" strokeLinejoin="round"/>
           <g class="map-points">
             {points.map((p,i)=>(
-              <a href={'#lieu-'+p.id} data-dossier={p.dossier} class="map-point" aria-label={p.juridiction+', '+p.ville+' ; voir la fiche et les audiences'}>
-                <title>{p.ville} · {p.juridiction} · {p.dossierTitre}</title>
+              <a href={'#lieu-'+p.id} data-dossier={p.dossier} class="map-point" aria-label={String(i+1).padStart(2,'0')+p.ville.toUpperCase()+' ; '+p.juridiction+' ; '+p.dossierTitre}>
+                
                 <line class="liaison-point" x1={p.x} y1={p.y} x2={p.x+etiquettes[p.id].dx*.75} y2={p.y+etiquettes[p.id].dy*.75}/>
                 <circle class="cible-point" cx={p.x} cy={p.y} r="5.4"/>
                 <circle class="halo" cx={p.x} cy={p.y} r="3.1" fill="#a12c39" stroke="#151718" strokeWidth=".5"/>
-                <text class="numero-point" x={p.x} y={p.y+.95} textAnchor="middle">{String(i+1).padStart(2,'0')}</text>
-                <text class="nom-point" x={p.x+etiquettes[p.id].dx} y={p.y+etiquettes[p.id].dy} textAnchor="middle">{p.ville.toUpperCase()}</text>
+                <text id={'point-num-'+p.id} class="numero-point" x={p.x} y={p.y+.95} textAnchor="middle">{String(i+1).padStart(2,'0')}</text>
+                <text id={'point-ville-'+p.id} class="nom-point" x={p.x+etiquettes[p.id].dx} y={p.y+etiquettes[p.id].dy} textAnchor="middle">{p.ville.toUpperCase()}</text>
               </a>
             ))}
           </g>
