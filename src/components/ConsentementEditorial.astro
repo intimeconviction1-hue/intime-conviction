@@ -200,6 +200,15 @@
     }
   });
 
+  // Signaux de suivi : aucun titre, identifiant, département ou URL d'affaire.
+  document.addEventListener('ic:suivi', (event) => {
+    if (!charge || interne || appareilInterne() || lireDecision() !== 'accepter') return;
+    if (!(event instanceof CustomEvent)) return;
+    const nom = event.detail;
+    if (!['follow_create','follow_remove','follow_update_open','follow_return'].includes(nom)) return;
+    gtag('event', nom, {send_to: GA_ID, page_location: location.origin + '/mes-suivis/', page_title: 'Mes suivis', page_referrer: ''});
+  });
+
   // Signaux éditoriaux uniquement après consentement. Il s'agit de clics,
   // et non de preuves qu'un article a réellement été partagé sur le réseau.
   document.addEventListener('click', (event) => {
