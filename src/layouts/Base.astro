@@ -9,6 +9,7 @@ import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-fr
 import { tousLesArticles } from '../lib/articles.mjs';
 import { sectionActive } from '../lib/navigation-premium.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
+import SuivisJudiciaires from '../components/SuivisJudiciaires.astro';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
 import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
 import { prioritesSEO } from '../lib/priorites-seo.mjs';
@@ -308,6 +309,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           </form>
           <nav class="espace-entete" aria-label="Espace lecteur">
             <a href="/connexion/">Se connecter</a>
+            <a data-mes-suivis href="/mes-suivis/">Mes suivis</a>
             <a class="edition-abonnement" href="/abonnement/">S’abonner</a>
           </nav>
         </div>
@@ -345,6 +347,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           </form>
           <nav class="espace-entete" aria-label="Espace lecteur">
             <a href="/connexion/">Se connecter</a>
+            <a data-mes-suivis href="/mes-suivis/">Mes suivis</a>
             <a class="edition-abonnement" href="/abonnement/">S’abonner</a>
           </nav>
         </div>
@@ -388,6 +391,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     </header>
 
     <main id="contenu" class="cadre" tabindex="-1">
+      {article && !noindex && <div class="ic-suivi"><button type="button" data-suivre data-kind="affaire" data-id={canonique.pathname} data-label={titre} data-href={canonique.pathname} aria-pressed="false">Suivre</button><a data-mes-suivis href="/mes-suivis/">Mes suivis</a><span data-suivi-status role="status" aria-live="polite"></span></div>}
       <slot />
     </main>
 
@@ -426,6 +430,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       ].map(tab => <a href={tab.href} aria-current={courant(tab.href)}><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={tab.icon}/></svg><span>{tab.label}</span></a>)}
     </nav>
     <ConsentementEditorial />
+    <SuivisJudiciaires />
   <script>
     const bande = document.querySelector('.bande-navigation');
     const bouton = bande?.querySelector<HTMLButtonElement>('.navigation-bouton-rubriques');
