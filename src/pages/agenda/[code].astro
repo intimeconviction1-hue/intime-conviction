@@ -24,6 +24,11 @@ const formatDate = s => new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'lo
     <p>Calendrier des sessions et des audiences répertoriées pour le département {d.departement}. {d.ville} est le siège habituel indiqué dans notre annuaire d’orientation.</p>
     <p class="local-note">Sources examinées le <time datetime={DATE_CONTROLE_AGENDA}>{formatDate(DATE_CONTROLE_AGENDA)}</time>. Les dates ne constituent pas une confirmation de tenue d’audience. Vérifiez auprès du greffe avant de vous déplacer.</p>
   </header>
+  <div class="ic-suivi">
+    <button type="button" data-suivre data-kind="departement" data-id={d.code} data-label={d.departement} data-href={`/agenda/${d.code}/`} aria-pressed="false">Suivre</button><span>ce département</span>
+    {[...new Set([...sessions,...audiences].map(s=>s.juridiction))].map(j=><div class="ic-suivi"><button type="button" data-suivre data-kind="juridiction" data-id={d.code+':'+j} data-label={j+' · '+d.ville} data-href={`/agenda/${d.code}/`} aria-pressed="false">Suivre</button><span>{j}</span></div>)}
+    <a data-mes-suivis href="/mes-suivis/">Mes suivis</a><span data-suivi-status role="status" aria-live="polite"></span>
+  </div>
   <section class="local-section">
     <h2>Calendrier des sessions à {d.ville}</h2>
     <p>{sessions.length} période(s) de session répertoriée(s), en cours ou à venir, dans notre sélection au {formatDate(jour)}.</p>
