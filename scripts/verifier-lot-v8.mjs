@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { verifierSignature } from './signature-v8.mjs';
+import { chargerCharte, verifierCharte } from './charte-historique-v8.mjs';
 import { verifierPremium } from './premium-v8.mjs';
 
 export function inventaire(repo, ref) {
@@ -35,9 +36,11 @@ export function verifier(repo, baseline, manifeste) {
   if (!cle || !verifierSignature(bytes,readFileSync(manifeste+'.sig','utf8').trim(),cle)) throw Error('Signature V8 invalide');
   const lot=JSON.parse(bytes.toString('utf8'));
   verifierCouverture(paths,lot);
+  const charte=chargerCharte(repo);
   for (const p of paths) {
     // Lire le blob Git exact, pas une version éventuellement modifiée sur disque.
     const a=JSON.parse(git('show','HEAD:articles/'+p));
+    verifierCharte(lot[p],charte);
     const r=verifierPremium(a,lot[p]);
     if(!r.autorise) throw Error('Article V8 refusé : '+r.erreurs.join('; '));
   }
