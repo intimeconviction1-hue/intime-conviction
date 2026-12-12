@@ -1,0 +1,71 @@
+---
+---
+<script>
+  const KEY = 'ic:suivis:v1';
+  type Suivi = { kind: string; id: string; label: string; href: string };
+  const kinds = ['departement','juridiction','affaire'];
+  function valide(v: unknown): v is Suivi {
+    if (!v || typeof v !== 'object') return false;
+    const s = v as Suivi;
+    return kinds.includes(s.kind) && typeof s.id === 'string' && s.id.length > 0 && s.id.length <= 300 &&
+      typeof s.label === 'string' && s.label.length <= 300 && typeof s.href === 'string' &&
+      /^\/(?!\/)[^?#\\]*\/$/.test(s.href);
+  }
+  function lire(): Suivi[] {
+    try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a.filter(valide).slice(0,200) : []; }
+    catch { return []; }
+  }
+  function ecrire(a: Suivi[]) {
+    try { localStorage.setItem(KEY, JSON.stringify(a)); return true; } catch { return false; }
+  }
+  function identique(a: Suivi,b: Suivi) { return a.kind === b.kind && a.id === b.id; }
+  function signal(nom: string) { document.dispatchEvent(new CustomEvent('ic:suivi', {detail: nom})); }
+  function message(texte: string) {
+    document.querySelectorAll('[data-suivi-status]').forEach(e => e.textContent = texte);
+  }
+  function cible(b: HTMLElement): Suivi | null {
+    const s = {kind:b.dataset.kind || '', id:b.dataset.id || '', label:b.dataset.label || '', href:b.dataset.href || ''};
+    return valide(s) ? s : null;
+  }
+  function dessiner() {
+    const a = lire();
+    document.querySelectorAll<HTMLButtonElement>('[data-suivre]').forEach(b => {
+      const s = cible(b); const suivi = !!s && a.some(v=>identique(v,s));
+      b.setAttribute('aria-pressed',String(suivi)); b.textContent = suivi ? 'Ne plus suivre' : 'Suivre';
+      b.disabled = !s;
+    });
+    const liste = document.querySelector('[data-suivis-liste]');
+    if (!liste) return;
+    liste.replaceChildren();
+    if (!a.length) { const p = document.createElement('p'); p.textContent = 'Aucun suivi enregistré.'; liste.append(p); }
+    for (const s of a) {
+      const li = document.createElement('li');
+      const lien = document.createElement('a'); lien.href = s.href; lien.textContent = s.label; lien.dataset.suiviOuvrir = '';
+      const type = document.createElement('span'); type.textContent = ' · ' + s.kind;
+      const b = document.createElement('button'); b.type='button'; b.textContent='Retirer'; b.setAttribute('aria-label','Retirer '+s.label);
+      b.addEventListener('click',()=> { if(ecrire(lire().filter(v=>!identique(v,s)))) {signal('follow_remove');dessiner();message('Suivi retiré.');} else message('Stockage local indisponible.'); });
+      li.append(lien,type,' ',b); liste.append(li);
+    }
+  }
+  document.addEventListener('click',e=>{
+    if (!(e.target instanceof Element)) return;
+    const b = e.target.closest<HTMLButtonElement>('[data-suivre]');
+    if (b) {
+      const s=cible(b); if(!s)return;
+      const a=lire(), existe=a.some(v=>identique(v,s));
+      if(!existe && a.length>=200){message('Limite de 200 suivis atteinte.');return;}
+      if(!ecrire(existe?a.filter(v=>!identique(v,s)):[...a,s])){message('Stockage local indisponible.');return;}
+      signal(existe?'follow_remove':'follow_create');dessiner();message(existe?'Suivi retiré.':'Suivi enregistré sur cet appareil.');
+    }
+    if(e.target.closest('[data-suivi-ouvrir]')) signal('follow_update_open');
+    if(e.target.closest('[data-mes-suivis]')) signal('follow_return');
+  });
+  window.addEventListener('storage',e=>{if(e.key===KEY || e.key===null)dessiner();});
+  dessiner();
+</script>
+<style is:global>
+  [data-suivre], [data-suivis-liste] button { padding:.55rem .8rem; min-height:44px; border:1px solid currentColor; background:transparent; color:inherit; border-radius:4px; cursor:pointer; font:inherit; }
+  [data-suivre][aria-pressed="true"] { background:#641e30;color:white; }
+  .ic-suivi { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; margin:.75rem 0; }
+  [data-suivis-liste] li { margin:.75rem 0; overflow-wrap:anywhere; }
+</style>
