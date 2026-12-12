@@ -157,6 +157,18 @@
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
     document.head.append(script);
+    // Un retour = une nouvelle journée de consultation de Mes suivis, après consentement.
+    if (location.pathname.replace(/\/$/, '') === '/mes-suivis') {
+      try {
+        const key = 'ic:analytics:follow-visit:v1';
+        const jour = new Intl.DateTimeFormat('fr-CA', {timeZone:'Europe/Paris', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+        const precedent = localStorage.getItem(key);
+        if (precedent !== jour) {
+          localStorage.setItem(key, jour);
+          if (precedent) gtag('event', 'follow_return', {send_to: GA_ID, page_location: location.origin + '/mes-suivis/', page_title:'Mes suivis', page_referrer:''});
+        }
+      } catch { /* Aucun signal si le stockage est indisponible. */ }
+    }
   }
 
   function effacerCookiesGA() {
@@ -184,6 +196,7 @@
     if (value === 'accepter') {
       chargerAnalytics();
     } else if (charge || ancienne === 'accepter') {
+      try { localStorage.removeItem('ic:analytics:follow-visit:v1'); } catch { /* stockage indisponible */ }
       effacerCookiesGA();
       location.reload();
     }
@@ -205,7 +218,7 @@
     if (!charge || interne || appareilInterne() || lireDecision() !== 'accepter') return;
     if (!(event instanceof CustomEvent)) return;
     const nom = event.detail;
-    if (!['follow_create','follow_remove','follow_update_open','follow_return'].includes(nom)) return;
+    if (!['follow_create','follow_remove','follow_update_open'].includes(nom)) return;
     gtag('event', nom, {send_to: GA_ID, page_location: location.origin + '/mes-suivis/', page_title: 'Mes suivis', page_referrer: ''});
   });
 
