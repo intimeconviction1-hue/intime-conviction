@@ -7,12 +7,13 @@
   function valide(v: unknown): v is Suivi {
     if (!v || typeof v !== 'object') return false;
     const s = v as Suivi;
+    if (typeof s.href !== 'string' || /[\s\u0000-\u001f]/.test(s.href)) return false;
     return kinds.includes(s.kind) && typeof s.id === 'string' && s.id.length > 0 && s.id.length <= 300 &&
       typeof s.label === 'string' && s.label.length <= 300 && typeof s.href === 'string' &&
       /^\/(?!\/)[^?#\\]*\/$/.test(s.href);
   }
   function lire(): Suivi[] {
-    try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a.filter(valide).slice(0,200) : []; }
+    try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a.filter(valide).filter((v,i,items)=>items.findIndex(x=>identique(x,v))===i).slice(0,200) : []; }
     catch { return []; }
   }
   function ecrire(a: Suivi[]) {
@@ -37,7 +38,7 @@
     const liste = document.querySelector('[data-suivis-liste]');
     if (!liste) return;
     liste.replaceChildren();
-    if (!a.length) { const p = document.createElement('p'); p.textContent = 'Aucun suivi enregistré.'; liste.append(p); }
+    if (!a.length) { const p = document.createElement('li'); p.textContent = 'Aucun suivi enregistré.'; liste.append(p); }
     for (const s of a) {
       const li = document.createElement('li');
       const lien = document.createElement('a'); lien.href = s.href; lien.textContent = s.label; lien.dataset.suiviOuvrir = '';
@@ -58,7 +59,6 @@
       signal(existe?'follow_remove':'follow_create');dessiner();message(existe?'Suivi retiré.':'Suivi enregistré sur cet appareil.');
     }
     if(e.target.closest('[data-suivi-ouvrir]')) signal('follow_update_open');
-    if(e.target.closest('[data-mes-suivis]')) signal('follow_return');
   });
   window.addEventListener('storage',e=>{if(e.key===KEY || e.key===null)dessiner();});
   dessiner();
