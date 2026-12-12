@@ -73,6 +73,8 @@ jobs:
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
           ref: ${{ needs.version.outputs.editorial }}
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Identifier la version éditoriale publiée
         run: |
@@ -88,6 +90,12 @@ jobs:
         run: node scripts/prevalider-articles.mjs
         env:
           IC_ARTICLES: articles-prives/articles
+
+      - name: Exiger la couverture exhaustive PREMIUM V8
+        run: node scripts/verifier-lot-v8.mjs articles-prives articles-prives/validation-premium-v8.json
+        env:
+          IC_V8_BASELINE: 2a385f4bb7cd6186d72fde8fe02acb4da4b4faaa
+          IC_V8_PUBLIC_KEY: ${{ vars.IC_V8_PUBLIC_KEY }}
 
       - run: npm test
 
