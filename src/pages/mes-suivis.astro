@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titre="Mes suivis judiciaires" noindex={true}>
+  <h1>Mes suivis</h1>
+  <p>Retrouvez les départements, juridictions et articles que vous suivez. Vos favoris restent sur ce navigateur, sans compte ni synchronisation. Aucune notification externe n'est envoyée.</p>
+  <p><a href="/agenda/">Choisir un département ou une juridiction dans l’Agenda</a></p>
+  <ul data-suivis-liste aria-label="Vos suivis"></ul>
+  <p data-suivi-status role="status" aria-live="polite"></p>
+  <noscript>Activez JavaScript pour gérer les suivis locaux.</noscript>
+</Base>
