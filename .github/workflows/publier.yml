@@ -30,8 +30,12 @@ jobs:
     outputs:
       editorial: ${{ steps.version.outputs.editorial }}
       cache_key: ${{ steps.version.outputs.cache_key }}
-      deja_publie: ${{ steps.memoire.outputs.cache-hit }}
+      deja_publie: ${{ steps.recette_cache.outputs.valid }}
+      cache_hit: ${{ steps.memoire.outputs.cache-hit }}
     steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v7
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
@@ -43,22 +47,32 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          editorial="$(git -C articles-prives rev-parse HEAD)"
+          editorial="$(python3 scripts/publication_guard/guard_cli.py sha articles-prives)"
           [[ "$editorial" =~ ^[0-9a-f]{40}$ ]]
           echo "editorial=$editorial" >> "$GITHUB_OUTPUT"
           jour="$(TZ=Europe/Paris date +%F)"
           jour_utc="$(date -u +%F)"
-          echo "cache_key=publication-validee-v2-${GITHUB_SHA}-$editorial-$jour-$jour_utc" >> "$GITHUB_OUTPUT"
+          echo "cache_key=publication-validee-v3-${GITHUB_SHA}-$editorial-$jour-$jour_utc" >> "$GITHUB_OUTPUT"
       - name: Vérifier si ce couple a déjà passé la recette publique
         id: memoire
         uses: actions/cache/restore@v4
         with:
           path: .publication-validee
           key: ${{ steps.version.outputs.cache_key }}
-          lookup-only: true
+      - name: Revalider le cache sur le domaine public
+        id: recette_cache
+        env:
+          HIT: ${{ steps.memoire.outputs.cache-hit }}
+          EDITORIAL: ${{ steps.version.outputs.editorial }}
+        run: |
+          if [[ "$HIT" == true ]] && [[ -f .publication-validee ]] && python3 scripts/publication_guard/guard_cli.py public articles-prives --expected "$EDITORIAL" --marker "$(cat .publication-validee)"; then
+            echo 'valid=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'valid=false' >> "$GITHUB_OUTPUT"
+          fi
       - name: Résumer la décision
         run: |
-          echo "Couple déjà validé : ${{ steps.memoire.outputs.cache-hit }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Couple déjà validé : ${{ steps.recette_cache.outputs.valid }}" >> "$GITHUB_STEP_SUMMARY"
   construire:
     needs: version
     if: needs.version.outputs.deja_publie != 'true' || github.event_name == 'workflow_dispatch'
@@ -73,9 +87,13 @@ jobs:
           ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
           ref: ${{ needs.version.outputs.editorial }}
+          persist-credentials: false
 
       - name: Identifier la version éditoriale publiée
+        env:
+          EDITORIAL: ${{ needs.version.outputs.editorial }}
         run: |
+          python3 scripts/publication_guard/guard_cli.py sha articles-prives --expected "$EDITORIAL"
           printf '### Version du fonds éditorial\n\n`%s`\n' "$(git -C articles-prives rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/setup-node@v7
@@ -430,11 +448,22 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
+      - name: Télécharger la version éditoriale pour la recette RSS finale
+        uses: actions/checkout@v7
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          ref: ${{ needs.version.outputs.editorial }}
+          persist-credentials: false
       - name: Mémoriser uniquement une publication intégralement vérifiée
+        env:
+          EDITORIAL: ${{ needs.version.outputs.editorial }}
         run: |
-          printf '%s\n' 'validation publique réussie' > .publication-validee
+          python3 scripts/publication_guard/guard_cli.py public articles-prives --expected "$EDITORIAL"
+          printf '%s\n' "$EDITORIAL" > .publication-validee
       - uses: actions/cache/save@v4
-        if: needs.version.outputs.deja_publie != 'true'
+        if: needs.version.outputs.cache_hit != 'true'
         with:
           path: .publication-validee
           key: ${{ needs.version.outputs.cache_key }}
