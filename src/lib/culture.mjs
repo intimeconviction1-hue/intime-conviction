@@ -1,15 +1,16 @@
 export const CULTURE = [
   {
     slug:'je-le-jure', titre:'Je le jure', genre:'Cinéma', auteur:'Samuel Theis', repere:'France · 2025 · 1 h 50 · sortie le 26 mars 2025',
-    angle:'Être juré : quand la vie ordinaire rencontre le poids d’un verdict',
-    extrait:'À Forbach, un homme est tiré au sort pour siéger aux assises. Un film sur l’écoute, le doute et la responsabilité de juger.',
+    angle:'Le serment, le doute et la responsabilité de juger',
+    extrait:'Samuel Theis explore la métamorphose d’un citoyen ordinaire en juré et la difficile formation d’une conviction qui engage la vie d’autrui.',
     paragraphes:[
-      'Fabio, quarante ans, travaille dans une recyclerie à Forbach. Entre les fêtes et sa relation discrète avec Marie, il mène une existence sans grand horizon. Une convocation vient la bouleverser : il est désigné juré d’assises et doit participer au jugement d’un jeune homme poursuivi après un incendie mortel. La fiction suit alors un citoyen ordinaire appelé à exercer une responsabilité extraordinaire.',
-      'Je le jure déplace le regard habituel du film de procès. Plutôt que de faire de l’accusé ou de l’avocat le seul centre du récit, Samuel Theis s’attarde sur ceux à qui la justice demande de décider. Écouter un témoin, supporter les contradictions, distinguer l’émotion de la preuve : le procès oblige Fabio à sortir de lui-même.',
-      'Le titre renvoie au serment prononcé par les jurés devant la cour d’assises. Ce geste solennel, accompli par des personnes sans formation judiciaire préalable, est au cœur du cinéma de Theis : comment une intime conviction se construit-elle, et que signifie répondre d’une décision qui engage la vie d’autrui ?',
-      'Le film reste une fiction, non une reconstitution documentaire du fonctionnement d’une cour d’assises. Il invite néanmoins à regarder la justice depuis le banc des jurés, là où le doute n’est plus seulement une idée, mais une responsabilité collective.'
+      "Le cinéma judiciaire privilégie volontiers ceux qui maîtrisent la langue du procès : les avocats, les magistrats, parfois les accusés. Samuel Theis choisit un personnage qui n’en possède pas les codes. Fabio, employé d’une recyclerie à Forbach, se voit appelé à siéger aux assises dans une affaire d’incendie mortel. La convocation introduit dans une existence ordinaire une responsabilité dont rien ne permet de présumer qu’il soit préparé à l’assumer. C’est de cette disproportion que Je le jure tire sa nécessité dramatique.",
+      "Le serment donne au film son titre et sa tension morale. Prononcer des mots solennels n’équivaut pas à acquérir, en quelques instants, la faculté de juger. Il ouvre plutôt un espace entre l’homme que Fabio était avant d’entrer au palais et celui que l’institution lui demande de devenir. Le citoyen ne doit pas abandonner son expérience personnelle ; il doit apprendre à ne pas la confondre avec une connaissance des faits. Le serment n’abolit pas les préjugés : il oblige à les mettre en question.",
+      "En plaçant le juré au centre du récit, Theis déplace la dramaturgie du procès. Ce n’est plus seulement la virtuosité d’une plaidoirie qui importe, mais la manière dont une parole est reçue, dont une contradiction résiste, dont un témoignage fait surgir une interrogation nouvelle. Le spectateur devient attentif aux conditions mêmes de l’écoute. Il découvre que comprendre une personne, éprouver de la compassion et tenir un fait pour établi relèvent de démarches différentes.",
+      "L’intime conviction ne saurait se réduire à une intuition souveraine. Elle engage ici une opération plus exigeante : éprouver ses impressions à la lumière du débat, accepter ce qui les contredit, résister à la séduction d’une histoire trop parfaitement ordonnée. La fiction permet de mesurer la distance entre l’intimité d’une conscience et la responsabilité d’une décision collective.",
+      "Le titre Je le jure prend alors une portée qui déborde le cérémonial judiciaire. Il dit moins la confiance que l’on aurait en sa propre infaillibilité que l’engagement de répondre de son jugement devant autrui. La grandeur discrète du film est de ne pas faire du juré un héros de la certitude : elle consiste à prendre au sérieux la fragilité d’un homme auquel la justice demande néanmoins de décider."
     ],
-    question:'Comment devient-on capable de juger autrui lorsque l’on doute déjà de sa propre vie ?',
+    question:'Comment répondre de son jugement sans se croire infaillible ?',
     sources:[
       {nom:'Ad Vitam — fiche officielle et bande-annonce',lien:'https://www.advitamdistribution.com/films/je-le-jure/'},
       {nom:'France Télévisions — présentation du film',lien:'https://www.francetelevisions.fr/groupe/cinema/france-3/nos-productions/43064'},
