@@ -24,7 +24,7 @@ export const CULTURE = [
       "Il est des films de procès qui organisent l’attente d’un verdict. Le Fil déplace cette attente vers un autre personnage : celui qui engage sa parole pour défendre un homme dont il ne peut connaître entièrement l’histoire. Jean Monier, revenu aux affaires criminelles, rencontre en Nicolas Milik une énigme humaine autant qu’un dossier.",
       "Daniel Auteuil et Grégory Gadebois incarnent les deux termes d’une relation fondée sur la confiance, mais dont la vérité ne saurait être déduite. La force judiciaire du récit réside dans cette distinction : la mission de la défense ne suppose pas de pouvoir garantir l’innocence de celui que l’on défend.",
       "Adapté du Livre de Maître Mô, de Jean-Yves Moyart, le film invite également à interroger le pouvoir du récit. Le cinéma compose un point de vue ; le procès soumet les récits à la contradiction. Une histoire convaincante n’est pas nécessairement une histoire démontrée.",
-      "Le titre suggère ainsi autant le lien entre deux hommes que le cheminement d’une pensée susceptible de s’égarer. Le doute n’y apparaît pas comme une faiblesse, mais comme une exigence intellectuelle. Cette fiction ne constitue pas un compte rendu d’audience."
+      "Le titre suggère ainsi autant le lien entre deux hommes que le cheminement d’une pensée susceptible de s’égarer. Le doute n’y apparaît pas comme une faiblesse, mais comme une exigence intellectuelle. Et c’est peut-être là que le cinéma de Daniel Auteuil rejoint le plus justement la noblesse du métier d’avocat : dans cette fidélité à un homme qui n’oblige jamais à renoncer à l’incertitude."
     ],
     question:'Comment défendre sans faire de sa conviction une preuve ?',
     sources:[
