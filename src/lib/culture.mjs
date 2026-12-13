@@ -18,14 +18,15 @@ export const CULTURE = [
   },
   {
     slug:'le-fil', titre:'Le Fil', genre:'Cinéma', auteur:'Daniel Auteuil', repere:'France · 2024 · 1 h 55 · sortie le 11 septembre 2024',
-    angle:'Défendre sans confondre conviction et vérité',
-    extrait:'Un avocat reprend le chemin des assises pour défendre un homme accusé du meurtre de son épouse. Une fiction sur le doute et la vocation de la défense.',
+    angle:'La défense à l’épreuve de ses certitudes',
+    extrait:'Daniel Auteuil explore la fragilité de la confiance entre un avocat et son client, et la frontière qui sépare la conviction de la preuve.',
     paragraphes:[
-      'Jean Monier, avocat qui s’est détourné des affaires criminelles, accepte de défendre Nicolas Milik, accusé d’avoir tué son épouse. Cette rencontre le ramène devant une cour d’assises et l’oblige à interroger ses propres certitudes.',
-      'Daniel Auteuil réalise et interprète ce drame judiciaire avec Grégory Gadebois, Sidse Babett Knudsen et Alice Belaïdi. Le scénario, écrit avec Steven Mitz, adapte Le Livre de Maître Mô, de Jean-Yves Moyart. Le film a été présenté en séance spéciale à Cannes en 2024.',
-      'Défendre une personne ne signifie pas se substituer aux juges et aux jurés. L’intime conviction de ceux qui jugent ne se confond pas avec celle de l’avocat. Cette fiction ne constitue pas un compte rendu d’audience.'
+      "Il est des films de procès qui organisent l’attente d’un verdict. Le Fil déplace cette attente vers un autre personnage : celui qui engage sa parole pour défendre un homme dont il ne peut connaître entièrement l’histoire. Jean Monier, revenu aux affaires criminelles, rencontre en Nicolas Milik une énigme humaine autant qu’un dossier.",
+      "Daniel Auteuil et Grégory Gadebois incarnent les deux termes d’une relation fondée sur la confiance, mais dont la vérité ne saurait être déduite. La force judiciaire du récit réside dans cette distinction : la mission de la défense ne suppose pas de pouvoir garantir l’innocence de celui que l’on défend.",
+      "Adapté du Livre de Maître Mô, de Jean-Yves Moyart, le film invite également à interroger le pouvoir du récit. Le cinéma compose un point de vue ; le procès soumet les récits à la contradiction. Une histoire convaincante n’est pas nécessairement une histoire démontrée.",
+      "Le titre suggère ainsi autant le lien entre deux hommes que le cheminement d’une pensée susceptible de s’égarer. Le doute n’y apparaît pas comme une faiblesse, mais comme une exigence intellectuelle. Cette fiction ne constitue pas un compte rendu d’audience."
     ],
-    question:'Comment défendre avec conviction tout en laissant une place au doute ?',
+    question:'Comment défendre sans faire de sa conviction une preuve ?',
     sources:[
       {nom:'Zinc — affiche officielle',lien:'https://zinc.fr/app/uploads/2023/07/LE-FIL_120x160-HD1-scaled.jpg'},
       {nom:'Zinc — fiche officielle',lien:'https://zinc.fr/film/le-fil/'},
