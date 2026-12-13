@@ -17,6 +17,23 @@ export const CULTURE = [
     ]
   },
   {
+    slug:'le-fil', titre:'Le Fil', genre:'Cinéma', auteur:'Daniel Auteuil', repere:'France · 2024 · 1 h 55 · sortie le 11 septembre 2024',
+    angle:'Défendre sans confondre conviction et vérité',
+    extrait:'Un avocat reprend le chemin des assises pour défendre un homme accusé du meurtre de son épouse. Une fiction sur le doute et la vocation de la défense.',
+    paragraphes:[
+      'Jean Monier, avocat qui s’est détourné des affaires criminelles, accepte de défendre Nicolas Milik, accusé d’avoir tué son épouse. Cette rencontre le ramène devant une cour d’assises et l’oblige à interroger ses propres certitudes.',
+      'Daniel Auteuil réalise et interprète ce drame judiciaire avec Grégory Gadebois, Sidse Babett Knudsen et Alice Belaïdi. Le scénario, écrit avec Steven Mitz, adapte Le Livre de Maître Mô, de Jean-Yves Moyart. Le film a été présenté en séance spéciale à Cannes en 2024.',
+      'Défendre une personne ne signifie pas se substituer aux juges et aux jurés. L’intime conviction de ceux qui jugent ne se confond pas avec celle de l’avocat. Cette fiction ne constitue pas un compte rendu d’audience.'
+    ],
+    question:'Comment défendre avec conviction tout en laissant une place au doute ?',
+    sources:[
+      {nom:'Zinc — affiche officielle',lien:'https://zinc.fr/app/uploads/2023/07/LE-FIL_120x160-HD1-scaled.jpg'},
+      {nom:'Zinc — fiche officielle',lien:'https://zinc.fr/film/le-fil/'},
+      {nom:'Académie des César — fiche artistique',lien:'https://www.academie-cinema.org/films/le-fil-46017/'},
+      {nom:'CNC — visa et sortie',lien:'https://www.cnc.fr/professionnels/visas-et-classification?visa=160112'}
+    ]
+  },
+  {
     slug: 'une-intime-conviction', titre: 'Une intime conviction', genre: 'Cinéma', auteur: 'Antoine Raimbault', repere: 'Sortie en France : 6 février 2019',
     angle: 'Le procès à travers le doute',
     extrait: 'Une fiction inspirée de l’affaire Viguier, qui place la défense et la force d’une conviction au centre du récit.',
