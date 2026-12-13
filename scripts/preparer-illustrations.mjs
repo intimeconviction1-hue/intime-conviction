@@ -8,6 +8,7 @@ import { readFile, copyFile, mkdir, writeFile, rm, readdir } from 'node:fs/promi
 import { resolve, join, basename } from 'node:path';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { verifierRegistres } from './prevalider-phototheque.mjs';
 import { choisirPhotos } from '../src/lib/selection-documentaire.mjs';
 
 const contenu = resolve(process.env.IC_ARTICLES ?? 'articles-prives/articles');
@@ -26,15 +27,24 @@ if (existsSync(source)) {
   const { attributions = {} } = JSON.parse(await readFile(source, 'utf8'));
   const inventaire = JSON.parse(await readFile(join(dossier, 'inventaire.json'), 'utf8'));
   const index = new Map(inventaire.images.filter(x => x.statut === 'unique').map(x => [x.image, x]));
-  const utilisees = new Map();
+  const droits=JSON.parse(await readFile(join(dossier,'droits.json'),'utf8'));
+  const selection=JSON.parse(await readFile(join(dossier,'selection-presse.json'),'utf8'));
+  const editions={};
+  for(const [slug,a] of Object.entries(attributions)){
+    if(a.publicationProtegee===true)continue;
+    const annee=String(a.annee??2026);
+    if(!/^[a-z0-9-]+$/.test(slug)||!/^\d{4}$/.test(annee))continue;
+    try{const article=JSON.parse(await readFile(join(contenu,annee,slug+'.json'),'utf8'));editions[slug]=String(article.date??'').slice(0,10);}catch{}
+  }
+  const controle=verifierRegistres({attributions:{attributions},selection,inventaire,droits,editions});
+  if(controle.erreurs.length)throw Error(JSON.stringify(controle.erreurs));
   for (const [slug, attribution] of Object.entries(attributions)) {
+    if (attribution.publicationProtegee===true) continue;
     if (!/^[a-z0-9-]+$/.test(slug)) throw new Error('Slug image invalide : ' + slug);
     const fichier = attribution.image;
     if (!/^[a-z0-9._-]+\.webp$/.test(fichier) || basename(fichier) !== fichier) throw new Error('Nom image invalide : ' + fichier);
     const details = index.get(fichier);
     if (!details) throw new Error('Illustration absente du catalogue : ' + fichier);
-    if (utilisees.has(fichier)) throw new Error('Illustration déjà attribuée à ' + utilisees.get(fichier) + ' : ' + slug);
-    utilisees.set(fichier, slug);
     // Attributions historiques : l'année est explicite et vérifiée.
     // Les entrées existantes sans année continuent de viser 2026.
     const annee = attribution.annee === undefined ? '2026' : String(attribution.annee);
