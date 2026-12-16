@@ -30,3 +30,15 @@ test('anti-complaisance : la version sans réécriture laisse le lien mort tel q
   assert.notEqual(corpsAffiche(html, '2010-01-01'), html);
   assert.match(corpsAffiche(html, '2010-01-01'), /^<h2>T<\/h2><a href="https:\/\/web\.archive\.org\/web\/20100101\/http:\/\/quid\.fr\/">/);
 });
+test('les liens vers un disque local perdent leur lien mais gardent leur texte', async () => {
+  const { liensLocaux } = await import('../src/lib/corps-article.mjs');
+  assert.equal(liensLocaux('<a href="file:///C:/Users/x/a.docx" rel="nofollow">source</a>'), 'source');
+  assert.equal(liensLocaux('<a href="F:\\2 INTIME\\a.php">vu</a> ici'), 'vu ici');
+  assert.equal(liensLocaux('<a href="chine:%20HYPERLINK%20%22https://x">Chine</a>'), 'Chine');
+  assert.equal(liensLocaux('<a href="http:/http://www.ladepeche.fr/a.html">d</a>'), '<a href="http://www.ladepeche.fr/a.html">d</a>');
+});
+test('les liens normaux ne bougent pas', async () => {
+  const { liensLocaux } = await import('../src/lib/corps-article.mjs');
+  const html = '<a href="https://a.fr/">a</a><a href="/archives/">b</a><a href="#n1">c</a><a href="mailto:x@y.fr">d</a><a name="ancre">e</a>';
+  assert.equal(liensLocaux(html), html);
+});

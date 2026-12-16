@@ -90,7 +90,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
       <time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time>
       {/* Les corrections sont tracées dans dateModified des données structurées, sans second horodatage dans la signature éditoriale. */}
       {auteurIdentifie && <> · <span class="signature-article">{auteurIdentifie}</span></>}
-      · {minutesDeLecture(data.mots)} min de lecture
+      {' · '}{minutesDeLecture(data.mots)} min de lecture
     </p>
     {provenance && (
       <aside class="credit-archive" aria-label="Provenance de cette archive">
