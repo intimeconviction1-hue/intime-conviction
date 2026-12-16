@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-16T16:24:09.053Z",
-  "reference": "2026-12-16",
+  "releveLe": "2026-12-16T23:15:00.358Z",
+  "reference": "2026-12-17",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -17,14 +17,419 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 41,
+  "nouveauxArticles": 21,
   "affaires": [
+    {
+      "id": "piste-3a36d6b773f524e4cf16",
+      "titre": "\"Tu crois que maman me voit de là-haut ?\" - Le témoignage bouleversant des proches de Laure Feuillet devant les assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T22:43:47.000Z",
+      "premiereReference": "2026-12-16T22:43:47.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Tu crois que maman me voit de là-haut ?\" - Le témoignage bouleversant des proches de Laure Feuillet devant les assises",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMDdyeDhEcUw0TFN3VTNWRS1KZ3BBRi1HSjk0eVBxendMbHJNS3dCeWV2MGtWUXZ3SElJT081V002ZjFkcDk3U1dsc0g4enZfNFc0YS13cUxRZU9naUhWenZqSTZTZ251YVhXQnRNZ2Nva3VsTVhNWUFGTlZIdzdvS0xMd013YldidkV1Zi1Vek9PWDR5VWd0TzZ4ZzBqMVJmcEV3V2dlNGFQUjV2cE9EQ3NENUhCQk8wZ2ZuNmVxNHpDcEhxdXl1Zi1CX1FHdzk1cms3RGJvVmVzOXlDSjhYVFozVHBhbmVrZ1RIZktlTW5ZNGJRUDhzdHZGUQ?oc=5",
+          "date": "2026-12-16T22:43:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2d04c6ec8eb6bfaf252d",
+      "titre": "Assises d’Agen : « Il m’a détruite », une ex-compagne de Romain Chevrel témoigne",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T21:58:00.000Z",
+      "premiereReference": "2026-12-16T21:58:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assises d’Agen : « Il m’a détruite », une ex-compagne de Romain Chevrel témoigne",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0l0eDZTOVY0d0RDbnBHdERUM0hidEZJeXFXTE80QWVxVzR0dFdHeFNwSWo3RTZFbXgwRXRZbUpxdVYxV2xfNDJ6eUNQckRaV0JkUEdYMG44VmVVN3M3YzREbEtwcjZyek5UYVV1dFY0TUxaWGxTYTZRUmZaU1hkZzFjMEUtRkg2cUUxaElxbVQwcTVrWmluWW80NGhlWGc?oc=5",
+          "date": "2026-12-16T21:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-83145605ddeedba6efb4",
+      "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T21:27:00.000Z",
+      "premiereReference": "2026-12-16T21:27:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
+          "source": "Europe 1",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHhBVHBISkd4X3FuVFpNVDJjWi1zR25IWHFlTFVwR2pJQ0R1a1REVEV5UW5VNWk5d0RkLWFhSTJHXzN1NjNsSlp5U0JnOWpZT2RPS1VaaWhNak9GaTdZZnVzMFFEVUw0bTFOTGEtZndDRkxPWUFMT1BjRnE5TUZ0SHFtaldtRFZvc045ZkR3OXAzZ29Zek81QWZVZjhyMl9GN28tNmw1U05BVy0yNmo0emJZYUN3WmpCX2poLUI0VzVDLUVtOUc4NDhJRWx1eUxHUDdHcE9qSnFnTHlkOHdBTUgyZWRyLVNubDNMRWhPdw?oc=5",
+          "date": "2026-12-16T21:27:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-190d81563132fda0d8b1",
+      "titre": "Malik, poignardé à mort près de Bléré : \"Le vrai problème, c’est la violence, c’est ancré en moi\", affirme l’accusé",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T21:12:01.000Z",
+      "premiereReference": "2026-12-16T21:12:01.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Malik, poignardé à mort près de Bléré : \"Le vrai problème, c’est la violence, c’est ancré en moi\", affirme l’accusé",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVlJKd3lFeHF6R29FMVB0cGh3TTA1ejBuV3AyWmhMR01DeEFHb3JXSHdmQ3FUTVVQQjczQlVLOXVQQ0JvaFJvSU8xYUt4bnlzTlJoTzFKZFU3aDBlb1NDR081YjZVODZMVmxJaHYtVWNVMW1iQklhUVVYTnphNlh6eHI3SGhhMURaU3JmVkF1WEJPZFNZWF95YnlEYVZGNVVRWUFKclhwWkRCZWpjeUc1VHM0SVFFb3hHdjFSVy1VTWlocWtaY1JOWGFYSnhLTkIwYzhscEE5dFhpT2R5TmRLbUpkTjA5YUZnOS1ieXBFTG0tUQ?oc=5",
+          "date": "2026-12-16T21:12:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7a72090a7d97e2485d88",
+      "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-16T20:42:00.000Z",
+      "premiereReference": "2026-12-16T19:42:00.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTGxuSnl4OWZSYkE4endaSGhKdExESzNpSHc4bTI3cFhaOGtDN25POGZ0NTF0VVlfeVZPdnhSZlloWHFUZU0tMW5YRXNDLXdtc3pwWVZmYjVfcXFpcVl2T05tZ0diNFp1Y2NxMGZBeUpqNlhTaWg3U0VNcTZEV1VpaU1XSHRLbmZQNzhMeHpDb1RhaTloU0JlZHB6a1FPQTRCc3ZNaFdUUDBPSi1QUkdWZmItOXNoUXcwYnUzZ3JHdzYtMUVWU29aM1FrOWJ1T0I2ZU1pb3E4TDVPaHh4UGRwaTRsVVlnWGxaUWlMem8ySEZqQzh4Y2szMTRxa3hLZklXRl9GLWpDanhOSVNhVDRaUDAySkV3Zw?oc=5",
+          "date": "2026-12-16T20:42:00.000Z"
+        },
+        {
+          "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcVZ5V3FUcFNVS0xoVUkzcm02NTdENWpoMTEteWEyNGp3LVRibnJiSlQxbWhTazRMOXFSMEdvT05yd0FtWTBJeGZUNnVOTml4bDFjOXZyMW5Xd2F0eWpBaEprb1NDLV96Q0NNMFRRSlFxU3lpb244RGk1b1VBQmFvVFZmVkFoakRxTGFHdnFpUDdrbVFqSjFFX1g1SUpobzBQb1BaaGpxa1Zwcm9fZjRmX0JDMHpyeHIwWVc3UkNYVzNqMHNET1NqQWRnVUpKaGctRnIyVWM1b3BTTzRpLTFsWUYtUG5LZG9CRFFZN1ZoRWxTc0FUSEdUdWt0UW4teUVxbTlMV1EwNldYZ0MxbThHWDVRSk9PRmZKUVZ4UUJhUGptLWs3YlN2Tll5c29oZHRYMDM2YklLemMxWWM?oc=5",
+          "date": "2026-12-16T19:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-894166b3e04d5a812d63",
+      "titre": "Divorce, deuils, alcoolisme : la descente aux enfers d’un homme jugé pour meurtre après un drame à Chauvigny",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T20:31:48.000Z",
+      "premiereReference": "2026-12-16T20:31:48.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Divorce, deuils, alcoolisme : la descente aux enfers d’un homme jugé pour meurtre après un drame à Chauvigny",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1ViTWFMOUxXeGZ1bndsb3V2MkY4QlE1SWlUQ2RjSDFHOGpfM3FvR2RiaDFwUzhxZkQ0OXVOWTJoOGEyeEYwYk55NmNOaXNuVS1OUWVTVllQVFd6dGRxYXNCZUNXT1BYQzhUSlhuRzZsRFRCTDB5YThhaXUweHlJbmM1dTh3NHdEazMtTXdQMDQxYWNwVWdEZnM5UC1hZnczc2xhcTE1T1BuSkNaXzFyYTRfcktXVDBpTEg2Y3FBdDlvYlRqbHIzeENYRmMzUW1qVXZFTEZtckVsV3Foek12LTg0Z3VPYVJYTm9KNFg3QUdUV3c?oc=5",
+          "date": "2026-12-16T20:31:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-16d396c07974746b1bda",
+      "titre": "Jura. Le “Panda” condamné à 10 ans de réclusion criminelle après avoir tué un homme à l’arme blanche",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T20:18:01.000Z",
+      "premiereReference": "2026-12-16T20:18:01.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Jura. Le “Panda” condamné à 10 ans de réclusion criminelle après avoir tué un homme à l’arme blanche",
+          "source": "Le Progrès",
+          "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0NMYlQtazFOZlhteHlVUXB5ZzR3WGRQWTJreHlKbEFGaGk4T25iNzdwb3lGRUpQUFl1eDhHZFhQVl9zbWQ2MV9Va0RiOEkxOHBSWEFpNldCdncxbVZYRUE1T1NrRXpkZmR3UWxRbFNTM0JQT2xCdW51SktlM0ZtSkcxTEJsTlRMUENkZkctOUUxbHR2ZGk5ZkZyejBZUUl4MnpOUHdYRXQ0dkJYcENteWJEN05GWjdLQkNZOE5zMThGQ1I3NUNaT3Z5bnJyTnJCdXlacnNlM2hjbkdfVWF4RjJFZw?oc=5",
+          "date": "2026-12-16T20:18:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0acbe65753953f8425d7",
+      "titre": "Cadavre démembré à Metz : 30 ans en appel pour Bouguettouche",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T20:04:09.000Z",
+      "premiereReference": "2026-12-16T20:04:09.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Cadavre démembré à Metz : 30 ans en appel pour Bouguettouche",
+          "source": "L'Est Républicain",
+          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVUycGFLTXdqcGdQRXUxQ0R4Q3I3RUhWM3M1U1F3X1o1VWV0LU1uZEJzSUFmYThpWnFScHhJb1ZyNlVUQXFhX1lwQXJpaThiWHZMNUpwaktpOHJKdnZqdEdIakJFNXRib3gyeUFISkFjSXBIOWY0U3l2bW9GY01lcXBLalF0SDhxYlNzVGo2a2x4RWZOajh6ZXJLaXZzMlZJZFF3QnZ6VDhDM0FHMUdyZ2FYaWp5cm5nVDE0Tg?oc=5",
+          "date": "2026-12-16T20:04:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6b0d4ad1715bd823e7f2",
+      "titre": "Meurtre de Laure Feuillet : « Enceinte, il m’a mis un couteau sous la gorge » témoigne une ex-compagne",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T20:03:58.000Z",
+      "premiereReference": "2026-12-16T20:03:58.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Laure Feuillet : « Enceinte, il m’a mis un couteau sous la gorge » témoigne une ex-compagne",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbEIyOGZhTFVhUkZ5bmw4ZVpZNHZLYmxxblZEN3g4ZG1UaWxyZ200QWg2aEpQdW42TXdCdEVFeEpFTTN2by04SlhWVEFwYmJmczlZVlkwQlBTSldFVlNKZ2lCQThiX0xBWDE3aHhBM0twTEtvTGVieDl0QUFWSGo0RG45akZldkNicUhYbFFLMl9jbEJVaGcxVlJJTWZkQ0ZsaEJoZmJFODYzNm0yaU9RTmZ5ekdKLW5LYnNScjBoeWR1aVZxdnNoYXBlR0lRMWh2Vk1hVmtvdmplLU9Fa1JyZEFR?oc=5",
+          "date": "2026-12-16T20:03:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-8a3440f734dd8680f64c",
+      "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-16T19:58:00.000Z",
+      "premiereReference": "2026-12-16T18:31:30.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmttWkdGbS1SeldhdWhreWtFSVZaYTJzeDE3NXo0dHd0VzBuNjJoQklPNzl3TmlOaEQ0VjIxN2RNOXN4a29hOUJ1S19KeFBBc2RKV08zTUVYUW1hU2FCMzVOOWdnMURjcGpXSjJ0Zkxiam1iV0dPVDJIaFlWN2NrQk9zWVpVYzA1cWwxcjg3REJPZzF5VU5DdVZfLURYaVRJVkVhY25saFlWTTJXajBCaXZtOTNCYWlIVjFMRDl4bEZaT2pKOE82X254ZEF1OU5qTmR3NEdobC15NEJjTVdxWldIOURDYUVMdDJiT0dTSQ?oc=5",
+          "date": "2026-12-16T19:58:00.000Z"
+        },
+        {
+          "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDhOWTkydW1UNURvbmgtVUI4cUxIbV9DNERSUTljX0pMSTZBb01rdndseWJzUm9YcnFNdmVnd28yTXVvNEFHVFFXRGw2N3pLQ1JtNW4tTzQ1TFU4ZmwyWGxYSHhLSDBEWGZON0t2cFVTaG9ieDBGV08zZFU0YjVxeE9JV2ZuUWJGcTJmNWpiSEZ6MkZwcGNzOG5lSlB6eG5QR0I5dHhvckdhMnB2dDhtandVM1RVc3ZkdERkOWkwdGVYaHBobzc1aUVnV3FLR3lqTGE2eF9xN3M5SG1MVktfc1dvZnpzd01iOEx5OWRCYXBERkRGbTlVdHNwd0xCUWd1bUFpYVZXX3k4dw?oc=5",
+          "date": "2026-12-16T18:31:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2ab9bf4c3b7dc54ffd7e",
+      "titre": "\"J'ai confiance en lui\" assure l'ex-compagne de l'ostéopathe de Pontarlier jugé pour viols et agressions sexuelles",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T19:30:30.000Z",
+      "premiereReference": "2026-12-16T19:30:30.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"J'ai confiance en lui\" assure l'ex-compagne de l'ostéopathe de Pontarlier jugé pour viols et agressions sexuelles",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ3FkYlJVSlAySm1ROGstSFlLcWJ5dFE4VVJ2XzhJUG5jTDRDaWpZV3ZVajQ3VU1PVGZvb0o2cVRzRmFrUlNJbXMyTVlsWEJZLVZYWmtUbGpMMFpTblBHc1hTNkU3OTR0RkQ0d2F0S3l5YmRxYmJWY2xwXzlDa0VPejRRY19KVmdObUd5LVNyOW55Z0pXMmVZVVBFcnZHRjUxalNWVHdmaXluZHdfdlVJTzdud1poVFBYRFltVGRrY09EN3I0eGVqTF9HWXZOY252eVNTY3lQdXlvTjVJTGNYMEtXWmxsbnROTTYxZXhZcl9vOTFwVzVOY0V2M2JhYVRUc0tFQ18zSGd6aXRjclE?oc=5",
+          "date": "2026-12-16T19:30:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-92a6a7f9e6f6d2d823ff",
+      "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 4,
+      "derniereReference": "2026-12-16T19:28:55.000Z",
+      "premiereReference": "2026-12-11T12:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Chahaignes (Sarthe) : 27 et 20 ans de réclusion pour la mort d’un couple d’octogénaires",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUl4TjE3aUNqZ2V3LUxORkxMZTNmMmhZTGo2ZnNEWEdUcHZuY1piejZSMW1LVUdyMUx3cVMtSERGdlc0dWd4ZEJlWGFGUzhhSXZmZl9vYkFtMVNVcmV2cW9TMTFqbjVlNlJibHBLXzRqbzIzQmpNa1BVaDdXWXJtVm9UWFZLa0ExV05VVk1OMUVland0YkJvZUl3UFFRM0MyRkg0ZEo1bUZqVkxJ?oc=5",
+          "date": "2026-12-16T19:28:55.000Z"
+        },
+        {
+          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : en prison, l’accusée « brûle un cierge tous les dimanches » pour les deux victimes",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYUduRG1xVmpibkxtZjBqeG1Xc2dGdExPV1hvVHN1Q1JyZGNxTFRMQTU5b3BWZmFxUGdsVm9iemZWRDVkNHhYRi16VXo4cXFWLW5YOXNkR2RUWW1FeTBTa1VQMEJ3N01mTVNxRDB4a0JxRHAyT2s5WVFRQnlFNWducHIzZ3JUT1plRDczSWh2bWU4YTczY2wxakdLb2ItTGxTVzNSdFl3WHdOVHF0MUVaODNBd0c4RlhpeTNQVWlfSlFoLTVqQjFJY0tVWXZwTkgtM3k0SGhUSWFBTmY2TXNMM2ZtQ3FLbTFwVlM5MkN2ZlNBYUJmbmE2RTlLYWpzMDE3ZnVSNXdweUxvZVdtVTdwdF9DREg4aXhuUHhYRGlNVXNGbGlmY080YWRYVQ?oc=5",
+          "date": "2026-12-16T10:36:59.000Z"
+        },
+        {
+          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR2xvb0NSWEJ5aDZkUktXOVpWc1VFbDV2ak00VzUteWppNW51aFhhRXU3NGh6YVljWmhxWDg3dkRPdTZIMmhjR29sQmJqbVprZi1iWXJaRDl5RGVGeXE0SG04TGkyeHdjRkdpZ0t2azlfR2tYa0hMYXZXQW5JM1l5NWtHa2NicGtkVkVzUmlsbk5IMU9NWHA0WEQwa00wUktQQWdqU01ESEozRFJ1OW1lT1JsYlJSdHJ3YVdmNWJhOHd2QkxQTlBKVEYyOEF4eE13VHFsUGN4c3ctODJucVRiam5VWkpoTDJ3emtSdFF5NVczbGtVc3BXSnhZZ3NvVW5w?oc=5",
+          "date": "2026-12-11T12:00:00.000Z"
+        },
+        {
+          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZzlkTElyOERGdzYybWpsNzdDNDRyVjdBM0I4RXFUajFIUl9UTEs0RE5yVzZQTms0YTZoalY0N1czdnYzX3N4OXhNMXNQbktFcFZENjVWbHEyVVFNUFQ4THJ0V3p3RDdMZVRwdnl5eHRjY2J1T05XUThjSXlpVDlHZ0dvVjZZdTdyUVNkeHlzVlFidFhmdF9PanJPX3lfS0RqbFZINlNBLUVCemdGRklDYXY5clk5NjRlN3lxbDlGUS1la04wYjFBMC1ULVdpQjBJOGRxQ2lLQTc3NDZ2WVhVcFhfV21qYnFBRnJoVGM0THhLTFYxczNSRldoaVFGTUNfN0xPWDNkZ0FZbXF4LXdad01fUEU?oc=5",
+          "date": "2026-12-11T12:00:00.000Z"
+        },
+        {
+          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : la culpabilité et la colère de la famille des victimes",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUEZWamp1cllOTmQzZUNsaVZQY0VjNHlfUk1YbDF5OWxNWk5wSi1VWXhRT0pZaEVDdXhUcjl3UjVUWEZHWWRfdUpHbml2TTRxODZnQXlvRmh0OU43SmJQbFJMSXpqQ2pJTjJCVTJnV0RaNEVORS1fZjkxb25Zd0F3WWlrYkhLZmxBSmtfT3FVeldfa05LdFBjZU4tWWdUTER6d1FiUHE3TGlxbEhPUlAyMUVycWk5TjM5aWh4YzRsalZzN0R1ZTMxYUpZWlM1RGI4aEN1LTdaendFZG0ybm9tYWtSaDV2Ymtud3V3M1dwMlBaZ1hzcWpnZDdOYzdPY0ItaFlmcg?oc=5",
+          "date": "2026-12-11T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-34b38a16c1bf2fbbe111",
+      "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-16T19:10:10.000Z",
+      "premiereReference": "2026-12-15T12:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORGJlcDlwSGhnaEZEc2Z4dlBWRzR5dDN6eDZ5bmx1enluQ0xHbGliSHZEbXI0cTh0dUVZVDZqWTRhWEFFdXZDY3FhUW93N3VQblRGZzNWNFM3MHAwOGhtX1dCNVZBRFg4Nk9YbURtRWgzRUVHLXdEcFJBZExlcGVZSEhZSXdWNU10cWpGYld2M2VWM0pWRm55UmxHa3RnVXhMc3RmRjBWRHlNczJCejFJVzVnZ3A3S3lUaW9EczB6RXBnYXZfbXlZVm1uWHEzNEtMZmFDcWRxekhIWVhqdFBUcXhxU01ZdTRZaXVzdDk5X08xejJWcC00SVdjNm50SVlxQzBJRVNwM09qa1djeXFGTl9rVnJqZG5yNE4tYkJPcnBlZw?oc=5",
+          "date": "2026-12-16T19:10:10.000Z"
+        },
+        {
+          "titre": "La perpétuité requise contre une femme jugée pour la mort de deux octogénaires séquestrés dans la Sarthe, 25 ans contre le fils de la victime",
+          "source": "Nice-Matin",
+          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUHo0MjJLQ1Badm0wb1RSRjVuTHRfcThSRFlOWG9SYUc1LUpBNG1CbDkxcVV6STFaLTN5Y3FMSlBDS2FRdkFyTDNmUmNOa1lUZnIxckQ4TmVsVkQ4WWVuNF9UU1RHekNmaUI0UXVZeEh1UEgyWlE3bTZLcl9PQ1d3MEFNTFMtaTJmZ2hfbWRwR3JfenFSY1BkMWMxSXJjMzBmUlFMTU9JcVEwdm1kNDJsREhxZzcyS2FNTk1yUHlRU09OZ19QdE13T2M2bHBCb2JFYmV4bHZhQ3ZSX2VfMzFjcms1dFhqTzJ6WEZHVlZVdEU4eXlZQjhEQWw4UWxsNXNiYWFoT2JpcndKOG1RUHJNS2ZlbDFzMnM?oc=5",
+          "date": "2026-12-15T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-fd09ebd5bd59fc9d0d3b",
+      "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T18:57:16.000Z",
+      "premiereReference": "2026-12-16T18:57:16.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
+          "date": "2026-12-16T18:57:16.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-eb2f040dc932c9a13346",
+      "titre": "Mort de deux octogénaires. Stéphanie Valès échappe à la perpétuité, la thèse du double assassinat rejetée",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T18:56:03.000Z",
+      "premiereReference": "2026-12-16T18:56:03.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mort de deux octogénaires. Stéphanie Valès échappe à la perpétuité, la thèse du double assassinat rejetée",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQXZlSC1qWDVuMFg5UjEzai1WNzdiSFpGSDQzWFBJV1k1VWJpSTRtTERmWEprVzVKNlRuUUNJN01Yek5tY2RseXJycnp6NFdxMkFzWlR2VDJpS0dpMC1weGVVa190N0JOZFFFNjczYm1FZzJ4XzZLTkdTWGV6LUJ4OUxVbmk3Tl9rWmxBVnBIWWJUQWlZcGtzMmRQUDlBd3cwWFNvNHBkQ1o5WTc4RUxTcG1LaHhGODJ2UE9HeUs4LTUxcWw2X1NiUWFmaUk1RzduWG5Td3RoVUEybXk4RlFrbHh5RkRBaG1rX01wemk4dHd5dmNWc0t6ZEVUUDh3bmlZZ3FhTGdndHpVeDYwTUFUWXln?oc=5",
+          "date": "2026-12-16T18:56:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0f051f26b123ae782863",
+      "titre": "« Cette douleur, c’est la pire qu’on puisse connaître » : au procès du meurtre de Vanesa, toute une famille détruite",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T18:09:41.000Z",
+      "premiereReference": "2026-12-16T18:09:41.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Cette douleur, c’est la pire qu’on puisse connaître » : au procès du meurtre de Vanesa, toute une famille détruite",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbEV2eUVlejdvNDYxQmQxUXpyUmxUWmJIOUNISUlrY0trSXdsb1FzblEzdDVPS0xXY1RvZlhHT2FmbVJ0RFdRUTNxbjRZckRFQmdpcjNKNmdSREVHcGIxd2pyQW1lcG1ILWhEaVZpTHNGRmowMm9KU3RKa1VIZVVib21qRWRZa0NuVEFMZUhNbGVxVHQyMlp5ZzhDZmdpUnlpMnEzODZNQW13SWdBMHoyRTFCam10VGNFeHh6STFxQmlIZDh1eXl0bkNWT09MMFVVTW1Rby1YVjhJUjQyMWwzUG16bTY4YzJRbk5iWWZKZXVQdWRmM2tWdTJkV0F5X2JOOVFydF9GWVRhQ1hwX1dLWU1iRlJodw?oc=5",
+          "date": "2026-12-16T18:09:41.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-54b8030d7ad9a86b520d",
+      "titre": "Double assassinat de Chahaignes : la cour d'assises de la Sarthe a rendu son verdict à l'encontre des accusés",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 1,
+      "derniereReference": "2026-12-16T17:24:23.000Z",
+      "premiereReference": "2026-12-11T12:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Double assassinat de Chahaignes : la cour d'assises de la Sarthe a rendu son verdict à l'encontre des accusés",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYWNPOWZOVWpCS3Y0WU1WQzF3RzE0VGgwRlR6UU5tUE1QSW5vVUlNbXZkWVpWR21Wa1JEenFLa2dLQ0IzMGFNenJXOEJMclIzYTFlOUhQalhIcWw1WlFCS1RnYndOalB0TTZKa0tZWkhnaW5zc0NZUHhNZEdCWWVRelM2YVNVZGxPYURvc3hNYkVwelhNSU84UnBKVmI3ajVzRnJWOW90X3g0UjNQOWR3VjYtNC1EbjA5TEZrdWdUeG5iV1RLRE5NeENlSGhfczB1dHk3QlI1ZTU4V1g1dEpuaE1mY090d2dSa05fYUxiMmVWRW5KNHZuMzZR?oc=5",
+          "date": "2026-12-16T17:24:23.000Z"
+        },
+        {
+          "titre": "Dossier Double assassinat de Chahaignes. Suivez le procès aux assises de la Sarthe",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjhrSjdnZF9DTTBuckNEcUlROHRxa2FlVnZYU1p4ZC1xSnRoaHhzdzNQS1RvNGVlRHlaZlREREtpMTlKUFhSaVFoRS13Znc0YUJOaEp3eGRHVFgxbWtTSUd6X2EwM2VtNGtqNDduZ2Z4Z2JOMHF5X2d4SjR6X0IzM1NLQmVnTWJYRk1DZHQ2SmVlM1ptdlk3X2VVMTBsS0JiLVVfOG0wMTdyZnpONy1BYg?oc=5",
+          "date": "2026-12-11T12:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-d61550dfcdc23efc7cd4",
       "titre": "« L’intention d’homicide est caractérisée » : aux assises de la Manche, un homme condamné à douze ans de prison pour tentative de meurtre",
       "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T16:19:46.000Z",
+      "medias": 2,
+      "derniereReference": "2026-12-16T17:19:00.000Z",
       "premiereReference": "2026-12-16T16:19:46.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
@@ -34,9 +439,36 @@
       "references": [
         {
           "titre": "« L’intention d’homicide est caractérisée » : aux assises de la Manche, un homme condamné à douze ans de prison pour tentative de meurtre",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZjEtUG9iZmx0cUNadWNWRERWbUxsSEY2T3UzRV9aaWtTVkFrek1Rc0E3RFAzMnZlbkwzaFllZERab1BweXNJQnhfNWFjNmtKMk1ST0R2UHZqVHRrTjJqM0NMejJRVnNJRjBmdENDY2xFY2RhZWw3VURfajRiNVB5ZkJidFlrZkw2NloyRU9JeHJBUmNUbkh3alIzQk5wUlFFODhnaTExNkZlUkVzQ1ZFcUREdmdONE96SmxyUmFrMF92N1hrNEVIUlR0RHZjSWZRNGNOQXhTT0FaN2JuM0hZSzc4M01XWTBOWjgyVnFxVHJIN21vR2hJdlVXb0JjWDZpMGVNajRMTnoyQVlBbTE5aWVWU1ltNGNWa25Pd1R2dFY?oc=5",
+          "date": "2026-12-16T17:19:00.000Z"
+        },
+        {
+          "titre": "« L’intention d’homicide est caractérisée » : aux assises de la Manche, un homme condamné à douze ans de prison pour tentative de meurtre",
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPYkZGVXFvWGpsdndVTEF2cnhabElWSGw4bVNYOUE2akVFS2Flb0NvRTZ1bFJldkZZdXBOZVJKR05jUzRHcktYM292dGZkRk5DUnA5Y1Z5Y2lPcWVjc0VKUWxSY0FhWURid25DYm5fZ0lCLVM4Tld3dlpTaWpCWlNlMERSUkhCLWVLbm52T1NCcWhrUVRSNXhWU1BieEFaMTVBZld1QzRleXFxU2I2TVZCd2hESmVJbDg1U2hHT0JVNnRRVXcweXFBRnU0QWQzcW1kVHBaOGQtbmcyVDQxUFQwendqZXZPcDJQZXpBMk5aaXpTMlJ5QTFDU2dLYlljS3laX3JXeXR0QzVLeVJ1SlBQcEdUX09iSUFZLXJOMFFsclFHSHAwN2Voc1dLRVZtMkFHZnBR?oc=5",
           "date": "2026-12-16T16:19:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-24ee27b5f5442bc871a8",
+      "titre": "Avranches. Douze ans de réclusion pour une tentative d'assassinat au couteau",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T16:38:00.000Z",
+      "premiereReference": "2026-12-16T16:38:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Avranches. Douze ans de réclusion pour une tentative d'assassinat au couteau",
+          "source": "lamanchelibre.fr",
+          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHRIampUWXJRUEtIVGFyZTNteEhLSG9XNjV3TVdqZ2cyWndwVWQzWFJ0YWZKVXZ1LS01bE1GX1VvajJJOEJhNGhaUUdxWWQ3dTVWYlR6bGZUd0RCNHhSelZxYjM2dnBsLW1fN0pYbkNRaW93djJsVTZKSi1KUTdZRU1zV2tlYmVzNU9XUnMxUUg0WGxvRXpDdXU1TDdQNmlqUV9odnhsdmEtRVpoMml6V2d1b2lzR3V3X2poYWdZaw?oc=5",
+          "date": "2026-12-16T16:38:00.000Z"
         }
       ]
     },
@@ -47,7 +479,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T15:38:05.000Z",
       "premiereReference": "2026-12-16T15:38:05.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +500,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T15:02:00.000Z",
       "premiereReference": "2026-12-16T15:02:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -89,7 +521,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T13:24:00.000Z",
       "premiereReference": "2026-12-16T13:24:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -110,7 +542,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T13:23:24.000Z",
       "premiereReference": "2026-12-16T13:23:24.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -131,7 +563,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T12:39:13.000Z",
       "premiereReference": "2026-12-16T12:39:13.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -197,10 +629,10 @@
       "id": "piste-2d023cc8d3554de45937",
       "titre": "Viols avec torture ou actes de barbarie : un gendarme condamné à Tours à 20 ans de réclusion criminelle",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 10,
+      "medias": 9,
       "derniereReference": "2026-12-16T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 3,
+      "premiereReference": "2026-12-11T12:00:00.000Z",
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -271,12 +703,6 @@
           "source": "lanouvellerepublique.fr",
           "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObnBRUkhiX1NMd3p6MjZ4Z0RaX3NKLUhFTFgzcDA4NUlrNXNmYXZiSmxlWWRHYWstaWRZSG91djZSYko2Qk5pNlJLUjBZM0NtWXNmYnlLcVV2elQ4ZHhVSGxHcVVxRWNpTXJFWk5BbGNGa3h6Y2F2RDJlYWNjUWRQSHc4VGVncm9MYjhpbS1kVWktTGdXd0lhRTRPelM3M0JHR2Q3cEdsMHE4Y05ia0R0ODFPZk5oYjRNcWxkRDVid3czR1BPZUdUQk00MnAwcXZvVFdYdndNVnJvblFGNmtpZlBJUHRjQXFKYVVCbDZEUWFnMWozQTZfTzZQZHU4QnZ5TVRHQy13T3J4dnhsWEhqVVcwOE5JZ1lHVjlybQ?oc=5",
           "date": "2026-12-11T12:00:00.000Z"
-        },
-        {
-          "titre": "Tours : un ancien gendarme jugé aux assises pour des faits de torture et viols",
-          "source": "Seven Radio",
-          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnBScUFWSHRfME5IdTlDTGRqRGJOQmhMV0dkUC10UjNlX1U2emhqZ3B6Rk1GU2JyUEZ4a0ozRnhQc3k0Z1czTjJRUl9sbmhzd1B2SEJ6Ykx4aUFJTENCMW1FY2VSWk51NTVlM0U1Q1FyYldFV05wa0hQeTE0LUFRaGQySUsyUG8tdFlCS1ZRUno1TWRTVnFjTEhNYzU1NEdFOFVaNmYzTEJhUC1ROUow?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
         }
       ]
     },
@@ -350,7 +776,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T11:40:36.000Z",
       "premiereReference": "2026-12-16T11:40:36.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -371,7 +797,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T11:30:19.000Z",
       "premiereReference": "2026-12-16T11:30:19.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -392,7 +818,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T10:56:08.000Z",
       "premiereReference": "2026-12-16T10:56:08.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -413,7 +839,7 @@
       "medias": 2,
       "derniereReference": "2026-12-16T10:46:00.000Z",
       "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -440,34 +866,13 @@
       ]
     },
     {
-      "id": "piste-eb8243c9d416c98f7968",
-      "titre": "Assassinat d’un couple d’octogénaires en Sarthe : en prison, l’accusée « brûle un cierge tous les dimanches » pour les deux victimes",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T10:36:59.000Z",
-      "premiereReference": "2026-12-16T10:36:59.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : en prison, l’accusée « brûle un cierge tous les dimanches » pour les deux victimes",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYUduRG1xVmpibkxtZjBqeG1Xc2dGdExPV1hvVHN1Q1JyZGNxTFRMQTU5b3BWZmFxUGdsVm9iemZWRDVkNHhYRi16VXo4cXFWLW5YOXNkR2RUWW1FeTBTa1VQMEJ3N01mTVNxRDB4a0JxRHAyT2s5WVFRQnlFNWducHIzZ3JUT1plRDczSWh2bWU4YTczY2wxakdLb2ItTGxTVzNSdFl3WHdOVHF0MUVaODNBd0c4RlhpeTNQVWlfSlFoLTVqQjFJY0tVWXZwTkgtM3k0SGhUSWFBTmY2TXNMM2ZtQ3FLbTFwVlM5MkN2ZlNBYUJmbmE2RTlLYWpzMDE3ZnVSNXdweUxvZVdtVTdwdF9DREg4aXhuUHhYRGlNVXNGbGlmY080YWRYVQ?oc=5",
-          "date": "2026-12-16T10:36:59.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-9b96f535315927825c32",
       "titre": "Meurtre de Vanesa à Tonneins : quatre heures et demie de calvaire retracées devant la cour d’assises, les expertises confirment une mort par strangulation",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-16T10:35:54.000Z",
       "premiereReference": "2026-12-16T10:35:54.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -488,7 +893,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T10:10:33.000Z",
       "premiereReference": "2026-12-16T10:10:33.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -509,7 +914,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T10:02:47.000Z",
       "premiereReference": "2026-12-16T10:02:47.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -530,7 +935,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T08:04:20.000Z",
       "premiereReference": "2026-12-16T08:04:20.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -551,7 +956,7 @@
       "medias": 1,
       "derniereReference": "2026-12-15T18:02:15.000Z",
       "premiereReference": "2026-12-15T18:02:15.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -572,7 +977,7 @@
       "medias": 1,
       "derniereReference": "2026-12-15T17:16:47.000Z",
       "premiereReference": "2026-12-15T17:16:47.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -713,27 +1118,6 @@
       ]
     },
     {
-      "id": "piste-b1696d1c657b41a5548d",
-      "titre": "La perpétuité requise contre une femme jugée pour la mort de deux octogénaires séquestrés dans la Sarthe, 25 ans contre le fils de la victime",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "La perpétuité requise contre une femme jugée pour la mort de deux octogénaires séquestrés dans la Sarthe, 25 ans contre le fils de la victime",
-          "source": "Nice-Matin",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUHo0MjJLQ1Badm0wb1RSRjVuTHRfcThSRFlOWG9SYUc1LUpBNG1CbDkxcVV6STFaLTN5Y3FMSlBDS2FRdkFyTDNmUmNOa1lUZnIxckQ4TmVsVkQ4WWVuNF9UU1RHekNmaUI0UXVZeEh1UEgyWlE3bTZLcl9PQ1d3MEFNTFMtaTJmZ2hfbWRwR3JfenFSY1BkMWMxSXJjMzBmUlFMTU9JcVEwdm1kNDJsREhxZzcyS2FNTk1yUHlRU09OZ19QdE13T2M2bHBCb2JFYmV4bHZhQ3ZSX2VfMzFjcms1dFhqTzJ6WEZHVlZVdEU4eXlZQjhEQWw4UWxsNXNiYWFoT2JpcndKOG1RUHJNS2ZlbDFzMnM?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-c18a8a3f4b5a603421b7",
       "titre": "Affaire Jubillar : un coup de téléphone entre un ex co-détenu de Cédric Jubillar et sa mère intrigue la justice",
       "rapprochement": "titre exact",
@@ -782,7 +1166,7 @@
       "medias": 1,
       "derniereReference": "2026-12-15T10:34:18.000Z",
       "premiereReference": "2026-12-15T10:34:18.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -803,7 +1187,7 @@
       "medias": 1,
       "derniereReference": "2026-12-15T06:50:00.000Z",
       "premiereReference": "2026-12-15T06:50:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -824,7 +1208,7 @@
       "medias": 1,
       "derniereReference": "2026-12-15T06:00:00.000Z",
       "premiereReference": "2026-12-15T06:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -845,7 +1229,7 @@
       "medias": 2,
       "derniereReference": "2026-12-15T05:32:30.000Z",
       "premiereReference": "2026-12-13T20:26:00.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -872,7 +1256,7 @@
       "medias": 1,
       "derniereReference": "2026-12-14T13:09:00.000Z",
       "premiereReference": "2026-12-14T13:09:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -893,7 +1277,7 @@
       "medias": 1,
       "derniereReference": "2026-12-12T14:47:38.000Z",
       "premiereReference": "2026-12-12T14:47:38.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -904,33 +1288,6 @@
           "source": "France 3 Régions",
           "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQal9YOTVKdGhSMHhxaHBjcEpWZEdEeVJZTUJQYnFnWkVTZ0RBVE1KRnFhaGpiNXptd2MxbHBfQjRDN3diSmtMdVNSRmVqM3Vlb0dCTklfZ1phc1JxQkRXSS1zajJkME9zREI4RDRYLVg4UmhyNnQ2OVNabFdWYlpVeFBNT3BRR0tEZEQzNFI0Y2ZGOHB2cDh2ZVNIZ2UtdTFYdDRYZURPNmczeTJuWDJyZlh1WFhLelB0YTZMZjd1aVFQa1V6VmE4MDEwWFA5ZnlHeXJmYUp3NTdoZU5ac0RRSXRKMlZUaVF6V2RRWWxGV0VrYXdSR3F2OHFFR0ZXZ011MlJQbHE1V3ZUQm16ZTdiOW84UHhRMThuSVE?oc=5",
           "date": "2026-12-12T14:47:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-92a6a7f9e6f6d2d823ff",
-      "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-11T12:00:00.000Z",
-      "premiereReference": "2026-12-11T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR2xvb0NSWEJ5aDZkUktXOVpWc1VFbDV2ak00VzUteWppNW51aFhhRXU3NGh6YVljWmhxWDg3dkRPdTZIMmhjR29sQmJqbVprZi1iWXJaRDl5RGVGeXE0SG04TGkyeHdjRkdpZ0t2azlfR2tYa0hMYXZXQW5JM1l5NWtHa2NicGtkVkVzUmlsbk5IMU9NWHA0WEQwa00wUktQQWdqU01ESEozRFJ1OW1lT1JsYlJSdHJ3YVdmNWJhOHd2QkxQTlBKVEYyOEF4eE13VHFsUGN4c3ctODJucVRiam5VWkpoTDJ3emtSdFF5NVczbGtVc3BXSnhZZ3NvVW5w?oc=5",
-          "date": "2026-12-11T12:00:00.000Z"
-        },
-        {
-          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : « On leur a pris leur dignité et leur vie », témoigne une proche",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZzlkTElyOERGdzYybWpsNzdDNDRyVjdBM0I4RXFUajFIUl9UTEs0RE5yVzZQTms0YTZoalY0N1czdnYzX3N4OXhNMXNQbktFcFZENjVWbHEyVVFNUFQ4THJ0V3p3RDdMZVRwdnl5eHRjY2J1T05XUThjSXlpVDlHZ0dvVjZZdTdyUVNkeHlzVlFidFhmdF9PanJPX3lfS0RqbFZINlNBLUVCemdGRklDYXY5clk5NjRlN3lxbDlGUS1la04wYjFBMC1ULVdpQjBJOGRxQ2lLQTc3NDZ2WVhVcFhfV21qYnFBRnJoVGM0THhLTFYxczNSRldoaVFGTUNfN0xPWDNkZ0FZbXF4LXdad01fUEU?oc=5",
-          "date": "2026-12-11T12:00:00.000Z"
         }
       ]
     },
@@ -1112,27 +1469,6 @@
       ]
     },
     {
-      "id": "piste-66b5d16bbcded66b3f89",
-      "titre": "Dossier Double assassinat de Chahaignes. Suivez le procès aux assises de la Sarthe",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-11T12:00:00.000Z",
-      "premiereReference": "2026-12-11T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Dossier Double assassinat de Chahaignes. Suivez le procès aux assises de la Sarthe",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjhrSjdnZF9DTTBuckNEcUlROHRxa2FlVnZYU1p4ZC1xSnRoaHhzdzNQS1RvNGVlRHlaZlREREtpMTlKUFhSaVFoRS13Znc0YUJOaEp3eGRHVFgxbWtTSUd6X2EwM2VtNGtqNDduZ2Z4Z2JOMHF5X2d4SjR6X0IzM1NLQmVnTWJYRk1DZHQ2SmVlM1ptdlk3X2VVMTBsS0JiLVVfOG0wMTdyZnpONy1BYg?oc=5",
-          "date": "2026-12-11T12:00:00.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-86a03326020de4ce97f8",
       "titre": "Mort de Jaylann à Poitiers : 30 ans pour le père, 25 ans pour la mère",
       "rapprochement": "titre exact",
@@ -1212,27 +1548,6 @@
           "titre": "«Nous sommes passés à ça du crime parfait» : aux assises de la Sarthe, l’erreur presque fatale du médecin qui a signé le certificat de décès de Monique Calippe",
           "source": "Libération",
           "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNRzJrSnFjZG9UamlpTF81MFdkeXZpZTI0WE1ZQTRSSUdtYkk5ZVBrQU9uRDdTby0tMGlVQ2tNZVc3cU5XRHIyMURQaHVwRVhLZTBNRk1zOW1zekpnalJBOUl3RW1vZlhEMnpNdFdaTWxvcG1aOXlWUFdmX0pEdFYwcXJMNjhSeGNSU0pKbjQxWHZhS0R5bTJaX3VvSEV6VUYwcVpuUDZUY1RtcXoxTUNYOEk3QTRGcEJzN0lvcXZoQTNfV2hib1NBNkphcVB5ZUNjV2Y0a3RTbVZwVllKeE5abklRQVQxemR5bzRFRE1wRUJNVnZLSXo0OV9aOUNGeFRaZ1pjWnl3NlJuc1RENTZtVWI5NkY5ekpySGVmVlZpT3BpU2Ewd3FadnFOeGhtMFlBRUVHSGw2Ty01OTE4TjhwQzZSMXZscnhzYmJobF9WN0dFR0V1MVBsSFZ1UQ?oc=5",
-          "date": "2026-12-11T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b4b41621834e40666460",
-      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : la culpabilité et la colère de la famille des victimes",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-11T12:00:00.000Z",
-      "premiereReference": "2026-12-11T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : la culpabilité et la colère de la famille des victimes",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUEZWamp1cllOTmQzZUNsaVZQY0VjNHlfUk1YbDF5OWxNWk5wSi1VWXhRT0pZaEVDdXhUcjl3UjVUWEZHWWRfdUpHbml2TTRxODZnQXlvRmh0OU43SmJQbFJMSXpqQ2pJTjJCVTJnV0RaNEVORS1fZjkxb25Zd0F3WWlrYkhLZmxBSmtfT3FVeldfa05LdFBjZU4tWWdUTER6d1FiUHE3TGlxbEhPUlAyMUVycWk5TjM5aWh4YzRsalZzN0R1ZTMxYUpZWlM1RGI4aEN1LTdaendFZG0ybm9tYWtSaDV2Ymtud3V3M1dwMlBaZ1hzcWpnZDdOYzdPY0ItaFlmcg?oc=5",
           "date": "2026-12-11T12:00:00.000Z"
         }
       ]
@@ -1370,7 +1685,7 @@
       "medias": 1,
       "derniereReference": "2026-12-11T05:40:01.000Z",
       "premiereReference": "2026-12-11T05:40:01.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1391,7 +1706,7 @@
       "medias": 1,
       "derniereReference": "2026-12-11T04:12:27.000Z",
       "premiereReference": "2026-12-11T04:12:27.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1402,480 +1717,6 @@
           "source": "Seven Radio",
           "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeW5jQktkZFg1ZkRSeDJHZDRmdjFzVXV0YVZxWVY0Z2tJUUNRR2pIeEU4YnAxVzBSRWM2UlpaM3NwUHJFV3V5S0piYWJjRVdfVUhBbjd4VzBXcmF6X0Q2NHpPWlNlUWduVzhsNmY1TGJpUFUyV3RGblFJRkVRU0hReExhc29qWGU0RHlBVXdXYk1pN0d1TWFIQlplZ2pjT2JCSzRDWWk3OVpHNUpZc3dOREwxWFJkbXNWWTl2S0V3?oc=5",
           "date": "2026-12-11T04:12:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-e9440323d719d1fbaca5",
-      "titre": "À Bordeaux, l’ex-instituteur accusé de viols sur ses anciennes élèves condamné à 20 ans de réclusion",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T17:28:54.000Z",
-      "premiereReference": "2026-12-10T17:28:54.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "À Bordeaux, l’ex-instituteur accusé de viols sur ses anciennes élèves condamné à 20 ans de réclusion",
-          "source": "Le Figaro",
-          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVhFZFA4LXRKQkl1RzE1cWdOWDVyQ0lHNnBreEZFV1hPVS1uaUxhWDF2WHNHdDYyRlJVX1V1R3QwbWQybTNsWEp3Nm1FS3RwZGFheTNfMTRFMXNNeUVlV0dCMEtKYzZpRWEzYjVrNXlpUzhqdUdhZ18tNjd6TnRjeFZiaUxLNGdydy10N2tCbzZHSDYzTVc5aXFFOUwyNE9LLWVfSDJPS2lEdndGTHNreWlGNnFDWHdPeFp3QUJUeXBEX0ZwQVRUUmxUejl5LUVYalE?oc=5",
-          "date": "2026-12-10T17:28:54.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b883352fd102cb8887f9",
-      "titre": "Accusé de viols et d’actes de torture et de barbarie sur sa fille : pourquoi un père de famille, jugé à Angers, a été en partie acquitté",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Accusé de viols et d’actes de torture et de barbarie sur sa fille : pourquoi un père de famille, jugé à Angers, a été en partie acquitté",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQlpkYUg4d3EzODd1VHRTWUpHRjNkekRxNUFjMVdOZVY3blBYallEdW40MlBNRUQxMUpDV1BlYjBTcXp6M3RyWnl3NjJrWWhtZ3lmMWFHMmpJVzdqc09rbTJrQTN2blFmaXg1SklOODBla0lpNDRvRlVlYkFmWFV6Rjd3R2VIQnZnZTRhM19EdHhQcDB5VExHeG5JTGtURllXbEFPQ3pjc2FwX29zTXVfQTdETl94cTFnei1KNmdSaEp2NnVmR1o5UnA3X3hWLWhpM3BpbEZYUmI0b0FwODR0b1ZrZy1BbDZmX29IRzI2ZzA2X1pZZjZpeVpZTHd0azlTYUZXS3c4RHpqWEtoRkdwX3R0aXBkVjhCYUVn?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        },
-        {
-          "titre": "Accusé de viols et d’actes de torture et de barbarie sur sa fille : pourquoi un père de famille, jugé à Angers, a été en partie acquitté",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNMmZiYXZnR195NHRNQVRxYmUySk5vQl9CbTZHY25ya0xRVDZoZGtWSTFPSm9XcWZHcExUMkhtdFl3ZmpzU19QREFHT0FRVFB2cGRsYkQwaDVzSkV0ZHRtQndySHVvWmpfa25JbWpOa3N0Y1lUb3d4NW8zXzZXUDFxVXFRbzFwN1Y5Y004X25qNzE1MTJpaFhlTEp2czZHSFRhei1pVHJrWm5GVlZtU0k5VlpUSXpQalRfU2ZWMjUzakczYlVRQU9qcTB0c1UwbXpIRkwwajhWQlp6WXVfNGR0RVFvZTJrY1hVWXl0S0VQTjVWcS04MnI3dzVSVU1DZDZEMENjbi03a1ZuOWdmVWNEdERFLUt0RWI1UF8xZXFUQWNvQk9oMVoyWUpTM3RjUmloLUZLdUh1QQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-259ba9a5b0854afa0b43",
-      "titre": "Procès de la Duchère à Lyon : « bon père de famille », « double vie »… les profils des principaux accusés se dessinent",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Procès de la Duchère à Lyon : « bon père de famille », « double vie »… les profils des principaux accusés se dessinent",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMktqeWR2TE9fLURVQWNmTkp1em5pZ3R3enp1a2k1cEZQanRlTDZYR19mWUdfNER1TVhEY0k4cjJlcGZOVW5TT29QS0luU01nbFQ4SllPXzJfR0twZHlDZE80UkJhNWlTSGZsSkFrZllMN1NlSWFXUTJ5NHhPb1lqUlRETDJfRkxaWE82R0FHaVlwYWV0RnQxRGVXS3MzbkhpdEVWZ2U1SEtHZGw4T1h0M2duMGhKOTJRSVFWVWE2MExvbmJSUHpFanhNeG11ZTRyN1ByZDJQeHEtdVdlS2JyOHFGcExWSWFKLUctOHp5cmMzM3lYVEgzWEpLb2I3dDMtWFRRN0pUcTRaeHRfVG9QRF91emRyUQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2ab0249c57980e1202b9",
-      "titre": "Mort du petit Jaylann à Poitiers : 20 et 25 ans de réclusion criminelle requis pour les parents, le verdict attendu en fin de journée",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort du petit Jaylann à Poitiers : 20 et 25 ans de réclusion criminelle requis pour les parents, le verdict attendu en fin de journée",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWl9fRF9lUWhKSDFhYTBmcWJYY0o2c0JCYWEyNTRWbjZ0WVpIX0RrTW1MS1psSGNBejRaa1RGaG0wS1VPWjhLaWtFRW96ekRvUXJnellQVmlQd1NQX1NSNjI4dmhQZnB2dWxWZThSMTFHbUlOTzFTNTN5a3BKN3NmQzVmcHQwZ0hzY2VnVDNWU0VvXy1MR2NabE9OSTVKZ2haWDZnOEdLM0NZaVBtenJ1blZXNUZzQW5jcWNGcU51X1BETl9LaVJRREhlSS1YY092REZNQzFPSkRZV0hyTFUtOHBGUmg1N2hMRm9nNEU1VUw3QTBQeDltZ2ptQjhGMzFELS1j?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        },
-        {
-          "titre": "Procès des parents de Jaylann, battu à mort à Poitiers : le verdict est attendu ce jeudi 10 décembre",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRy1VY2RKeUdjUmRFX0pWSWpGckhFc1o2UUpWSUtBZzI0NXdWd0xtRDFaOWY5QzR6NkUyRmpNZ1pxb2dsaWtjNy0zNmIzOWRSS0hJMlpleDNMemJBQXhhMjdsTEhjUnVFMTU5aHdobFBVVnZwamRuRnMzMHBNVEIxcFNOMXNlMHgzVTFLYVRncTBMTkpuV05GbVpmczh5bFhRamRnM291Wk9NR2hYMlNtRlZzN1N0S3F5UFdqb2JrbDU2Y2tQNHk4cjJhZ3hyeF94U1hoREdRZ2hIZ3V0WElNdGc3Mkg1bk9xbjlBYnNpeWlyMkZi?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-31772662904bafed5e86",
-      "titre": "Double assassinat de Chahaignes. Un «combat de boxe», une «apprentie thanatopractrice»: la violence du 3e jour de procès",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Double assassinat de Chahaignes. Un «combat de boxe», une «apprentie thanatopractrice»: la violence du 3e jour de procès",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeVN3emM0NVZsWldCS18yRWJRYVY1VHE0OWRPLWs3VnJOM0ZtNmRHX1MtQjNiWFdLYjNKbFpJWXBVeGd2eDA1dXhzUEk0Y2tXNE1PU2RHTlA2Z2tnSDgzOExSZ3B5WS1rVk1OTzFKdG04ekdGblRlWU5TZEFYanZhTGVqcTB4cnJMbXlzcWtpa1FVMDdyYUhQQVQ3M240VnNpdEVRMFlacmFKaXZKLThsak4tRnlwM3h0RHBpdk1udVhUcEpNR19ocFFCNVUtOEhpTjRxbS1FMVZXRzhwQnE1X0p5c3dMcXZMem9vQi15dXItdHFWeUlENmp6Ym5ISkttb2Q1OWgtRV8?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-32c230b2206837f6fb63",
-      "titre": "Un homme tué après un déferlement de violence près de Caen : le parcours cabossé de l'accusé devant la cour d'Assises",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un homme tué après un déferlement de violence près de Caen : le parcours cabossé de l'accusé devant la cour d'Assises",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMDJxdWZjQTNicFVFNXVtVGtpVFFVZ2lhaW5NNmxGSW95eDdxT1Racno4S2RFek1YazM5TlNkYnZMYXFJNVd0SzJmaHFscTBGTDQtMmVWY3Nlemg4X19Ha2lFbWJEYzNmUGVNZkUzVkI0Q3RERW5iSndTOWhUQi1pNy1vb3JOTmotQnNYRmVVQWZGYmE2NGIzQkFHajc5U1gza1ktSmpJZ1ZDLTY4WF9MLVNHM2xsMVhHbkdHdDd2b3pOdEVTRzduUEpkVTNmWHpWdE5EU1JHS1FaZVhCcVNIM0xwaXF4VDZyYWNxUF9zVkNDRWNKYV81Z1BQMGlPVzQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-337cc91712eb6a58492c",
-      "titre": "« Je ne regrette rien »… Condamné pour le féminicide d’Aline Tricoire",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« Je ne regrette rien »… Condamné pour le féminicide d’Aline Tricoire",
-          "source": "20 Minutes",
-          "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlN3MzEzRlVtQ1dmN0dBRWRoUDBUaEhJQmxRcHcwQXNJOUlheW8wU2pUVkZmdjF2Rl9YOXo5UlpRYV95S05jSXYwZzRsT0VuajBvaTV1QnljcVBYM1Q2TUxNZ0ttdW9LcXhYT0RkZHlwR05Oc1l2LUNwY29RYVd6WlJzcHhhQWhDNVVKZzFBSVVhdnhlSVc5eElOSTl6aTlnQVEwcXBMYi13ZHZ3dFB0WGFfajhsR1dFRG9RTE01bi04dVE?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-387220022ee958357cc6",
-      "titre": "Assassinat d'octogénaires en Sarthe : \"visage tuméfié\", \"bleus sur le corps\" et la fuite des victimes abordés au procès",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d'octogénaires en Sarthe : \"visage tuméfié\", \"bleus sur le corps\" et la fuite des victimes abordés au procès",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa3NyTV93SGlaZHF0OGdJdFBYa25GM2s2aW1ZT3hwMWdsTTgxQmw1MWtXYlhXNkxiWUVTWi1KemFRbzdhVWFINDNtOVJMazFndU92aDRoRGFPaG1HTE9GbGZuVk1uMVFwaFRNVzhEVkQ4RHJzLVUycWpXZFR0ZFlMWVBRaEU3Sms3Szd6dElLZmMzVmpLMUJoUjRxUmtpa0FzQ1VqdG05ZlFRQUVSQUNIenBtLUhQR0Nuc0kyMXRSMVpKTG9PWlBRTVY2U3hjWmE0STJEeHBnUnRGRlZvQmNiWHBnWExUVU5FY3h1d3dLM3Y2MDkwSUdQZEtGYll6c0F1clM2ZFRSLUc?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-47d47de297e8144a3a7c",
-      "titre": "Assassinat d’un couple d’octogénaires en Sarthe : il avait déclaré le décès « accidentel » d’une des victimes, le médecin s’explique",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : il avait déclaré le décès « accidentel » d’une des victimes, le médecin s’explique",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWUtLdFB4M3NtWkJUeThfbGxUZ0Z1QnlwbzJUUFFHMHJBZmd3SUJDUVAtY2hQanVIX25JemRiZGZsUVBfTG9JdzhvNFJvc1ZwcV9YTVhYeVB6VEcyb1NmZjZweE0tdjlScjBYYnIzM3h6R0pxRG1HcmhfaGlmcnJDejRGZXNjaXZDRF9RMkliRi1LTFFKNURyNV81N1FWX0NqYTkwR1VXQ0NsXzhWUlVxb08xRS00VmN5TngwYV82UEpORG9PQXJBTHdVUDhGTjNqYjE2eGgydmJjdEoxSHhtQUdLMmRuNHNsWEQ3aVRrZE1ZWUdFSnI0VXJqc3lWNmpab25nQXFJVHVCWnpGeTYwUlNfblFyRjd3RWJ4YWdtc2d0WWtSRll5RlNBczNZRzg5Mzdza2kxOA?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-68f472cf552daa552440",
-      "titre": "Alors qu'il avait reconnu les faits, pourquoi l'accusé du meurtre de Vanesa n'a pas été jugé plus tôt ?",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Alors qu'il avait reconnu les faits, pourquoi l'accusé du meurtre de Vanesa n'a pas été jugé plus tôt ?",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ1l3aTZIdll1TG1jUzBoZmtSQzhweXFsV05FS0lIYU5PQld4R2QyVmtIODNFS0JzODgtWTNsTHVxNDVxMjBWLTA3NXE3c1ZxRUdEVHJpRXEtd2NXM080ZDd3a2E0a3FQbTU3VGoxUFFKRm1QTzllR2dweDR2RnNkeTlLaTJNejhPaThSN2ZJYk5Ldk5rdzJOSm1lMXNBSC1WNF9MaURKbE5JY1Q4Y2hTbUNKclljYTJ1UzQyM24xM2RNUU5hVTJsTjhEWTg4UmUySnlkUXVhTkNndDdXREJQODc1YXV2X3BCTmROaVJWYVozcjA?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-6d98902f47a3823c3de8",
-      "titre": "Assises du Calvados. Tentative de meurtre à Caen : 18 ans de réclusion criminelle pour les accusés",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assises du Calvados. Tentative de meurtre à Caen : 18 ans de réclusion criminelle pour les accusés",
-          "source": "tendanceouest.com",
-          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbl80NmtBSkNrSF9LMkZqZkN4ZlhnRUpWWVk5OFYwRGNFY1NnMUM1UG5MRzQ4bkV4bUxBY0ZuRjZISThqZkl3aE54c3NWVkpFSUpQby1LWEFLbVlobmliWDlWLUcyLU54QUVzZ0FLcEN6blF5b0VKQjdCbU1Jc2hydHA5WmNZQ3VwUUoyb1prczAzRHI4TTdLenQzQTh0VUxxSUU2RjVtbHUwWVlaM2Y1RzFHUXhLVExmX2JsMURWMHVEbUFKOWFTbnA4VVdDS0N0VWVSZnM0OEJoUQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-716ed81bc235a0eba2b8",
-      "titre": "VIDÉO. Assassinat d’un couple d’octogénaires en Sarthe : l'acquittement sera plaidé pour le fils de l'accusée, « innocent et sous emprise »",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "VIDÉO. Assassinat d’un couple d’octogénaires en Sarthe : l'acquittement sera plaidé pour le fils de l'accusée, « innocent et sous emprise »",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORk9kMXRuR0kteV9zMV9ST09HUkFHMzljWU9qTElsa2lpTkw3Q21adHhyT011cFh0ckhnem5CUjZiX2hNSnhQbGF4WEcwRy0xZlNxWnFHQS03UF9RbV91UDRBS2R6Z1Nic2RvR2t1cVFQZVRwZFVGU1BiSG1sQ1VSS1pqOXlBb0FTemZIWjJlajh4OFNoWmhXZl9HMThScGFMYnNYbGQtbG85R1dxekJVam9LUXVIVWM5OEYzaFpteGRxT1hmV21QVW5CQ0ZFOVE4T1hyVUdKamhlOUFhQjQ1VUtZLUtZdGlIdzJ4R25WaFo3YkUtazF6eHlwMU1VYXRMa0JSQS1tdFlpNkluM1hNc2w4QXN4RHVqSGMyUGQ4TExIZjhOTVF3RUFQM1pBZVFtUXRRUA?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-7a4f70a73f8edeb10592",
-      "titre": "« Ce qui ne tue pas rend plus fort » : aux assises de Poitiers, l’anatomie d’un infanticide",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« Ce qui ne tue pas rend plus fort » : aux assises de Poitiers, l’anatomie d’un infanticide",
-          "source": "Mediapart",
-          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUlVaam9uNTVXSVMyQVp3ZTQxTVdhbnR4YXZReUNGZlE3MTFRLXpWb1hxamdoQVRLN29TUlltdGNYdUJ4clBNUG9xVlgzUFloRUhqcURqbHdncEpjV1Y2WE1fT2tsVW1sckdJRl9BQVhSTTFITERKTTI2T2kwTWE4d216c2EzRjA1TVR6MHUzZUk1TTFNaG12Mmprc3F0Um9OWWhmY096a25UVWF2TkhUYlFCNkt6dTVQdFRMT1ZDclZvd1dRd00xbWE0TQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-9684994f354145dd22b3",
-      "titre": "Accusé de viser des femmes « isolées et fragiles » : un gendarme jugé pour viols avec torture ou acte de barbarie",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Accusé de viser des femmes « isolées et fragiles » : un gendarme jugé pour viols avec torture ou acte de barbarie",
-          "source": "Nice-Matin",
-          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWV9MaFJxNnJMTUhQcHZkZ2FzWVdCS0ZOaFVLdzIzTjFtNnJxZkpXMzRoM2M3NlNqMUE0S0ZQemFBMFZYTjdtSVVjNnd4RURaMkprZkY4Z1JRYnhITUZqT2FUWmxUYnN0ZllNTHQwZVZ0RUtLVW83bnFxakI3Q00ybDRYdkxvM1NkNWJGcUxTT1lWUWhGS0lsdndTQ09wSld5NUNhY0VoM2xrWGgtS1FkRS1BWEFxUy1hZnRfcDQ0a1hLUEt5SGNjazZDTGplM2RSVlR4N3cyTlJtbFU5Y2JLS3Y3QlBFTDMtUFEzQU5LTQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-98de45eb0998497cb868",
-      "titre": "Rendez-vous mortel avec une prostituée près de Perpignan : l'accusé condamné à 13 ans de réclusion criminelle pour avoir volontairement percuté la victime avec son véhicule",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Rendez-vous mortel avec une prostituée près de Perpignan : l'accusé condamné à 13 ans de réclusion criminelle pour avoir volontairement percuté la victime avec son véhicule",
-          "source": "L'Indépendant",
-          "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNTWk3a2pic2VlQ053VzlCUVE5OTAwaDJFT1Y2MlhadXJlQVNBanEzdnhBemhjemRld3BRMWFsZ2pPLTJYdnFQdGI0XzlfeEN3THFFTXNjUlJaVTVUWlJhRUZqVWc5b0pFdlh6ZDZwSW5rUUg0b1FlektjWmd6VUNxZmkwVkFUY3AybFRScnJPLWxEam9KUGNLbFdLdzl2LWJsc2owTVVNTlJVZ3VBRHN2LUZMMEtKc2lHOGZPeEkwbmZlV01zS1ZKV3BlTEN3SlJLX1paWnlYUHJFQ1F4UXRpZlQyeGQwZ0RHRlJ6VTZaR0FIVkFBUHB1d2d3WUtNMmhONGJHUmdLa2pGSWFNVVNCTFBPb1I4ZVB3MUtkUzN6ZF8?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-9c416cfd2a1ead2bbaeb",
-      "titre": "Aline, tuée de 19 coups de couteau en Vendée : perpétuité pour son meurtrier",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Aline, tuée de 19 coups de couteau en Vendée : perpétuité pour son meurtrier",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3JEMnpHSVN1ZTJpQW52SEZXN3hkVEpaVXJSdGZaaHhMSjRlWGdOX1BGZ05rUG1leTlBSG4tdy04cjZ3dFdqUGVYMTJkZzVLYUFqd1NLYUNxdkNoZWRLSHVlVGxfX0xaNnZfZ1JZdmJLZGU0WTFaaDFONGY5c2NSaVJQQUttakJ4Nm5KTWNDdWE3RGRvY1hrOHNFVnVIaXdpNmd1dzNDbGpYb21OQXh2RE96UUxTQXQyYUNuV2JFc1BaRGVPdlRKa2J5bndHSzRPU0lpSUEwb093Zw?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-9f02c95e4c0d81fa43c0",
-      "titre": "Frédéric Péchier : sa 3e demande de remise en liberté encore refusée par la justice",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Frédéric Péchier : sa 3e demande de remise en liberté encore refusée par la justice",
-          "source": "CNews",
-          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaVNKX1Z1ekxPZWFSRFZIMU02WDBjUWJnYXRpMzJqcUZ2SWIwVXoyRE5vQnA4R04xVHZTSUVoMFNCd0hnMHpERW5RbzhkM0xpMnJSdmg1N19ndHU0V2hYMEpNUmpWd0xWc28xUmYtVURHNHVlbjJhd0NOajMxREx1SGpzUkg2eEdxWXhZX3hfR3lyWkxVZUpDSnZxYjJYTW5RbFpxb0NKekQxVFBDblNxNVlqbFRlZVJXR3c?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b0317fa173d2cc1f63b8",
-      "titre": "Cour d’assises : le chanteur « Miky Ding La » fait face à son tireur présumé, un jeune Guyanais",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Cour d’assises : le chanteur « Miky Ding La » fait face à son tireur présumé, un jeune Guyanais",
-          "source": "franceguyane.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMGJ0VV9IUkVDZzdJaXdyeEZpZDkyQWJpZjVIU3BzaE9LTTVSUVhuenJYVHUwd2xtckdiek4tbFdjbldndThlQ3FubTJrc0RXRXdaYk92eXo4dmtVNWI4VEI0ZVYzTHVGYzBsdHhIOExROGFHUjhEbzQ4OU5FY05ydkFTQVZLTm1RVTRuVXB4alU4WW1LcUI4RFVidEFKdnVoaHZyYUVMWXBVU25jWVV2ZHhWeFZXRW1FNDd3Uy05TWF3bXZGSEx0YjVPcDRMUF9OZ0JSMnE4NGNmSUJrY2c?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b9aa06a58243a66fe6f8",
-      "titre": "Assassinat de deux octogénaires en Sarthe : « jamais vu un corps dans cet état », témoigne la responsable des pompes funèbres",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat de deux octogénaires en Sarthe : « jamais vu un corps dans cet état », témoigne la responsable des pompes funèbres",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOGtLN3dIQVVtNWFwdF9uQTB5QnYzdEV4NFI1QlNOeTk5TEFGXzRlZ2s0Z3pvdVBUSzN6dDFvQTF6OHpNU2tJLWVEb2Y1aDJmNXk2R0dmWlUyeF9LYmVMTjJWWFdlNHpmSHc1bG5MRi15MFBycXRCWlRGWWVzWW9hR1VwYmUzYy1BUFpsLUF4eVJNbjhpWDV2ZmxzWFVHcEFwTGp6a203elFuV3A4eGRPaGtITEdwZWdOQktfYUxVUmVUQWRVdS1KNjVlVW9tcmpSLV82Smw2VUkwdl93Z1JDdmVQVElBMlV4M3dmeGM0MEFaSXc2ckZEWlpOS2NCVm0xRnJzcm5NRUpueHJPRjdpaVEyY1FTX29yNGRYRjd6dHV3QWpXWXc?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-d40aba5abc58a190e7de",
-      "titre": "Procès du double assassinat de Chahaignes. Le médecin qui avait coché \"mort naturelle\" pour Monique Calippe s'explique",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Procès du double assassinat de Chahaignes. Le médecin qui avait coché \"mort naturelle\" pour Monique Calippe s'explique",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdG1lQzNqWTEyYjB3cUdNZ0Q0NDNtLWVhVXNuWHEwLW9JeW1aa0szdUhyc0sySHE5MGg4YmZGaUdKdEw1T1ZPb0FhZlJ6bElnUlQyRUFmRm1Gb19IS3ZtVlhpdV9ZNE5aSWFnZG9ZaENwcWNYeXVYQTBGUmhwYXlieTBrZnJ5S0FvOGZiWWhoSkViTDM4TzlZZHZ6VGtWS3dZRkFnZDFYNlNQLXQxQTZWdF9aNjBsUU5BeEMtTENmbV9xdWZLdnhrN3V0dGtaUHZrUEd6Si1icDNXeVUycGVuUnoxZHdZMjZhanZsellZclc5YURpY2VnZDVOWk9HSS1jcnFsQjdWRUlUQQ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-ede4e7c85bc526425cf2",
-      "titre": "Vendée : un homme condamné à la réclusion criminelle à perpétuité pour le féminicide de son ex-compagne",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Vendée : un homme condamné à la réclusion criminelle à perpétuité pour le féminicide de son ex-compagne",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcXJhc1ZSVXkwNHVLTHVickNteGl2R0RtRkZHLTBJNUUzRE54bFNrTUlEdWpYSDd0QkkyWi1WY2dEenp6cG82U2puSW43WHNTdnRvZ1dDb0FGRG5Nd1VydEFjNmxRNzBIN3VmMEdhZVZsVTVHX0ZUN3ZaR0VLdldTanBYdFp5TjQ0SmRKYUFmUFdVWmdMdExPckd5UlZ1c0hsTERMMlRxMl9tazYtNVIybURkYVB4MmlqbDZ0Z1p2T2ZhdHdsanBESHFEZV9kZzFwOFdySEpteThHamxIdk1yeDVmYllFVUdmSmNj?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-f6dbb9cf8171646df9b5",
-      "titre": "«Ça ne le dérangeait pas de me traiter de tous les noms» : au procès des assassinats de deux retraités au Mans, un accusé mis face à ses violences",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-10T12:00:00.000Z",
-      "premiereReference": "2026-12-10T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "«Ça ne le dérangeait pas de me traiter de tous les noms» : au procès des assassinats de deux retraités au Mans, un accusé mis face à ses violences",
-          "source": "Libération",
-          "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaHZxb0NnQ0w0QTJGVWxvb2lYYVVvUGVZMk9KeXhjT1VpZ0RNRXhiY0U5dEdLaUg1ZTM2QWpzY1lrSTJVRk5PVFFBVHhNSjVPZjRMek5vRHh4M1V1a2RSMURrMG4xTWxiWnd0Uk9Vb0txRlBMRVdEaVhqcTNhRGIwelpaQTl6cFRnOG5INzJKUmJIRnJnMzQtTUc2NHVvVVVYWTlLakVveXJNaXZkQW93cVVGUTJjUk95MXhTRWhRbENLaHFrcE5oSDdMMFNLSzNKNFlXdGV4dGNZamFYRVktRW9ESHVjeVViMkhYeUtsZGkwbGFYUk5nMHl6Q3VLZVVFQ2FCNTlUT3VfamhDT2Jna0Nldl9MTDNxSWhmZERqbnJEWDlEem41alc3bTFWbjlUT3ZXYWNhOHZUOVZkOHhJLUQ5enVjcllDNWFJ?oc=5",
-          "date": "2026-12-10T12:00:00.000Z"
         }
       ]
     }

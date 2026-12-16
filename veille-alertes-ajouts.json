@@ -1,6 +1,216 @@
 {
   "articles": [
     {
+      "titre": "\"Tu crois que maman me voit de là-haut ?\" - Le témoignage bouleversant des proches de Laure Feuillet devant les assises",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMDdyeDhEcUw0TFN3VTNWRS1KZ3BBRi1HSjk0eVBxendMbHJNS3dCeWV2MGtWUXZ3SElJT081V002ZjFkcDk3U1dsc0g4enZfNFc0YS13cUxRZU9naUhWenZqSTZTZ251YVhXQnRNZ2Nva3VsTVhNWUFGTlZIdzdvS0xMd013YldidkV1Zi1Vek9PWDR5VWd0TzZ4ZzBqMVJmcEV3V2dlNGFQUjV2cE9EQ3NENUhCQk8wZ2ZuNmVxNHpDcEhxdXl1Zi1CX1FHdzk1cms3RGJvVmVzOXlDSjhYVFozVHBhbmVrZ1RIZktlTW5ZNGJRUDhzdHZGUQ?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T22:43:47.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Assises d’Agen : « Il m’a détruite », une ex-compagne de Romain Chevrel témoigne",
+      "source": "Stéphane Larue News",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0l0eDZTOVY0d0RDbnBHdERUM0hidEZJeXFXTE80QWVxVzR0dFdHeFNwSWo3RTZFbXgwRXRZbUpxdVYxV2xfNDJ6eUNQckRaV0JkUEdYMG44VmVVN3M3YzREbEtwcjZyek5UYVV1dFY0TUxaWGxTYTZRUmZaU1hkZzFjMEUtRkg2cUUxaElxbVQwcTVrWmluWW80NGhlWGc?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T21:58:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
+      "source": "Europe 1",
+      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHhBVHBISkd4X3FuVFpNVDJjWi1zR25IWHFlTFVwR2pJQ0R1a1REVEV5UW5VNWk5d0RkLWFhSTJHXzN1NjNsSlp5U0JnOWpZT2RPS1VaaWhNak9GaTdZZnVzMFFEVUw0bTFOTGEtZndDRkxPWUFMT1BjRnE5TUZ0SHFtaldtRFZvc045ZkR3OXAzZ29Zek81QWZVZjhyMl9GN28tNmw1U05BVy0yNmo0emJZYUN3WmpCX2poLUI0VzVDLUVtOUc4NDhJRWx1eUxHUDdHcE9qSnFnTHlkOHdBTUgyZWRyLVNubDNMRWhPdw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T21:27:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Malik, poignardé à mort près de Bléré : \"Le vrai problème, c’est la violence, c’est ancré en moi\", affirme l’accusé",
+      "source": "lanouvellerepublique.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVlJKd3lFeHF6R29FMVB0cGh3TTA1ejBuV3AyWmhMR01DeEFHb3JXSHdmQ3FUTVVQQjczQlVLOXVQQ0JvaFJvSU8xYUt4bnlzTlJoTzFKZFU3aDBlb1NDR081YjZVODZMVmxJaHYtVWNVMW1iQklhUVVYTnphNlh6eHI3SGhhMURaU3JmVkF1WEJPZFNZWF95YnlEYVZGNVVRWUFKclhwWkRCZWpjeUc1VHM0SVFFb3hHdjFSVy1VTWlocWtaY1JOWGFYSnhLTkIwYzhscEE5dFhpT2R5TmRLbUpkTjA5YUZnOS1ieXBFTG0tUQ?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T21:12:01.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
+      "source": "maville.com",
+      "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTGxuSnl4OWZSYkE4endaSGhKdExESzNpSHc4bTI3cFhaOGtDN25POGZ0NTF0VVlfeVZPdnhSZlloWHFUZU0tMW5YRXNDLXdtc3pwWVZmYjVfcXFpcVl2T05tZ0diNFp1Y2NxMGZBeUpqNlhTaWg3U0VNcTZEV1VpaU1XSHRLbmZQNzhMeHpDb1RhaTloU0JlZHB6a1FPQTRCc3ZNaFdUUDBPSi1QUkdWZmItOXNoUXcwYnUzZ3JHdzYtMUVWU29aM1FrOWJ1T0I2ZU1pb3E4TDVPaHh4UGRwaTRsVVlnWGxaUWlMem8ySEZqQzh4Y2szMTRxa3hLZklXRl9GLWpDanhOSVNhVDRaUDAySkV3Zw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T20:42:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Divorce, deuils, alcoolisme : la descente aux enfers d’un homme jugé pour meurtre après un drame à Chauvigny",
+      "source": "lanouvellerepublique.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ1ViTWFMOUxXeGZ1bndsb3V2MkY4QlE1SWlUQ2RjSDFHOGpfM3FvR2RiaDFwUzhxZkQ0OXVOWTJoOGEyeEYwYk55NmNOaXNuVS1OUWVTVllQVFd6dGRxYXNCZUNXT1BYQzhUSlhuRzZsRFRCTDB5YThhaXUweHlJbmM1dTh3NHdEazMtTXdQMDQxYWNwVWdEZnM5UC1hZnczc2xhcTE1T1BuSkNaXzFyYTRfcktXVDBpTEg2Y3FBdDlvYlRqbHIzeENYRmMzUW1qVXZFTEZtckVsV3Foek12LTg0Z3VPYVJYTm9KNFg3QUdUV3c?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T20:31:48.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Jura. Le “Panda” condamné à 10 ans de réclusion criminelle après avoir tué un homme à l’arme blanche",
+      "source": "Le Progrès",
+      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0NMYlQtazFOZlhteHlVUXB5ZzR3WGRQWTJreHlKbEFGaGk4T25iNzdwb3lGRUpQUFl1eDhHZFhQVl9zbWQ2MV9Va0RiOEkxOHBSWEFpNldCdncxbVZYRUE1T1NrRXpkZmR3UWxRbFNTM0JQT2xCdW51SktlM0ZtSkcxTEJsTlRMUENkZkctOUUxbHR2ZGk5ZkZyejBZUUl4MnpOUHdYRXQ0dkJYcENteWJEN05GWjdLQkNZOE5zMThGQ1I3NUNaT3Z5bnJyTnJCdXlacnNlM2hjbkdfVWF4RjJFZw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T20:18:01.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Cadavre démembré à Metz : 30 ans en appel pour Bouguettouche",
+      "source": "L'Est Républicain",
+      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVUycGFLTXdqcGdQRXUxQ0R4Q3I3RUhWM3M1U1F3X1o1VWV0LU1uZEJzSUFmYThpWnFScHhJb1ZyNlVUQXFhX1lwQXJpaThiWHZMNUpwaktpOHJKdnZqdEdIakJFNXRib3gyeUFISkFjSXBIOWY0U3l2bW9GY01lcXBLalF0SDhxYlNzVGo2a2x4RWZOajh6ZXJLaXZzMlZJZFF3QnZ6VDhDM0FHMUdyZ2FYaWp5cm5nVDE0Tg?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T20:04:09.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre de Laure Feuillet : « Enceinte, il m’a mis un couteau sous la gorge » témoigne une ex-compagne",
+      "source": "Actu.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbEIyOGZhTFVhUkZ5bmw4ZVpZNHZLYmxxblZEN3g4ZG1UaWxyZ200QWg2aEpQdW42TXdCdEVFeEpFTTN2by04SlhWVEFwYmJmczlZVlkwQlBTSldFVlNKZ2lCQThiX0xBWDE3aHhBM0twTEtvTGVieDl0QUFWSGo0RG45akZldkNicUhYbFFLMl9jbEJVaGcxVlJJTWZkQ0ZsaEJoZmJFODYzNm0yaU9RTmZ5ekdKLW5LYnNScjBoeWR1aVZxdnNoYXBlR0lRMWh2Vk1hVmtvdmplLU9Fa1JyZEFR?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T20:03:58.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+      "source": "maville.com",
+      "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmttWkdGbS1SeldhdWhreWtFSVZaYTJzeDE3NXo0dHd0VzBuNjJoQklPNzl3TmlOaEQ0VjIxN2RNOXN4a29hOUJ1S19KeFBBc2RKV08zTUVYUW1hU2FCMzVOOWdnMURjcGpXSjJ0Zkxiam1iV0dPVDJIaFlWN2NrQk9zWVpVYzA1cWwxcjg3REJPZzF5VU5DdVZfLURYaVRJVkVhY25saFlWTTJXajBCaXZtOTNCYWlIVjFMRDl4bEZaT2pKOE82X254ZEF1OU5qTmR3NEdobC15NEJjTVdxWldIOURDYUVMdDJiT0dTSQ?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:58:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcVZ5V3FUcFNVS0xoVUkzcm02NTdENWpoMTEteWEyNGp3LVRibnJiSlQxbWhTazRMOXFSMEdvT05yd0FtWTBJeGZUNnVOTml4bDFjOXZyMW5Xd2F0eWpBaEprb1NDLV96Q0NNMFRRSlFxU3lpb244RGk1b1VBQmFvVFZmVkFoakRxTGFHdnFpUDdrbVFqSjFFX1g1SUpobzBQb1BaaGpxa1Zwcm9fZjRmX0JDMHpyeHIwWVc3UkNYVzNqMHNET1NqQWRnVUpKaGctRnIyVWM1b3BTTzRpLTFsWUYtUG5LZG9CRFFZN1ZoRWxTc0FUSEdUdWt0UW4teUVxbTlMV1EwNldYZ0MxbThHWDVRSk9PRmZKUVZ4UUJhUGptLWs3YlN2Tll5c29oZHRYMDM2YklLemMxWWM?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:42:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "\"J'ai confiance en lui\" assure l'ex-compagne de l'ostéopathe de Pontarlier jugé pour viols et agressions sexuelles",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ3FkYlJVSlAySm1ROGstSFlLcWJ5dFE4VVJ2XzhJUG5jTDRDaWpZV3ZVajQ3VU1PVGZvb0o2cVRzRmFrUlNJbXMyTVlsWEJZLVZYWmtUbGpMMFpTblBHc1hTNkU3OTR0RkQ0d2F0S3l5YmRxYmJWY2xwXzlDa0VPejRRY19KVmdObUd5LVNyOW55Z0pXMmVZVVBFcnZHRjUxalNWVHdmaXluZHdfdlVJTzdud1poVFBYRFltVGRrY09EN3I0eGVqTF9HWXZOY252eVNTY3lQdXlvTjVJTGNYMEtXWmxsbnROTTYxZXhZcl9vOTFwVzVOY0V2M2JhYVRUc0tFQ18zSGd6aXRjclE?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:30:30.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Chahaignes (Sarthe) : 27 et 20 ans de réclusion pour la mort d’un couple d’octogénaires",
+      "source": "Stéphane Larue News",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUl4TjE3aUNqZ2V3LUxORkxMZTNmMmhZTGo2ZnNEWEdUcHZuY1piejZSMW1LVUdyMUx3cVMtSERGdlc0dWd4ZEJlWGFGUzhhSXZmZl9vYkFtMVNVcmV2cW9TMTFqbjVlNlJibHBLXzRqbzIzQmpNa1BVaDdXWXJtVm9UWFZLa0ExV05VVk1OMUVland0YkJvZUl3UFFRM0MyRkg0ZEo1bUZqVkxJ?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:28:55.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORGJlcDlwSGhnaEZEc2Z4dlBWRzR5dDN6eDZ5bmx1enluQ0xHbGliSHZEbXI0cTh0dUVZVDZqWTRhWEFFdXZDY3FhUW93N3VQblRGZzNWNFM3MHAwOGhtX1dCNVZBRFg4Nk9YbURtRWgzRUVHLXdEcFJBZExlcGVZSEhZSXdWNU10cWpGYld2M2VWM0pWRm55UmxHa3RnVXhMc3RmRjBWRHlNczJCejFJVzVnZ3A3S3lUaW9EczB6RXBnYXZfbXlZVm1uWHEzNEtMZmFDcWRxekhIWVhqdFBUcXhxU01ZdTRZaXVzdDk5X08xejJWcC00SVdjNm50SVlxQzBJRVNwM09qa1djeXFGTl9rVnJqZG5yNE4tYkJPcnBlZw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:10:10.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T18:57:16.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Mort de deux octogénaires. Stéphanie Valès échappe à la perpétuité, la thèse du double assassinat rejetée",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQXZlSC1qWDVuMFg5UjEzai1WNzdiSFpGSDQzWFBJV1k1VWJpSTRtTERmWEprVzVKNlRuUUNJN01Yek5tY2RseXJycnp6NFdxMkFzWlR2VDJpS0dpMC1weGVVa190N0JOZFFFNjczYm1FZzJ4XzZLTkdTWGV6LUJ4OUxVbmk3Tl9rWmxBVnBIWWJUQWlZcGtzMmRQUDlBd3cwWFNvNHBkQ1o5WTc4RUxTcG1LaHhGODJ2UE9HeUs4LTUxcWw2X1NiUWFmaUk1RzduWG5Td3RoVUEybXk4RlFrbHh5RkRBaG1rX01wemk4dHd5dmNWc0t6ZEVUUDh3bmlZZ3FhTGdndHpVeDYwTUFUWXln?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T18:56:03.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDhOWTkydW1UNURvbmgtVUI4cUxIbV9DNERSUTljX0pMSTZBb01rdndseWJzUm9YcnFNdmVnd28yTXVvNEFHVFFXRGw2N3pLQ1JtNW4tTzQ1TFU4ZmwyWGxYSHhLSDBEWGZON0t2cFVTaG9ieDBGV08zZFU0YjVxeE9JV2ZuUWJGcTJmNWpiSEZ6MkZwcGNzOG5lSlB6eG5QR0I5dHhvckdhMnB2dDhtandVM1RVc3ZkdERkOWkwdGVYaHBobzc1aUVnV3FLR3lqTGE2eF9xN3M5SG1MVktfc1dvZnpzd01iOEx5OWRCYXBERkRGbTlVdHNwd0xCUWd1bUFpYVZXX3k4dw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T18:31:30.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« Cette douleur, c’est la pire qu’on puisse connaître » : au procès du meurtre de Vanesa, toute une famille détruite",
+      "source": "Le Parisien",
+      "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbEV2eUVlejdvNDYxQmQxUXpyUmxUWmJIOUNISUlrY0trSXdsb1FzblEzdDVPS0xXY1RvZlhHT2FmbVJ0RFdRUTNxbjRZckRFQmdpcjNKNmdSREVHcGIxd2pyQW1lcG1ILWhEaVZpTHNGRmowMm9KU3RKa1VIZVVib21qRWRZa0NuVEFMZUhNbGVxVHQyMlp5ZzhDZmdpUnlpMnEzODZNQW13SWdBMHoyRTFCam10VGNFeHh6STFxQmlIZDh1eXl0bkNWT09MMFVVTW1Rby1YVjhJUjQyMWwzUG16bTY4YzJRbk5iWWZKZXVQdWRmM2tWdTJkV0F5X2JOOVFydF9GWVRhQ1hwX1dLWU1iRlJodw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T18:09:41.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Double assassinat de Chahaignes : la cour d'assises de la Sarthe a rendu son verdict à l'encontre des accusés",
+      "source": "Actu.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYWNPOWZOVWpCS3Y0WU1WQzF3RzE0VGgwRlR6UU5tUE1QSW5vVUlNbXZkWVpWR21Wa1JEenFLa2dLQ0IzMGFNenJXOEJMclIzYTFlOUhQalhIcWw1WlFCS1RnYndOalB0TTZKa0tZWkhnaW5zc0NZUHhNZEdCWWVRelM2YVNVZGxPYURvc3hNYkVwelhNSU84UnBKVmI3ajVzRnJWOW90X3g0UjNQOWR3VjYtNC1EbjA5TEZrdWdUeG5iV1RLRE5NeENlSGhfczB1dHk3QlI1ZTU4V1g1dEpuaE1mY090d2dSa05fYUxiMmVWRW5KNHZuMzZR?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T17:24:23.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« L’intention d’homicide est caractérisée » : aux assises de la Manche, un homme condamné à douze ans de prison pour tentative de meurtre",
+      "source": "maville.com",
+      "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZjEtUG9iZmx0cUNadWNWRERWbUxsSEY2T3UzRV9aaWtTVkFrek1Rc0E3RFAzMnZlbkwzaFllZERab1BweXNJQnhfNWFjNmtKMk1ST0R2UHZqVHRrTjJqM0NMejJRVnNJRjBmdENDY2xFY2RhZWw3VURfajRiNVB5ZkJidFlrZkw2NloyRU9JeHJBUmNUbkh3alIzQk5wUlFFODhnaTExNkZlUkVzQ1ZFcUREdmdONE96SmxyUmFrMF92N1hrNEVIUlR0RHZjSWZRNGNOQXhTT0FaN2JuM0hZSzc4M01XWTBOWjgyVnFxVHJIN21vR2hJdlVXb0JjWDZpMGVNajRMTnoyQVlBbTE5aWVWU1ltNGNWa25Pd1R2dFY?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T17:19:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Avranches. Douze ans de réclusion pour une tentative d'assassinat au couteau",
+      "source": "lamanchelibre.fr",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHRIampUWXJRUEtIVGFyZTNteEhLSG9XNjV3TVdqZ2cyWndwVWQzWFJ0YWZKVXZ1LS01bE1GX1VvajJJOEJhNGhaUUdxWWQ3dTVWYlR6bGZUd0RCNHhSelZxYjM2dnBsLW1fN0pYbkNRaW93djJsVTZKSi1KUTdZRU1zV2tlYmVzNU9XUnMxUUg0WGxvRXpDdXU1TDdQNmlqUV9odnhsdmEtRVpoMml6V2d1b2lzR3V3X2poYWdZaw?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T16:38:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "« L’intention d’homicide est caractérisée » : aux assises de la Manche, un homme condamné à douze ans de prison pour tentative de meurtre",
       "source": "Ouest-France",
       "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPYkZGVXFvWGpsdndVTEF2cnhabElWSGw4bVNYOUE2akVFS2Flb0NvRTZ1bFJldkZZdXBOZVJKR05jUzRHcktYM292dGZkRk5DUnA5Y1Z5Y2lPcWVjc0VKUWxSY0FhWURid25DYm5fZ0lCLVM4Tld3dlpTaWpCWlNlMERSUkhCLWVLbm52T1NCcWhrUVRSNXhWU1BieEFaMTVBZld1QzRleXFxU2I2TVZCd2hESmVJbDg1U2hHT0JVNnRRVXcweXFBRnU0QWQzcW1kVHBaOGQtbmcyVDQxUFQwendqZXZPcDJQZXpBMk5aaXpTMlJ5QTFDU2dLYlljS3laX3JXeXR0QzVLeVJ1SlBQcEdUX09iSUFZLXJOMFFsclFHSHAwN2Voc1dLRVZtMkFHZnBR?oc=5",
@@ -411,6 +621,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-16T16:24:09.053Z",
-  "importeLe": "2026-12-16T16:24:09.053Z"
+  "releveLe": "2026-12-16T23:15:00.358Z",
+  "importeLe": "2026-12-16T23:15:00.358Z"
 }
