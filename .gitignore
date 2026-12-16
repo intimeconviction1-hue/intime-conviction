@@ -52,6 +52,9 @@ public/illustrations-articles/
 audit-maillage/
 audit-archives/
 audit-production/
+audit-seo-local.json
+audit-seo-public.json
+seo-candidats-50.json
 controle-quotidien/
 controle-stabilite-mobile/
 controle-header-mobile/
