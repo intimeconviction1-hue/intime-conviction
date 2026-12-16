@@ -25,8 +25,32 @@ jobs:
         run: |
           npm install --no-save --ignore-scripts playwright@1.58.2
           npx playwright install --with-deps chromium
-      - name: Récupérer le manifeste du déploiement
+      # « Publier le site » passe toutes les quinze minutes. Quand le couple
+      # code et articles a déjà été validé dans la journée, il ne construit
+      # ni ne publie rien et se termine pourtant en succès : aucun manifeste
+      # n'existe alors. On lit l'issue réelle du job « publier » pour savoir
+      # s'il faut exiger le manifeste. Sans publication, l'accueil public est
+      # tout de même contrôlé, comme lors d'un lancement manuel.
+      - name: Déterminer si le site vient d'être publié
+        id: publication
         if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          resultat="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/jobs?per_page=100" \
+            --jq '[.jobs[] | select(.name == "publier") | .conclusion] | first // "absent"')"
+          echo "Job publier du run ${RUN_ID} : ${resultat}"
+          case "$resultat" in
+            success) echo "publie=true" >> "$GITHUB_OUTPUT" ;;
+            skipped)
+              echo "publie=false" >> "$GITHUB_OUTPUT"
+              echo "Aucune publication dans le run ${RUN_ID} : accueil public contrôlé sans manifeste." >> "$GITHUB_STEP_SUMMARY" ;;
+            *) echo "::error::Issue inattendue du job publier : ${resultat}"; exit 1 ;;
+          esac
+      - name: Récupérer le manifeste du déploiement
+        if: steps.publication.outputs.publie == 'true'
         uses: actions/download-artifact@v4
         with:
           name: manifeste-publications-${{ github.event.workflow_run.run_attempt }}
@@ -37,7 +61,7 @@ jobs:
         run: node scripts/controle-accueil-mobile.mjs
         env:
           IC_VISUAL_BASE_URL: https://www.intimeconviction.fr
-          IC_PUBLICATION_MANIFEST: ${{ github.event_name == 'workflow_run' && 'controle-quotidien/manifest.json' || '' }}
+          IC_PUBLICATION_MANIFEST: ${{ steps.publication.outputs.publie == 'true' && 'controle-quotidien/manifest.json' || '' }}
       - name: Conserver captures et rapport
         if: always()
         uses: actions/upload-artifact@v4

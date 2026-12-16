@@ -103,8 +103,14 @@ du fonds d’articles d’Intime Conviction et identifié comme revue de presse 
 `npm run build` relève le flux avant de construire. `npm run actualites` permet un
 relevé manuel ; `npm test` vérifie le tri, le dédoublonnage et le repli sur panne.
 Le relevé `.cache/actualites.json` est ignoré par Git : les titres ne s’accumulent
-pas dans l’historique du dépôt public. GitHub Actions tente une republication toutes
-les trois heures, à la minute 17 UTC (l’horaire réel dépend de sa file d’attente).
+pas dans l’historique du dépôt public.
+
+Le workflow « Publier le site » est planifié tous les quarts d’heure (minutes 7,
+22, 37 et 52 UTC). En pratique, GitHub n’exécute qu’une à quatre de ces
+publications planifiées par jour (relevé du 3 au 16 décembre 2026) : sans autre
+déclencheur, le fil peut accuser plusieurs heures de retard. Une publication se
+relance à la main depuis l’onglet Actions (« Run workflow ») ou par un appel
+`workflow_dispatch` venu d’un service de planification externe.
 
 Le dernier relevé est conservé dans le cache GitHub pour les pannes de Google.
 Sa date reste affichée ; au-delà de six heures, un message signale le retard.
