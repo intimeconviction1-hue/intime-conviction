@@ -42,7 +42,7 @@ const date = (s) => new Intl.DateTimeFormat('fr-FR', {
       <ListeArticles articles={dossiersRedaction} rubriqueVisible={false} dateMiseAJourVisible illustres />
     </section>
   )}
-  <aside class="lien-chronologie">
+  <aside class="lien-chronologie" aria-label="Chronologie judiciaire">
     <div><span>Repères judiciaires documentés</span><strong>Les étapes des procédures</strong><p>Ouvertures d’audience, verdicts et appels : retrouvez les dates et les décisions documentées pour chaque affaire.</p></div>
     <a href="/chronologie/">Consulter la chronologie judiciaire <span aria-hidden="true">→</span></a>
   </aside>
@@ -64,7 +64,7 @@ const date = (s) => new Intl.DateTimeFormat('fr-FR', {
       ))}
     </ol>
   </section>
-  <aside class="pied-repertoire">
+  <aside class="pied-repertoire" aria-label="Répertoire des juridictions">
     <div><h2>Consulter l’ensemble des archives</h2><p>Retrouvez les autres articles de presse dans les archives, classés par année.</p></div>
     <a href="/archives/presse/">Consulter les archives de presse <span aria-hidden="true">→</span></a>
   </aside>
