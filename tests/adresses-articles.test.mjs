@@ -34,3 +34,17 @@ test('une collision après décodage ou normalisation arrête la construction', 
     article('/caf%C3%A9/02/2010/')
   ]).length, 4);
 });
+
+test('les redirections éditoriales gardent le format lu par publier.yml et ne s’enchaînent pas', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const { REDIRECTIONS_EDITORIALES } = await import('../src/lib/adresses-articles.mjs');
+  const source = await readFile(new URL('../src/lib/adresses-articles.mjs', import.meta.url), 'utf8');
+  const lues = [...source.matchAll(/^\s*'(\/[^']+)':\s*'\/[^']+',?\s*$/gm)].map(m => m[1]);
+  assert.deepEqual(lues.sort(), Object.keys(REDIRECTIONS_EDITORIALES).sort());
+  for (const [ancienne, cible] of Object.entries(REDIRECTIONS_EDITORIALES)) {
+    assert.match(ancienne, /^\/[^/]+\/\d{2}\/\d{4}\/$/);
+    assert.match(cible, /^\/[^/]+\/\d{2}\/\d{4}\/$/);
+    assert.notEqual(ancienne, cible);
+    assert.ok(!Object.hasOwn(REDIRECTIONS_EDITORIALES, cible), `${cible} est elle-même redirigée`);
+  }
+});
