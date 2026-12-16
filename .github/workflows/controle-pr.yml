@@ -34,7 +34,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for fichier in tests/auditer-maillage.test.mjs tests/article-visible.test.mjs tests/auditer-production.test.mjs tests/verifier-seuils-maillage.test.mjs tests/illustrations-edition.test.mjs tests/prevalider-articles.test.mjs tests/prevalider-phototheque.test.mjs; do
+          for fichier in tests/auditer-maillage.test.mjs tests/article-visible.test.mjs tests/auditer-production.test.mjs tests/verifier-seuils-maillage.test.mjs tests/illustrations-edition.test.mjs tests/prevalider-articles.test.mjs tests/prevalider-phototheque.test.mjs tests/controle-public-quotidien.test.mjs; do
             if [[ -f "$fichier" ]]; then
               node --test "$fichier"
             fi
