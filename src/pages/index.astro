@@ -318,6 +318,17 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   @media (max-width: 37rem) { .dernieres-publications :global(.articles-illustres) { grid-template-columns: minmax(0, 1fr); } }
 
   .journal-corps h2{margin:0;font:650 clamp(1.8rem,3.4vw,2.75rem)/1.08 var(--serif)}
+  /* Ces règles servaient aussi aux en-têtes de section, aux fiches culture et
+     aux rubriques : leur retrait avec le bloc « Dossiers » (24 novembre) avait
+     laissé ces trois blocs en listes à puces brutes et collé les deux liens
+     de repère (« Grandes affairesCalendrier des audiences »). */
+  .selection-entete,.greffe-accueil-entete{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.45rem 1rem;margin-bottom:1rem}
+  .selection-entete>a,.greffe-accueil-entete>a{color:var(--rouge-journal);font:750 .82rem/1.4 var(--sans)}
+  .greffe-accueil-cartes,.rubriques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;list-style:none;padding:0;margin:0}
+  .greffe-accueil-cartes a{display:block;height:100%;padding:1.1rem;background:var(--surface-journal);border-top:1px solid var(--filet-journal)}
+  .journal-corps h3{margin:0;font:650 clamp(1.25rem,2vw,1.65rem)/1.15 var(--serif)}
+  .greffe-accueil-cartes p{font:500 .9rem/1.55 var(--sans)}
+  .greffe-accueil-cartes .greffe-accueil-genre{color:var(--rouge-journal);font:700 .75rem/1.4 var(--sans)}
   .guide-assises{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--anthracite-journal);color:#fff}
   .guide-assises figure{margin:0;display:flex;flex-direction:column}
   .guide-assises img{display:block;width:100%;height:0;min-height:12rem;flex:1;object-fit:cover}
