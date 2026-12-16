@@ -7,15 +7,30 @@ import { dateLongue } from '../lib/articles.mjs';
 // `niveau` : 3 sous une section titrée en h2 (accueil), 2 directement sous le
 // h1 d'une page (rubrique) — un saut de niveau égare les lecteurs d'écran.
 const { articles, rubriqueVisible = true, extraits = true, niveau = 3, dateMiseAJourVisible = false, illustres = true, responsiveImages = false, imagesExclues = [], maillage = false } = Astro.props;
-const imagesAffichees = new Set(imagesExclues);
+let imagesAffichees = new Set(imagesExclues);
+let imagePrecedente;
+// Le repli générique ne compte que six images. Une fois toutes vues dans la
+// liste, photoPourArticle reprenait toujours la même : le Code pénal de 1810
+// revenait quatre fois dans les trente derniers articles de la rédaction. On
+// recommence un tour à la place, sans jamais poser deux fois de suite la même
+// image ; les photographies attribuées à un article restent les siennes.
+const illustrer = data => {
+  let photo = photoPourArticle(data, imagesAffichees);
+  if (imagesAffichees.has(photo.image.src)) {
+    imagesAffichees = new Set([...imagesExclues, imagePrecedente].filter(Boolean));
+    photo = photoPourArticle(data, imagesAffichees);
+  }
+  imagesAffichees.add(photo.image.src);
+  imagePrecedente = photo.image.src;
+  return photo;
+};
 const Titre = `h${niveau}`;
 ---
 <ul class:list={["role", { "articles-illustres": illustres }]}>
   {articles.map(({ data }) => (
     <li>
       {illustres && (() => {
-        const photo = photoPourArticle(data, imagesAffichees);
-        imagesAffichees.add(photo.image.src);
+        const photo = illustrer(data);
         return <VisuelAssises image={photo.image} fallbackImage={photo.fallbackImage} alt={photo.lieu} source={photo.source} credit={photo.auteur} licence={photo.licence} licenceUrl={photo.lienLicence} responsiveImages={responsiveImages} legendeCompacte />;
       })()}
       <p class="meta">
