@@ -25,12 +25,12 @@ for(const profile of profiles){
     row.intro=await page.locator('#'+id).evaluate(el=>({pointerEvents:getComputedStyle(el).pointerEvents,duration:parseFloat(getComputedStyle(el).animationDuration),visible:!el.hidden}));
     assert.equal(row.intro.pointerEvents,'none');
     const mobile=await page.evaluate(()=>matchMedia('(max-width:40rem)').matches);
-    assert.ok(row.intro.duration<=(mobile||path==='/app/'?1.8:2.7)+.01,'Durée excessive');
+    assert.ok(row.intro.duration<=(mobile||path==='/app/'?.8:.9)+.01,'Durée excessive');
     await page.screenshot({path:dir+'/'+name+'-intro.png',animations:'allow'});
     await page.locator('#'+id).waitFor({state:'hidden',timeout:4500});
     row.events=await page.evaluate(()=>window.__introEvents);
     const start=row.events.find(e=>!e.hidden),end=row.events.find(e=>e.hidden&&e.t>=start.t);
-    assert.ok(end&&end.t-start.t<=(mobile||path==='/app/'?2200:3100),'Introduction trop longue');
+    assert.ok(end&&end.t-start.t<=(mobile||path==='/app/'?1300:1400),'Introduction trop longue');
     await page.evaluate(()=>document.fonts.ready);
     row.layout=await page.evaluate(({path,mobile})=>{
       const selectors=path==='/'?['header','.manchette-identite','.marque a','.signature','.manchette-promesse','.services-edition','.edition-date','.reseaux-entete','.liens-entete','.recherche-entete','.espace-entete','.bande-navigation-interieur',...(mobile?['.journal-mobile-tabs']:[])]:['header','.brand','header p',...(mobile?['.app-manchette-photo']:[]),'main','nav[aria-label="Navigation principale"]'];

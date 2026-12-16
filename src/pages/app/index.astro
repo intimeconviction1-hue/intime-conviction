@@ -62,7 +62,9 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
     if(performance.now()-debut>900 || !intro) return;
     try{sessionStorage.setItem('ic-ouverture-v1','1')}catch{return}
     intro.hidden=false;
-    setTimeout(()=>{intro.hidden=true},Math.max(0,1800-(performance.now()-debut)));
+    // Comme sur l’accueil : masqué dès la fin de l’animation, le minuteur ne sert que de secours.
+    intro.addEventListener('animationend',e=>{if(e.target===intro&&e.animationName==='ic-app-sortie')intro.hidden=true});
+    setTimeout(()=>{intro.hidden=true},900);
   }).catch(()=>{});
 })();
 </script>
@@ -578,9 +580,9 @@ h1{margin:12px 0 16px;letter-spacing:-.025em}
  nav a{min-width:0;min-height:48px}
 }
 #intro-app[hidden]{display:none!important}
-#intro-app{position:fixed;inset:0;z-index:120;pointer-events:none;overflow:hidden;background:#181518;animation:ic-app-sortie 1.8s ease-out both}
-#intro-app::before{content:'';position:absolute;inset:0;background:url('/illustrations/entree-assises.webp') 55% center/cover no-repeat;animation:ic-app-porte 1.8s ease-out both}
-@keyframes ic-app-sortie{0%,68%{opacity:1}100%{opacity:0;visibility:hidden}}
+#intro-app{position:fixed;inset:0;z-index:120;pointer-events:none;overflow:hidden;background:#181518;animation:ic-app-sortie .8s ease-out both}
+#intro-app::before{content:'';position:absolute;inset:0;background:url('/illustrations/entree-assises.webp') 55% center/cover no-repeat;animation:ic-app-porte .8s ease-out both}
+@keyframes ic-app-sortie{0%,55%{opacity:1}100%{opacity:0;visibility:hidden}}
 @keyframes ic-app-porte{from{transform:scale(1.02)}to{transform:scale(1.25)}}
 @media(prefers-reduced-motion:reduce){#intro-app{display:none!important}}
 /* M03 — application uniquement, sans dépendance supplémentaire. */

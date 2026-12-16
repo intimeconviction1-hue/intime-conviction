@@ -296,7 +296,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
             intro.addEventListener('animationend', event => {
               if (event.target === intro && event.animationName === 'sortie-journal') fermer();
             });
-            setTimeout(fermer, matchMedia('(max-width: 40rem)').matches ? 1800 : 2700);
+            setTimeout(fermer, matchMedia('(max-width: 40rem)').matches ? 900 : 1000);
           }).catch(() => {});
         })();
       </script>
@@ -822,7 +822,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       overflow: hidden;
       pointer-events: none;
       background: #181518;
-      animation: sortie-journal 2.7s ease-out both;
+      animation: sortie-journal .9s ease-out both;
     }
     #ouverture-journal::before {
       content: '';
@@ -831,11 +831,12 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       background: linear-gradient(90deg,#18151850,transparent 45%,#18151860),
         url('/illustrations/entree-assises.webp') 55% center / cover no-repeat;
       transform-origin: 28% 53%;
-      animation: franchir-porte 2.7s cubic-bezier(.22,.68,.38,1) both;
+      animation: franchir-porte .9s cubic-bezier(.22,.68,.38,1) both;
     }
     @keyframes franchir-porte { from { transform: scale(1.02); } to { transform: scale(1.25); } }
-    @keyframes sortie-journal { 0%, 70% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
-    @media (max-width: 40rem) { #ouverture-journal, #ouverture-journal::before { animation-duration:1.8s; } }
+    @keyframes sortie-journal { 0%, 55% { opacity: 1; } 100% { opacity: 0; visibility: hidden; } }
+    /* L’ouverture masquait la une pendant 2,7 s sur ordinateur et 1,8 s sur téléphone, à chaque première visite de la session : le lecteur attendait avant de lire. Elle garde son effet de porte franchie, en moins d’une seconde. */
+    @media (max-width: 40rem) { #ouverture-journal, #ouverture-journal::before { animation-duration:.8s; } }
     @media (prefers-reduced-motion: reduce) { #ouverture-journal { display: none; } }
 
     .manchette-credit-mobile { display:none; }
