@@ -4,11 +4,9 @@ import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
 import { articleVisible } from '../../lib/article-visible.mjs';
 import { RUBRIQUES, rubrique } from '../../lib/rubriques.mjs';
 import { photoPourArticle } from '../../lib/photos-articles.mjs';
+import { creditPhoto } from '../../lib/credit-photo.mjs';
 import { getImage } from 'astro:assets';
 import { DATE_CONTROLE_AGENDA, SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER, sessionsAvenir, dateLocaleAgenda, provenancePeriode, contactCourAppel } from '../../lib/agenda-sessions.mjs';
-// Certains lieux finissent déjà par « Illustration générée pour Intime
-// Conviction » : sans dédoublonnage, le crédit répétait la même mention.
-const creditPhoto=(photo)=>{const vus=new Set();return [photo.lieu,photo.auteur,photo.licence].flatMap(t=>String(t??'').split(/\s*·\s*/)).map(t=>t.trim().replace(/\.$/,'')).filter(t=>{if(!t)return false;const k=t.toLowerCase();if(vus.has(k))return false;vus.add(k);return true;}).join(' · ');};
 const dateAgenda=dateLocaleAgenda();
 const periodes=[...sessionsAvenir(SESSIONS_AGENDA,dateAgenda).map(s=>({...s,type:'session'})),...sessionsAvenir(AUDIENCES_A_RECONFIRMER,dateAgenda).map(s=>({...s,type:'role'}))].sort((a,b)=>a.debut.localeCompare(b.debut));
 const territoires=[...new Set(periodes.map(a=>a.departement))].sort((a,b)=>a.localeCompare(b,'fr'));

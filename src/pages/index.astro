@@ -2,6 +2,7 @@
 import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { photoPourArticle } from '../lib/photos-articles.mjs';
+import { lieuSansRedite } from '../lib/credit-photo.mjs';
 import photoSalle from '../assets/salle-voltaire.webp';
 import ListeArticles from '../components/ListeArticles.astro';
 import { CULTURE } from '../lib/culture.mjs';
@@ -130,7 +131,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
                   </div>
                   <div class="une-credit">
                     <span>{dateEditoriale(data) > data.date && 'Mis à jour le '}<time datetime={dateEditoriale(data).toISOString()}>{dateLongue(dateEditoriale(data))}</time></span>
-                    <details><summary>Crédits photo</summary><span>{photo.lieu} · <a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></span></details>
+                    <details><summary>Crédits photo</summary><span>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence) && <>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence)} · </>}<a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></span></details>
                   </div>
                 </article>
               ))}
