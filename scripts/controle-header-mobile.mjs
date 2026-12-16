@@ -25,15 +25,15 @@ for(const profile of profiles){
     row.intro=await page.locator('#'+id).evaluate(el=>({pointerEvents:getComputedStyle(el).pointerEvents,duration:parseFloat(getComputedStyle(el).animationDuration),visible:!el.hidden}));
     assert.equal(row.intro.pointerEvents,'none');
     const mobile=await page.evaluate(()=>matchMedia('(max-width:40rem)').matches);
-    assert.ok(row.intro.duration<=(mobile||path==='/app/'?1.8:2.7)+.01,'Durée excessive');
+    assert.ok(row.intro.duration<=(mobile||path==='/app/'?.8:.9)+.01,'Durée excessive');
     await page.screenshot({path:dir+'/'+name+'-intro.png',animations:'allow'});
     await page.locator('#'+id).waitFor({state:'hidden',timeout:4500});
     row.events=await page.evaluate(()=>window.__introEvents);
     const start=row.events.find(e=>!e.hidden),end=row.events.find(e=>e.hidden&&e.t>=start.t);
-    assert.ok(end&&end.t-start.t<=(mobile||path==='/app/'?2200:3100),'Introduction trop longue');
+    assert.ok(end&&end.t-start.t<=(mobile||path==='/app/'?1300:1400),'Introduction trop longue');
     await page.evaluate(()=>document.fonts.ready);
     row.layout=await page.evaluate(({path,mobile})=>{
-      const selectors=path==='/'?['header','.manchette-identite','.marque a','.signature','.manchette-promesse','.services-edition','.edition-date','.reseaux-entete','.liens-entete','.recherche-entete','.espace-entete','.bande-navigation-interieur',...(mobile?['.journal-mobile-tabs']:[])]:['header','.brand','header p',...(mobile?['.app-manchette-photo']:[]),'main','nav[aria-label="Navigation principale"]'];
+      const selectors=path==='/'?['header','.manchette-identite','.marque a','.signature','.manchette-promesse','.services-edition','.edition-date','.reseaux-entete','.liens-entete','.recherche-entete','.bande-navigation-interieur',...(mobile?['.journal-mobile-tabs']:[])]:['header','.brand','header p',...(mobile?['.app-manchette-photo']:[]),'main','nav[aria-label="Navigation principale"]'];
       const boxes=selectors.map(s=>{const el=document.querySelector(s);if(!el)return {s,missing:true};const r=el.getBoundingClientRect();return {s,x:r.x,right:r.right,width:r.width,height:r.height,scroll:el.scrollWidth,client:el.clientWidth};});
       const photo=document.querySelector(path==='/'?'.manchette-accueil':'.app-manchette-photo');
       return {viewport:innerWidth,document:document.documentElement.scrollWidth,body:document.body.scrollWidth,boxes,photo:photo?getComputedStyle(photo,path==='/'?'::before':null).backgroundImage:null};

@@ -40,3 +40,27 @@ Thumbs.db
 
 # Relevés d’actualités : données temporaires, sans historique public
 .cache/
+
+# Montage du dépôt privé dans le workspace (CI, et seule façon de lancer
+# `npm run build` en local : le collecteur d'actualités l'importe par ce chemin)
+articles-prives/
+
+# Copies et rapports produits par les scripts de publication. Les photos
+# viennent du dépôt privé et ne sont pas toutes à nous : un `git add -A` local
+# les aurait publiées dans ce dépôt public.
+public/illustrations-articles/
+audit-maillage/
+audit-archives/
+audit-production/
+audit-seo-local.json
+audit-seo-public.json
+seo-candidats-50.json
+controle-quotidien/
+controle-stabilite-mobile/
+controle-header-mobile/
+controle-inter-navigateurs/
+controle-visuel-application/
+controle-cache-http/
+recette-manchette/
+controle-mobile-accueil/
+controle-visuel/

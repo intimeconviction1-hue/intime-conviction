@@ -85,5 +85,6 @@ test('la recherche distingue les dossiers des articles datés et illustrés',()=
   assert.match(recherche,/id="resultats" class="role"/);
   assert.match(recherche,/new Intl.DateTimeFormat\('fr-FR'/);
   assert.match(recherche,/image\.className = 'photo-resultat'/);
-  assert.match(index,/date: d\.date\.toISOString\(\)\.slice\(0,10\)/);
+  // Le jour se lit à l’heure de Paris (dates-paris.mjs), au format AAAA-MM-JJ.
+  assert.match(index,/date: jourDeParis\(d\.date\)/);
 });

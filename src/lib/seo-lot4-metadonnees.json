@@ -54,12 +54,6 @@
     "description": "Présentation historique de l’accès au tribunal, des conditions de recevabilité et des garanties judiciaires en matière civile et pénale."
   },
   {
-    "path": "/la-justice-en-quelques-principes/02/2008/",
-    "lot": 4,
-    "titre": "Accès au tribunal : principes, archive de février 2008",
-    "description": "Texte historique sur le droit au juge et les limites procédurales de son exercice, notamment les délais et les modes de règlement des litiges."
-  },
-  {
     "path": "/la-justice-notion-politique-et-morale/06/2008/",
     "lot": 4,
     "titre": "La justice : institution politique et exigence morale",
@@ -298,5 +292,11 @@
     "lot": 4,
     "titre": "Essonne : condamnation pour le meurtre d’une grand-mère (2009)",
     "description": "Archive relatant une condamnation à dix-huit ans de réclusion aux assises de l’Essonne pour un meurtre commis à Viry-Châtillon en 2007."
+  },
+  {
+    "path": "/18-mois-a-16-ans-de-prison-pour-8-etarras/07/2009/",
+    "lot": 4,
+    "titre": "Atelier de l’ETA à Saint-Michel : le verdict de juillet 2009",
+    "description": "La cour d’assises spéciale de Paris condamne huit membres présumés de l’ETA à des peines de 18 mois à 16 ans, après le démantèlement de l’atelier en 2004."
   }
 ]

@@ -2,13 +2,14 @@
 import Base from '../layouts/Base.astro';
 import { RUBRIQUES, rubrique as trouverRubrique } from '../lib/rubriques.mjs';
 import { tousLesArticles } from '../lib/articles.mjs';
+import { anneeDeParis } from '../lib/dates-paris.mjs';
 import { lireVeille } from '../lib/veille.mjs';
 
 const [articles, veille] = await Promise.all([tousLesArticles(), lireVeille()]);
 const index = articles.filter(({data}) => data.verificationEnCours !== true).map(({data:d})=>({
   titre:d.titre,chemin:d.chemin,rubrique:d.rubrique,
   rubriqueNom:trouverRubrique(d.rubrique).libelle,
-  annee:d.date.getFullYear(),extrait:d.extrait
+  annee:anneeDeParis(d.date),extrait:d.extrait
 }));
 const annees = [...new Set([
   ...index.map(a=>String(a.annee)),

@@ -8,6 +8,7 @@ import { RUBRIQUES } from '../lib/rubriques.mjs';
 import { tousLesArticles } from '../lib/articles.mjs';
 import { DEPARTEMENTS_ASSISES } from '../lib/guide-assises.mjs';
 import { SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER } from '../lib/agenda-sessions.mjs';
+import { anneeDeParis } from '../lib/dates-paris.mjs';
 
 const PAR_PAGE_RUBRIQUE = 30;
 const PAR_PAGE_PRESSE = 60;
@@ -39,7 +40,7 @@ export async function GET({ site }) {
       const date = article.data.dateMiseAJour ?? article.data.date;
       if (date instanceof Date && !Number.isNaN(date.getTime())) modifications.set(article.data.chemin, date.toISOString());
     }
-    adresses.add('/archives/' + article.data.date.getFullYear() + '/');
+    adresses.add('/archives/' + anneeDeParis(article.data.date) + '/');
   }
   for (const r of RUBRIQUES) {
     const pages = Math.ceil((parRubrique.get(r.slug) ?? 0) / PAR_PAGE_RUBRIQUE);

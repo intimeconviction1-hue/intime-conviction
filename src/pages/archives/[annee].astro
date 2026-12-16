@@ -1,15 +1,17 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { photoPourArticle } from '../../lib/photos-articles.mjs';
+import { creditPhoto } from '../../lib/credit-photo.mjs';
 import { rubrique } from '../../lib/rubriques.mjs';
 import { tousLesArticles, nomDuMois } from '../../lib/articles.mjs';
+import { anneeDeParis } from '../../lib/dates-paris.mjs';
 
 export async function getStaticPaths() {
   const articles = await tousLesArticles();
-  const annees = [...new Set(articles.map((a) => a.data.date.getFullYear()))];
+  const annees = [...new Set(articles.map((a) => anneeDeParis(a.data.date)))];
   return annees.map((annee) => ({
     params: { annee: String(annee) },
-    props: { articles: articles.filter((a) => a.data.date.getFullYear() === annee) },
+    props: { articles: articles.filter((a) => anneeDeParis(a.data.date) === annee) },
   }));
 }
 
@@ -38,7 +40,7 @@ for (const a of articles) {
           const photo = photoPourArticle(data);
           return <li>
             <a href={data.chemin}>
-              <img src={photo.image.src} alt="" title={`${photo.lieu} · ${photo.auteur}`} width="96" height="64" loading="lazy" decoding="async" />
+              <img src={photo.image.src} alt="" title={creditPhoto({ lieu: photo.lieu, auteur: photo.auteur })} width="96" height="64" loading="lazy" decoding="async" />
               <span>{data.titre}<small class="meta">{rubrique(data.rubrique).libelle}</small></span>
             </a>
           </li>;

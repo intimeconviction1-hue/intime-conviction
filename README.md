@@ -37,19 +37,31 @@ décision éditoriale.
 
 ## Faire tourner
 
-Les articles sont dans le dépôt **privé** `intime-conviction-articles`, cloné à
-côté de celui-ci :
+Les articles sont dans le dépôt **privé** `intime-conviction-articles`. Le site
+le lit **à l'intérieur** de ce dépôt-ci, dans `articles-prives/` (ignoré par
+Git), comme le fait le workflow de publication : le collecteur d'actualités du
+dépôt privé importe `../../src/lib/` et ne fonctionne qu'à cet emplacement. Un
+clone placé à côté (`../intime-conviction-articles`) ne suffit pas, `npm run
+build` échoue alors sur `articles-prives/outils/actualites.mjs` introuvable.
 
 ```
-C:\dev\intime-conviction            ← ce dépôt (le code)
-C:\dev\intime-conviction-articles   ← les articles
-```
-
-```
+git clone <dépôt privé intime-conviction-articles> articles-prives
 npm install
-npm run build      # fabrique le site dans dist/
-npm run preview    # le sert sur http://localhost:4321
 ```
+
+Construire comme la CI (PowerShell : `$env:IC_ARTICLES="articles-prives/articles"`, etc.) :
+
+```
+export IC_ARTICLES=articles-prives/articles
+export IC_VEILLE=articles-prives/veille-alertes.json
+export IC_VEILLE_AJOUTS=articles-prives/veille-alertes-ajouts.json
+node scripts/preparer-illustrations.mjs   # copie les photos attribuées (ImageMagick requis)
+npm run build                             # relève le fil Google Actualités puis fabrique dist/
+npm run preview                           # sert dist/ sur http://localhost:4321
+```
+
+Sans accès à Google Actualités ni relevé en cache, `npm run build` s'arrête au
+relevé : `npx astro build` construit alors le site sans le fil de presse.
 
 Pour réimporter depuis un nouvel export WordPress (réécrit tout le dossier
 `articles/` du dépôt privé) :
@@ -58,7 +70,8 @@ Pour réimporter depuis un nouvel export WordPress (réécrit tout le dossier
 npm run import -- "<chemin de l'export>.xml"
 ```
 
-`IC_ARTICLES` permet de lire les articles ailleurs qu'à côté.
+Sans second argument, l'import écrit dans `../intime-conviction-articles/articles` ; ajouter
+`articles-prives/articles` après le chemin de l'export pour viser le montage décrit ci-dessus.
 
 ## Ce que ce dépôt ne contiendra jamais
 

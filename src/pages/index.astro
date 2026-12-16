@@ -2,6 +2,7 @@
 import { getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { photoPourArticle } from '../lib/photos-articles.mjs';
+import { lieuSansRedite } from '../lib/credit-photo.mjs';
 import photoSalle from '../assets/salle-voltaire.webp';
 import ListeArticles from '../components/ListeArticles.astro';
 import { CULTURE } from '../lib/culture.mjs';
@@ -130,7 +131,7 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
                   </div>
                   <div class="une-credit">
                     <span>{dateEditoriale(data) > data.date && 'Mis à jour le '}<time datetime={dateEditoriale(data).toISOString()}>{dateLongue(dateEditoriale(data))}</time></span>
-                    <details><summary>Crédits photo</summary><span>{photo.lieu} · <a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></span></details>
+                    <details><summary>Crédits photo</summary><span>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence) && <>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence)} · </>}<a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></span></details>
                   </div>
                 </article>
               ))}
@@ -321,6 +322,17 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   @media (max-width: 37rem) { .dernieres-publications :global(.articles-illustres) { grid-template-columns: minmax(0, 1fr); } }
 
   .journal-corps h2{margin:0;font:650 clamp(1.8rem,3.4vw,2.75rem)/1.08 var(--serif)}
+  /* Mise en page retirée avec le bloc « Dossiers » (1e0472e, 24 novembre) et que
+     la remise à zéro des listes ne rétablit pas : en-tête de section sur une ligne
+     (titre, lien à droite), fiches culture et rubriques en grille de cartes.
+     Les deux liens de repère gardent leurs règles propres (nav.selection-entete). */
+  div.selection-entete,.greffe-accueil-entete{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.45rem 1rem;margin-bottom:1rem}
+  div.selection-entete>a,.greffe-accueil-entete>a{color:var(--rouge-journal);font:750 .82rem/1.4 var(--sans)}
+  .greffe-accueil-cartes,.rubriques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0}
+  .greffe-accueil-cartes a{display:block;height:100%;padding:1.1rem;background:var(--surface-journal);border-top:1px solid var(--filet-journal)}
+  .journal-corps h3{margin:0;font:650 clamp(1.25rem,2vw,1.65rem)/1.15 var(--serif)}
+  .greffe-accueil-cartes p{font:500 .9rem/1.55 var(--sans)}
+  .greffe-accueil-cartes .greffe-accueil-genre{color:var(--rouge-journal);font:700 .75rem/1.4 var(--sans)}
   .guide-assises{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--anthracite-journal);color:#fff}
   .guide-assises figure{margin:0;display:flex;flex-direction:column}
   .guide-assises img{display:block;width:100%;height:0;min-height:12rem;flex:1;object-fit:cover}

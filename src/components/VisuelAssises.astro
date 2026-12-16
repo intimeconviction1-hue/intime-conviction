@@ -1,6 +1,9 @@
 ---
 import { getImage } from 'astro:assets';
+import { lieuSansRedite } from '../lib/credit-photo.mjs';
 const { image, fallbackImage, alt, source, credit, licence, licenceUrl, prioritaire = false, responsiveImages = false, legendeCompacte = false } = Astro.props;
+// La légende ne répète pas l’auteur que le lieu mentionne déjà (voir credit-photo.mjs).
+const lieu = lieuSansRedite(alt, credit, licence);
 const responsiveWidths = responsiveImages && image.format ? [...new Set([360, 640, 960].map(width => Math.min(width, image.width)))].filter(width => width > 0) : [];
 const responsiveSources = responsiveImages ? await Promise.all(responsiveWidths.map(width => getImage({ src: image, width, format: 'webp', quality: 84 }))) : [];
 const responsiveSrcset = responsiveImages && image.variants?.length
@@ -12,8 +15,8 @@ const responsiveSrcset = responsiveImages && image.variants?.length
   <figcaption>
     {legendeCompacte ? <>
       <span>{/génér/i.test(credit ?? '') ? 'Illustration générée' : 'Visuel'}</span>
-      <details class="credits-photo"><summary>Crédits photo</summary><span>{alt}{credit && <> · <a href={source}>{credit}</a></>}{licence && <> · <a href={licenceUrl}>{licence}</a></>}</span></details>
-    </> : <>{alt} · <a href={source}>{credit}</a>{licence && <> · <a href={licenceUrl}>{licence}</a></>}</>}
+      <details class="credits-photo"><summary>Crédits photo</summary><span>{lieu}{credit && <>{lieu && ' · '}<a href={source}>{credit}</a></>}{licence && <>{(lieu || credit) && ' · '}<a href={licenceUrl}>{licence}</a></>}</span></details>
+    </> : <>{lieu}{lieu && ' · '}<a href={source}>{credit}</a>{licence && <> · <a href={licenceUrl}>{licence}</a></>}</>}
   </figcaption>
 </figure>
 <style>

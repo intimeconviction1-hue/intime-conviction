@@ -8,7 +8,7 @@ export async function getStaticPaths({paginate}) {
 const {page}=Astro.props;const annee=Astro.params.annee;const pagesDirectes=Array.from({length:page.lastPage},(_,i)=>i+1);const urlPage=n=>n===1?'/archives/presse/'+annee+'/':'/archives/presse/'+annee+'/'+n+'/';
 const date=s=>new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'}).format(new Date(s+'T12:00:00Z'));
 ---
-<Base titre={'Revue de presse '+annee+', page '+page.currentPage} rubriqueActive="archives">
+<Base titre={'Revue de presse '+annee+(page.currentPage>1?', page '+page.currentPage:'')} description={`Références de presse judiciaire repérées en ${annee} par Intime Conviction${page.currentPage>1?`, page ${page.currentPage} sur ${page.lastPage}`:''} : ${page.total.toLocaleString('fr-FR')} articles de médias sur les procès criminels, classés par date.`} rubriqueActive="archives">
   <header class="titre-page"><a href="/archives/presse/">Toutes les années de la revue de presse</a><h1>{annee}<br /><em>dans la presse.</em></h1><p class="sous-titre">{page.total.toLocaleString('fr-FR')} références · page {page.currentPage} sur {page.lastPage}</p></header>
   <p>Dates de repérage des références, qui peuvent différer des dates de publication et des événements judiciaires. Les titres et les articles appartiennent aux médias cités.</p>
   <form class="filtres" role="search"><label>Sur cette page<input type="search" id="filtre-titre" placeholder="Un nom, une affaire…" /></label><label>Rubrique<select id="filtre-rubrique"><option value="">Toutes les rubriques</option>{RUBRIQUES.map(r=><option value={r.slug}>{r.libelle}</option>)}</select></label></form>
