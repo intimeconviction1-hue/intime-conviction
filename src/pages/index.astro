@@ -264,6 +264,9 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   .une-entete { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: .9rem; border-bottom: 1px solid var(--filet-journal); }
   .une-entete h2 { margin: 0; padding: 0 0 .2rem; font: 630 clamp(2.55rem, 5.6vw, 5rem)/1 var(--serif); letter-spacing: -.065em; }
   .une-entete > a { display: flex; align-items: center; min-height: 44px; color: var(--rouge-journal); font: 700 .8rem/1.25 var(--sans); text-align: end; }
+  /* Les deux repères étaient collés (« Grandes affairesCalendrier des audiences ») : aucune règle ne les séparait. */
+  nav.selection-entete { display: flex; flex-wrap: wrap; gap: .25rem 2rem; margin-block: 1.5rem; }
+  nav.selection-entete > a { display: inline-flex; align-items: center; min-height: 44px; color: var(--rouge-journal); font: 700 .9rem/1.25 var(--sans); }
   .une-editoriale a:hover { text-decoration: underline; text-underline-offset: .16em; }
   .une-interactive .une-editoriale-grille { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 1.15rem; align-items: start; }
   .une-reportages { min-width: 0; }
@@ -336,6 +339,8 @@ const imagesResponsivesUne = await Promise.all(articlesUne.map(async ({photo}) =
   .selection-suite li a{display:flex;justify-content:space-between;gap:.7rem;padding:.65rem 0}
   .selection-suite h4{margin:0;font:650 .93rem/1.35 var(--sans)}
   .greffe-accueil-genre{margin:0 0 .4rem}
+  /* Listes de cartes : sans cette remise à zéro, des puces s'affichaient devant chaque rubrique et chaque œuvre. */
+  .rubriques,.greffe-accueil-cartes{list-style:none;padding-inline-start:0}
   .rubriques{margin-top:1rem}
   .rubrique-carte{padding:.85rem 0;border-top:1px solid var(--filet-journal)}
   .rubrique-carte h3 a{display:flex;justify-content:space-between;gap:.65rem}
