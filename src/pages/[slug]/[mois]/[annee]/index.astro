@@ -17,14 +17,14 @@ import { chapeauArticle, signalerSources } from '../../../../lib/presentation-ar
 import { corpsAffiche } from '../../../../lib/corps-article.mjs';
 import { provenanceVerifiee } from '../../../../lib/provenance-archives.mjs';
 import { formatArchiveVerifie } from '../../../../lib/formats-archives.mjs';
-import { tousLesArticles, dateLongue, minutesDeLecture } from '../../../../lib/articles.mjs';
+import { articlesAvecArchives, tousLesArticles, dateLongue, minutesDeLecture } from '../../../../lib/articles.mjs';
 
 // L'adresse est celle de l'ancien WordPress, /titre/mois/année/, pour que les
 // liens partagés depuis 2009 mènent toujours au bon article.
 export async function getStaticPaths() {
-  const [articles, veille] = await Promise.all([tousLesArticles(), lireVeille()]);
+  const [articles, veille, articlesPublics] = await Promise.all([articlesAvecArchives(), lireVeille(), tousLesArticles()]);
   const dossiersPublies = new Set(DOSSIERS.filter(dossier => referencesPourDossier(dossier, veille.articles).length));
-  const recommandations = indexerMaillage(articles);
+  const recommandations = indexerMaillage(articlesPublics);
   return routesArticles(articles).map(({ params, article, redirection }) => {
     if (redirection) return { params, props: { redirection } };
     return { params, props: { article, modules: recommandations(article), dossiers: dossiersPourArticle(article.data).filter(dossier => dossiersPublies.has(dossier)) } };

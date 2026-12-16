@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import { articlesNonProgrammes } from './article-visible.mjs';
+import { articlesNonProgrammes, articleVisible } from './article-visible.mjs';
 import { REDIRECTIONS_EDITORIALES } from './adresses-articles.mjs';
 
 let cache;
@@ -7,11 +7,16 @@ let cache;
 // Tous les articles, du plus récent au plus ancien. Lu une fois par
 // construction : 3 436 pages qui relisent chacune la collection, c'est 3 436
 // fois le même tri.
-export async function tousLesArticles() {
+export async function articlesAvecArchives() {
   // Garde les publications futures exclusivement dans le dépôt privé,
   // sans routes publiques, recherche, archives, index ni sitemap.
   cache ??= articlesNonProgrammes(await getCollection('articles')).filter(a => !Object.hasOwn(REDIRECTIONS_EDITORIALES, a.data.chemin)).sort((a, b) => b.data.date - a.data.date);
   return cache;
+}
+
+// Les listes publiques ne doivent jamais pointer vers une destination noindex.
+export async function tousLesArticles() {
+  return (await articlesAvecArchives()).filter(a => articleVisible(a.data));
 }
 
 const FORMAT_DATE = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' });
