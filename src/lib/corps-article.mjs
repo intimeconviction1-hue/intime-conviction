@@ -38,6 +38,20 @@ export function liensArchives(html, date) {
   });
 }
 
+// 3. Liens vers des fichiers locaux. Une quinzaine d'articles anciens, collés
+//    depuis Word, pointent vers le disque du rédacteur (file:///C:/Users/…,
+//    F:\2 INTIME\…) ou vers des champs HYPERLINK mal convertis. Ces liens
+//    ne mènent nulle part et exposent des chemins privés : on garde le texte,
+//    on retire le lien. Le préfixe doublé « http:/http:// » est réparé.
+const LIEN_UTILISABLE = /^(https?:\/\/[^\/\\\s]|mailto:|tel:|#|\/(?![\/\\]))/i;
+
+export function liensLocaux(html) {
+  return html
+    .replace(/(<a\b[^>]*?\bhref=)(["'])https?:\/(https?:\/\/)/gi, '$1$2$3')
+    .replace(/<a\b[^>]*?\bhref=(["'])([^"']*)\1[^>]*>([\s\S]*?)<\/a>/gi, (m, q, href, texte) =>
+      LIEN_UTILISABLE.test(href.trim()) ? m : texte);
+}
+
 export function corpsAffiche(html, date) {
-  return liensArchives(niveauxDeTitres(html ?? ''), date);
+  return liensArchives(liensLocaux(niveauxDeTitres(html ?? '')), date);
 }
