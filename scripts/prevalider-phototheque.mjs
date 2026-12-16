@@ -3,15 +3,22 @@ import { resolve, join, dirname, basename, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 const texte = x => typeof x === 'string' && x.trim().length > 0;
-export function verifierRegistres({attributions, selection, inventaire, droits}) {
+export function verifierRegistres({attributions, selection, inventaire, droits, editions = {}}) {
   const erreurs=[], lignes=[], vus=new Map();
   const index=new Map(inventaire.images.filter(x=>x.statut==='unique').map(x=>[x.image,x]));
-  for(const [slug,a] of [...Object.entries(attributions.attributions),...selection.images.map((image,i)=>['presse:'+i,{image}])]){
+  for(const [slug,a] of [...Object.entries(attributions.attributions).filter(([,a])=>a.publicationProtegee!==true),...selection.images.map((image,i)=>['presse:'+i,{image}])]){
     const f=a?.image;
     const signaler=message=>erreurs.push({slug,image:f,message});
     if(typeof f!=='string'||!/^[a-z0-9._-]+\.webp$/.test(f)||basename(f)!==f){signaler('nom de fichier invalide');continue;}
-    if(vus.has(f))signaler('image déjà réservée à '+vus.get(f));
-    else vus.set(f,slug);
+    const precedents=vus.get(f)??[];
+    const edition=editions[slug];
+    for(const precedent of precedents){
+      const autre=editions[precedent];
+      if(droits.images[f]?.contexteGeneriqueAutorise!==true || droits.images[f]?.portee!=='generique' ||
+         !/^\d{4}-\d{2}-\d{2}$/.test(edition??'') || !/^\d{4}-\d{2}-\d{2}$/.test(autre??'') || edition===autre)
+        signaler('image déjà réservée à '+precedent);
+    }
+    vus.set(f,[...precedents,slug]);
     const i=index.get(f),d=droits.images[f];
     if(!i)signaler('image absente du catalogue unique');
     if(d?.usageEditorial!==true)signaler('usage éditorial non autorisé');
@@ -26,7 +33,16 @@ export function verifierRegistres({attributions, selection, inventaire, droits})
 export async function verifierPhototheque(base,{decoder=true}={}){
   const lire=async f=>JSON.parse(await readFile(join(base,f+'.json'),'utf8'));
   const [attributions,selection,inventaire,droits]=await Promise.all(['attributions','selection-presse','inventaire','droits'].map(lire));
-  const rapport=verifierRegistres({attributions,selection,inventaire,droits});
+  const editions={};
+  for(const [slug,a] of Object.entries(attributions.attributions)){
+    if(a.publicationProtegee===true)continue;
+    const annee=String(a.annee??2026);
+    if(!/^[a-z0-9-]+$/.test(slug)||!/^\d{4}$/.test(annee))continue;
+    try{const article=JSON.parse(await readFile(join(base,'..','articles',annee,slug+'.json'),'utf8'));
+      editions[slug]=String(article.date??'').slice(0,10);
+    }catch{}
+  }
+  const rapport=verifierRegistres({attributions,selection,inventaire,droits,editions});
   const racine=await realpath(join(base,'images'));
   const visites=new Set();
   for(const ligne of rapport.lignes){
