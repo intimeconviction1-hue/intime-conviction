@@ -1,0 +1,103 @@
+# Veille de presse permanente : Google Actualités, « cour d'assises » et
+# « cour criminelle départementale », en français, France, chaque heure.
+#
+# Le workflow vit ici parce que les tâches planifiées du dépôt privé ne se
+# déclenchent plus depuis le 12 décembre 2026. Il lit le dépôt privé avec la
+# clé de lecture du site et écrit ses relevés dans la branche « veille-presse »
+# de ce dépôt (veille-alertes-ajouts.json et veille-presse.json). Ces fichiers
+# ne contiennent que des titres de presse publics et des liens vers des
+# articles déjà publiés. Rien n'est publié sur le site : l'édition quotidienne
+# choisit et vérifie.
+name: Veille presse assises
+
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/veille-presse.yml"
+      - "scripts/veille-presse.mjs"
+      - "src/lib/veille-presse.mjs"
+      - "src/lib/radar-flux.mjs"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: veille-presse
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      ECRIRE: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+      IC_VEILLE_SORTIE: veille-sortie
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Lire le dépôt des articles
+        uses: actions/checkout@v7
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Installer le seul analyseur XML nécessaire
+        run: |
+          npm install --prefix .veille-runtime --ignore-scripts --save-exact fast-xml-parser@5.12.1
+          ln -s .veille-runtime/node_modules node_modules
+
+      - name: Tester la veille
+        run: node --test tests/veille-presse.test.mjs tests/radar-flux.test.mjs
+
+      - name: Collecter sans écrire (contrôle de la demande de fusion)
+        if: env.ECRIRE != 'true'
+        env:
+          IC_VEILLE_APERCU: "1"
+        run: node scripts/veille-presse.mjs
+
+      - name: Collecter, puis écrire dans la branche veille-presse
+        if: env.ECRIRE == 'true'
+        env:
+          IC_VEILLE_APERCU: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          depot="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for essai in 1 2 3; do
+            rm -rf "$IC_VEILLE_SORTIE"
+            if git ls-remote --exit-code --heads "$depot" veille-presse >/dev/null; then
+              git clone --quiet --depth 1 --branch veille-presse "$depot" "$IC_VEILLE_SORTIE"
+            else
+              git init --quiet -b veille-presse "$IC_VEILLE_SORTIE"
+              git -C "$IC_VEILLE_SORTIE" remote add origin "$depot"
+            fi
+            git -C "$IC_VEILLE_SORTIE" config user.name 'github-actions[bot]'
+            git -C "$IC_VEILLE_SORTIE" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            node scripts/veille-presse.mjs
+            n=$(node -p "require('./$IC_VEILLE_SORTIE/veille-presse.json').nouveauxArticles")
+            if [ "$n" = "0" ]; then echo "Aucun nouvel article." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+            git -C "$IC_VEILLE_SORTIE" add -- veille-alertes-ajouts.json veille-presse.json
+            git -C "$IC_VEILLE_SORTIE" commit --quiet -m "Veille presse : $n nouveaux articles à vérifier"
+            if git -C "$IC_VEILLE_SORTIE" push --quiet origin HEAD:veille-presse; then
+              echo "$n nouveaux articles de presse enregistrés." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep $((essai * 10))
+          done
+          echo "::error::Écriture impossible après trois essais."
+          exit 1
