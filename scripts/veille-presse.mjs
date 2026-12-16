@@ -1,7 +1,10 @@
 // Veille de presse horaire (workflow « Veille presse assises »).
-// Lit les flux RSS Google Actualités, ajoute les nouveaux titres au registre
-// privé veille-alertes-ajouts.json et écrit radar/veille-presse.json, regroupé
-// par affaire, pour l'édition quotidienne. Rien n'est publié par ce script.
+// Lit les flux RSS Google Actualités et écrit, dans le dossier de sortie
+// (branche veille-presse du dépôt public) : veille-alertes-ajouts.json, registre
+// des titres collectés, et veille-presse.json, regroupé par affaire, pour
+// l'édition quotidienne. Rien n'est publié sur le site par ce script.
+// Le dépôt privé n'est que lu : analyseur du flux, registre existant (pour ne
+// pas recompter un titre déjà connu) et articles déjà publiés.
 import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -10,6 +13,7 @@ import { recommander } from '../src/lib/radar-recommandations.mjs';
 import { FLUX_PRESSE, ETAT_COLLECTE, fusionnerAlertes, rapprocherPistes, articlesCouvrants } from '../src/lib/veille-presse.mjs';
 
 const depot = resolve(process.env.IC_DEPOT_ARTICLES ?? 'articles-prives');
+const sortie = resolve(process.env.IC_VEILLE_SORTIE ?? 'veille-sortie');
 const apercu = process.env.IC_VEILLE_APERCU === '1';
 const { analyserFlux } = await import(pathToFileURL(join(depot, 'outils/actualites.mjs')).href);
 const maintenant = new Date();
@@ -34,10 +38,13 @@ if (!collectes.length) {
   process.exit(1);
 }
 
-const cheminAjouts = join(depot, 'veille-alertes-ajouts.json');
-const registre = JSON.parse(await readFile(cheminAjouts, 'utf8'));
-if (!Array.isArray(registre.articles)) throw Error('Registre invalide');
-const { articles, ajouts } = fusionnerAlertes(registre.articles, collectes);
+const lireJson = async (p, defaut) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch (e) { if (e.code === 'ENOENT') return defaut; throw e; } };
+await mkdir(sortie, { recursive: true });
+const cheminAjouts = join(sortie, 'veille-alertes-ajouts.json');
+const registre = await lireJson(cheminAjouts, { articles: [] });
+const prive = await lireJson(join(depot, 'veille-alertes-ajouts.json'), { articles: [] });
+if (!Array.isArray(registre.articles) || !Array.isArray(prive.articles)) throw Error('Registre invalide');
+const { articles, ajouts } = fusionnerAlertes(registre.articles, collectes, prive.articles);
 registre.articles = articles;
 registre.releveLe = maintenant.toISOString();
 if (ajouts.length) registre.importeLe = maintenant.toISOString();
@@ -53,10 +60,11 @@ async function lireFonds(dir) {
   }
   return out;
 }
-const fonds = await lireFonds(join(depot, 'articles'));
+// Seuls les articles déjà publiés servent au rapprochement : la sortie est publique.
+const fonds = (await lireFonds(join(depot, 'articles'))).filter((a) => a.verificationEnCours !== true && a.brouillon !== true && a.draft !== true && Date.parse(a.date) <= maintenant.getTime());
 const alias = JSON.parse(await readFile('src/lib/radar-alias.json', 'utf8'));
 const reference = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' }).format(maintenant);
-const presse = articles.filter((a) => a.etat === ETAT_COLLECTE).map((a) => ({ ...a, date: a.publieLe ?? a.dateAlerte + 'T12:00:00Z' }));
+const presse = [...articles, ...prive.articles].filter((a) => a.etat === ETAT_COLLECTE).map((a) => ({ ...a, date: a.publieLe ?? a.dateAlerte + 'T12:00:00Z' }));
 const groupes = recommander(rapprocherPistes(regrouper([presse], { reference, alias })), { alias, articles: fonds, reference });
 const nouveaux = new Set(ajouts.map((a) => a.lien));
 const affaires = groupes.map((g) => {
@@ -74,14 +82,11 @@ const affaires = groupes.map((g) => {
   };
 }).sort((a, b) => b.derniereReference.localeCompare(a.derniereReference));
 
-await mkdir(join(depot, 'radar'), { recursive: true });
-await writeFile(join(depot, 'radar/veille-presse.json'), JSON.stringify({
+await writeFile(join(sortie, 'veille-presse.json'), JSON.stringify({
   releveLe: maintenant.toISOString(), reference, fenetreJours: 7,
   avertissement: 'Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.',
   flux: etatFlux, nouveauxArticles: ajouts.length, affaires,
 }, null, 2) + '\n');
 
-// Le journal Actions du dépôt public ne montre que des titres de presse
-// publics et des compteurs, jamais le rapprochement avec le fonds privé.
 console.log(JSON.stringify({ releveLe: maintenant.toISOString(), flux: etatFlux.map(({ url, ...x }) => x), nouveauxArticles: ajouts.length, affairesSurSeptJours: affaires.length }));
 if (apercu) for (const a of [...collectes].sort((x, y) => y.date.localeCompare(x.date)).slice(0, 8)) console.log(`${a.date.slice(0, 16)}  ${a.source}  ${a.titre}`);

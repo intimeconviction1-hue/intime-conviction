@@ -14,9 +14,9 @@ export const ETAT_COLLECTE = 'Collecte RSS : source originale à vérifier';
 // aussi le couple média + titre normalisé.
 export const cleArticle = (a) => normaliser(a.source) + '|' + normaliser(a.titre);
 
-export function fusionnerAlertes(existants, collectes) {
-  const liens = new Set(existants.map((a) => a.lien));
-  const cles = new Set(existants.map(cleArticle));
+export function fusionnerAlertes(existants, collectes, connus = []) {
+  const liens = new Set([...existants, ...connus].map((a) => a.lien));
+  const cles = new Set([...existants, ...connus].map(cleArticle));
   const ajouts = [];
   for (const a of collectes) {
     const cle = cleArticle(a);

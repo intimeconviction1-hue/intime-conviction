@@ -2,11 +2,12 @@
 # « cour criminelle départementale », en français, France, chaque heure.
 #
 # Le workflow vit ici parce que les tâches planifiées du dépôt privé ne se
-# déclenchent plus depuis le 12 décembre 2026. Il écrit dans le dépôt privé
-# intime-conviction-articles avec une clé de déploiement EN ÉCRITURE
-# (secret ARTICLES_VEILLE_KEY), distincte de la clé de lecture du site.
-# Fichiers écrits : veille-alertes-ajouts.json et radar/veille-presse.json.
-# Rien n'est publié : l'édition quotidienne choisit et vérifie.
+# déclenchent plus depuis le 12 décembre 2026. Il lit le dépôt privé avec la
+# clé de lecture du site et écrit ses relevés dans la branche « veille-presse »
+# de ce dépôt (veille-alertes-ajouts.json et veille-presse.json). Ces fichiers
+# ne contiennent que des titres de presse publics et des liens vers des
+# articles déjà publiés. Rien n'est publié sur le site : l'édition quotidienne
+# choisit et vérifie.
 name: Veille presse assises
 
 on:
@@ -33,19 +34,12 @@ jobs:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    permissions:
+      contents: write
     env:
       ECRIRE: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+      IC_VEILLE_SORTIE: veille-sortie
     steps:
-      - name: Vérifier la présence de la clé d'écriture
-        if: env.ECRIRE == 'true'
-        env:
-          CLE: ${{ secrets.ARTICLES_VEILLE_KEY }}
-        run: |
-          if [ -z "$CLE" ]; then
-            echo "::error::Secret ARTICLES_VEILLE_KEY absent : ajouter une clé de déploiement en écriture sur intime-conviction-articles."
-            exit 1
-          fi
-
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
@@ -54,10 +48,10 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: intimeconviction1-hue/intime-conviction-articles
-          ssh-key: ${{ env.ECRIRE == 'true' && secrets.ARTICLES_VEILLE_KEY || secrets.ARTICLES_DEPLOY_KEY }}
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
           path: articles-prives
           ref: main
-          persist-credentials: ${{ env.ECRIRE == 'true' }}
+          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
@@ -77,22 +71,29 @@ jobs:
           IC_VEILLE_APERCU: "1"
         run: node scripts/veille-presse.mjs
 
-      - name: Collecter, puis écrire dans le dépôt des articles
+      - name: Collecter, puis écrire dans la branche veille-presse
         if: env.ECRIRE == 'true'
         env:
           IC_VEILLE_APERCU: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git -C articles-prives config user.name 'github-actions[bot]'
-          git -C articles-prives config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          depot="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           for essai in 1 2 3; do
-            git -C articles-prives fetch --quiet origin main
-            git -C articles-prives reset --quiet --hard origin/main
+            rm -rf "$IC_VEILLE_SORTIE"
+            if git ls-remote --exit-code --heads "$depot" veille-presse >/dev/null; then
+              git clone --quiet --depth 1 --branch veille-presse "$depot" "$IC_VEILLE_SORTIE"
+            else
+              git init --quiet -b veille-presse "$IC_VEILLE_SORTIE"
+              git -C "$IC_VEILLE_SORTIE" remote add origin "$depot"
+            fi
+            git -C "$IC_VEILLE_SORTIE" config user.name 'github-actions[bot]'
+            git -C "$IC_VEILLE_SORTIE" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             node scripts/veille-presse.mjs
-            n=$(node -p "require('./articles-prives/radar/veille-presse.json').nouveauxArticles")
+            n=$(node -p "require('./$IC_VEILLE_SORTIE/veille-presse.json').nouveauxArticles")
             if [ "$n" = "0" ]; then echo "Aucun nouvel article." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
-            git -C articles-prives add -- veille-alertes-ajouts.json radar/veille-presse.json
-            git -C articles-prives commit --quiet -m "Veille presse : $n nouveaux articles à vérifier [skip ci]"
-            if git -C articles-prives push --quiet origin HEAD:main; then
+            git -C "$IC_VEILLE_SORTIE" add -- veille-alertes-ajouts.json veille-presse.json
+            git -C "$IC_VEILLE_SORTIE" commit --quiet -m "Veille presse : $n nouveaux articles à vérifier"
+            if git -C "$IC_VEILLE_SORTIE" push --quiet origin HEAD:veille-presse; then
               echo "$n nouveaux articles de presse enregistrés." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

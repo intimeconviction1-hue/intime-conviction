@@ -27,6 +27,9 @@ test('dédoublonne par lien et par couple média + titre', () => {
   assert.equal(ajouts[0].etat, ETAT_COLLECTE);
   assert.equal(ajouts[0].dateAlerte, '2026-12-16');
   assert.equal(articles.length, 2);
+  const autre = fusionnerAlertes([], [art('Un nouveau procès à Rennes', 'Ouest-France', 'https://news.google.com/rss/articles/C')], [{ titre: 'Un nouveau procès à Rennes', source: 'Ouest-France', lien: 'https://news.google.com/rss/articles/Z' }]);
+  assert.equal(autre.ajouts.length, 0);
+  assert.equal(autre.articles.length, 0);
 });
 
 test('rapproche deux titres de la même affaire sans toucher aux alias', () => {
