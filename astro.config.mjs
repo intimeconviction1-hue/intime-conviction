@@ -14,5 +14,11 @@ export default defineConfig({
   // GitHub Pages ne sait pas renvoyer un vrai 301 : Astro écrit une page de
   // redirection immédiate (meta refresh + adresse canonique), que Google
   // traite comme une redirection permanente.
-  redirects: redirectionsDesCategories(),
+  // /culture/ et /juridictions/ n'ont que des sous-pages : un lecteur qui
+  // remonte l'adresse d'une fiche tombait sur la page 404.
+  redirects: {
+    ...redirectionsDesCategories(),
+    '/culture/': '/rubrique/le-greffe/',
+    '/juridictions/': '/annuaire/',
+  },
 });

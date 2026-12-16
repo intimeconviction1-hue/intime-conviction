@@ -47,7 +47,7 @@ const suite = page.data.filter(article => article.data !== chroniqueVedette);
 const pagesDirectes = Array.from({ length: page.lastPage }, (_, i) => i + 1);
 const urlPage = n => n === 1 ? '/rubrique/' + r.slug + '/' : '/rubrique/' + r.slug + '/' + n + '/';
 ---
-<Base titre={titre} description={`${r.libelle}. ${page.total} articles d'Intime Conviction.`} rubriqueActive={r.slug}>
+<Base titre={titre} description={`${r.libelle}. ${page.total} articles d'Intime Conviction${page.currentPage>1?`, page ${page.currentPage} sur ${page.lastPage}`:''}.`} rubriqueActive={r.slug}>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context':'https://schema.org',
     '@type':'CollectionPage',

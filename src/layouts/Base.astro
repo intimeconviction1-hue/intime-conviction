@@ -15,7 +15,15 @@ import { prioritesSEO } from '../lib/priorites-seo.mjs';
 import { seoLocal } from '../lib/seo-lot2.mjs';
 import { seoArchive } from '../lib/seo-lot3.mjs';
 
-const { rubriqueActive, titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
+const { rubriqueActive, titre, titreSeo, description: descriptionFournie = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
+// Des extraits d'archives se réduisent à une adresse (vidéo YouTube, Dailymotion) :
+// Google affichait alors l'URL brute comme description. On retire les adresses,
+// et si presque rien ne reste, on décrit l'article par son titre.
+const description = (() => {
+  const sansAdresse = String(descriptionFournie).replace(/https?:\/\/\S+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (sansAdresse.length >= 40) return sansAdresse;
+  return titre ? `${titre} : article des archives d’Intime Conviction, le journal des cours d’assises.` : "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.";
+})();
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
 // ailleurs c'est un paragraphe, le h1 revenant au titre de la page.
 const Marque = 'p';

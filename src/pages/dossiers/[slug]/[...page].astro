@@ -39,7 +39,7 @@ const urlPage = n => n === 1 ? '/dossiers/' + dossier.slug + '/' : '/dossiers/' 
 ---
 <Base
   titre={titrePage}
-  description={'Revue de presse sur ' + dossier.titre + ' : ' + nombre(statistiques.total) + ' références datées, publiées par ' + statistiques.medias + ' médias. Sources externes identifiées.'}
+  description={'Revue de presse sur ' + dossier.titre + ' : ' + nombre(statistiques.total) + ' références datées, publiées par ' + statistiques.medias + ' médias. Sources externes identifiées.' + (page.currentPage > 1 ? ' Page ' + page.currentPage + ' sur ' + page.lastPage + '.' : '')}
   rubriqueActive="dossiers"
 >
   <nav aria-label="Fil d’Ariane" class="fil-ariane"><a href="/">ACCUEIL</a><span aria-hidden="true">/</span><a href="/dossiers/">DOSSIERS</a><span aria-hidden="true">/</span><span aria-current="page">{dossier.titre}</span></nav>
