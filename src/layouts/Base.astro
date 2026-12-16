@@ -7,6 +7,7 @@ import frontonAssises from '../assets/fronton-cour-dassises.jpg';
 import policeTitres from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import policeNavigation from '@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2?url';
 import { tousLesArticles } from '../lib/articles.mjs';
+import { jourDeParis } from '../lib/dates-paris.mjs';
 import { sectionActive } from '../lib/navigation-premium.mjs';
 import { RUBRIQUES } from '../lib/rubriques.mjs';
 import ConsentementEditorial from '../components/ConsentementEditorial.astro';
@@ -139,6 +140,10 @@ const imageStructuree = imagePartage ? { '@type':'ImageObject', url:imagePartage
 const annee = new Date().getFullYear();
 const articlesEdition = await tousLesArticles();
 const edition = articlesEdition.find(({data}) => data.verificationEnCours !== true)?.data.date;
+// Un article daté d’un jour sans heure (« 2026-12-14 », un article de 2026 sur
+// deux) est lu comme minuit UTC : l’en-tête affichait alors « · 01:00 », une
+// heure de publication que rien n’atteste. L’heure ne s’affiche que si elle existe.
+const heureEditionConnue = Boolean(edition) && [edition.getUTCHours(), edition.getUTCMinutes(), edition.getUTCSeconds(), edition.getUTCMilliseconds()].some(Boolean);
 const formatEdition = new Intl.DateTimeFormat('fr-FR', {
   timeZone: 'Europe/Paris', day: 'numeric', month: 'long', year: 'numeric',
 });
@@ -306,7 +311,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
         <div class="barre-services">
           <div class="cadre services-interieur">
             <div class="services-edition">
-            {edition && <p class="edition-date">Édition du <time datetime={edition.toISOString()}>{formatEdition.format(edition)} · {heureEdition.format(edition)}</time></p>}
+            {edition && <p class="edition-date">Édition du <time datetime={heureEditionConnue ? edition.toISOString() : jourDeParis(edition)}>{formatEdition.format(edition)}{heureEditionConnue && <> · {heureEdition.format(edition)}</>}</time></p>}
             <nav class="reseaux-entete" aria-label="Suivre Intime Conviction sur les réseaux sociaux">
               <a href={reseaux.x} aria-label="X (Twitter)" title="X"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.5L5.4 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2ZM17.8 20h1.7L7.3 4H5.5l12.3 16Z"/></svg></a>
               <a href={reseaux.instagram} aria-label="Instagram" title="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -338,7 +343,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
           <Marque class="marque"><a href="/" aria-label="Intime Conviction, accueil"><span class="marque-mot">Intime <span class="marque-conviction">Conviction</span></span></a></Marque>
           <div class="identite-meta">
             <p class="signature">Le journal des cours d’assises</p>
-            {edition && <p class="edition-date">Édition du <time datetime={edition.toISOString()}>{formatEdition.format(edition)} · {heureEdition.format(edition)}</time></p>}
+            {edition && <p class="edition-date">Édition du <time datetime={heureEditionConnue ? edition.toISOString() : jourDeParis(edition)}>{formatEdition.format(edition)}{heureEditionConnue && <> · {heureEdition.format(edition)}</>}</time></p>}
             <nav class="reseaux-entete" aria-label="Suivre Intime Conviction sur les réseaux sociaux">
               <a href={reseaux.x} aria-label="X (Twitter)" title="X"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.5L5.4 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.8L18.9 2ZM17.8 20h1.7L7.3 4H5.5l12.3 16Z"/></svg></a>
               <a href={reseaux.instagram} aria-label="Instagram" title="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
