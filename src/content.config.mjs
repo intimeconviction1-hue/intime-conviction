@@ -2,10 +2,14 @@ import { existsSync } from 'node:fs';
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { RUBRIQUES } from './lib/rubriques.mjs';
+import { lireDateArticle } from './lib/dates-paris.mjs';
 
 // Les articles vivent dans le dépôt PRIVÉ intime-conviction-articles, cloné à
 // côté de celui-ci. IC_ARTICLES permet de pointer ailleurs (hébergeur, CI).
 const base = process.env.IC_ARTICLES ?? (existsSync('.site-content') ? '.site-content' : '../intime-conviction-articles/articles');
+
+// Les dates WordPress sont en heure de Paris, sans fuseau : voir dates-paris.mjs.
+const dateArticle = z.preprocess(lireDateArticle, z.coerce.date());
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.json', base, generateId: ({ data }) => String(data.slug) }),
@@ -14,8 +18,8 @@ const articles = defineCollection({
     titreSeo: z.string().min(1).max(70).optional(),
     descriptionSeo: z.string().min(1).max(200).optional(),
     slug: z.string(),
-    date: z.coerce.date(),
-    dateMiseAJour: z.coerce.date().optional(),
+    date: dateArticle,
+    dateMiseAJour: dateArticle.optional(),
     verificationEnCours: z.boolean().optional(),
     sujetsPresse: z.array(z.string().min(3)).optional(),
     maillage: z.object({

@@ -4,6 +4,7 @@
 import { photoPourArticle, photosArticles } from '../lib/photos-articles.mjs';
 import { tousLesArticles } from '../lib/articles.mjs';
 import { rubrique as trouverRubrique } from '../lib/rubriques.mjs';
+import { anneeDeParis, jourDeParis } from '../lib/dates-paris.mjs';
 
 export async function GET() {
   const articles = await tousLesArticles();
@@ -12,7 +13,7 @@ export async function GET() {
     return {
     titre: d.titre, chemin: d.chemin, rubrique: d.rubrique,
     rubriqueNom: trouverRubrique(d.rubrique).libelle,
-    annee: d.date.getFullYear(), date: d.date.toISOString().slice(0,10), extrait: d.extrait,
+    annee: anneeDeParis(d.date), date: jourDeParis(d.date), extrait: d.extrait,
     image: photo.image.src,
     illustrationAttribuee: Object.hasOwn(photosArticles, d.chemin),
     };

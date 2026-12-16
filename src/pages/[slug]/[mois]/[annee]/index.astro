@@ -19,6 +19,7 @@ import { provenanceVerifiee } from '../../../../lib/provenance-archives.mjs';
 import { formatArchiveVerifie } from '../../../../lib/formats-archives.mjs';
 import { tousLesArticles, dateLongue, minutesDeLecture } from '../../../../lib/articles.mjs';
 import { lieuSansRedite } from '../../../../lib/credit-photo.mjs';
+import { anneeDeParis } from '../../../../lib/dates-paris.mjs';
 
 // L'adresse est celle de l'ancien WordPress, /titre/mois/année/, pour que les
 // liens partagés depuis 2009 mènent toujours au bon article.
@@ -126,7 +127,7 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
     <nav class="retour-archives" aria-label="Parcourir les dossiers et les archives">
       {redaction && data.rubrique === 'l-expose' && <a href="/dossiers/">Les dossiers de la rédaction</a>}
       {dossiers.map(dossier => <a href={`/dossiers/${dossier.slug}/`}>Suivre le dossier · {dossier.titre}</a>)}
-      <a href={`/archives/${data.date.getFullYear()}/`}>Tous les articles de {data.date.getFullYear()}</a>
+      <a href={`/archives/${anneeDeParis(data.date)}/`}>Tous les articles de {anneeDeParis(data.date)}</a>
       <a href="/archives/presse/">Archives de presse</a>
     </nav>
   </article>
