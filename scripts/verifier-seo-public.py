@@ -1,4 +1,4 @@
-import sys, json, urllib.request, urllib.parse, concurrent.futures, re
+import sys, json, urllib.request, urllib.parse, urllib.error, concurrent.futures, re, time
 from html.parser import HTMLParser
 from pathlib import Path
 ORIGIN = "https://www.intimeconviction.fr"
@@ -30,8 +30,21 @@ def fetch(url):
         path = urllib.parse.urlsplit(url).path
         p = Page(); p.feed((Path("dist") / urllib.parse.unquote(path).lstrip("/") / "index.html").read_text(encoding="utf-8"))
         return 200, url, p
-    with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
-        p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
+    return fetch_http(url)
+
+def fetch_http(url, opener=urllib.request.urlopen, sleep=time.sleep):
+    # Un 429/5xx transitoire ne doit pas créer une fausse alerte définitive.
+    # Les erreurs permanentes et les échecs après trois tentatives restent bloquants.
+    for attempt in range(3):
+        try:
+            with opener(urllib.request.Request(url,headers={"User-Agent":"IntimeConviction-SEO-QA/1.0"}),timeout=30) as r:
+                p=Page(); p.feed(r.read().decode("utf-8")); return r.status,r.url,p
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2: raise
+            exc.close()
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2: raise
+        sleep(2 ** (attempt + 1))
 def check_schema(article, lot):
     errors, warnings = [], []
     # Archives: ne jamais inventer une signature ou une photographie.
@@ -47,6 +60,19 @@ def check_schema(article, lot):
     return errors, warnings
 
 def self_test():
+    from unittest.mock import Mock
+    failure = lambda code: urllib.error.HTTPError(ORIGIN, code, "test", {}, None)
+    response = Mock(status=200, url=ORIGIN)
+    response.read.return_value = b"<title>test</title>"
+    from contextlib import nullcontext
+    pause = Mock()
+    opener = Mock(side_effect=[failure(503), nullcontext(response)])
+    assert fetch_http(ORIGIN, opener, pause)[0] == 200 and opener.call_count == 2 and pause.call_count == 1
+    for code, attempts in ((404, 1), (503, 3)):
+        opener = Mock(side_effect=failure(code))
+        try: fetch_http(ORIGIN, opener, Mock())
+        except urllib.error.HTTPError as exc: assert exc.code == code and opener.call_count == attempts
+        else: raise AssertionError("erreur HTTP non propagée")
     archive = {"@type":"Article","headline":"Archive","datePublished":"2009-01-01","publisher":{"name":"Journal"}}
     assert check_schema(archive, 3) == ([], ["JSON-LD champ absent: author", "JSON-LD champ absent: image"])
     assert len(check_schema(archive, 1)[0]) == 2
@@ -88,7 +114,7 @@ def check(row):
     return out
 self_test()
 if "--self-test" in sys.argv:
-    print("5 contrôles de régression réussis")
+    print("8 contrôles de régression réussis")
     raise SystemExit(0)
 rows=json.loads(Path("scripts/seo-public-60.json").read_text())
 expected=150 if "--150" in sys.argv else (100 if "--all" in sys.argv else 60)
