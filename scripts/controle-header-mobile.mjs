@@ -33,7 +33,7 @@ for(const profile of profiles){
     assert.ok(end&&end.t-start.t<=(mobile||path==='/app/'?1300:1400),'Introduction trop longue');
     await page.evaluate(()=>document.fonts.ready);
     row.layout=await page.evaluate(({path,mobile})=>{
-      const selectors=path==='/'?['header','.manchette-identite','.marque a','.signature','.manchette-promesse','.services-edition','.edition-date','.reseaux-entete','.liens-entete','.recherche-entete','.espace-entete','.bande-navigation-interieur',...(mobile?['.journal-mobile-tabs']:[])]:['header','.brand','header p',...(mobile?['.app-manchette-photo']:[]),'main','nav[aria-label="Navigation principale"]'];
+      const selectors=path==='/'?['header','.manchette-identite','.marque a','.signature','.manchette-promesse','.services-edition','.edition-date','.reseaux-entete','.liens-entete','.recherche-entete','.bande-navigation-interieur',...(mobile?['.journal-mobile-tabs']:[])]:['header','.brand','header p',...(mobile?['.app-manchette-photo']:[]),'main','nav[aria-label="Navigation principale"]'];
       const boxes=selectors.map(s=>{const el=document.querySelector(s);if(!el)return {s,missing:true};const r=el.getBoundingClientRect();return {s,x:r.x,right:r.right,width:r.width,height:r.height,scroll:el.scrollWidth,client:el.clientWidth};});
       const photo=document.querySelector(path==='/'?'.manchette-accueil':'.app-manchette-photo');
       return {viewport:innerWidth,document:document.documentElement.scrollWidth,body:document.body.scrollWidth,boxes,photo:photo?getComputedStyle(photo,path==='/'?'::before':null).backgroundImage:null};

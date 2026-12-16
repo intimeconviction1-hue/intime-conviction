@@ -319,10 +319,6 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
             <input type="search" name="q" aria-label="Nom, ville ou affaire" placeholder="Rechercher" enterkeyhint="search" />
             <button type="submit" aria-label="Lancer la recherche"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
           </form>
-          <nav class="espace-entete" aria-label="Espace lecteur">
-            <a href="/connexion/">Se connecter</a>
-            <a class="edition-abonnement" href="/abonnement/">S’abonner</a>
-          </nav>
         </div>
           </div>
         </div>
@@ -356,10 +352,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
             <input type="search" name="q" aria-label="Nom, ville ou affaire" placeholder="Rechercher" enterkeyhint="search" />
             <button type="submit" aria-label="Lancer la recherche"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
           </form>
-          <nav class="espace-entete" aria-label="Espace lecteur">
-            <a href="/connexion/">Se connecter</a>
-            <a class="edition-abonnement" href="/abonnement/">S’abonner</a>
-          </nav>
+          {/* « Se connecter » et « S’abonner » ont quitté l’en-tête des deux variantes : ils menaient à deux pages qui annoncent que l’espace lecteur et les abonnements ne sont pas ouverts. Les pages /connexion/ et /abonnement/ restent en place ; le flux RSS que proposait la seconde est au pied de page. */}
         </div>
       </div>
       </>}
@@ -542,16 +535,12 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     .reseaux-entete { display: flex; align-items: center; gap: .12rem; }
     .reseaux-entete a { display: grid; place-items: center; width: 34px; min-height: 34px; color: var(--encre-journal); }
     .entete .reseaux-entete a:hover { color: var(--rouge-journal); background: var(--surface-journal); }
-    .liens-entete, .espace-entete { display: flex; align-items: center; gap: .55rem; min-width: 0; }
+    .liens-entete { display: flex; align-items: center; gap: .55rem; min-width: 0; }
     .recherche-entete { display: flex; width: clamp(8.75rem, 12vw, 12rem); min-width: 0; border-bottom: 1px solid #8b8883; }
     .recherche-entete input { width: 100%; min-width: 0; min-height: 44px; padding: .25rem .35rem; border: 0; background: transparent; color: var(--encre-journal); font: 550 .89rem/1.25 var(--sans); }
     .recherche-entete input::placeholder { color: var(--encre-2); opacity: 1; }
     .recherche-entete button { display: grid; place-items: center; flex: 0 0 40px; min-height: 44px; padding: 0; background: transparent; border: 0; color: var(--encre-journal); }
     .recherche-entete button:hover { background: var(--surface-journal); }
-    .entete .espace-entete a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .5rem; color: var(--encre-journal); font: 650 .78rem/1.2 var(--sans); white-space: nowrap; }
-    .entete .espace-entete a:hover { color: var(--encre-journal); text-decoration: underline; }
-    .entete .espace-entete .edition-abonnement { background: var(--rouge-journal); color: #fff; padding-inline: .85rem; }
-    .entete .espace-entete .edition-abonnement:hover { background: var(--action-survol); color: #fff; }
     .barre :is(a, input, button):focus-visible { outline: 2px solid var(--rouge-journal); outline-offset: 2px; }
 
     .bande-navigation { position: relative; z-index: 20; background: var(--papier-journal); border-block: 1px solid var(--filet-journal); }
@@ -616,9 +605,7 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .reseaux-entete { margin-inline-start: auto; }
       .reseaux-entete a { width: 32px; min-height: 36px; }
       .recherche-entete input { font-size: 1rem; }
-      .liens-entete, .espace-entete { gap: .28rem; }
-      .entete .espace-entete a { padding-inline: .35rem; font-size: .72rem; }
-      .entete .espace-entete .edition-abonnement { padding-inline: .6rem; }
+      .liens-entete { gap: .28rem; }
       .pied-navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .entete, .avec-fond .entete {
@@ -650,8 +637,6 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       background: #fcf7ee;
       border-top: 1px solid #8e454a;
     }
-    .entete .espace-entete .edition-abonnement { background: #864048; color: #fffaf1; }
-    .entete .espace-entete .edition-abonnement:hover { background: #a14a53; color: #fffaf1; }
 
 
     /* Accueil : services anthracite, manchette papier et photographie d'archives. */
@@ -671,8 +656,6 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
     .services-interieur, .services-edition { display: flex; align-items: center; gap: .75rem; min-width: 0; }
     .services-interieur { justify-content: space-between; min-height: 48px; }
     .services-edition { gap: .65rem; }
-    .entete-accueil .barre-services .edition-abonnement { background: #c31824; color: #fff; }
-    .entete-accueil .barre-services .edition-abonnement:hover { background: #a4121d; }
     .entete-accueil .barre-services :is(a, input, button):focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
     .entete-accueil .barre-services .recherche-entete { border-color: #b7b1a9; }
     .entete-accueil .manchette-accueil { position: relative; isolation: isolate; overflow: hidden; background: #f3efe9; }
@@ -739,7 +722,6 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .services-interieur .liens-entete { flex: 1 1 100%; gap: .5rem; border-top: 1px solid #ffffff20; }
       .entete-accueil .services-interieur .recherche-entete { max-width: none; border: 0; }
       .entete-accueil .recherche-entete input { font-size: 1rem; }
-      .entete-accueil .espace-entete .edition-abonnement { border-radius: 4px; min-height: 36px; }
       .entete-accueil .manchette-accueil { background: #19171a; }
       .entete-accueil .manchette-accueil::before {
         width: 100%; background-image: linear-gradient(180deg,#19171a08,#19171a55 52%,#19171a18),var(--photo-manchette);
@@ -754,7 +736,6 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .manchette-promesse::after { content: ''; display: block; width: 2rem; height: 2px; margin: .65rem auto 0; background: #b3263b; }
       .entete-accueil .manchette-credit { display: block; font-size: .75rem; background: #19171a99; }
       .entete-accueil .barre-services { background: #19171a; }
-      .entete-accueil .barre-services .edition-abonnement { background: #971b2f; color: #fff; }
       .entete-accueil .bande-navigation { background: #f7f3ed; --rouge-journal: #971b2f; --action-survol: #8c1f2d; }
       .entete-accueil .bande-navigation { border-top: 1px solid #d5cec5; }
       .entete-accueil .bande-navigation-interieur > :is(button,a) { min-height: 48px; }
@@ -800,13 +781,10 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete-accueil .services-edition .edition-date { font-size:.65rem; line-height:1.4; overflow-wrap:anywhere; }
       .entete-accueil .reseaux-entete { gap:0; margin:0; }
       .entete-accueil .reseaux-entete a { width:32px; min-height:44px; }
-      .entete-accueil .services-interieur .liens-entete { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px; border-top:1px solid #ded5ce; min-width:0; }
+      .entete-accueil .services-interieur .liens-entete { display:grid; grid-template-columns:minmax(0,1fr); gap:4px; border-top:1px solid #ded5ce; min-width:0; }
       .entete-accueil .recherche-entete { width:100%; min-width:0; }
       .entete-accueil .recherche-entete input { font-size:.85rem; }
       .entete-accueil .recherche-entete button { flex-basis:32px; }
-      .entete-accueil .espace-entete { gap:2px; }
-      .entete-accueil .espace-entete a { padding-inline:5px; font-size:.68rem; min-height:44px; }
-      .entete-accueil .espace-entete .edition-abonnement { min-height:44px; padding-inline:8px; }
       .entete-accueil .barre-services :is(a,input,button):focus-visible { outline-color:#971b2f; }
       .entete-accueil .bande-navigation-interieur { padding-inline:12px; }
       .journal-mobile-tabs { background:#fcfaf6; color:#33272a; border-top:1px solid #d5cec5; box-shadow:0 -4px 18px #24151c12; }
