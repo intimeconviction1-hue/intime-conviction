@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {verifierDecisions} from '../src/lib/registre-redactionnel.mjs';
+const a={id:'a',action:'creation',references:[{lien:'https://example.org/a'}]};
+const d={affaireId:'a',action:'creation',statut:'valide',validateur:'Rédaction',valideLe:'2026-12-01T10:00:00Z',justification:'Sources vérifiées',references:['https://example.org/a'],chemin:'/affaire/12/2026/'};
+test('validation explicite',()=>assert.deepEqual(verifierDecisions([d],[a]),[d]));
+test('affaire dupliquée',()=>assert.throws(()=>verifierDecisions([d,d],[a])));
+test('absence de validation',()=>assert.throws(()=>verifierDecisions([{...d,validateur:''}],[a])));
+test('référence étrangère',()=>assert.throws(()=>verifierDecisions([{...d,references:['https://example.org/b']}],[a])));
+test('action incompatible',()=>assert.throws(()=>verifierDecisions([{...d,action:'enrichissement'}],[a])));
+test('cible enrichissement différente',()=>assert.throws(()=>verifierDecisions([{...d,action:'enrichissement'}],[{...a,action:'enrichissement',cible:{chemin:'/autre/12/2026/'}}])));
+test('décision en attente non publiable',()=>assert.equal(verifierDecisions([{affaireId:'a',action:'verification',statut:'a_verifier'}],[a])[0].statut,'a_verifier'));

@@ -1,6 +1,7 @@
 import {readFile,mkdir,writeFile,readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {recommander} from '../src/lib/radar-recommandations.mjs';
+import {verifierDecisions} from '../src/lib/registre-redactionnel.mjs';
 import {regrouper} from '../src/lib/radar-flux.mjs';
 const chemins=[process.env.IC_VEILLE??'articles-prives/veille-alertes.json',process.env.IC_VEILLE_AJOUTS??'articles-prives/veille-alertes-ajouts.json','.cache/actualites.json','src/lib/actualites-verifiees.json'];
 const flux=[], etat=[];
@@ -15,6 +16,16 @@ try{const d=JSON.parse(await readFile(process.env.IC_RADAR_GSC??'.cache/radar-gs
 let validation={};
 if(process.env.IC_RADAR_VALIDATION){validation=JSON.parse(await readFile(process.env.IC_RADAR_VALIDATION,'utf8'));if(!validation||typeof validation!=='object'||Array.isArray(validation))throw Error('Validation invalide');}
 const affaires=recommander(regrouper(flux,{reference,alias}),{alias,articles,gsc,validation,reference});
+let registre={statut:'absent',decisions:[]};
+if(process.env.IC_REGISTRE_REDACTIONNEL){
+ const decisions=JSON.parse(await readFile(process.env.IC_REGISTRE_REDACTIONNEL,'utf8'));
+ registre={statut:'controle',decisions:verifierDecisions(decisions,affaires)};
+}
+const doublons=flux.map((liste,i)=>{
+ const liens=liste.map(a=>String(a.lien??'').trim().split('#')[0]).filter(l=>/^https?:[/][/]/i.test(l));
+ const cles=liste.filter(a=>a.source&&a.titre).map(a=>[a.source,a.titre].map(s=>String(s).normalize('NFKC').toLowerCase().trim().replace(/\s+/g,' ')).join('|'));
+ return {flux:i,references:liste.length,liens:liens.length,doublonsLiens:liens.length-new Set(liens).size,doublonsSourceTitre:cles.length-new Set(cles).size};
+});
 await mkdir('.cache',{recursive:true});
-await writeFile('.cache/radar-judiciaire.json',JSON.stringify({reference,etat,affaires},null,2),{mode:0o600});
+await writeFile('.cache/radar-judiciaire.json',JSON.stringify({reference,etat,affaires,registre,doublons},null,2),{mode:0o600});
 console.log(JSON.stringify({reference,fluxDisponibles:flux.length,groupes:affaires.length,prioritesValidees:affaires.filter(a=>a.priorite).length}));
