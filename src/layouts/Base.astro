@@ -14,6 +14,7 @@ import { donneesArticle, jsonLd } from '../lib/seo-article.mjs';
 import { prioritesSEO } from '../lib/priorites-seo.mjs';
 import { seoLocal } from '../lib/seo-lot2.mjs';
 import { seoArchive } from '../lib/seo-lot3.mjs';
+import { titresPartages, titreDistinct } from '../lib/titres-uniques.mjs';
 
 const { rubriqueActive, titre, titreSeo, description = "Intime Conviction, journal consacré aux procès criminels : actualité des audiences, verdicts, analyses et archives judiciaires.", descriptionSeo, accueil = false, noindex = false, cheminCanonique = Astro.url.pathname, image, article, imageAlt = "Image d'Intime Conviction" } = Astro.props;
 // Le nom du journal est le titre principal (h1) de la seule page d'accueil ;
@@ -61,7 +62,10 @@ const cleArticle = cheminCanonique.split('/').filter(Boolean)[0];
 const prioriteSEO = article && !noindex ? prioritesSEO[cleArticle] : undefined;
 const prioriteLot2 = article && !noindex ? seoLocal(cheminCanonique) : null;
 const prioriteLot3 = article && !noindex ? seoArchive(cheminCanonique) : null;
-const titreRecherche = prioriteSEO?.titre || prioriteLot2?.titre || prioriteLot3?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titre && titreComplet.length > 60 ? titre : titreComplet));
+// Un titre partagé par plusieurs articles reçoit sa date de publication.
+const titreArticle = article && !noindex && titre ? titreDistinct(titre, article.datePublished, titresPartages(await tousLesArticles())) : titre;
+const titreCompletRecherche = titreArticle ? `${titreArticle} · Intime Conviction` : titreComplet;
+const titreRecherche = prioriteSEO?.titre || prioriteLot2?.titre || prioriteLot3?.titre || titreSeo || (accueil ? "Cour d’assises : actualité, procès et verdicts | Intime Conviction" : (article && titresRecherche[cleArticle]) || (titreArticle && titreCompletRecherche.length > 60 ? titreArticle : titreCompletRecherche));
 // Ne jamais couper une phrase judiciaire au milieu : garder un extrait complet
 // si aucune phrase autonome suffisamment informative ne tient dans la cible.
 const descriptionsRecherche = {
