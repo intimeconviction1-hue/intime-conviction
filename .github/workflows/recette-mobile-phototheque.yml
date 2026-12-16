@@ -7,9 +7,9 @@ permissions:
   contents: read
 jobs:
   recette:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'amelioration/mobile-phototheque-globale'
+    if: github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'amelioration/mobile-phototheque-globale' || github.head_ref == 'amelioration/v11-8-agenda-carte-premium')
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +47,102 @@ jobs:
           nohup npx astro preview --host 127.0.0.1 >/tmp/astro-preview.log 2>&1 &
           for i in $(seq 1 30); do curl -fs http://127.0.0.1:4321/ >/dev/null && break; sleep 2; done
           node scripts/recette-manchette-mobile.mjs
+      - name: Profil CPU et recette PWA
+        run: node scripts/recette-cpu-pwa.mjs
+      - name: Construire la référence historique
+        run: |
+          git fetch --depth=1 origin f1338bb10d4df6bd6b51200d064b0cc6db665f44
+          git worktree add --detach /tmp/ic-reference FETCH_HEAD
+          ln -s "$GITHUB_WORKSPACE/articles-prives" /tmp/ic-reference/articles-prives
+          cd /tmp/ic-reference
+          npm ci
+          node scripts/preparer-illustrations.mjs
+          npx astro build
+          nohup npx astro preview --host 127.0.0.1 --port 4322 >/tmp/ic-reference.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:4322/ >/dev/null && exit 0; sleep 2; done
+          exit 1
+        env:
+          IC_ARTICLES: articles-prives/articles
+          IC_VEILLE: articles-prives/veille-alertes.json
+          IC_VEILLE_AJOUTS: articles-prives/veille-alertes-ajouts.json
+      - name: Douze mesures alternées et télémétrie runner
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts lighthouse@12.8.2
+          mkdir -p recette-lighthouse
+          export CHROME_PATH="$(node -e "process.stdout.write(require('playwright').chromium.executablePath())")"
+          for profil in mobile desktop; do
+            for mesure in 1 2 3; do
+              preset=()
+              if [ "$profil" = desktop ]; then preset=(--preset=desktop); fi
+              versions=(reference optimise)
+              if { [ "$profil" = mobile ] && [ $((mesure % 2)) -eq 0 ]; } || { [ "$profil" = desktop ] && [ $((mesure % 2)) -eq 1 ]; }; then versions=(optimise reference); fi
+              for version in "${versions[@]}"; do
+                port=4321
+                prefix=""
+                if [ "$version" = reference ]; then port=4322; prefix=reference-; fi
+                base="recette-lighthouse/$prefix$profil-$mesure"
+                (
+                  while true; do
+                    date -u +%FT%TZ
+                    cat /proc/loadavg /proc/stat /proc/pressure/cpu /proc/pressure/memory
+                    free -b
+                    sleep 1
+                  done
+                ) >"$base.runner.log" &
+                monitor=$!
+                status=0
+                npx lighthouse "http://127.0.0.1:$port/" "${preset[@]}" --only-categories=performance --chrome-flags="--headless --no-sandbox" --save-assets --additional-trace-categories=disabled-by-default-v8.cpu_profiler --output=json --output-path="$base.json" --quiet || status=$?
+                kill "$monitor" 2>/dev/null || true
+                wait "$monitor" 2>/dev/null || true
+                if [ "$status" -ne 0 ]; then exit "$status"; fi
+              done
+            done
+          done
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const result={};
+            for(const p of ["mobile","desktop"]){
+              const read=prefix=>[1,2,3].map(i=>JSON.parse(fs.readFileSync("recette-lighthouse/"+prefix+p+"-"+i+".json")));
+              const median=a=>a.sort((x,y)=>x-y)[1];
+              const metrics=rs=>({score:median(rs.map(r=>r.categories.performance.score*100)),lcp:median(rs.map(r=>r.audits["largest-contentful-paint"].numericValue)),tbt:median(rs.map(r=>r.audits["total-blocking-time"].numericValue)),cls:median(rs.map(r=>r.audits["cumulative-layout-shift"].numericValue))});
+              result[p]={before:metrics(read("reference-")),after:metrics(read(""))};
+            }
+            fs.writeFileSync("recette-lighthouse/comparaison.json",JSON.stringify(result,null,2));
+          '
+      - name: Recette générale V12
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2 @axe-core/playwright
+          node scripts/recette-v12.mjs
+      - name: Audit des dépendances de production
+        if: always()
+        run: npm audit --omit=dev --audit-level=high
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recette-v12
+          path: recette-v12/
+          if-no-files-found: warn
+      - name: Seuil strict Lighthouse 98 sur les six essais
+        if: always()
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            let ok=true;
+            for(const p of ["mobile","desktop"]) for(let i=1;i<=3;i++){
+              const r=JSON.parse(fs.readFileSync("recette-lighthouse/"+p+"-"+i+".json"));
+              const score=r.categories.performance.score*100;
+              console.log(p,i,score);
+              if(score<98 || r.audits["cumulative-layout-shift"].numericValue>0.05) ok=false;
+            }
+            if(!ok) process.exitCode=1;
+          '
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recette-lighthouse
+          path: recette-lighthouse/
+          retention-days: 7
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:

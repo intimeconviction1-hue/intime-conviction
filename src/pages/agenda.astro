@@ -64,7 +64,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
         {moisDisponibles.map(m=><option value={m.value}>{m.label}</option>)}
       </select>
     </div>
-    <button type="reset">Effacer les filtres</button>
+    <div><label for="filtre-nature">Nature de la période</label><select id="filtre-nature" name="nature"><option value="">Toutes les périodes</option><option value="session">Sessions</option><option value="role">Procès au rôle à reconfirmer</option></select></div><button type="reset">Effacer les filtres</button>
     <p id="resultats-agenda" role="status" aria-live="polite">Affichage de toutes les périodes répertoriées.</p>
   </form>
   <section id="sessions-annoncees" class="sessions" aria-labelledby="titre-sessions">
@@ -72,7 +72,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
     {dates.length === 0 && <p class="agenda-vide">Aucune session future ou en cours ne figure dans notre sélection actuellement vérifiée. Consultez les rôles officiels pour les nouvelles dates.</p>}
     <ol>
       {dates.map(s=>(
-        <li data-agenda-ligne data-departement={s.departement} data-debut={s.debut} data-fin={s.fin}>
+        <li data-agenda-ligne data-nature="session" data-departement={s.departement} data-debut={s.debut} data-fin={s.fin}>
           <div class="periode"><span class="periode-etiquette">Période de session</span><time datetime={s.debut}>{formatDate(s.debut)}</time><span>au</span><time datetime={s.fin}>{formatDate(s.fin)}</time></div>
           <div class="contenu">
             <h3 class="ville-agenda">{s.ville}</h3>
@@ -89,7 +89,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
     <p>Ces affaires figurent dans les calendriers publiés par la cour d’appel de Rennes. <strong>Leur maintien à ces dates n’a pas pu être reconfirmé.</strong> Elles sont présentées sans identité des personnes concernées. Les audiences devant la cour d’assises des mineurs sont exclues de cette sélection.</p>
     {audiences.length === 0 ? <p>Aucune date non échue ne subsiste dans cette sélection.</p> : (
       <ol>{audiences.map(a=>(
-        <li data-agenda-ligne data-departement={a.departement} data-debut={a.debut} data-fin={a.fin}>
+        <li data-agenda-ligne data-nature="role" data-departement={a.departement} data-debut={a.debut} data-fin={a.fin}>
           <div class="periode"><span class="periode-etiquette">Inscrit au rôle</span><time datetime={a.debut}>{formatDate(a.debut)}</time><span>au</span><time datetime={a.fin}>{formatDate(a.fin)}</time></div>
           <div>
             <h3 class="ville-agenda">{a.ville}</h3>
@@ -123,6 +123,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
   const territoire=document.querySelector<HTMLSelectElement>('#filtre-departement');
   const periode=document.querySelector<HTMLSelectElement>('#filtre-mois');
   const message=document.querySelector<HTMLElement>('#resultats-agenda');
+  const nature=document.querySelector<HTMLSelectElement>('#filtre-nature');
   const lignes=[...document.querySelectorAll<HTMLElement>('[data-agenda-ligne]')];
   const aujourdhuiParis=()=>new Intl.DateTimeFormat('en-CA',{
     year:'numeric',month:'2-digit',day:'2-digit',timeZone:'Europe/Paris'
@@ -139,7 +140,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
       const nonTerminee=(ligne.dataset.fin??'')>=aujourdHui;
       const memeDepartement=!departement||ligne.dataset.departement===departement;
       const memePeriode=!mois||(ligne.dataset.debut!<=finMois&&ligne.dataset.fin!>=debutMois);
-      ligne.hidden=!(nonTerminee&&memeDepartement&&memePeriode);
+      ligne.hidden=!(nonTerminee&&memeDepartement&&memePeriode&&(!nature?.value||ligne.dataset.nature===nature.value));
       if(nonTerminee)encoreActuelles++;
       if(!ligne.hidden)visibles++;
     }
@@ -283,4 +284,5 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
 .visite-assises-liens a{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.9rem 1rem;background:#f3f0eb;font:650 .83rem/1.4 var(--sans);min-height:48px;border-left:3px solid #a12c39}
 .visite-assises-liens a:hover,.visite-assises-liens a:focus-visible{background:#e8e1d8}
 @media(max-width:44rem){.visite-assises{grid-template-columns:1fr;gap:1rem;margin-top:2.2rem}.visite-assises-liens a{font-size:.82rem}}
+ .filtres-agenda select{min-height:44px;max-width:100%}.detail-agenda summary{min-height:44px;display:list-item;padding-block:.65rem;cursor:pointer}.filtres-agenda :focus-visible,.detail-agenda :focus-visible{outline:3px solid var(--action);outline-offset:3px}
 </style>
