@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-17T03:29:29.517Z",
+  "releveLe": "2026-12-17T10:28:19.952Z",
   "reference": "2026-12-17",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,134 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 4,
+  "nouveauxArticles": 13,
   "affaires": [
+    {
+      "id": "piste-507faefa2f66c176606e",
+      "titre": "Double meurtre en Essonne : vers un procès aux Assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T10:13:07.000Z",
+      "premiereReference": "2026-12-17T10:13:07.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Double meurtre en Essonne : vers un procès aux Assises",
+          "source": "EVASION",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVDZ1R0lRV29yX3lTY3Q5ZGNFNXkwa3dLUVBzcHhrRjlRcEZUNm9mb1B6Zzh2TFZwMkFobExwZDJTb2ZJLS0xRUJqUHVRZFlwd0NnX3o2c2hqR3E0dmw0NmtTQ0tMdnlISU5RWGFQaWx5Z05ldk43cmNyN3k5SjhjX3JVVko?oc=5",
+          "date": "2026-12-17T10:13:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-61582d3004f019ca953a",
+      "titre": "Il avait écrasé son ami pour le voler: 15 ans de prison",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T10:01:00.000Z",
+      "premiereReference": "2026-12-17T10:01:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Il avait écrasé son ami pour le voler: 15 ans de prison",
+          "source": "7sur7.be",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmdpNlRSZG1ZaW1lLUI0YkFubUZqeWRIek1NUWxUV0FTOHhmbjRNNUoyYzhUZW1BSWh0NTRqM0tlNkxub2pTd001bGxSb1pUc0hxdVVrNzVuZG8ycGxqbTZoN0hHMldRRXNDQy1hdlgzYi1McXl5dXkzVTBfenFzbHdEZmNwOWRPZnQzLUNmeHl4dXNURlo2dTlnVGhqbmc?oc=5",
+          "date": "2026-12-17T10:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7b0cc801667c4139d722",
+      "titre": "L'avocat du mari de la disparue fait des révélations",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T07:12:50.000Z",
+      "premiereReference": "2026-12-17T07:12:50.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "L'avocat du mari de la disparue fait des révélations",
+          "source": "L'essentiel",
+          "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVpPWTk2WlZhMC1Sd2F1Ul9FYnphbkxpSXQ2NWg2aWpWak91SkR2NE5wSVkwaF9mTEdOZG52UEVwMEpXME9MWlpBb0NpUVVfc2c0MnBmdnlETnZsWU1iZGY0amFhUGpIOEY1Z3ZLMk01NUczbFhKN0xEcDNPck1PMUk2SXI3VnlfUDZQT1ZPQTg4cFJ5THdMY2pMRFlUaWRwc2pXZjIyU2lCNG5vZjcyZXBEOGZYS05hQUtROVBDTWE?oc=5",
+          "date": "2026-12-17T07:12:50.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3b66a9e5ac2f4d65b4ec",
+      "titre": "« C'était une maman extraordinaire » : l'émotion des proches de Laure Feuillet au procès de son meurtrier présumé",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T06:23:23.000Z",
+      "premiereReference": "2026-12-17T06:23:23.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« C'était une maman extraordinaire » : l'émotion des proches de Laure Feuillet au procès de son meurtrier présumé",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaDBfQThvd3ZXMGd2eEJpOFRlcHQwU3lySl9FS3dadGdVYWVweXV6QVM5akI4MXVEd2FiRDNiT1FWRUxGSHpEeWFpNVgwMk15LXlLNlZTcTFHNHhVVXhMeUlQcGxMSWNvaFByRW4waXFuYXFyMlp2dlpwTkVCT3o0OS1QVWRGRkpHM0lyNnhTbms4ekhwTVh3WDBURzJENHpERHNkUGFvU09EOWNLcG1yNzNycWRnWUJvcUNiQU51NG1nOFV5M0l5M1dPM2tGYWt4S01zQVNmTGxheGpWSzdnVUpndkxCQkNBVHBBb2VGb0M?oc=5",
+          "date": "2026-12-17T06:23:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2dac33bc230b79234555",
+      "titre": "\"La procédure judiciaire m'a plus broyée que mon propre viol\" : une saisonnière des Arcs face à son procès en appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T06:00:05.000Z",
+      "premiereReference": "2026-12-17T06:00:05.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"La procédure judiciaire m'a plus broyée que mon propre viol\" : une saisonnière des Arcs face à son procès en appel",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWGZqU09YcXNTSW5POVJiS1BzY1l5dklVMWdMaTFqUVM3dTNGaXY5OUlQSU1MWXlDUU94dEdaUW0wUXFpRDJvNHNNZ3E5dUZTS0VVdV9hMDAyMDBlU0NjTUwtWVZUN3JWckFUZ01ub1p4OTF5Qy1xSzg5WHl3TnpjZ19TQU00T19TNmF2cWdmYjRuUjg3TmhoM0RmTWpxT1YyTHNHXy02djMzcnRGTmxabEozYVNkVXg4cjBRNXRDRHl5c0lwQUxmV0pRWGRqTnVRdUJVMkcxMl9wa2E5M1JLY29rU2pYajcwV0gzaW85NXRCaWI0VHZkUTZjd3BaenhMVjc2U2QwMkdocE50VzdZ?oc=5",
+          "date": "2026-12-17T06:00:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-545b4b540c8161d79774",
+      "titre": "Finistère : La veuve du meurtrier d’une fillette seule face à la justice bretonne",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T05:02:00.000Z",
+      "premiereReference": "2026-12-17T05:02:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Finistère : La veuve du meurtrier d’une fillette seule face à la justice bretonne",
+          "source": "20 Minutes",
+          "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUGRZazVKQ214dGYxYlo0dWJkX1pkbEdudnQ5dHVBUEFzZXJpcXpxeGxrbDRYX1BhcExNM1NadDVlZUgxbTF5MVptelJ4M19XZ1dfZzZRQWx1MFRvT1VpbkhWM0pOWEJWMk1XNFJhdmRMc2ppSnU1V0lXc0U2UUFzZ2tjTnpGUW9xTVdpaDVxemtNX19sNkthZVNQZUFzS2Z4dGhoSFpSMTNqVFdCX2llSC1n?oc=5",
+          "date": "2026-12-17T05:02:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-3a36d6b773f524e4cf16",
       "titre": "\"Tu crois que maman me voit de là-haut ?\" - Le témoignage bouleversant des proches de Laure Feuillet devant les assises",
@@ -62,13 +188,13 @@
       ]
     },
     {
-      "id": "piste-83145605ddeedba6efb4",
-      "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
+      "id": "piste-3ea2d75b8aed0fbd1993",
+      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
       "derniereReference": "2026-12-16T21:27:00.000Z",
-      "premiereReference": "2026-12-16T21:27:00.000Z",
-      "nouvellesReferences": 0,
+      "premiereReference": "2026-12-16T17:23:59.000Z",
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -79,6 +205,18 @@
           "source": "Europe 1",
           "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHhBVHBISkd4X3FuVFpNVDJjWi1zR25IWHFlTFVwR2pJQ0R1a1REVEV5UW5VNWk5d0RkLWFhSTJHXzN1NjNsSlp5U0JnOWpZT2RPS1VaaWhNak9GaTdZZnVzMFFEVUw0bTFOTGEtZndDRkxPWUFMT1BjRnE5TUZ0SHFtaldtRFZvc045ZkR3OXAzZ29Zek81QWZVZjhyMl9GN28tNmw1U05BVy0yNmo0emJZYUN3WmpCX2poLUI0VzVDLUVtOUc4NDhJRWx1eUxHUDdHcE9qSnFnTHlkOHdBTUgyZWRyLVNubDNMRWhPdw?oc=5",
           "date": "2026-12-16T21:27:00.000Z"
+        },
+        {
+          "titre": "Octogénaires séquestrés dans la Sarthe : les deux accusés condamnés à 27 et 20 ans de prison",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnhSamQyVWJKUUtVU3VJYTlGLVc5amx2S3JBalVuaTJzSEkwZXMxajhldzk3TFZiUGdmdnNEQnJnSk5YUWtjaTNkdUdxeGR4eWVwdUxKTDBBYVJrdlBVRTg1bFF6N0psVFVaX05OMklRZloybjFJZzNkNmJhQnI0OUk4SmhYaDNmUG1IQlJzaDVGNVJqSmgtZDJDcDJGYlowU05aU2lvZFE0SzZqOGQxei1ZQlQ3MHozdG5odVlJaHk0Y1QwYzcxZFBtZUIzYWkwQUxqTU1NSjNZRHg5TTBkWXVqbTYzY0pESmxXNEJ6Ym1MRjQtUnVRSXpWQlZ1UHRa?oc=5",
+          "date": "2026-12-16T20:52:26.000Z"
+        },
+        {
+          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeDZfYnZ5QVlaUVEzRHdTUFI2XzRHSmo2S2d4WTB4S0lnM0FyOTA2Q1ZYRVlQejhQLWhsa0xHUm1iUnBqcWY5Si05YUUyZHFNY3BheC1rclplT1hQQmxTU0cybEo5UDJZQWRBbVlRM2ducldqekxzUk9WR3V6RXR4ZTNGNExydmx6X1hSUVROS0tfbUxRZmRpVFdTcWVxcGhZZUc2YWFhVmU4WlhvNVFEZDBsSGdXT2VJcV9HdWJHWVJhVmJidWJEUXh6a3p2dE5feWVjd2YyMXFiNU9fYkFTVEtBVFF6am9mY1N3UlFHT0tUVFNvR0g2dkFB?oc=5",
+          "date": "2026-12-16T17:23:59.000Z"
         }
       ]
     },
@@ -308,12 +446,12 @@
       ]
     },
     {
-      "id": "piste-9060d2d0ec95def51171",
-      "titre": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T19:11:05.000Z",
-      "premiereReference": "2026-12-16T19:11:05.000Z",
+      "id": "piste-0d3fb3408483d6002407",
+      "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-16T19:12:46.000Z",
+      "premiereReference": "2026-12-16T11:30:19.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -321,10 +459,28 @@
       "articlesCouvrants": [],
       "references": [
         {
+          "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQ2RhQW02NEYwOEhyVTdHV3JYNGtiODdZblpWWVhnUHBic1MwVTQ5b3ZDN3V2R3NRenNVSHBBVm1KNjkyaTlkMGI4NUh5TmU3am1VQ3drcFg1Q3lqZTd0QTNXUFJzNUx0b2N5NV94M09ULXVzX1RUWFZhRnZZU1Q5YkhqMENmUWd1Qm1XblIxRzBFZTRVS1ZGQzNfemJNQ0l5QkRvQWNLRmVodG1nUms3eUM4ZnZ2Wl9lMU5tTVpUVlJHbzQtck1hU05BQm9NRjBKcWUxQVliVndQQVBZV3NPUjJLdkFncHgxbVdfQXFiNzlPaERUTEgxaXdFcWVDX0wzRjM3bW1scjNxRXFnTTNyMWE3V3VQM1JKWFlqcEJwV3VZZ0NhaEk4SHNqdmpFUQ?oc=5",
+          "date": "2026-12-16T19:12:46.000Z"
+        },
+        {
           "titre": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
           "source": "Libération",
           "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcmdjY0QyaTE0NXFxTEdsRmxOOG5oTzFFOEx4a3pfSXp1TEZCUGFKMTlILUtEVzRHSlI0NWZyY2pqYmlQVkVRYXNvMHZETzhrMzNXVGk5S1hDdmwzaGdiOWZ4RzlvMElIMzM1LTAwY2EtZHgtYVRnWkRpNjMyVnFFYzZ5Q0tJS3JuS00xLWtjdDRMYlZNVkhUUjBVX1RGcmRveWFERTJQQmd1TW9BQVZHT1ZISFB6dWJ4cVVTLUotTjJOR21YdnVpWWRHREM0aEVHTk9vQnZEX2JiZFJkdnpjRmxLWnNRMnlERTh0anc5TlRudmQ2Tnd4UlZScTlUak9XczFOQ3UxdFAwcGd5OHFfTzU1SHVoWVRUS0dBU0pZeFJQcnZXMU80SDN4dGZXbmNMUGlPTldKcWtrTWVUWnJtSndjVjczUFoy?oc=5",
           "date": "2026-12-16T19:11:05.000Z"
+        },
+        {
+          "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
+          "date": "2026-12-16T18:57:16.000Z"
+        },
+        {
+          "titre": "Double assassinat de Chahaignes : Alexandre Pacouret veut des vérifications, Stéphanie Valès demande pardon",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1NJQlNYY055RXhaQ2RDazJ3Zk80dmxTU3VDb3FTSGVyczQzTU84WFJrY1J4Z1dRMjVBbkotUUZVbS1SckZzN0ZoRTdEWVdveVVWVEFHb2FYMW9yY1Q1alBSeVRmVy1aVzdqdWtPZ3Jaak9MMXZ3S1BOTlRXa1lxYUR2OFlOWVhQOWFxei1oekNyUnE2UXlxQnJYNzFrSlpFVlZUUTY0REVPM0JBQzh6SVVjd1hFanJWLVdjZXMyYUd5TWw5a2JkbVBDYXN3dkIyWXRtQUFVbC11dGhMSzdMeXd3cU1PalFQekZaa0F0U04zWGpXN3RRNA?oc=5",
+          "date": "2026-12-16T11:30:19.000Z"
         }
       ]
     },
@@ -352,27 +508,6 @@
           "source": "Nice-Matin",
           "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUHo0MjJLQ1Badm0wb1RSRjVuTHRfcThSRFlOWG9SYUc1LUpBNG1CbDkxcVV6STFaLTN5Y3FMSlBDS2FRdkFyTDNmUmNOa1lUZnIxckQ4TmVsVkQ4WWVuNF9UU1RHekNmaUI0UXVZeEh1UEgyWlE3bTZLcl9PQ1d3MEFNTFMtaTJmZ2hfbWRwR3JfenFSY1BkMWMxSXJjMzBmUlFMTU9JcVEwdm1kNDJsREhxZzcyS2FNTk1yUHlRU09OZ19QdE13T2M2bHBCb2JFYmV4bHZhQ3ZSX2VfMzFjcms1dFhqTzJ6WEZHVlZVdEU4eXlZQjhEQWw4UWxsNXNiYWFoT2JpcndKOG1RUHJNS2ZlbDFzMnM?oc=5",
           "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-fd09ebd5bd59fc9d0d3b",
-      "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T18:57:16.000Z",
-      "premiereReference": "2026-12-16T18:57:16.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
-          "date": "2026-12-16T18:57:16.000Z"
         }
       ]
     },
@@ -419,6 +554,27 @@
       ]
     },
     {
+      "id": "piste-5c203545163c544ca5cd",
+      "titre": "« Aujourd’hui, je me souviens de tout » : Brahim Aouissaoui, auteur de l’attentat de la basilique de Nice, sort du silence sans dissiper les zones d’ombre",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-16T18:00:05.000Z",
+      "premiereReference": "2026-12-16T18:00:05.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Aujourd’hui, je me souviens de tout » : Brahim Aouissaoui, auteur de l’attentat de la basilique de Nice, sort du silence sans dissiper les zones d’ombre",
+          "source": "Nice-Matin",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOENsbUxkZUFtRlRyTUpMeGJXWW5BMGhuX1hDbTBVaWdtZFlKOFBKSjNuMUFpaDNEOWI3dmZrVzgzemtzN0ZzSHBidG5xZnN4RWY5V1FPb2Y0OWtEMnlXWjI0SFhLaWVJUkRCbkh1cFJHNU5JVmowQlh2cTRrc2lCaTUwbzRTQTlRNGdWTU1kTGQ3R1lCUXhRQkFZUFQwR3BfUlZHU2ZyMmREX2hRTXpCbmdRWnlOc1pHaU1qN3Z5WkVFY2Z6ZW5xQmMxQ0JJNVVzNlU1dWptRWtJcVFXZ2lOY0U4di1mUDd3RFpkcVZOSUlvT2tIeWhBeWFSb05wU3l6VHU1a19tZ2F5SGdDZFN1TGhlSEJSRmRzWEJVbnByNUEwZw?oc=5",
+          "date": "2026-12-16T18:00:05.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-54b8030d7ad9a86b520d",
       "titre": "Double assassinat de Chahaignes : la cour d'assises de la Sarthe a rendu son verdict à l'encontre des accusés",
       "rapprochement": "similarité de titres, à confirmer",
@@ -442,27 +598,6 @@
           "source": "Actu.fr",
           "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjhrSjdnZF9DTTBuckNEcUlROHRxa2FlVnZYU1p4ZC1xSnRoaHhzdzNQS1RvNGVlRHlaZlREREtpMTlKUFhSaVFoRS13Znc0YUJOaEp3eGRHVFgxbWtTSUd6X2EwM2VtNGtqNDduZ2Z4Z2JOMHF5X2d4SjR6X0IzM1NLQmVnTWJYRk1DZHQ2SmVlM1ptdlk3X2VVMTBsS0JiLVVfOG0wMTdyZnpONy1BYg?oc=5",
           "date": "2026-12-11T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-3ea2d75b8aed0fbd1993",
-      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T17:23:59.000Z",
-      "premiereReference": "2026-12-16T17:23:59.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeDZfYnZ5QVlaUVEzRHdTUFI2XzRHSmo2S2d4WTB4S0lnM0FyOTA2Q1ZYRVlQejhQLWhsa0xHUm1iUnBqcWY5Si05YUUyZHFNY3BheC1rclplT1hQQmxTU0cybEo5UDJZQWRBbVlRM2ducldqekxzUk9WR3V6RXR4ZTNGNExydmx6X1hSUVROS0tfbUxRZmRpVFdTcWVxcGhZZUc2YWFhVmU4WlhvNVFEZDBsSGdXT2VJcV9HdWJHWVJhVmJidWJEUXh6a3p2dE5feWVjd2YyMXFiNU9fYkFTVEtBVFF6am9mY1N3UlFHT0tUVFNvR0g2dkFB?oc=5",
-          "date": "2026-12-16T17:23:59.000Z"
         }
       ]
     },
@@ -542,7 +677,7 @@
       "medias": 2,
       "derniereReference": "2026-12-16T15:02:00.000Z",
       "premiereReference": "2026-12-16T15:02:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -569,7 +704,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T14:32:55.000Z",
       "premiereReference": "2026-12-16T14:32:55.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -856,27 +991,6 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQNlpYMHZkZkxUMUIzRTlHcGYzbW1nVExoMk5WM05QRHVDOXlZTEdoUDlDQ1dzYTZ3QWh0NXZRSU11RDNRRlRuZ2M3SU01ZjFKR3dTNktMZDI4SWdGZ0FKYUx4VFpFVDZaUk9sV1NWX0tLZm5VdEhROGRGcGVfMkNWc0RWNEozUTZaLWQ1T0c2SHVJdjRoRHBFLW5qRUR5VnJjSlN1cG9uYUJ6NUJWeTU1VVJZa25WLWZyZFpmZGRBY1VDb0ZjcXZvV0x2d2tDZ2VxcEdCMEI3VlN0UUJwVEtLeTNpSC0zaHJqMXB1RjByR1VTQ3hfZTRNRXN0LTJEb29aOGdFU2hXRFlMeWpmWmFVZGU2RnhZM1dNVmFhZXpqOTVWaURpYXpMOVRhc3lCeWhIT1ZaSW9VUQ?oc=5",
           "date": "2026-12-16T11:40:36.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a30fd46d9ed591e603e1",
-      "titre": "Double assassinat de Chahaignes : Alexandre Pacouret veut des vérifications, Stéphanie Valès demande pardon",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T11:30:19.000Z",
-      "premiereReference": "2026-12-16T11:30:19.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Double assassinat de Chahaignes : Alexandre Pacouret veut des vérifications, Stéphanie Valès demande pardon",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1NJQlNYY055RXhaQ2RDazJ3Zk80dmxTU3VDb3FTSGVyczQzTU84WFJrY1J4Z1dRMjVBbkotUUZVbS1SckZzN0ZoRTdEWVdveVVWVEFHb2FYMW9yY1Q1alBSeVRmVy1aVzdqdWtPZ3Jaak9MMXZ3S1BOTlRXa1lxYUR2OFlOWVhQOWFxei1oekNyUnE2UXlxQnJYNzFrSlpFVlZUUTY0REVPM0JBQzh6SVVjd1hFanJWLVdjZXMyYUd5TWw5a2JkbVBDYXN3dkIyWXRtQUFVbC11dGhMSzdMeXd3cU1PalFQekZaa0F0U04zWGpXN3RRNA?oc=5",
-          "date": "2026-12-16T11:30:19.000Z"
         }
       ]
     },
