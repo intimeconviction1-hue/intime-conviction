@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-17T10:28:19.952Z",
+  "releveLe": "2026-12-17T16:53:54.565Z",
   "reference": "2026-12-17",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,182 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 13,
+  "nouveauxArticles": 9,
   "affaires": [
+    {
+      "id": "piste-9cd70979e2ea91cd47de",
+      "titre": "Pulsion ou acte prémédité ? À Agen, au procès du viol et du meurtre de Vanesa, 14 ans, l’accusé face à ses contradictions",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T16:48:26.000Z",
+      "premiereReference": "2026-12-17T16:48:26.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Pulsion ou acte prémédité ? À Agen, au procès du viol et du meurtre de Vanesa, 14 ans, l’accusé face à ses contradictions",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRlNFYjA2TkVQcjl6b011WUlZVHR1bjZkQkY0cGVheEY2a2tjVjVxVUtFc19SOExuMEhYbzRtSHIwZlJBYVg4LU14QUtBS0phT0ozRjU3NThSTGE0OHpPejVTNGNmaHZlZWR2MnJlOWkxaVRDM2FQcDNoRWVSRDJ1RDNMczhCWFB4YURVN0VOclllU3hueTByRHVxWDJ4d1RyLVlxOGJaZUQxWDE5TEZ0SDBwN2d2dGluendaZVZkVHNNLTlsTmdmOU1NbVRoZVh1RWMtc2RIakhXTy1HUHh6OGQteDFDRXdhRHpuMW1CcldRTGhkYW1qYmdDbkt6bnZjMW5FaVd5c014RmJCc0dyRC1iNGlBSl9obzFIQXB0S2V1QQ?oc=5",
+          "date": "2026-12-17T16:48:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7868d17d3526e1e8552f",
+      "titre": "Incendie mortel à Pougues : le parquet général fait appel du verdict, l’acquittement de l’un des deux accusés est suspendu",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T16:47:00.000Z",
+      "premiereReference": "2026-12-17T16:47:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Incendie mortel à Pougues : le parquet général fait appel du verdict, l’acquittement de l’un des deux accusés est suspendu",
+          "source": "Le Journal du Centre",
+          "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMjVqWkMybzZvdjVtNU00eXNfZEEwVDlXUm9ySXVqeFVKa29raGhkTG5ZTnFpY0w0bWdwU2ZNM1pBcEtwS0xoaUgxVFAxZDFEdFZEckp4NkQwVDAxN3l6SHVXWlpOakd5YWFNdzNIMTROWVFDNGFCU0tCVGExeURQSjZyeTZjeVMxaVhTR2ZGUXVPNlZpcjJ5Wkw4ODVzcjMxdHJpZ3o0YnFMdWdka0tKMmpoQUtVMy1TS1doY1Y2SURpWWJXbHFzMFA1Sk1tMERDcHRUMVo0dlR5LVBWMmdMWF9DTnhEYnpOQ0thZE9SMnNTV2puTHBLMWdFcXV1aE9UZ0VJSHgxSVNQYnNNVGNURWt3?oc=5",
+          "date": "2026-12-17T16:47:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-4daf6f9dacea737723dd",
+      "titre": "Une femme condamnée à 12 ans de prison dans la Vienne pour tentative de meurtre malgré l’absence de plainte de son ancien compagnon",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T16:07:49.000Z",
+      "premiereReference": "2026-12-17T16:07:49.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Une femme condamnée à 12 ans de prison dans la Vienne pour tentative de meurtre malgré l’absence de plainte de son ancien compagnon",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOeTBLRUxUSFhsODQ3U293d1c4MVR2RjFjZC1MYTBwel96Y1U5aDFHb0k1U1hMWDBjem1ZTjBRYzV2cFFqQW9raHlMWU9RdHpHUkFzSFhFR05zUlk1V0M3Vm1fR0hBX242SmNHMU4xczcxV2d4VFRtZmdTaHY0S2lLVEkzbG5ZV2pfMWtMb2d1MmZZSHVHV1lHSWQ3WTZYcTJ3bkw4RnFBcnNjZEJ1ZmhneUFFdnJCeGpMQ3NYa3IwTk5ySldvVS1TQ2pKZFAyM0JoRzVRN3Yzd24zcHg3MHEzcWhFM3ZES1BwTTR2cFJjVjB2RTdad1libkJ5VVByVU5LYXQzZ0lVeXZ4QXhocjlLTXJfRVc5am0wSllJdzJlUGhVVUwzemFYNDBpYUFuU2Y1V09oU0h3?oc=5",
+          "date": "2026-12-17T16:07:49.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2de65d0b66057ab67602",
+      "titre": "Après 30 ans de vie commune, elle tue son compagnon dans son sommeil et dénonce des violences quotidiennes",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T16:07:00.000Z",
+      "premiereReference": "2026-12-17T16:07:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Après 30 ans de vie commune, elle tue son compagnon dans son sommeil et dénonce des violences quotidiennes",
+          "source": "Midi Libre",
+          "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzUzaWVwenBLVGotbGRlR01yU3hfWG5MSUVsdjRhWHo1R2hCX0lzMHNwRnBDaldVNkhWTU5sMzlBZWwzOG5pV0ZndHloeGFFSnp2WVVJMUZxcW9Qd0FMYXQzcDNMY2VIWXh1SjZqVlRPdGVZX0VwZEMyYTB0Z1daWFlkTzRwQlAyVnJjYWlzZ2dPNXFkRC1mRmY1OURnMU5CTzlmcVk0WmoxSEtvTVZiMFJYMV9aRGRhNFhkZmNkVkZIcFByb1k0MFJwekZMeTZYSnR0SjlYZENhVUJKbEt3Q0J4dHMxeDJOT2c?oc=5",
+          "date": "2026-12-17T16:07:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-f54233a02df59ccf016d",
+      "titre": "Un sexagénaire condamné à six ans de prison pour viol conjugal à Romorantin",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T14:32:39.000Z",
+      "premiereReference": "2026-12-17T14:32:39.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Un sexagénaire condamné à six ans de prison pour viol conjugal à Romorantin",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzZhMUs3eUFEb1pkejNlaWJuNWt2QUFjSXFQeWZFM2c2MWRVR0Q3XzJ1MkNVTDkzQXE1WExzTndjOXZfX2p1TVdIX0xVTnQtNjhCdW5SbzRHbnd6b2t6WExldTNuSkc3MWhXNzlLcUpRZ3h6SDFESGZUTnBMQXBOUW10RTBMN3BYUENHbm1qYUJXVWRpTnB4UUszZ1NYY1JCTkxfc1NfejFRVDFPVG8xVmRDM09WVmE5WEJUQzgtVUpaUlRVbGZr?oc=5",
+          "date": "2026-12-17T14:32:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-29ed474224dccd290279",
+      "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-17T12:30:36.000Z",
+      "premiereReference": "2026-12-17T12:05:15.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’accusé",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREE2U09YT2Jhb1VsWXFDWk5HWFBtY3g1QjRWZENqazZ5UlRYSHhCNG5VaTNBMEdwMG01ZHl6aDByY3FsVDJDYWk4RHgzb3lCeXZVajRPYkJyMkdIVjRhdW9kVDU2dkd2bHdQSUM0VmYxMkZaSGlVV1hhb0h6SzBUVURBWXBFRTNpdnZ2UWw2R0tXUjFkWDFrVjNyODhsaE9iUHZnRDJ3VVZCdmNET1hfcTNQcFlVOGxDRDNZcV8weE00QUxrNGhwQzZYUlNOaDhhNFptbkF3?oc=5",
+          "date": "2026-12-17T12:30:36.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNZFB4TWh4Z3N5MTJGOEpPRTFjb2hpdGk4ZXROS1lFTF9mb283cmIycVU1T2JlQzlwY2FVbGpJOGh4VVQ0VU1jYXRhSHZsamI1Q3B2cjRyWFl4SDFTXzFnQl9vQkk3MXd1WW5yamNnUzR5TUZmbkhfME1McFBKcXNJYjB1aXJXQjdRVW96eVV4anRGZVR1RlFpZHY5MFFiaTU2OG14b3B0UmxXXzFZWk1ad0dEUXd5WVF5c1VLOVBKTW1zMDJXY0JRWW9xOW5nU2xWOEdtbXJIRnB1bzd3SEhNZkRBR1V0dmlpZzZvSWdiTlUzTURrOGNUcmVQcWFmTGpLVFBxeDVlNmdoYUN0dW8zcTdLZ1BMOEVucGlCQk9WMkVXaWt0eUdxNE8tcEZqUkFYMVhvUFN3?oc=5",
+          "date": "2026-12-17T12:05:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-b7f079429ae6e3240d30",
+      "titre": "Assises de Liège : la culpabilité pour assassinat requise contre Laurence Leclercq",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T12:00:00.000Z",
+      "premiereReference": "2026-12-17T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assises de Liège : la culpabilité pour assassinat requise contre Laurence Leclercq",
+          "source": "DHnet",
+          "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOblFGVVdjcVZXbDgwMTlQaU02RDh2WDhTVHhwMkkzWjNuRnlydVgtbUFtY1cwN08tM3ZHcE9PblpYSnlZY3Z2Y2JEMXBEM1FuemxNMDUyc1BlME1ZT3pDRTNhNDNYUFNUNzFuTDVUcm9OUzhySjNXeGJ4d1VreVRuTXJSSWR2aUdXZ1ZlZHp1U3BKVjd4cmItN1hxMHFGNjNtVW1LUWkwQWZ0a2w2Tlp0aW5tMk9uOUVObWNJcWJ1UEtoX0wwMmE1U0IwQjhvTXA0YlNib2FkR0lBQmVFQ2ZlV1VpaVh5MTVDcHc?oc=5",
+          "date": "2026-12-17T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-d74a326b1e739579d6a1",
+      "titre": "Assises Bruxelles - Barbara Mallet se dit \"terrifiée\" par le verdict qui l'attend",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T12:00:00.000Z",
+      "premiereReference": "2026-12-17T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assises Bruxelles - Barbara Mallet se dit \"terrifiée\" par le verdict qui l'attend",
+          "source": "La Libre.be",
+          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ1pDejBBOHk4dnkxRkVJNGF3RWRQNU9YenEyX3ZZREdOQkdzRWVQRXJwVXFSVlpsUWFDTFo4ZV9RcTBzdm5RcThHTGhXaVZVbU1WaVVnVUtRdE1GYUNpWGd1VGlza0ZaQzM3aFl6LXprOGU5TlpsaVk5bE5zaWdnY29aR25QU0pYMWFLWjdDc01iNEtORTZyY1Y1TDNkZk5jM2tZX0RVWlR3QnVuLWtHMXFWVE4zWUtveHdKTUxyVi1SRDBEWHJoam11dFNIUXc5MlNTaDdfZDU0Tk9QZmU5T3ZTX2c2N2d2N3Q5bEFR?oc=5",
+          "date": "2026-12-17T12:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-507faefa2f66c176606e",
       "titre": "Double meurtre en Essonne : vers un procès aux Assises",
@@ -26,7 +200,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T10:13:07.000Z",
       "premiereReference": "2026-12-17T10:13:07.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +221,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T10:01:00.000Z",
       "premiereReference": "2026-12-17T10:01:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +242,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T07:12:50.000Z",
       "premiereReference": "2026-12-17T07:12:50.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -89,7 +263,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T06:23:23.000Z",
       "premiereReference": "2026-12-17T06:23:23.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -110,7 +284,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T06:00:05.000Z",
       "premiereReference": "2026-12-17T06:00:05.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -125,13 +299,34 @@
       ]
     },
     {
+      "id": "piste-bd47e217aabd9f231a07",
+      "titre": "Meurtre de Vanesa, 14 ans, à Tonneins : \"Nous sommes là pour juger un crime abominable\", le calvaire enduré par l'adolescente avant sa mort",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T05:46:00.000Z",
+      "premiereReference": "2026-12-17T05:46:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, à Tonneins : \"Nous sommes là pour juger un crime abominable\", le calvaire enduré par l'adolescente avant sa mort",
+          "source": "PetitBleu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVUZTUXZGaXlJQ1ZObW9CdVV5Q1kteV9RaUl4YmYxa2o2bUNFSkt4Yno2VXVwU200Zzl1Y1FmSF9RdU9fcEJmX0txYzVuSjZxcXRUUjgwb3NPNFB6a0h2QVdrUFVzYk1mNFAxVkc5U1dWLVhrUm1tVzR5WjlhYVhmVTZidktxMWc2QTdFdHVreS1IenFuUFZNSDNsaTFWaVhMRGFJZDRjRTAzS3NlNU5zcGgyZnpPQm5qMEdBV21fa2txWllDWklGTnllMHVsNTM1VHAtWHRucEEtWTF6OHpvbzVwWmNtN2lsdE5OZ0lkS1N3X0NwdUt0U2Myd0tjZWg3UUp6WVY4NV9HWllv?oc=5",
+          "date": "2026-12-17T05:46:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-545b4b540c8161d79774",
       "titre": "Finistère : La veuve du meurtrier d’une fillette seule face à la justice bretonne",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-17T05:02:00.000Z",
       "premiereReference": "2026-12-17T05:02:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -194,7 +389,7 @@
       "medias": 3,
       "derniereReference": "2026-12-16T21:27:00.000Z",
       "premiereReference": "2026-12-16T17:23:59.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -358,7 +553,7 @@
       "rapprochement": "titre exact",
       "medias": 2,
       "derniereReference": "2026-12-16T19:58:00.000Z",
-      "premiereReference": "2026-12-16T18:31:30.000Z",
+      "premiereReference": "2026-12-16T12:00:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -376,6 +571,12 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDhOWTkydW1UNURvbmgtVUI4cUxIbV9DNERSUTljX0pMSTZBb01rdndseWJzUm9YcnFNdmVnd28yTXVvNEFHVFFXRGw2N3pLQ1JtNW4tTzQ1TFU4ZmwyWGxYSHhLSDBEWGZON0t2cFVTaG9ieDBGV08zZFU0YjVxeE9JV2ZuUWJGcTJmNWpiSEZ6MkZwcGNzOG5lSlB6eG5QR0I5dHhvckdhMnB2dDhtandVM1RVc3ZkdERkOWkwdGVYaHBobzc1aUVnV3FLR3lqTGE2eF9xN3M5SG1MVktfc1dvZnpzd01iOEx5OWRCYXBERkRGbTlVdHNwd0xCUWd1bUFpYVZXX3k4dw?oc=5",
           "date": "2026-12-16T18:31:30.000Z"
+        },
+        {
+          "titre": "Une aide-soignante condamnée à 27 ans de réclusion pour le meurtre d’une femme dont elle s’occupait",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORktQLUtIYmdwOFlJU1J3WTJKWWpNUnFvenVNelk5MXA3U0NObU1rWUgzcmFyLUZwTE43RkRSbURSanJaMEdvZHppWnJJbEZxSTdUUmZEb1Z2NFpaS2RJMUNJYzhFM0dBMUwzdEo2Wk9WaVBqMzBmUGM5c193eWs0VFF0ZGt1UFRNZEVNT2RFZGh3NWl5RFIxWXpMWHVOaUhiNWVadnE4clZDQzZCUXV6ZVBtOVJNaEdscHQyUl9MeWJoSHZpNnRSdXRWWUZkXzQyNGlnLV9mYVVwYm1XMUhrQUY2LTNWb01LalRaQmZhVUZWbUU?oc=5",
+          "date": "2026-12-16T12:00:00.000Z"
         }
       ]
     },
@@ -452,7 +653,7 @@
       "medias": 3,
       "derniereReference": "2026-12-16T19:12:46.000Z",
       "premiereReference": "2026-12-16T11:30:19.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -560,7 +761,7 @@
       "medias": 1,
       "derniereReference": "2026-12-16T18:00:05.000Z",
       "premiereReference": "2026-12-16T18:00:05.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1154,6 +1355,33 @@
       ]
     },
     {
+      "id": "piste-1ed26c3305b1d19c04f6",
+      "titre": "« C’est une situation ubuesque » : à deux mois de son procès pour viol en Isère, un Égyptien est bloqué dans son pays natal faute de visa",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-15T17:19:04.000Z",
+      "premiereReference": "2026-12-15T06:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« C’est une situation ubuesque » : à deux mois de son procès pour viol en Isère, un Égyptien est bloqué dans son pays natal faute de visa",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQSTZzM3QtYTJRbHBObmw0UVJpVmQ0RVZCLUJzX1d4cHRZQ0Fobk0xVlpoUFN0Y0NfTDJlVkcydnVWT3V6XzdFQTNIU3UzOU54SGJ1S3RVZXRfQ2xyOFQ3cGdmY2p0R29ubnlkcXVBM1RtZUEyS0RWSkplNHFoQjc3UXBtU1ZfMVhSc2pBWTNXN1E4QU9QeVFiU0ZlNlhob1pMdFltbDhVM1NRNEM1Z1FYa1JVSWtUZkpINVJFQlNSZEpqYU5IdzZubE9DZTEwQ3hMSnpDT0RjOXBKUjJHaWFVSkNNSDNPVGF1U1RwRGl2OTNISDRxenR6ME02SDdJejFXbHE4YURpeHJEMVZrb0dpZjBNYnZnRklqQTNaTlJFTl9FN0ZFZDVFS0NLMG0ydDhiWFRNbQ?oc=5",
+          "date": "2026-12-15T17:19:04.000Z"
+        },
+        {
+          "titre": "Grenoble : accusé de viol, un étudiant égyptien bloqué dans son pays faute de visa pour être jugé",
+          "source": "Grenoble Mag",
+          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjhWYjd4NVFhQXFldkptRHE4emw0M3dkcjZsUzVrV0I4NmRhX2dRMVVZdWtTMFUyeWJ1RVdjNmEtdDlHeDBlcnlkUUpxV3dxdUwwRWowclRNbVhwaWx0S0xNUzBOb1RFTUgzeVFvcktfXzNBNlVyX2hnODFyRFJTMWVnREhBWjZKdml1NXV1d041SGtYcDBtYUhkRFFBd0xxZUVpWXUwbWxjeVlmeDE0d1VLVy1EX0xQVEU1VzdUbHk3UGk0UVFEQ25MX2Q0NnNi?oc=5",
+          "date": "2026-12-15T06:00:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-01ea5eb0fc265256214b",
       "titre": "\"C'est mon père, mon ami, mon copain, mon chéri, mon amant\" : à 19 ans, elle peine encore à se considérer comme une victime",
       "rapprochement": "titre exact",
@@ -1381,27 +1609,6 @@
           "source": "mesinfos",
           "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUd3OFd5YTFxejc1NDQzdnY4Z25Md1l4emdDS09fV2IwX0tNMXJhbV9rS1pzZkZWWDRneW1hWU5Lbm5VZ1g5RDR3WWJGV1pWVVFFZjRlSlk0cDhMSW9yeFJFZTNWT3dUdEZ2S0RFVkNVaWJqUTZ2TkVFQXdYaUkzU3RKVEc5bTdOWUxOZGFLQThpQ1hZNVIxeWJIcUhfRW45YW9PZERsUzhzZmRoQ3pR?oc=5",
           "date": "2026-12-15T06:50:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-d55b4c3bfaa9f4eb2bf6",
-      "titre": "Grenoble : accusé de viol, un étudiant égyptien bloqué dans son pays faute de visa pour être jugé",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T06:00:00.000Z",
-      "premiereReference": "2026-12-15T06:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Grenoble : accusé de viol, un étudiant égyptien bloqué dans son pays faute de visa pour être jugé",
-          "source": "Grenoble Mag",
-          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjhWYjd4NVFhQXFldkptRHE4emw0M3dkcjZsUzVrV0I4NmRhX2dRMVVZdWtTMFUyeWJ1RVdjNmEtdDlHeDBlcnlkUUpxV3dxdUwwRWowclRNbVhwaWx0S0xNUzBOb1RFTUgzeVFvcktfXzNBNlVyX2hnODFyRFJTMWVnREhBWjZKdml1NXV1d041SGtYcDBtYUhkRFFBd0xxZUVpWXUwbWxjeVlmeDE0d1VLVy1EX0xQVEU1VzdUbHk3UGk0UVFEQ25MX2Q0NnNi?oc=5",
-          "date": "2026-12-15T06:00:00.000Z"
         }
       ]
     },
