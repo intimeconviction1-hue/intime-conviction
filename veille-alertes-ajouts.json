@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "titre": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
+      "source": "Libération",
+      "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcmdjY0QyaTE0NXFxTEdsRmxOOG5oTzFFOEx4a3pfSXp1TEZCUGFKMTlILUtEVzRHSlI0NWZyY2pqYmlQVkVRYXNvMHZETzhrMzNXVGk5S1hDdmwzaGdiOWZ4RzlvMElIMzM1LTAwY2EtZHgtYVRnWkRpNjMyVnFFYzZ5Q0tJS3JuS00xLWtjdDRMYlZNVkhUUjBVX1RGcmRveWFERTJQQmd1TW9BQVZHT1ZISFB6dWJ4cVVTLUotTjJOR21YdnVpWWRHREM0aEVHTk9vQnZEX2JiZFJkdnpjRmxLWnNRMnlERTh0anc5TlRudmQ2Tnd4UlZScTlUak9XczFOQ3UxdFAwcGd5OHFfTzU1SHVoWVRUS0dBU0pZeFJQcnZXMU80SDN4dGZXbmNMUGlPTldKcWtrTWVUWnJtSndjVjczUFoy?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T19:11:05.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeDZfYnZ5QVlaUVEzRHdTUFI2XzRHSmo2S2d4WTB4S0lnM0FyOTA2Q1ZYRVlQejhQLWhsa0xHUm1iUnBqcWY5Si05YUUyZHFNY3BheC1rclplT1hQQmxTU0cybEo5UDJZQWRBbVlRM2ducldqekxzUk9WR3V6RXR4ZTNGNExydmx6X1hSUVROS0tfbUxRZmRpVFdTcWVxcGhZZUc2YWFhVmU4WlhvNVFEZDBsSGdXT2VJcV9HdWJHWVJhVmJidWJEUXh6a3p2dE5feWVjd2YyMXFiNU9fYkFTVEtBVFF6am9mY1N3UlFHT0tUVFNvR0g2dkFB?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T17:23:59.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Reconnue coupable de tentative d’assassinat sur son mari par la cour d’assises de l’Yonne, elle échappe à l’incarcération",
+      "source": "Le Journal du Centre",
+      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNM0VTVTN4a1hLVElKa2locXNITnNKUlVqRjJuSWlzVDhXYUpfR1Fwem1ib3RhZVlfdWR2ZEhyQThyaHZLMGdBcmVZNGI0aEhGQTltQW83b0lsbWNGQUpiVHRBVDFsLWhMaU4wcUFzTzRqMVdsNUZ2WllVYVp6T0dJRV9UMnF6VHRrUGxYWG1xZzdzb1R1MHFpVzU3cEVBMEVLdnpBTkpIRUlKaHpoeFJ6Z3B1MzZEQ1M2eGdkeW1vZXZxN3laeEY3Tkd0NXpURkZ4NXdsbGVyazc1SHFZdTVJRFc4Y1dUTkNMVWpoQTVVZXdza2RtU1hsNXZJbUdfZzJRaVJv?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T15:02:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Crimes sexuels sur mineurs : le procès d’un oncle en Seine-et-Marne relance le débat sur l’imprescriptibilité",
+      "source": "Le Parisien",
+      "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOVhvSmZMeGxVNTdKTEZSRFE2UHF2aTVlWm9QWTAtcjJoNm9xbkZVenNERTNpdGlQSnVOcTRaaDk5RElFMWt3UGFPV2FWNndWNFJjVTI5ZDFERlBVNHozdnZpZ1NIZnJvemhhQjlKczFYa0JwLU0xTkh2TEJrTnBNSmRaanM4T3gxTy1QVWYxQUJ2NWdLNW5EcThBTWxFaWxmRDJHLUdZVG9Lb0xuSExLa1p5NWlpTkc0UmNqTVA1ckxvV0dFeGNOMDlyS0FKc1M2LWtCZXhvaTNzRFBGWHAyQjBRSzBnYVVUMF9ELVF5YmNINDZfM0ZCSnduczh0ekg3UWswb2FMamZsVWtDLUVpM0ZxYnZNekxwcGRJ?oc=5",
+      "dateAlerte": "2026-12-16",
+      "publieLe": "2026-12-16T14:32:55.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "\"Tu crois que maman me voit de là-haut ?\" - Le témoignage bouleversant des proches de Laure Feuillet devant les assises",
       "source": "ici.fr",
       "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMDdyeDhEcUw0TFN3VTNWRS1KZ3BBRi1HSjk0eVBxendMbHJNS3dCeWV2MGtWUXZ3SElJT081V002ZjFkcDk3U1dsc0g4enZfNFc0YS13cUxRZU9naUhWenZqSTZTZ251YVhXQnRNZ2Nva3VsTVhNWUFGTlZIdzdvS0xMd013YldidkV1Zi1Vek9PWDR5VWd0TzZ4ZzBqMVJmcEV3V2dlNGFQUjV2cE9EQ3NENUhCQk8wZ2ZuNmVxNHpDcEhxdXl1Zi1CX1FHdzk1cms3RGJvVmVzOXlDSjhYVFozVHBhbmVrZ1RIZktlTW5ZNGJRUDhzdHZGUQ?oc=5",
@@ -621,6 +661,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-16T23:15:00.358Z",
-  "importeLe": "2026-12-16T23:15:00.358Z"
+  "releveLe": "2026-12-17T03:29:29.517Z",
+  "importeLe": "2026-12-17T03:29:29.517Z"
 }
