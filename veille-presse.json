@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-18T00:58:05.813Z",
+  "releveLe": "2026-12-18T07:09:11.275Z",
   "reference": "2026-12-18",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,119 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 8,
+  "nouveauxArticles": 6,
   "affaires": [
+    {
+      "id": "piste-6f822f048404bfb65e4b",
+      "titre": "PROCEDURE PENALE – Absence de l'accusé aux assises : pas de nullité sans grief",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T07:00:00.000Z",
+      "premiereReference": "2026-12-18T07:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "PROCEDURE PENALE – Absence de l'accusé aux assises : pas de nullité sans grief",
+          "source": "LE MAG' JURIDIQUE",
+          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnBPc1g3ejVJM2MzSG1LNDBacXljSVpGeEpqZUhxT01sRnplakpFQ0xwTURrSFE5UEpBTk81TXVZUEM1RHhycEl5MDVGMzJnVkU0MmhxLURHWG5qMVN5aDNuMHUxNWY3ZGVmRWM0MXpvNkhFcFFqb1Q3TThhcC1oVmU3UzFlaEhRUV8xMGpFbWcySDFJVi1MbG5xLWhfejBOdmFtTGdkdFRoVmNucE41N0hrVQ?oc=5",
+          "date": "2026-12-18T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-b4f0da80f0c0f5d8536e",
+      "titre": "Barbara Mallet reconnue coupable du meurtre de sa mère à Etterbeek",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T07:00:00.000Z",
+      "premiereReference": "2026-12-18T07:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Barbara Mallet reconnue coupable du meurtre de sa mère à Etterbeek",
+          "source": "BruxellesToday",
+          "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQanJmZU5ZWkdhVDhlMjBSMDFRaFNoc3kyel9vUUhSelNpalhYVm5qOVlZem9NVHQyMW53NThjOUFHNllOOTJHbGctVmJ6bzA4U1c5QmZ3aGIxSE1nam5KdHRfMjZrR2NYemQySm9uX2YxUGd2SlVlTFVUckFieVRpcm1lTF9UcnZ5T1hXSHFBRU15dw?oc=5",
+          "date": "2026-12-18T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-e55ea784fe0cffddd5a7",
+      "titre": "Direct Place aux plaidoiries des avocats : suivez les dernières heures du procès de Romain Chevrel à Agen",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T06:48:47.000Z",
+      "premiereReference": "2026-12-18T06:48:47.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Direct Place aux plaidoiries des avocats : suivez les dernières heures du procès de Romain Chevrel à Agen",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ0RlcUYwWVNpNTF5NFdZTVd3RUNOWUN3NDRQY19HQzJ2cXRZazJkdlM5NnNSZ2FRSnRyaW0tbDJBMXM4WDlicFlIX1pNMTNIOTV6djJ6bFRlT2YzUW1YRUxpWC13eVNoV2w3d3F1d2E2Y0NZQlktSWY5SWZ0RDhVTGZSaTNSd3QxSXJsYl9wVVRDbkE4VEdONjNtRmE3ejBObjBMdmJGUXF6OHhHblNEYm9rcmFSN0hWWVd3MjYyQXZiR2ZyZGFoVWpHYk5pOW5qcXAyS0x3MzA0bldMcWVZdEh6UVFmSnJkM21heA?oc=5",
+          "date": "2026-12-18T06:48:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7a367366c89a11091f6d",
+      "titre": "Meurtre de Vanesa, 14 ans, à Tonneins : \"C'est le résultat d'une enfance qui l'a beaucoup abîmé\", le profil psychologique de l'accusé passé au crible par les experts au quatrième jour du procès",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T05:46:00.000Z",
+      "premiereReference": "2026-12-18T05:46:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, à Tonneins : \"C'est le résultat d'une enfance qui l'a beaucoup abîmé\", le profil psychologique de l'accusé passé au crible par les experts au quatrième jour du procès",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQck9WSkRkT2UweEJDRndVM25XeUFoLWpVNHM0VXEyak84MGltWXZObGEtajNhNm92aG5xRV9aaWNVSU5TM3Z2NGZuLUFHVTlWazJFbVAzTnFWLUIxWjRIY1VFOXRjTkRYTWxkTF8zclJPcEU4TkZPNlFjRTJvQ3gwQzU5NUxQc1RlY1QyODg1OFluVFd0dXF6cmJTRmJYVzA3dldySEEtUWYxSElWS0YxdE52aU5PTk5TLVhQVW1XMmVjWDExWlZXbDBMTVNYRTdPT0h3ZFVNWjJIbzNabTlPUWV3UTNtMWlvTHBnbElDcnNnOGlBU1dPN1h3ZXRNMGlmblhRUVZWY09GdjlQelROZ0laTThLaHY1bXlzMy05U2Y?oc=5",
+          "date": "2026-12-18T05:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-eddc7652c83c44f036f1",
+      "titre": "Meurtre de Thomas à Crépol : la cour d’appel se prononce ce vendredi sur la qualification de la circonstance aggravante de racisme anti-Blancs",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T05:01:28.000Z",
+      "premiereReference": "2026-12-18T05:01:28.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
+          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
+          "date": "2026-11-15T11:56:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "Meurtre de Thomas à Crépol : la cour d’appel se prononce ce vendredi sur la qualification de la circonstance aggravante de racisme anti-Blancs",
+          "source": "CNews",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3ZJRmdSSi1rLWFWcTRQZVFGZ2cxMXIza1VnMFNjZHYzS3A0TTlneUJQUEJuTTRHcTV6a2RXamZYNWRGZFc1dVZEdExjWjFrZTdDVnZkQUVjdzZCQnBjNHMwQVh3Y05reWs2T0RNN18ydnZ2aXBHNEV5bGRlcV9QVHk4RHFCTFNienNkMFV6RFVjNkRRYVZQY3hBUlgwOWxFRmgzdWs2cDctOEhrNFJRTEdDeFJfUQ?oc=5",
+          "date": "2026-12-18T05:01:28.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-394756089ac7883eaa32",
       "titre": "Verdict pour une guerre meurtrière en 2022, inédite pour le narcobanditisme à Lyon",
@@ -26,7 +137,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T00:03:38.000Z",
       "premiereReference": "2026-12-18T00:03:38.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +158,7 @@
       "medias": 2,
       "derniereReference": "2026-12-17T21:52:00.000Z",
       "premiereReference": "2026-12-17T20:52:29.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -95,7 +206,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T20:49:25.000Z",
       "premiereReference": "2026-12-17T20:49:25.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -116,7 +227,7 @@
       "medias": 1,
       "derniereReference": "2026-12-17T20:25:46.000Z",
       "premiereReference": "2026-12-17T20:25:46.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -158,7 +269,7 @@
       "medias": 4,
       "derniereReference": "2026-12-17T20:09:00.000Z",
       "premiereReference": "2026-12-17T12:05:15.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -470,7 +581,7 @@
       "medias": 6,
       "derniereReference": "2026-12-17T17:18:17.000Z",
       "premiereReference": "2026-12-16T10:36:59.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -521,7 +632,7 @@
       "medias": 2,
       "derniereReference": "2026-12-17T17:17:00.000Z",
       "premiereReference": "2026-12-17T17:17:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -838,6 +949,27 @@
           "source": "PetitBleu.fr",
           "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVUZTUXZGaXlJQ1ZObW9CdVV5Q1kteV9RaUl4YmYxa2o2bUNFSkt4Yno2VXVwU200Zzl1Y1FmSF9RdU9fcEJmX0txYzVuSjZxcXRUUjgwb3NPNFB6a0h2QVdrUFVzYk1mNFAxVkc5U1dWLVhrUm1tVzR5WjlhYVhmVTZidktxMWc2QTdFdHVreS1IenFuUFZNSDNsaTFWaVhMRGFJZDRjRTAzS3NlNU5zcGgyZnpPQm5qMEdBV21fa2txWllDWklGTnllMHVsNTM1VHAtWHRucEEtWTF6OHpvbzVwWmNtN2lsdE5OZ0lkS1N3X0NwdUt0U2Myd0tjZWg3UUp6WVY4NV9HWllv?oc=5",
           "date": "2026-12-17T05:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a3aa0f9780610d1c33fa",
+      "titre": "Accusé de viol, le rappeur Naps sera jugé devant la cour criminelle départementale de Paris",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-17T05:05:30.000Z",
+      "premiereReference": "2026-12-17T05:05:30.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Accusé de viol, le rappeur Naps sera jugé devant la cour criminelle départementale de Paris",
+          "source": "Marie Claire",
+          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRnlnYWF6WHZObmllbUhBNFNzc1BBOXNGYzdrTHBtRVJobmtXWHpZUlh3cDN4RWhOZDZxYnctV1prMzV6ek1DdWNHT0g3dXBlaTFuQXI1WmNaMnlOSWNSRlEwRWxybFc4YWpWRkRDYUw3em1NZUJ1WHh5ZE9FZXI0MVpMT2lIbm5oLW4tTkhNSUtDVXRNbjVoQ1U2amM4SkZqSWUxUklVSnRJcllDTU5BLS13aGp1SnFiVDlOSGtNWjZxMGUyUzlBUzVPZUlQazQzemlUSmZpYXhEM1BHRXZ6TUZNdEQ4N21MN21HY0J4cG1URDAxU3c?oc=5",
+          "date": "2026-12-17T05:05:30.000Z"
         }
       ]
     },
