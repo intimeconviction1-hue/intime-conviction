@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-18T14:20:43.765Z",
+  "releveLe": "2026-12-18T19:14:08.766Z",
   "reference": "2026-12-18",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,16 +17,16 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 26,
+  "nouveauxArticles": 24,
   "affaires": [
     {
-      "id": "piste-082c2fe4f3fdefacc633",
-      "titre": "Drame de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
+      "id": "piste-fb18c58868ca9bd30caf",
+      "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 11,
-      "derniereReference": "2026-12-18T14:17:10.000Z",
+      "medias": 16,
+      "derniereReference": "2026-12-18T18:45:57.000Z",
       "premiereReference": "2026-12-18T05:01:28.000Z",
-      "nouvellesReferences": 6,
+      "nouvellesReferences": 5,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -38,6 +38,24 @@
         }
       ],
       "references": [
+        {
+          "titre": "Mort de Thomas Perotto à Crépol : ce que change la circonstance aggravante de racisme \"contre la race blanche\" confirmée par la justice",
+          "source": "RTL",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM3BMaERlVUZnbUtIMVRsMVY0U3dqZlZTbDh2bDhnMWN2aDctLWExRlFjM0d2RFdkSDczUmpOUTFqTFNYTkZiMkRfOHoxdDMwellCNzZMYUwySEdYOUtFNHc4NGxiRml2RVlpNjFVQURaSm5IVG1mR1k1Q1lldGFqNWxNTjFObnJXRmdNRlZXYTVPNTZlTk5aUUZab3VHdXo4cElGZWM2aTdTTWZ0U3JNYUw4SnhMRFJoaEQ1NllSU3dLSTBucVo3MlJqSllXbHM5ZXBpakJrb3l1enYtaUl3M1hUOEFnaHJRMWVFc3ZNbUN5NVppTEdlYWh3SU1JX2N2aU15VHRNNjNhNzRFUHhzR2tkeWNZUQ?oc=5",
+          "date": "2026-12-18T18:45:57.000Z"
+        },
+        {
+          "titre": "Affaire Thomas Perotto : la justice confirme le procès aux assises et reconnaît la circonstance aggravante de racisme",
+          "source": "VSD",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzN2T1Vad3ZrOVM2THhNTlZicHZvZ1FHV1FGc1pNbEVCNTFzdURwaERXbzNDM01ldGc0VXZuUFY5RVRTVXJ3NTA1UnYyRGZFVjM4TGw1VmIwTTBWTlhsT2x2d1M3a25RdHMteUY5OFcyeHZBVzlubHpKZEstRWF6aVpEMDRJVVhnYjB3UC1HbHdMUG5LZWxZZGlNaFFSN0tJQTlsdjdfVnJtRTJ5N1lHWkNLYXF5cUFhVHVJOUNiX29nSy1ib19aQng2YnVDMG52R1RiQQ?oc=5",
+          "date": "2026-12-18T17:02:46.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme anti-blanc",
+          "source": "Planet.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDlXLTA0MElXaUk1Vlg0QlNkMGtqMDZudkg2UnROeUF0b3p2LUJtOElYbFQ2Y2p4RUZXVy00Unh0RkJicHVJeExFb0hEeFBfUi1PQWdlQjFCTVpRZ1U3bzlmTDlRNTU0V3ZySjMtRkNRVGs1cHZrOGJ3N3FFZThUaDVaR1I1ZkhDZHgyMGFVSFVIQlpzZ09NTkRsanU1cE1kR0F3VzZ5N05MT09GUVBSLXA1eUJ3ckZ4SEkxemVtT2sxM1dSUU1raVg3R1JLTXpycFY4RA?oc=5",
+          "date": "2026-12-18T15:17:36.000Z"
+        },
         {
           "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme avant le procès",
           "source": "TF1 Info",
@@ -87,6 +105,18 @@
           "date": "2026-12-18T10:36:49.000Z"
         },
         {
+          "titre": "Meurtre de Thomas à Crépol : la justice confirme le procès aux assises et maintient le racisme anti-Blancs",
+          "source": "12actu.com",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONV9NcDJibWlQaksxOUVDd195clYwOE00RzhsMjlwMmkydWl1TkREc2J5cjhnUmhFdzNjMmhwZy13TV9UV1gzZlJSS1ZtbHBLZk1NamFjMkVFTkotS3VUMFNrWTBfc1FSUkZWLTg0UE5STFJnSVRidE9NMTlHUDlRaXE1OGlBN3oxc2s0QzBpaEF6YmVtOFZ6cmNLbTM5VFBiN3pRUndEWVk2X3ROelBrQmQwMUs1eGJFbHE1Um81Y2FDSFFxLWFTWnNTdHViS0dwRXFoZA?oc=5",
+          "date": "2026-12-18T10:25:08.000Z"
+        },
+        {
+          "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
+          "source": "tv5monde",
+          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEdkZ0FIUFFuQXBuYUZLT2xBRnhWR1ZYOEp3SkVkbTJOODJnTmFxNUhHamFLUEFmU2tXMjVuN3hJV29EX3dfQThnVWhfM2F5aWtITm1MTzJPREdpeldYamM5b1k0Zjg2X0ExRVpTakJXa2Nnd3hUN2EydEtXRktnQnI3eE4tX04wQjY5cXVJdmtVSThZMGV6Sm9iUDFrUmplc2FyREozRzg1REhrTjBlMnN0MWZQeklPOHg1NFpCTzFDTnRjWjl2UkF2UkZGcFFGQ3drWnJoMDhPQQ?oc=5",
+          "date": "2026-12-18T10:22:00.000Z"
+        },
+        {
           "titre": "Meurtre de Thomas Perotto à Crépol : la cour d'appel confirme la circonstance aggravante de racisme",
           "source": "Actu17",
           "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERucGpvNkhYTjBfS0dNUlNzdVZoRGxlSlpUUU9NcUZaV01xUmgyMUl4cXNiWnBMWXpFU09WbDRXb0dYeThtcFUyU1RVdzlXRUp1U2drQlR2aExuclZCeFdXT0k0MDJUY0gxbm1Eb3FIaUY1bEJOWUpOV3JKbFZtamcxRVpUY3hLaEFXODl6UXgzWTZPNi1CcXhDcGpqU0pBbjR4TGEwSWJMdW94aFBVem4xSHBpcm5lY296Y25kVm1GUV9USENn?oc=5",
@@ -107,12 +137,12 @@
       ]
     },
     {
-      "id": "piste-504fae426a4afd6ac0fb",
-      "titre": "La plus haute juridiction saisie pour départager Depardieu et son accusatrice",
+      "id": "piste-bfd15cc3fca4fcc0ae0e",
+      "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne de 14 ans",
       "rapprochement": "titre exact",
       "medias": 1,
-      "derniereReference": "2026-12-18T13:49:57.000Z",
-      "premiereReference": "2026-12-18T13:49:57.000Z",
+      "derniereReference": "2026-12-18T18:40:45.000Z",
+      "premiereReference": "2026-12-18T18:40:45.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -120,20 +150,20 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "La plus haute juridiction saisie pour départager Depardieu et son accusatrice",
-          "source": "lesinguliersete.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVN2TUs1OWMzS3ZtVWJUU0VaU3FhNm1icEt1NlAzOVVsTmZPU1pwUWNLczIweGt2YW9RMGEyR0NnQVljWUNFT1hTSnczbDNVNXo5dnVZb2c1cmJqbVhtd2NoU0QwOXc1REpGUmdaX3o1aUVvdk1fOWhKVU1NN3hlZjFYNU1oZ0Y2WmpKUEVxdXlPWHJMMDdsOGhoR3lBWFV3TUdDYWNhSzA?oc=5",
-          "date": "2026-12-18T13:49:57.000Z"
+          "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne de 14 ans",
+          "source": "Le Figaro",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEZoSThJX25BMW1WeHFLYnBtNF9PZkdtczdpQ2xTWDhCRURpRmFPd09tZUdGRldsVUZfelZPcGJaTHBfSlIxblIyMTdQVEhsbEhSOFRER2lyeVhoYUdhRVVGRW11YmlXWmpsZFJIN0pfaFYxWVQ3cE9YRWJkbGRwWnk3c0RvTDNiOEVEY2pJcXliYVJZWUhIQVRfS19QZDV6b3hIMWxKNzNod3hLTUhPeFNYaF91bEF6Q1pYclhLVUpfOUFhMVVRd29uZXM?oc=5",
+          "date": "2026-12-18T18:40:45.000Z"
         }
       ]
     },
     {
-      "id": "piste-f8d94cbb36903638a63e",
-      "titre": "« Tout le monde me voit comme le coupable idéal » : cinq ans après le meurtre de Marlown près de Rennes, son beau-père jugé aux assises",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-18T13:28:15.000Z",
-      "premiereReference": "2026-12-18T13:28:15.000Z",
+      "id": "piste-468186461322509ddaaa",
+      "titre": "Ingénieur dans l’armement, il est accusé d’avoir tenté de tuer son locataire à coups de couteau",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-18T18:39:29.000Z",
+      "premiereReference": "2026-12-17T20:25:46.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -141,20 +171,125 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "« Tout le monde me voit comme le coupable idéal » : cinq ans après le meurtre de Marlown près de Rennes, son beau-père jugé aux assises",
+          "titre": "«Il sait qu’il vise une zone vitale» : dans la Manche, un ingénieur en armement condamné pour avoir tenté de tuer son locataire trop bruyant",
           "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORnNGYVBSM0hPTEVVSGxVUS1EOTF4UXRvSThaaEpCZUt0RnZnbkZxSkpuVjZiLUhzOVVsM1FTN2NIUFF4cjBDVHYydVBzQTNHVlB4WE41T2lGNVRmUEZDNEQySmJUTUpJUEp4V0pXLU83VGYyN2dVOVBTVUZmQXFMZ0VRTmNpcDZqZG5jZW44ZzcyS3VTbUN4cDVYRDB4aWVGZ01GaEZ4VVZ4cmxCekpsVXl0RmVwaEJJVi1vbEV4SUxQZDlaaTJ3WHNQNG9PZDhHdzB0eHduTC1TWG1wOVVuemRkQ0pXVkFockIzbXVSSzE1TXZOVW4yZkN2Q3k2ZGFBOWpwNUxjbXdpT3JIZ2JFdVJYQ1FoNzJLaEZMLVU3WC1wTHlTRjVQVFB6ZG5iWlFRM2hR?oc=5",
-          "date": "2026-12-18T13:28:15.000Z"
+          "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNcGFWTzljcnVYSzY4aE8zb3laTmlOZy0wVkNhbjdWT3M5UGpEUGNlVE5jclhqTWlubDR5cGRDMFZQMFFIWFRidlFfN01OZmgwMFEyT043RFRpR2VQX1V1ekE3ckxyMzhIMHR6MFJHMk1BcXRfcE1OUXM4Z0VKam9kR005V0JtOXZ5LUsxTDhDWXprOVRaN3lJOTBYSjVYUmJpTGg2UnVibGswQUJIQkhtVjdfbTVLeDRrS01JNmxrd0ZBUFhfYlFSX2R5TlBkMFhRMzlVcDdOZmw3c2VmS2ZDNDBGR1pvOE5HdW1xT1l3M3FFQ2F6ZXVGenA5SVNZMkpLRmY5RTJkcmR2VzB4ZkFCY3Q3RW1aVDdpRmZjakpScUlRNDlDU2d1YzJrd0NEcjZPaUpaOGpqSWtrdXM?oc=5",
+          "date": "2026-12-18T18:39:29.000Z"
+        },
+        {
+          "titre": "Ingénieur dans l’armement, il est accusé d’avoir tenté de tuer son locataire à coups de couteau",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT1ZWUDNWYU95Z0dMQmZaOFJPM3ZfdkRyQUtFbDgtOC1oRk96NU56ZzBPYkJkTWFRNDVsT2NCTTlwbHRnaXNIcDR5d3RNRUVPVmM4QWtERTljb25VN3doMTJfZ3VqQ1Z2YjNRWHVTRUhRbmIzelA3bUVQTDhpNUZKUng4aFN6VVYxVEFWRkU2T080QU9CM1ZMYXhILVk1X3lHd3lrNk91N3J6UDFYM0wyUU9KWnRxaFE4TFFyclYwbzIxdWt5SW03c1poVUxQTHVZYjdxbExGZHJPQlpYX2E1QW82M3NISHBaaUI3cHQxaEFJc215MWZOSVln?oc=5",
+          "date": "2026-12-17T20:25:46.000Z"
         }
       ]
     },
     {
-      "id": "piste-f597163ccbb7b694a992",
-      "titre": "Assises Bruxelles - La défense demande que Barbara Mallet, coupable de matricide, ne soit pas emprisonnée",
+      "id": "piste-1daa431035f41b6f38a2",
+      "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-18T18:32:01.000Z",
+      "premiereReference": "2026-12-16T08:04:20.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX3VfTkdDOHpfcGlsOEMwQ09FVzViR0JXNU56U1B0V3o2Nm4tMUNkai1QRDdqUjlUWE9fVFlpTmZ6ZnJxLUR6WU9LTl9FcHlQWW1kTU1pZ0RWdUEyQ2ppUThfVWhNRmhHM1NzYXhzQ3FKOVZuOUZvcjluNFVNVmdZMFUyc0YwUWlfcjVpaDk1M3Y1MTBVRFVkYzNtTUdzeFNXcVZxU0h1d05xVndHMTFXZmlkdkh5MUZINTJGRWVsR19ueVRRM0tNNUcwN0hmNThQM0xSdFhiU0tWbUhVRmlBWkN4REJIXzhOdTYxd1FJSWdwbExWSVluWldQeVFDX25QS214aVhZclkzeDJHOVVFMw?oc=5",
+          "date": "2026-12-18T18:32:01.000Z"
+        },
+        {
+          "titre": "Meurtre de Vanesa en Lot-et-Garonne : Romain Chevrel condamné à la réclusion criminelle à perpétuité",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSkYwbWd4ekVzaTRkcmR1RDEzMzdMQUhWcW5CVWRoNDJJVzNsZDFyN2xkRjhCQXJwQ0xuODVRRl9jM1BubjFIN1lHWVpUVTVSM2NDSHdDbFZwejItcVRHN3Fic3BfaWdjQU5qTEpKeTRvdnNSaHZHY1ZrdGZfeXRQbzdzSzQ3QTN1YThvZndKYWpaaXYwNkZVSkdNVUFwQXhqSGJoTENIU2tRaFZqLVBFZlpsaFdaeGxWOGYtSmtyT1o3MDZGMDNVVTI4Sk1Ga3M5ckY2VU5zYmtiVWFCUVZtblN4dFNaM2pYNHpNSVZxQQ?oc=5",
+          "date": "2026-12-18T17:58:50.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWEJCbWVDTTVoV1RYQ2tGdTNlNTVQRFdXSUpVMkRJaHB4eGlTNVNJQ2swLWdZSGJkc0lRRHc5b3hJblV4cWQ2aTV6VVdSYVNBSzFLQUdEN1g1ZjZJT1lFaVVjejI0YWF0WmRvaEk1MXhwZlNXUXM4YzZWdjJnakJ6bzZXaHp1SlF5M0FtSWlJWFZOTkhWNHFZcDJwdWxvajA0bzVTVlBYQU5hR2xCRDlJcl81NjFzMVlvVDZjR0ctZTJMRWM4UnJxbVh0U21tX05iMWpJVzNBbFJyQkZETjdnaU9JYmRyeDRGdS1nWC1RNks2alJBT1NqM0ZYQTR5YV9tZUZjTHMwZw?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la quatrième journée du procès d’assises de Romain Chevrel",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUZiUm1EZjEzNWJVaUpFdE1kRkVCbUlpZnFQZzQ0eHhBQVZGMDV3WGxUdDhramVOTDlMeGpmXzNld2dybUpoc0ZJNzBHZGxvSHZWRTQ4dUFYLXRjeDJ6TW10M0tNSEI2YjJkT2h0QzhwVFRpanZfaFlXbDZ4aHowbFlUNG81VHF0dkVKM2wtZ29rUGFhMFA3S0toZkpzTl9ubmZLbks4SFk4MmlSU0JLNTlDakgyLTZ5aUxJUXZaZF9IUQ?oc=5",
+          "date": "2026-12-17T08:18:39.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la troisième journée du procès de Romain Chevrel",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVF9ieUk0WmNXYXRmSlFHS0ZXQ3Bzb24tcjFxdDJnN0ozNF8wc2FRUW5mT1JrdHNKUXNTcTRFd1dTSGFPVGRUWWFBM1ZMZG5rOVFCQkozdDNHemNrT3p5cWlUdUxZcUtsLUIxSUlfd1BKdjMtd2haQ1lfU216YVdNX2o4SExKQ2xTVjBkd0lvbEcwMzd4cm5JWTVyTUZwRXhSTVJRRjVfYnhrZlBOamE3RDE4TGlKdV9MX0ExLWg5SzFfaVdiYTM3N2lGcTlnZ1hHV2xyZHVpeXFtNEhEMGtFSU94SUZZX3Z1VWFNWDl2NkhsTmdkb2VtSmh2eWVpdF94S1A0Ym5vblVMc0puZnhjTWc3cFljRFE?oc=5",
+          "date": "2026-12-16T08:04:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-1c22623e728bdd36c5c8",
+      "titre": "Attentat de Nice : Brahim Aouissaoui voit sa perpétuité réelle confirmée en appel",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-18T18:02:48.000Z",
+      "premiereReference": "2026-12-18T17:50:09.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Attentat à la basilique de Nice : Brahim Aouissaoui condamné en appel à la perpétuité réelle, une peine rarissime",
+          "source": "Yahoo Actualités",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0JiZ0dUejNRRnE5QVNuQWJTMEZfQ0ZaSVdFemZiU21sMm00ZWlCRXlWWEZaOGRhWk0waDluXzhIdDZuZXI2VnlBUlYwbnRXSHJwRDhZZ3NJS3lCUWpfLUxVTTUxeUJPa0tUTzZJNFZzZC1WU0VyQUtCVWNxQmFoTHBLS2c?oc=5",
+          "date": "2026-12-18T18:02:48.000Z"
+        },
+        {
+          "titre": "Attentat de Nice : Brahim Aouissaoui voit sa perpétuité réelle confirmée en appel",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEJ1cjJhajZITjRJcEpnbGlkNjNBa0JKQVRGdTNJc3RtaVMtVGtjN1MzWDJKTGt3a19mN05XUWd2Y3c3YVF2VHBDU0FJRkZzSjM4SWZSdkp2YlQwQktXTmNwNGoyY0hxaG5JWGNWWWZlZTR1NzhfdER2RF9pa0NFcVNJUHk5bTktUmd2eHFqSFQ4Nmx6UHZQM3k1LVVZZmUwVjRUN2xLSXRKUQ?oc=5",
+          "date": "2026-12-18T17:50:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-c8e92583ebd1625831be",
+      "titre": "« Il faudra créer des Ehpad prisons ! » : alors qu’il demandait sa remise en liberté, le détenu le plus âgé de France reste incarcéré",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-18T17:49:00.000Z",
+      "premiereReference": "2026-12-18T16:27:10.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Il faudra créer des Ehpad prisons ! » : alors qu’il demandait sa remise en liberté, le détenu le plus âgé de France reste incarcéré",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb3h6ZFRBVUdPZ1JrcEc1SlJfUHpTMHlWX19NMTNhcVJwbnU2OTNteE02VVRfLVJzUVpnN29LNFdxY1lnZTRpVTNwTzNvY3NrU0hrNHgxdEZjTkhaV2JWaTh3al90SEhLUHk1eGstcmhQWVVtY2M1M0NGVjZCTVRGeHpvWGRHalRvb1NBUHdtd29PWXJmS2R5d0ljdDFxXzQwdG1jOWE4bXV1SjllS01GdjhLRUtVbjFzTjR2c09KeWJaSUVtQldMb19kNVk1S0ctU2diYU5MMGk4czRhU29ZWWpwZ214bkhYRW5oQlNhbm9PVmNHd2cxV05UVFBLX0ZxZ0k0aWh1MnlQLUQ2MGlrcmRWUQ?oc=5",
+          "date": "2026-12-18T17:49:00.000Z"
+        },
+        {
+          "titre": "« Il faudra créer des Ehpad prisons ! » : alors qu’il demandait sa remise en liberté, le détenu le plus âgé de France reste incarcéré",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTko4cXNCMEpNVGtabVhTdjZFVHZFRWNQbjBSZmkxUGVmQi1iWk1vOXpJWVc2bkZ6Z1JpNnE2S1NpRUtFeDdhUG9YcFFtY2YwVVhWYmp6cG1MNjRpOUE4ZXFLZ09KSVhVdXVTMHNEdUxHLUNyN1NycTBuUlVISTR1enY1Z3hId1dTTzhweU83bnJEVlF0ZjFEZ2ZXYUt0MUp3RWlpUGV2MlVlOEdtZkQwWXc2TkpNOHAtN0UzQnFEMkJldVZQalUzazNXdi1lZzBKdlAyX2NXRU01djliYlc3VzBKcGdIWkI2aHQ3MVdiQWR3RHNVakdNUjBDR2FESkpjMURIMDVHOFJfVzFHSGt6ckkwSm1VNWVmaU93MVZSVlVmS3hFbDhyNG9pV2tNR2xSbG9hSWpwQzlPYVQ1Vk5v?oc=5",
+          "date": "2026-12-18T16:27:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-06886ca09bb6b0564f36",
+      "titre": "Viols sur des enfants confiés à l'ASE : après douze ans d'attente, leur bourreau condamné à 18 ans de réclusion",
       "rapprochement": "titre exact",
       "medias": 1,
-      "derniereReference": "2026-12-18T13:24:00.000Z",
-      "premiereReference": "2026-12-18T13:24:00.000Z",
+      "derniereReference": "2026-12-18T17:22:27.000Z",
+      "premiereReference": "2026-12-18T17:22:27.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -162,43 +297,64 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "Assises Bruxelles - La défense demande que Barbara Mallet, coupable de matricide, ne soit pas emprisonnée",
-          "source": "La Libre.be",
-          "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNV2I1RkIydUtjSjlfbUwtNGQzZzdlU0FiQXM1Sy1WYjhuRGFCTWVkcmxOUDJEaWpQaXc1a2JndG9oTUd1YVZfTWVLZENPeFk2dnYtekFhXzVNRjJfWTVYaXZLQjQ0YU1UYUIwQk51aXFqaHh4enFJanJjRFFfak9hX3ZLVmI0U0V4ckhFU1N0WUctel9vS1VUVnFfQ0tYaUJ2aUFuRWxZYUQ0WjBJeEpZcG9HNGtsTFZ6aEJPUGxpdU5OdWEtV3Z6d2NzUlVERGNncDhnWFRpdWNudmZLTUpRVnZZNTJJdFBMZnJPenN5NTBSa3lsdE9DN19jU3ZiWGx4aW0tT3JiZENMMmc3aThF?oc=5",
-          "date": "2026-12-18T13:24:00.000Z"
+          "titre": "Viols sur des enfants confiés à l'ASE : après douze ans d'attente, leur bourreau condamné à 18 ans de réclusion",
+          "source": "Echo des Tribunes",
+          "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdUlSNnNZc3RfRXlFYjNCU2swM3VFT1lJN2dyc0FZUFo3Wi1qX2Zzd3doeFNWRFhvUEs0eTNqanFGWWhuTGlFbUpSMHBQYjNXbnZ4aEhEc3BrdmN4MWtodm5aUGhWU2NSeWpmTWYyVmRLNkRUV2t6MVFvMGFIX09lUjFhSVFWaW94eEdaY1p6VmRrOERiVWpfNmhDS3BZc1A4T3hNWXZJMXVUNkxJblc2UzZqS09qQS1TS2VPUVFnWUhpb3hTMHFkZ3l0RlhwWHBqU3NzTGhtNVJlbXJ0TTBhbXM4eWFrbW9YbDhObmp3d2lpaEk?oc=5",
+          "date": "2026-12-18T17:22:27.000Z"
         }
       ]
     },
     {
-      "id": "piste-1edaf622c13edf2eae7d",
-      "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
+      "id": "piste-07d321922d00e56569e8",
+      "titre": "Bébé mort maltraité à Hendaye : la peine de 22 ans de réclusion criminelle contre le père de l’enfant confirmée en appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T16:33:59.000Z",
+      "premiereReference": "2026-12-18T16:33:59.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Bébé mort maltraité à Hendaye : la peine de 22 ans de réclusion criminelle contre le père de l’enfant confirmée en appel",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQUp0bFJtWkFoM29ZTWFyN1FSeFEyOUs4dUhjZEhrN0NMQ3lwTnhmblJ3WHVfaTFJTnZhUVRwUzU5TEl5NHI5b05yY3c0NTQtYlk3b09IYUgzNVZjbVFTMlJQV3NZTTlQd0hrVFdxY3dONzQtTWxrZEtxYjluenQyODRqTkMwQS1hU1VnYUNfb21fSlBveE9pcWZhWnI0eVZhMnJocE5oWHM4QzhGTGltR1ZDbzdWeThIdGFidHBsVDlYbWc1RG1kLXNNVVVPUktESUdqcmVtX2tUa2xTQUdOQ0RpUThKU2ExYTRoMGxjNTJpdmJwWFE?oc=5",
+          "date": "2026-12-18T16:33:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3ca67253d98cbf367c62",
+      "titre": "Le renvoi en procès de Gérard Depardieu pour un viol dont l'accuse Charlotte Arnould va être étudié par la Cour de cassation",
       "rapprochement": "similarité de titres, à confirmer",
       "medias": 7,
-      "derniereReference": "2026-12-18T13:11:00.000Z",
+      "derniereReference": "2026-12-18T16:03:05.000Z",
       "premiereReference": "2026-12-18T11:45:56.000Z",
-      "nouvellesReferences": 7,
+      "nouvellesReferences": 2,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
       "articlesCouvrants": [],
       "references": [
+        {
+          "titre": "Le renvoi en procès de Gérard Depardieu pour un viol dont l'accuse Charlotte Arnould va être étudié par la Cour de cassation",
+          "source": "Yahoo Actualités",
+          "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjM5eTg3czJBdHl0V3hsV3BkR0MtdnY0VjduZDFWcHNXSWhVWGFxUjJmYXVRRDVSTlhaYUthYkNKRmtVUXBESG5ZLWxtUjdmRWVhN3JoWGVGdFVLQ19CMDh3dm9SM1NwZjRpeUpZQ2NIcVZZNmI4bktnVkNneGhaWXdlMUpJSDRLUWtPR3Jndw?oc=5",
+          "date": "2026-12-18T16:03:05.000Z"
+        },
+        {
+          "titre": "Le renvoi en procès de Gérard Depardieu pour un viol dont l'accuse Charlotte Arnould va être étudié par la Cour de cassation",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNS1hU0ZNZkphMTFPUnJhWmxFRVVuZnctcDl6Y2x6SFFWMUQ2UlZVck5ObVR6Z0o5dG5jTkJwZURNX2M2b2pud3hMRXI3Y0d5VnRaRGdwRkJWT1BBMEtjZzc3bHdIVzNnYWUtNVlLelM2V0xhUTBEQmoyNXo2NDBOQklaT3dnVkhRRU5fTWlwU0hibW1tUU1sOXRDOE9JeXN5eGZad3J4WVg0VFQtREtMeGoybG1KdWJQQVdBbHQyLWM2eE1JTkRiOHJwMEpWZXRWVE5tYTdGUzFqOEFDNHhxMExhNmJ6eTJFLXVleDRUSWI1Ync5a0xVUFIwYUJKOTg2QmNvMFRTeTYyT2FsOVNF?oc=5",
+          "date": "2026-12-18T16:03:05.000Z"
+        },
         {
           "titre": "Renvoi de Depardieu en procès pour viols : la Cour de cassation devra trancher",
           "source": "Paris Match",
           "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2ZBU3ZBR1FaTzc4WGZLUHltSnNRbkVuQzhsYTd5am9kRzRnLV9VcDN6LXU2WDJPdU9sMnM5V3FRVFh1a0JOT2E3dDk1NEdpOVE1dWhLZWN2cmMwMzRCSlViT3hrSV9qaHJlT1JPWmNHVzB1ZTRxY1JXei1WdFRUdmVSZE4zdW1TZm12T0FzQWJjWERQRVJid1h4VE1xYlFEbGhlMi03NVo0dDMyUTR1UTNNa2pJZ3k5?oc=5",
           "date": "2026-12-18T13:11:00.000Z"
-        },
-        {
-          "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
-          "source": "DHnet",
-          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSUZZTG5JbVp3b0xSMHRGWWpYRkd5bEZFWk1feE1oZGEzcmlORVRfRHFKblNKQlBabDE4OUh5aU1SUVI4WnF2Sl92ZENHMkY2UDRTdHFiZHQ2dk9QRDRHOUhka1hKTllscl9TeldFOEFUMjZsVFVjbDBHSnF6enhwOFlCMHNaeVlta1NWQjk1V2w4N1BVQnEzb094YmhKM2ZsTUFkOFIwV3ZCZkNuOWpGQjJEYk9VNGVVY1Jpa2NNYjJTeXZBcVVFb21EYnVnYTFueFdiMG9oM0ZHQjN0ci1HRmk5b0Itd2Fzb2tmck1yaEVqRmlIUGxORjdvRnhMcVNTRWhwY21SMDZMcl9ReUNtTHJzVmt3WTZLYzhCZnV3SG5oMXZXTlhqaGhRUkdwV2pGdUFV?oc=5",
-          "date": "2026-12-18T12:47:00.000Z"
-        },
-        {
-          "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
-          "source": "France 24",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXVyOEFVcWRneVJycG1jekxKcUUtV2VVTWt0a1ZLM0IxR0RHajB4YXhRQ2NROVA1WE5oQ0VLNlFfLS04LUxGRTFoWWl6SFhUVERfLVNmUURnMWp4VWRNa0pVeGF0TDhpNWI2dExkZ282MVVneXdXcFA5RE5RUlp2S0QxWHhlMVVHRWMxNHFpamFqQ05WN0NrejNVVkgxTlRvU2pDaWQ3RnBncjFVZHduRkNWZVVfNDF4bnMwcU9lSUk2LVdUQ2lLMnZ1MW5aWjVvc2FKVlo3NGQ?oc=5",
-          "date": "2026-12-18T12:45:48.000Z"
         },
         {
           "titre": "Renvoi de Depardieu en procès pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
@@ -227,13 +383,187 @@
       ]
     },
     {
+      "id": "piste-57b81970888e6395fe89",
+      "titre": "Lyon : le verdict est tombé dans le procès de La Duchère",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-18T15:52:46.000Z",
+      "premiereReference": "2026-12-18T14:00:00.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Lyon. Procès de La Duchère : 30 et 18 ans de réclusion criminelle pour les principaux accusés",
+          "source": "Le Progrès",
+          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdjdXUk1XbGlWTERFempHeE0ybGIwT2NoWDFTanVyTHVjSnppSVV4QVh6QTNaZnBvVTBicG9taW9mcTFmQWpYTmxzb3d5Q3BBaEpyZWVySEFYU1k4b2NqOS15TVR3YWFhY1htbnV4WXlaNURZR1FUdTVkUVJlNERGTVVtWnRsNklPZ3JyLU1rV0ZZckwweFlXYjBmQTRnaDZ3S0hWSlZUcGt1VF9tU3I3LXdadmdneWNsM0ZFS202TndCVXFaeG5XeXpKbVdiS1FfM2pnQzkwNFNmRGVzM0ZPc0dxOEtYX1BqQTVhbUJhUkk?oc=5",
+          "date": "2026-12-18T15:52:46.000Z"
+        },
+        {
+          "titre": "Lyon : le verdict est tombé dans le procès de La Duchère",
+          "source": "Radio SCOOP",
+          "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGRTc21rUExNRHd4ZU5ZdmRzLXB2SW85dkV0eG9oemlaNjB2Y3BSX2pTdm5xNFNBWEZtTFYwVmg3LUJSZ08ycEVjVTZyc2NyOERubl9adGVFYkVRNzNfUmRmWnVwUkVLU1hlTHRnVjY3UVp3NnZsa1NtMEtlM19SblJUTXU3RGJSeFhkODRCUmRtaXJ1eFpLUVB3?oc=5",
+          "date": "2026-12-18T14:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-8e43c8bff83b273cb6ec",
+      "titre": "Frédéric Delamare, le beau-père incestueux de Saint-Étienne-du-Rouvray a été condamné à 30 ans de réclusion",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T15:26:15.000Z",
+      "premiereReference": "2026-12-18T15:26:15.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Frédéric Delamare, le beau-père incestueux de Saint-Étienne-du-Rouvray a été condamné à 30 ans de réclusion",
+          "source": "Le Figaro",
+          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON0lZYS1aUENad3lhc3JBV2RMaU9ja3VjXzRwNWQ4Q3kyV2ZnREJJZFQ4V3F3LV9FQXh5ZmJFVEFjaGFOVTNTam5IWjRHcmh3bzU3YmVUWVF1R3F1UzM2aVh0LVUxcllubEFPYi1nX1NiNjdJVVJwUXBSckVLaXNBaTRRUHNWWkJ4ZWlvdS16Q1dxOUtndW9SWW5jMnBPQk9fczVRWFRxTVZKTDlQLWZtWEhYUGNWNVp2RUxsakxGRXZmXzNadnA5dHVOM0VPY0g4N2ZJY25sN3JvRUMxNzNMQzlYdENvdnc?oc=5",
+          "date": "2026-12-18T15:26:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-27fc94559ba9d21d8d84",
+      "titre": "Au procès ultra-sécurisé du braquage d’une bijouterie en Vendée : les « regrets sincères » des accusés face aux « zones d’ombre » du dossier",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T15:19:46.000Z",
+      "premiereReference": "2026-12-18T15:19:46.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Au procès ultra-sécurisé du braquage d’une bijouterie en Vendée : les « regrets sincères » des accusés face aux « zones d’ombre » du dossier",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNOWVTVnFwa2pBU2owY3pVck1nMkZhb3U3NkZoZmJLaDk0QTFYclUwc29WeU9Ndnh4bG1ZSE5FOU9TckZvNXpUek82Q3YyTmRqVFM1Y2NJTWtBNHdnOFdhbVRFTFdEVnFhWTRfQzVqeVpUeXVHN1cwRlVjMkxsV3o2VDZWdmVCT3NwOEZjYzBlS2FUVThmY2paY3ItaE9Vb1FoY295WXctUGZYN0pQSGRONDJIZVN3bS1LX0IzekQ4RHBLNFZmeXdyQ0VQazZCTGdFckNnZzVfdWx0SHQyMUNTUGp4a3prVmVQdDBYdV95dVd5R1FGdVFsZ1M4YXNad0NkdUV1ZWVXaHFfM3M4UGotNWpBTW16U0U0Qjh5c0FVZWVvQUszbG1zdzAzNG9Vd0lwM2h6V0dxTUp5bDg?oc=5",
+          "date": "2026-12-18T15:19:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-327263da8f8849def723",
+      "titre": "Lyon : jusqu'à 30 ans de prison au procès des fusillades meurtrières de La Duchère",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T14:42:00.000Z",
+      "premiereReference": "2026-12-18T14:42:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Lyon : jusqu'à 30 ans de prison au procès des fusillades meurtrières de La Duchère",
+          "source": "Lyon Mag",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGR1eVFYSFd6MGlXNERKMThUMlNSMlpjN1VPc2JBY0FnUUEwTkktOWphRUtBcUY0WERjdWNCd2RmZ242UUI2WHRSaWVnU0ktTDd4cTZfWnZobzhieS1HSDNoTWxTTlBwVDMyaklXVWpCZTVNeWNBb3J6YWhxdVdoR3k1UHJOd3FicFVRU0duNTJOMGNUTHc?oc=5",
+          "date": "2026-12-18T14:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-504fae426a4afd6ac0fb",
+      "titre": "La plus haute juridiction saisie pour départager Depardieu et son accusatrice",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T13:49:57.000Z",
+      "premiereReference": "2026-12-18T13:49:57.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "La plus haute juridiction saisie pour départager Depardieu et son accusatrice",
+          "source": "lesinguliersete.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVN2TUs1OWMzS3ZtVWJUU0VaU3FhNm1icEt1NlAzOVVsTmZPU1pwUWNLczIweGt2YW9RMGEyR0NnQVljWUNFT1hTSnczbDNVNXo5dnVZb2c1cmJqbVhtd2NoU0QwOXc1REpGUmdaX3o1aUVvdk1fOWhKVU1NN3hlZjFYNU1oZ0Y2WmpKUEVxdXlPWHJMMDdsOGhoR3lBWFV3TUdDYWNhSzA?oc=5",
+          "date": "2026-12-18T13:49:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-f8d94cbb36903638a63e",
+      "titre": "« Tout le monde me voit comme le coupable idéal » : cinq ans après le meurtre de Marlown près de Rennes, son beau-père jugé aux assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T13:28:15.000Z",
+      "premiereReference": "2026-12-18T13:28:15.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Tout le monde me voit comme le coupable idéal » : cinq ans après le meurtre de Marlown près de Rennes, son beau-père jugé aux assises",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORnNGYVBSM0hPTEVVSGxVUS1EOTF4UXRvSThaaEpCZUt0RnZnbkZxSkpuVjZiLUhzOVVsM1FTN2NIUFF4cjBDVHYydVBzQTNHVlB4WE41T2lGNVRmUEZDNEQySmJUTUpJUEp4V0pXLU83VGYyN2dVOVBTVUZmQXFMZ0VRTmNpcDZqZG5jZW44ZzcyS3VTbUN4cDVYRDB4aWVGZ01GaEZ4VVZ4cmxCekpsVXl0RmVwaEJJVi1vbEV4SUxQZDlaaTJ3WHNQNG9PZDhHdzB0eHduTC1TWG1wOVVuemRkQ0pXVkFockIzbXVSSzE1TXZOVW4yZkN2Q3k2ZGFBOWpwNUxjbXdpT3JIZ2JFdVJYQ1FoNzJLaEZMLVU3WC1wTHlTRjVQVFB6ZG5iWlFRM2hR?oc=5",
+          "date": "2026-12-18T13:28:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0652bc860be675a19efd",
+      "titre": "\"Le risque de récidive est majeur\" : Au procès du meurtre de la jeune Vanesa, la perpétuité assortie de 30 ans de sûreté requise contre Romain Chevrel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T13:26:01.000Z",
+      "premiereReference": "2026-12-18T13:26:01.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Le risque de récidive est majeur\" : Au procès du meurtre de la jeune Vanesa, la perpétuité assortie de 30 ans de sûreté requise contre Romain Chevrel",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPU2ZqY1BCcjYyNXo2OE04TTJwdXNIU3lSR0tGWTV5cVh2U2lLMWNtaWRLWDQwZ1RGMDV3OFAwNE5mVVdaeGMxd1MzczlEZGRRbk5BTHRQMnNmRjhmQUpZZzEzc3A5cGZGTXhYbjE3aEhvRFZ2cldoYnNDRzYwVk9LY0dMd2poajdxUEJ3RDBvYzNXUXNmR0h1a3lEMExBTmJRNldPOUE1aEx4OUZSZFpLTnJ4bHdCVkxtVUJlcTBxMmZoZDVZWkVkM0g1dHdCWTIxdlU5Zkc5TURxYzUtSXpNUlJWRlNXbmxWSDFwd3Q4UVROQ3FodUFkRTVoTXdOZkQzbHpIaG1OaE50Y2Z4bWFPX0YybVI0Q21UTnRlaTR5X2VqanZveG5tUGI4Y1BiN3JYOXlYeHh2a3lkV25aWE1CZVc1WVBlUHMtcV85dzVPQmI0NmFOREE?oc=5",
+          "date": "2026-12-18T13:26:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-f597163ccbb7b694a992",
+      "titre": "Assises Bruxelles - La défense demande que Barbara Mallet, coupable de matricide, ne soit pas emprisonnée",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T13:24:00.000Z",
+      "premiereReference": "2026-12-18T13:24:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assises Bruxelles - La défense demande que Barbara Mallet, coupable de matricide, ne soit pas emprisonnée",
+          "source": "La Libre.be",
+          "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNV2I1RkIydUtjSjlfbUwtNGQzZzdlU0FiQXM1Sy1WYjhuRGFCTWVkcmxOUDJEaWpQaXc1a2JndG9oTUd1YVZfTWVLZENPeFk2dnYtekFhXzVNRjJfWTVYaXZLQjQ0YU1UYUIwQk51aXFqaHh4enFJanJjRFFfak9hX3ZLVmI0U0V4ckhFU1N0WUctel9vS1VUVnFfQ0tYaUJ2aUFuRWxZYUQ0WjBJeEpZcG9HNGtsTFZ6aEJPUGxpdU5OdWEtV3Z6d2NzUlVERGNncDhnWFRpdWNudmZLTUpRVnZZNTJJdFBMZnJPenN5NTBSa3lsdE9DN19jU3ZiWGx4aW0tT3JiZENMMmc3aThF?oc=5",
+          "date": "2026-12-18T13:24:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-6c34a2706ff5211b2787",
       "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-18T13:05:02.000Z",
       "premiereReference": "2026-12-18T13:05:02.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -254,7 +584,7 @@
       "medias": 3,
       "derniereReference": "2026-12-18T12:59:31.000Z",
       "premiereReference": "2026-12-18T12:00:00.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -287,13 +617,40 @@
       ]
     },
     {
+      "id": "piste-1edaf622c13edf2eae7d",
+      "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-18T12:47:00.000Z",
+      "premiereReference": "2026-12-18T12:45:48.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
+          "source": "DHnet",
+          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSUZZTG5JbVp3b0xSMHRGWWpYRkd5bEZFWk1feE1oZGEzcmlORVRfRHFKblNKQlBabDE4OUh5aU1SUVI4WnF2Sl92ZENHMkY2UDRTdHFiZHQ2dk9QRDRHOUhka1hKTllscl9TeldFOEFUMjZsVFVjbDBHSnF6enhwOFlCMHNaeVlta1NWQjk1V2w4N1BVQnEzb094YmhKM2ZsTUFkOFIwV3ZCZkNuOWpGQjJEYk9VNGVVY1Jpa2NNYjJTeXZBcVVFb21EYnVnYTFueFdiMG9oM0ZHQjN0ci1HRmk5b0Itd2Fzb2tmck1yaEVqRmlIUGxORjdvRnhMcVNTRWhwY21SMDZMcl9ReUNtTHJzVmt3WTZLYzhCZnV3SG5oMXZXTlhqaGhRUkdwV2pGdUFV?oc=5",
+          "date": "2026-12-18T12:47:00.000Z"
+        },
+        {
+          "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
+          "source": "France 24",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXVyOEFVcWRneVJycG1jekxKcUUtV2VVTWt0a1ZLM0IxR0RHajB4YXhRQ2NROVA1WE5oQ0VLNlFfLS04LUxGRTFoWWl6SFhUVERfLVNmUURnMWp4VWRNa0pVeGF0TDhpNWI2dExkZ282MVVneXdXcFA5RE5RUlp2S0QxWHhlMVVHRWMxNHFpamFqQ05WN0NrejNVVkgxTlRvU2pDaWQ3RnBncjFVZHduRkNWZVVfNDF4bnMwcU9lSUk2LVdUQ2lLMnZ1MW5aWjVvc2FKVlo3NGQ?oc=5",
+          "date": "2026-12-18T12:45:48.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-95f337a1c09e6fcd5601",
       "titre": "« Je resterai à ma place » : deux mois après sa condamnation à dix ans de prison pour une bagarre mortelle à Fougères, il est libéré",
       "rapprochement": "titre exact",
       "medias": 2,
       "derniereReference": "2026-12-18T12:42:00.000Z",
       "premiereReference": "2026-12-18T11:41:53.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -362,46 +719,13 @@
       ]
     },
     {
-      "id": "piste-1daa431035f41b6f38a2",
-      "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 1,
-      "derniereReference": "2026-12-18T12:00:00.000Z",
-      "premiereReference": "2026-12-16T08:04:20.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWEJCbWVDTTVoV1RYQ2tGdTNlNTVQRFdXSUpVMkRJaHB4eGlTNVNJQ2swLWdZSGJkc0lRRHc5b3hJblV4cWQ2aTV6VVdSYVNBSzFLQUdEN1g1ZjZJT1lFaVVjejI0YWF0WmRvaEk1MXhwZlNXUXM4YzZWdjJnakJ6bzZXaHp1SlF5M0FtSWlJWFZOTkhWNHFZcDJwdWxvajA0bzVTVlBYQU5hR2xCRDlJcl81NjFzMVlvVDZjR0ctZTJMRWM4UnJxbVh0U21tX05iMWpJVzNBbFJyQkZETjdnaU9JYmRyeDRGdS1nWC1RNks2alJBT1NqM0ZYQTR5YV9tZUZjTHMwZw?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la quatrième journée du procès d’assises de Romain Chevrel",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUZiUm1EZjEzNWJVaUpFdE1kRkVCbUlpZnFQZzQ0eHhBQVZGMDV3WGxUdDhramVOTDlMeGpmXzNld2dybUpoc0ZJNzBHZGxvSHZWRTQ4dUFYLXRjeDJ6TW10M0tNSEI2YjJkT2h0QzhwVFRpanZfaFlXbDZ4aHowbFlUNG81VHF0dkVKM2wtZ29rUGFhMFA3S0toZkpzTl9ubmZLbks4SFk4MmlSU0JLNTlDakgyLTZ5aUxJUXZaZF9IUQ?oc=5",
-          "date": "2026-12-17T08:18:39.000Z"
-        },
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la troisième journée du procès de Romain Chevrel",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVF9ieUk0WmNXYXRmSlFHS0ZXQ3Bzb24tcjFxdDJnN0ozNF8wc2FRUW5mT1JrdHNKUXNTcTRFd1dTSGFPVGRUWWFBM1ZMZG5rOVFCQkozdDNHemNrT3p5cWlUdUxZcUtsLUIxSUlfd1BKdjMtd2haQ1lfU216YVdNX2o4SExKQ2xTVjBkd0lvbEcwMzd4cm5JWTVyTUZwRXhSTVJRRjVfYnhrZlBOamE3RDE4TGlKdV9MX0ExLWg5SzFfaVdiYTM3N2lGcTlnZ1hHV2xyZHVpeXFtNEhEMGtFSU94SUZZX3Z1VWFNWDl2NkhsTmdkb2VtSmh2eWVpdF94S1A0Ym5vblVMc0puZnhjTWc3cFljRFE?oc=5",
-          "date": "2026-12-16T08:04:20.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-a3c1d5f9a5e8bfe61e19",
       "titre": "Assises de Bruxelles: Barbara Mallet reconnue coupable du meurtre de sa mère, Claudine Parissis, à Etterbeek",
       "rapprochement": "similarité de titres, à confirmer",
       "medias": 3,
       "derniereReference": "2026-12-18T12:00:00.000Z",
       "premiereReference": "2026-12-18T07:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -470,13 +794,34 @@
       ]
     },
     {
+      "id": "piste-6293893f60954f1ad909",
+      "titre": "Procès de la Duchère : Le principal accusé condamné à une peine de 30 ans de réclusion criminelle",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-18T11:27:18.000Z",
+      "premiereReference": "2026-12-18T11:27:18.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Procès de la Duchère : Le principal accusé condamné à une peine de 30 ans de réclusion criminelle",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPejhad3FqOG1McG83d2ZKa1V6S21PNFdKVURNWGNTYzNRTWNkVnFnRE9HTDN0Q0ZfSW1WX1F5R2kwTHl5Qk5HVjd5SVMxX05MZWtXTDU4ZVVac2pGVTJJelJicEo5dXFlWHVweHJDOUZkX1gzRmdwSUN2aVJCcnhyUERxVW5IRFRINHdhQmJvM005akQ4aU8zX0ZQMlpUNmUxN2ZISlVxYnkxZkFsWXF4RzROOVpqMGZOcU9GY1pvTldSNTdBaG1WdVVRUEQzOVZ2RzUwbkYyczVsVFpOLXlPMzFGRHpEY3pwNG9lMDR3bVZRU3ZtSWlDNlNaVWdZWHRuNVg1cVFUcnNTWnBVVmJkWEVrWTcxOF9VQTd1YmJnNVBILVVt?oc=5",
+          "date": "2026-12-18T11:27:18.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-190d81563132fda0d8b1",
       "titre": "Malik, poignardé à mort près de Bléré : \"Le vrai problème, c’est la violence, c’est ancré en moi\", affirme l’accusé",
       "rapprochement": "similarité de titres, à confirmer",
       "medias": 1,
       "derniereReference": "2026-12-18T11:24:03.000Z",
       "premiereReference": "2026-12-16T21:12:01.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -503,7 +848,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T10:58:01.000Z",
       "premiereReference": "2026-12-18T10:58:01.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -524,7 +869,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T10:33:27.000Z",
       "premiereReference": "2026-12-18T10:33:27.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -545,7 +890,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T10:15:00.000Z",
       "premiereReference": "2026-12-18T10:15:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -688,27 +1033,6 @@
           "source": "7sur7.be",
           "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUxMWkxwNk5TTlhFTUdxV3VHbDNkR29SVktZejJIY2czcmI5Smt4UmYydnY4aXFpT0xpeHpkT2IyTlFsUnEwMXhpQUNBMDNENkROa3Q5anV0VncyZlJDbWk4c1E0YzNVYW9mREV3SWN3clRWYjRwRVA0QzFNT2hfVGdScWJjZUp2RmNQYmlRX1g0eHpYbmNUc2pTb096WnRXbDZHY1NSMWZYN08xSXgzZmMwVEFPWTE4aVZDai1vRkFodzRfZHc?oc=5",
           "date": "2026-12-17T20:49:25.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-468186461322509ddaaa",
-      "titre": "Ingénieur dans l’armement, il est accusé d’avoir tenté de tuer son locataire à coups de couteau",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-17T20:25:46.000Z",
-      "premiereReference": "2026-12-17T20:25:46.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Ingénieur dans l’armement, il est accusé d’avoir tenté de tuer son locataire à coups de couteau",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT1ZWUDNWYU95Z0dMQmZaOFJPM3ZfdkRyQUtFbDgtOC1oRk96NU56ZzBPYkJkTWFRNDVsT2NCTTlwbHRnaXNIcDR5d3RNRUVPVmM4QWtERTljb25VN3doMTJfZ3VqQ1Z2YjNRWHVTRUhRbmIzelA3bUVQTDhpNUZKUng4aFN6VVYxVEFWRkU2T080QU9CM1ZMYXhILVk1X3lHd3lrNk91N3J6UDFYM0wyUU9KWnRxaFE4TFFyclYwbzIxdWt5SW03c1poVUxQTHVZYjdxbExGZHJPQlpYX2E1QW82M3NISHBaaUI3cHQxaEFJc215MWZOSVln?oc=5",
-          "date": "2026-12-17T20:25:46.000Z"
         }
       ]
     },
