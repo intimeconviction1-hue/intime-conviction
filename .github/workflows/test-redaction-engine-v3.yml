@@ -1,0 +1,55 @@
+name: Essai rédaction local (données fictives)
+on:
+  push:
+    branches: [test/redaction-engine-v3]
+    paths: ['.github/workflows/test-redaction-engine-v3.yml']
+permissions: {}
+concurrency:
+  group: essai-redaction-v3
+  cancel-in-progress: true
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+    steps:
+      - name: Installer le moteur CPU sans API de génération
+        run: |
+          python -m venv "$RUNNER_TEMP/ic-model"
+          "$RUNNER_TEMP/ic-model/bin/python" -m pip install --disable-pip-version-check --quiet --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
+          "$RUNNER_TEMP/ic-model/bin/python" -m pip install --disable-pip-version-check --quiet transformers==4.56.2 safetensors==0.6.2
+      - name: Tester Qwen sur un cas entièrement fictif
+        run: |
+          "$RUNNER_TEMP/ic-model/bin/python" - <<'PY'
+          import json, time, torch
+          from transformers import AutoTokenizer, AutoModelForCausalLM
+          model_id = "Qwen/Qwen2.5-1.5B-Instruct"
+          started = time.monotonic()
+          torch.set_num_threads(4)
+          tokenizer = AutoTokenizer.from_pretrained(model_id, trust_remote_code=False)
+          model = AutoModelForCausalLM.from_pretrained(model_id, trust_remote_code=False, use_safetensors=True, torch_dtype=torch.float32)
+          model.eval()
+          print("MODELE_CHARGE", round(time.monotonic()-started, 1), flush=True)
+          messages = [
+              {"role":"system","content":"Tu es un rédacteur judiciaire français. Ne rédige que depuis les faits fournis. Le cas est fictif. N'invente aucun fait, nom, citation, peine ni présence à une audience. Respecte la présomption d'innocence. Réponds uniquement en JSON valide, sans bloc Markdown."},
+              {"role":"user","content":"Dossier fictif : la cour d’assises de Montfleur (ville imaginaire) doit examiner en appel une affaire de vol avec arme le 12 janvier 2027, selon un rôle fictif. Aucun verdict connu. L’accusé conteste les accusations. Écris un titre, un chapô et deux paragraphes courts, sans inventer d’élément. Schéma exact : {\"titre\":\"...\",\"extrait\":\"...\",\"paragraphes\":[\"...\",\"...\"]}."}
+          ]
+          inputs = tokenizer.apply_chat_template(messages, add_generation_prompt=True, tokenize=True, return_tensors="pt")
+          begin = time.monotonic()
+          with torch.inference_mode():
+              tokens = model.generate(inputs, max_new_tokens=280, do_sample=False, pad_token_id=tokenizer.eos_token_id)
+          raw = tokenizer.decode(tokens[0, inputs.shape[1]:], skip_special_tokens=True).strip()
+          print("DUREE_GENERATION", round(time.monotonic()-begin, 1), flush=True)
+          print("SORTIE_FICTIVE", raw, flush=True)
+          try:
+              result = json.loads(raw)
+          except json.JSONDecodeError:
+              raise SystemExit("ECHEC_JSON_STRICT")
+          assert set(result) == {"titre","extrait","paragraphes"}, "SCHEMA_INCORRECT"
+          assert all(isinstance(result[k],str) and result[k].strip() for k in ("titre","extrait")), "CHAMPS_VIDES"
+          assert isinstance(result["paragraphes"],list) and len(result["paragraphes"]) == 2 and all(isinstance(x,str) and x.strip() for x in result["paragraphes"]), "PARAGRAPHES_INVALIDES"
+          print("STRUCTURE_JSON_OK ; VERIFICATION_EDITORIALE_INDEPENDANTE_OBLIGATOIRE ; PUBLICATION_INTERDITE")
+          PY
