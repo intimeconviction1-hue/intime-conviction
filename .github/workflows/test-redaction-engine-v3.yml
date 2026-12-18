@@ -9,7 +9,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   essai:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
       HF_HUB_DISABLE_TELEMETRY: '1'
@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Installer le moteur CPU sans API de génération
         run: |
-          python -m venv "$RUNNER_TEMP/ic-model"
+          python3 -m venv "$RUNNER_TEMP/ic-model"
           "$RUNNER_TEMP/ic-model/bin/python" -m pip install --disable-pip-version-check --quiet --index-url https://download.pytorch.org/whl/cpu torch==2.8.0
           "$RUNNER_TEMP/ic-model/bin/python" -m pip install --disable-pip-version-check --quiet transformers==4.56.2 safetensors==0.6.2
       - name: Tester Qwen sur un cas entièrement fictif
