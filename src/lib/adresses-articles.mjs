@@ -9,6 +9,7 @@
 // minuscule, résumé amputé de sa première lettre, accord fautif, reste de
 // mise en page « publicité » ou « Plus »), sinon la première parue.
 export const REDIRECTIONS_EDITORIALES = Object.freeze({
+  '/poitiers-jaylann-enfant-deces-assises-decembre-2026/12/2026/': '/poitiers-jaylann-verdict-decembre-2026/12/2026/',
   '/agen-aiguillon-bebe-deces-assises-decembre-2026/12/2026/': '/agen-verdict-acquittement-decembre-2026/12/2026/',
   '/dordogne-dimitri-camey-ouverture-assises/11/2026/': '/dimitri-camey-perigueux-photo-radar-preuves/11/2026/',
   '/narbonne-la-double-comptabilite-a-la-barre-du-proces-de-la-maison-rieux-2/12/2009/': '/narbonne-la-double-comptabilite-a-la-barre-du-proces-de-la-maison-rieux/12/2009/',
