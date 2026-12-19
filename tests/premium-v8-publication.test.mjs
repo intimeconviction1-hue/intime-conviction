@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {generateKeyPairSync} from 'node:crypto';
+import {mkdtempSync,mkdirSync,writeFileSync,readFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve,relative} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {verifier,empreinteBlob,MANIFESTE} from '../scripts/verifier-lot-v8.mjs';
+import {signer} from '../scripts/signature-v8.mjs';
+import {empreinte,CRITERES} from '../scripts/premium-v8.mjs';
+import {chargerCharte} from '../scripts/charte-historique-v8.mjs';
+
+const key=generateKeyPairSync('ed25519'),priv=key.privateKey.export({format:'pem',type:'pkcs8'}),pub=key.publicKey.export({format:'der',type:'spki'}).toString('base64');
+const article={titre:'Titre fictif',extrait:'Chapô fictif',html:'<p>Fait fictif</p>',slug:'test',date:'2026-12-19',image:'test.webp'};
+const p='2026/test.json';
+function scenario(t) {
+ const base=resolve(tmpdir()),repo=mkdtempSync(join(base,'ic-v8-test-'));
+ t.after(()=>{const rel=relative(base,repo);if(/^ic-v8-test-[^\\/]+$/.test(rel))rmSync(repo,{recursive:true,force:true});});
+ const git=(...args)=>execFileSync('git',['-C',repo,...args],{stdio:['ignore','pipe','pipe']}).toString().trim();
+ git('init','-q');git('config','user.email','test@example.org');git('config','user.name','Test fictif');
+ const write=(path,data)=>writeFileSync(join(repo,path),data);
+ const commit=()=>{git('add','.');git('commit','-qm','test');return git('rev-parse','HEAD');};
+ mkdirSync(join(repo,'articles','2026'),{recursive:true});mkdirSync(join(repo,'redaction'));
+ write('redaction/charte-ecriture-judiciaire.md','# Charte fictive\nLes six filiations stylistiques\n');
+ write('articles/2026/ancien.json',JSON.stringify({...article,slug:'ancien'}));
+ const baseline=commit();
+ write('articles/'+p,JSON.stringify(article));commit();
+ const fiche={version:8,empreinte:empreinte(article),empreinteBlob:empreinteBlob(readFileSync(join(repo,'articles',p))),validateur:'Relecteur fictif',controles:Object.fromEntries(['sourcesDirectes','faitsEtCitationsVerifies','presomptionRespectee','absenceDoublon','photoValidee','presenceAudienceHonnete'].map(k=>[k,true])),sources:['https://example.org/source'],notes:Object.fromEntries(Object.entries(CRITERES).map(([k,points])=>[k,{points,justification:'Test fictif'}])),charteHistorique:{empreinte:chargerCharte(repo).empreinte,controles:Array.from({length:10},()=>({conforme:true,justification:'Test fictif'})),filiations:'Test fictif'}};
+ const signerLot=(lot={[p]:fiche},secret=priv)=>{let b=Buffer.from(JSON.stringify(lot));write(MANIFESTE,b);write(MANIFESTE+'.sig',signer(b,secret)+'\n');commit();};
+ const check=(cle=pub,ref=baseline)=>verifier(repo,ref,join(repo,MANIFESTE),cle);
+ return {write,commit,fiche,signerLot,check};
+}
+test('nouvel article signe avec couverture, blob et charte exacts',t=>{const s=scenario(t);s.signerLot();assert.equal(s.check(),1);});
+test('signature/manifeste absents : refus',t=>{const s=scenario(t);assert.throws(()=>s.check());});
+test('cle absente et cle etrangere : refus',t=>{const s=scenario(t);s.signerLot();assert.throws(()=>s.check(''));const k=generateKeyPairSync('ed25519').publicKey.export({format:'der',type:'spki'}).toString('base64');assert.throws(()=>s.check(k));});
+test('manifest modifie dans un commit sans nouvelle signature : refus',t=>{const s=scenario(t);s.signerLot();s.write(MANIFESTE,'{}');s.commit();assert.throws(()=>s.check(),/Signature/);});
+test('couverture incomplete ou surnumeraire : refus',t=>{const s=scenario(t);s.signerLot({});assert.throws(()=>s.check(),/incomplet/);s.signerLot({[p]:s.fiche,'2026/ancien.json':s.fiche});assert.throws(()=>s.check(),/surnum/);});
+test('article modifie y compris seulement la photo : refus',t=>{const s=scenario(t);s.signerLot();s.write('articles/'+p,JSON.stringify({...article,image:'autre.webp'}));s.commit();assert.throws(()=>s.check(),/Blob/);});
+test('article historique modifie et antidate : refuse sans fiche',t=>{const s=scenario(t);s.signerLot();s.write('articles/2026/ancien.json',JSON.stringify({...article,date:'2001-01-01'}));s.commit();assert.throws(()=>s.check(),/couverture|incomplet/);});
+test('controle faux ou score insuffisant : refus',t=>{const s=scenario(t);s.fiche.controles.photoValidee=false;s.signerLot();assert.throws(()=>s.check(),/photoValidee/);s.fiche.controles.photoValidee=true;s.fiche.notes.exactitude.points=0;s.fiche.notes.style.points=0;s.signerLot();assert.throws(()=>s.check(),/Seuil/);});
+test('charte ou attestation historique modifiee : refus',t=>{const s=scenario(t);s.signerLot();s.write('redaction/charte-ecriture-judiciaire.md','Les six filiations stylistiques\nNouvelle version');s.commit();assert.throws(()=>s.check(),/Charte/);});
+test('fichier de travail modifie hors commit : refus',t=>{const s=scenario(t);s.signerLot();s.write('articles/'+p,'{}');assert.throws(()=>s.check(),/hors commit/);});
+test('reference non valide : refus',t=>{const s=scenario(t);s.signerLot();assert.throws(()=>s.check(pub,'main'));});
