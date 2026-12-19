@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "titre": "Un ingénieur ayant travaillé sur le Charles-de-Gaulle condamné pour tentative de meurtre",
+      "source": "Actu.fr",
+      "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3RYd3RDT25PMklVYmdIUERwdU5tSUhDN25wbHo2aEFzWU9aMzJkYXU0bXJrcnBnejM3TUxOS2JkLW9tNjV0ZHFjQTlTTDc3bkN2MGJhMDl2aW1ra0JKUndDRDI4QUoxTGtDWmNmUWs1dEtPTE9oTFJjNjZwRGFKV3RKSEpsZjV0SzJ2S1EzYVdnbm11TEVnZVpUNUMzT2U3YnBpNkVYU1NrWGdXZE9OVk9INXVFeFdHWDRRRlZ3WUlYUW1meWtlSjFjWQ?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T08:00:02.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Viol en réunion d’une jeune Deux-Sévrienne en région parisienne : deux hommes écopent de 3 et 10 ans de prison",
       "source": "Ouest-France",
       "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTVBhUGk5TEtaX09HQjB1LVhDU3NlVTNtTGxMYnFIaGVPZU1Wd3c2SlpJMHZsVzhEVFYzMVBOX180LTJHNHNuRm5JUHUtd3N4aHZGa1pUV0hpVm01cVJwNlhkc1ZmalpMMWJDUDV2OElUZm9TZVlkc3NWSTh0TVpVN1ltSjZ5bjBQcHM4VmlDRmRxY1NPS2lhd2NabHlZclBFb3VZbGZIMHBWQ05VNW5YZG9zN3lPTjNOOVNWczBKTnREbnZ5TEhENTFtM1Fra1lQRkc1cFU3WTcxSG9yZGRGRjhUNlV1aXpYVWE1VDlKU05qaUJUR3IweVFEOF9rd1ROem9mOGJPd0tGV2E4bjhocVhXOWxfdVVEUGFKZHVB?oc=5",
@@ -2031,6 +2041,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-19T18:45:24.999Z",
-  "importeLe": "2026-12-19T18:45:24.999Z"
+  "releveLe": "2026-12-19T22:30:10.603Z",
+  "importeLe": "2026-12-19T22:30:10.603Z"
 }

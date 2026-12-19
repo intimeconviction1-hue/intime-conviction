@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-19T18:45:24.999Z",
+  "releveLe": "2026-12-19T22:30:10.603Z",
   "reference": "2026-12-19",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -89,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T11:41:12.000Z",
       "premiereReference": "2026-12-19T11:41:12.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -187,6 +187,27 @@
           "source": "Hassan KOHEN",
           "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
           "date": "2026-12-19T08:19:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2cf134add8d5aad1748c",
+      "titre": "Un ingénieur ayant travaillé sur le Charles-de-Gaulle condamné pour tentative de meurtre",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T08:00:02.000Z",
+      "premiereReference": "2026-12-19T08:00:02.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Un ingénieur ayant travaillé sur le Charles-de-Gaulle condamné pour tentative de meurtre",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3RYd3RDT25PMklVYmdIUERwdU5tSUhDN25wbHo2aEFzWU9aMzJkYXU0bXJrcnBnejM3TUxOS2JkLW9tNjV0ZHFjQTlTTDc3bkN2MGJhMDl2aW1ra0JKUndDRDI4QUoxTGtDWmNmUWs1dEtPTE9oTFJjNjZwRGFKV3RKSEpsZjV0SzJ2S1EzYVdnbm11TEVnZVpUNUMzT2U3YnBpNkVYU1NrWGdXZE9OVk9INXVFeFdHWDRRRlZ3WUlYUW1meWtlSjFjWQ?oc=5",
+          "date": "2026-12-19T08:00:02.000Z"
         }
       ]
     },
