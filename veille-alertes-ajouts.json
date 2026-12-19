@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "titre": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
+      "source": "Hassan KOHEN",
+      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T08:19:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "\"J'ai une personnalité antisociale\" : qui est Hugo Delpérié, condamné pour le meurtre de Laure Feuillet ?",
+      "source": "Actu.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM3hVa183S0hud3hBVERZanREaGhqYkdzVDRvX1lpQzEwTlpuLUxlWFkzNHJjMllyN2drYUJtaUhETk5HQk9sYV9WLXBTMGo4WmxDUTJsT0pOUmd3VVpRTW95aFlmVU9Jb1BkYVFYYVV3UHlvTFdPODFqdTctTWRRQ09KWERMYmg4dE9tQkRJZkFDTjd5dmRRc0dNLUxpLWpNM3p4QlJOVnJEZFY0V3BsZW5pM0FmckxrQlpTb1JlQWhEdEtnTGRJSUYzR1N0WVNBSE1JamQ4bjl2cVVQWFpMbDR4R0tFQQ?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T07:56:01.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre de Thomas à Crépol : la justice valide la circonstance aggravante de racisme anti-Blancs contre les onze accusés",
+      "source": "Epoch Times",
+      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYmdGMlpuY3NXcHo4cEpwT1hIeU9ORXlCN2Jlei1sdkNoeDlaSGhqWTd5QjJfYjY4dkhYU1ZrOXBMczdhc1BBY2EyemdhcWYzeHNXSjBaN1N3cklRMEUwa3NFZlVzNTFfMVVfajAxcUowcjZEMVhQRDluMW9tRThxSWJJcXJiUm9pUGtNS1RHOHpYZTBWMGdZWUlSYjRsMC1CVXZFeGc2ajFHYno5NDdpTkFBMlNhdGhJN1pscTlFZ3RFZ2NmMkZMZXZ6cjh0U1d2WFUyVDc5Zmh6Y1JvOUZVRF84c1hxTnVjcW96eXBR?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T07:47:31.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Assises du Calvados : la perpétuité prononcée pour le meurtre de Laure Feuillet à Lisieux",
+      "source": "Seven Radio",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTc2OTBDR3pIOUZId3lKV0JjczlyeDVWSExPaVFHX0VsYjFEOUdZekhDX0p0LXJVeHlxZEREX05tc1o0Z0txRjdVNHlubkRnWW1rRFZlX1IwOEU0LVUxMC1CREZvdjEtck5SODdRTmtoc1ZqMWRRMkhpVUtlc0QzWUxtSXMwb2JJTHYySW9yaTJnRzBlZm5QakQwUWNmd0ZNYjJUcFo3azljRUNlcEV3S3pReU5QbmFEWmt5Q1V3?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T06:17:13.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
+      "source": "Le Progrès",
+      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUctTWFzNzZCYlBPUzZDS000M1AzOTg0V0RRVzFXTlFkbDgtc1BELXJITWQxYktINVd1QUxkcGk3SzJrTmU4TWpWem13VFZzMEgxa1VmcC1EZjFzdU1QSG5pOHZNV2VtTFJ6RlpKa0hVVTljWDNabGhTZ0pDNUhaeExjVF83YWRab1g1NjkyLUJJNjNNaU41MHRlaGw1X0VCNkVHTThZS3p4ZmQ1eTNCUXd2WHBvY3dGc0xPZ1JFRzJPQkRla1piNkFxTnh4anhoQ280eGhaTktuNjF4dVlYTlRFM3kxdw?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T06:05:07.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+      "source": "Le Monde.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSlVhYXVXR3FUWUgxV014Q0hfU2h4Ull0SHhEY1ZzdUZubm1acXJVbXkwM1p0aV9xb0F0WV9NOTRveWJ2YkF4VDI1eUQxc1RobWV3eFg5Ung4c1hHVkoxM3NZLW9OaFRVeE1CUVBKQXZHT2RXYXlUV2pyLUVBNUlCM2lIOVE1UDYtemR3N1AtMXBNVXhZX0hkTDdhX0I5eDZEOW5EQVlpek5xVnRoRzVTOXVEMl9ZemJkbXRaSG5WN1lIU1ZNRDVxVEpyMEI4bE5hNHNRc2doRW1rVy1XM3NMeHFCeU85RGozby1CdGdpampIbXhHREhIMDZucDlLMUE?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T04:45:02.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
       "source": "maville.com",
       "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU01UkJMbGNUdE14b1BpdGRsM25ibkhYRG02NWVjSGhlYmhWaENlcGlEM3huTHFpdGRyS1I0NFRXXzZGczFLb216ODdkazFVRTh1STVZRkhjcUpxMkJoLWZTNWs0enc2MXhodjBnTl9XNGZ6ZThqcUNSN0Q3TE9lSTZxWE1kakJINmM5RG05S0tZTVZmY1l0ZDVVLWR6WmpfcnViSnZhVUJlRGtDSHMzbEFjZGRxV1NaLWM4elh6Y1luN2V3dXNDYlB1eGNjUWZsdDBaNzlYSTZDRUVSRFpWQU5VMllEUzRYS0x6emdNUDlwWmlxXzlyX2JQc0lFdw?oc=5",
@@ -1901,6 +1961,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-19T02:35:40.002Z",
-  "importeLe": "2026-12-19T02:35:40.002Z"
+  "releveLe": "2026-12-19T08:29:57.982Z",
+  "importeLe": "2026-12-19T08:29:57.982Z"
 }

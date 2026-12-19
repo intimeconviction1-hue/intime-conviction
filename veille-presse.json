@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-19T02:35:40.002Z",
+  "releveLe": "2026-12-19T08:29:57.982Z",
   "reference": "2026-12-19",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,302 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 6,
   "affaires": [
+    {
+      "id": "piste-d4c262e2befe57a46c4d",
+      "titre": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T08:19:00.000Z",
+      "premiereReference": "2026-12-19T08:19:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
+          "date": "2026-12-19T08:19:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2d7ba90105529462be96",
+      "titre": "\"Au moins, les femmes qu'il aurait connues sont tranquilles\" : Hugo Delpérié condamné à perpétuité pour le féminicide de Laure Feuillet",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-19T07:56:01.000Z",
+      "premiereReference": "2026-12-17T20:06:10.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"J'ai une personnalité antisociale\" : qui est Hugo Delpérié, condamné pour le meurtre de Laure Feuillet ?",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM3hVa183S0hud3hBVERZanREaGhqYkdzVDRvX1lpQzEwTlpuLUxlWFkzNHJjMllyN2drYUJtaUhETk5HQk9sYV9WLXBTMGo4WmxDUTJsT0pOUmd3VVpRTW95aFlmVU9Jb1BkYVFYYVV3UHlvTFdPODFqdTctTWRRQ09KWERMYmg4dE9tQkRJZkFDTjd5dmRRc0dNLUxpLWpNM3p4QlJOVnJEZFY0V3BsZW5pM0FmckxrQlpTb1JlQWhEdEtnTGRJSUYzR1N0WVNBSE1JamQ4bjl2cVVQWFpMbDR4R0tFQQ?oc=5",
+          "date": "2026-12-19T07:56:01.000Z"
+        },
+        {
+          "titre": "\"Au moins, les femmes qu'il aurait connues sont tranquilles\" : Hugo Delpérié condamné à perpétuité pour le féminicide de Laure Feuillet",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTmJrZ0FPOUhjVU5yZDR1cTJMaEdOeVlWdGprUnQ2UmxkcTV4dUF2N3JGaHJrU2llNFZPOHhfNG9PZ1BvYmMyaXBZVTQ5UkhLQXlBXzBPLTRTX1BSN3dkM2c5c0ZzODFjNi0weUpuRjd6M3JUYlRpMjYyUlBKYkROQTlvSXE1WWV0aU9XbXQzREZnRDJfY1lWWUlVUmUxdHpZMHNYbUdJdGx3Q3pCUEt3a1dONFZERHFXRDBncHdjYUpkNkZIQW93NnBQRzVmSHRXOVhvRUZ1Z256U1dlbnRtTkQtRzRlZEU0LW5fRWdhLWFEQVA2aURlS2lzVkpTME5zQ3VKVzJ0MldjSlgybGpNUUl5eU5PTkRqNllIUEtwMkd0cHVJc0VZajcwVXg5SFFZUEE?oc=5",
+          "date": "2026-12-17T20:06:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-fb18c58868ca9bd30caf",
+      "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 17,
+      "derniereReference": "2026-12-19T07:47:31.000Z",
+      "premiereReference": "2026-12-18T05:01:28.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
+          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
+          "date": "2026-11-15T11:56:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice valide la circonstance aggravante de racisme anti-Blancs contre les onze accusés",
+          "source": "Epoch Times",
+          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYmdGMlpuY3NXcHo4cEpwT1hIeU9ORXlCN2Jlei1sdkNoeDlaSGhqWTd5QjJfYjY4dkhYU1ZrOXBMczdhc1BBY2EyemdhcWYzeHNXSjBaN1N3cklRMEUwa3NFZlVzNTFfMVVfajAxcUowcjZEMVhQRDluMW9tRThxSWJJcXJiUm9pUGtNS1RHOHpYZTBWMGdZWUlSYjRsMC1CVXZFeGc2ajFHYno5NDdpTkFBMlNhdGhJN1pscTlFZ3RFZ2NmMkZMZXZ6cjh0U1d2WFUyVDc5Zmh6Y1JvOUZVRF84c1hxTnVjcW96eXBR?oc=5",
+          "date": "2026-12-19T07:47:31.000Z"
+        },
+        {
+          "titre": "Mort de Thomas Perotto à Crépol : ce que change la circonstance aggravante de racisme \"contre la race blanche\" confirmée par la justice",
+          "source": "RTL",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM3BMaERlVUZnbUtIMVRsMVY0U3dqZlZTbDh2bDhnMWN2aDctLWExRlFjM0d2RFdkSDczUmpOUTFqTFNYTkZiMkRfOHoxdDMwellCNzZMYUwySEdYOUtFNHc4NGxiRml2RVlpNjFVQURaSm5IVG1mR1k1Q1lldGFqNWxNTjFObnJXRmdNRlZXYTVPNTZlTk5aUUZab3VHdXo4cElGZWM2aTdTTWZ0U3JNYUw4SnhMRFJoaEQ1NllSU3dLSTBucVo3MlJqSllXbHM5ZXBpakJrb3l1enYtaUl3M1hUOEFnaHJRMWVFc3ZNbUN5NVppTEdlYWh3SU1JX2N2aU15VHRNNjNhNzRFUHhzR2tkeWNZUQ?oc=5",
+          "date": "2026-12-18T18:45:57.000Z"
+        },
+        {
+          "titre": "Affaire Thomas Perotto : la justice confirme le procès aux assises et reconnaît la circonstance aggravante de racisme",
+          "source": "VSD",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzN2T1Vad3ZrOVM2THhNTlZicHZvZ1FHV1FGc1pNbEVCNTFzdURwaERXbzNDM01ldGc0VXZuUFY5RVRTVXJ3NTA1UnYyRGZFVjM4TGw1VmIwTTBWTlhsT2x2d1M3a25RdHMteUY5OFcyeHZBVzlubHpKZEstRWF6aVpEMDRJVVhnYjB3UC1HbHdMUG5LZWxZZGlNaFFSN0tJQTlsdjdfVnJtRTJ5N1lHWkNLYXF5cUFhVHVJOUNiX29nSy1ib19aQng2YnVDMG52R1RiQQ?oc=5",
+          "date": "2026-12-18T17:02:46.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme anti-blanc",
+          "source": "Planet.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDlXLTA0MElXaUk1Vlg0QlNkMGtqMDZudkg2UnROeUF0b3p2LUJtOElYbFQ2Y2p4RUZXVy00Unh0RkJicHVJeExFb0hEeFBfUi1PQWdlQjFCTVpRZ1U3bzlmTDlRNTU0V3ZySjMtRkNRVGs1cHZrOGJ3N3FFZThUaDVaR1I1ZkhDZHgyMGFVSFVIQlpzZ09NTkRsanU1cE1kR0F3VzZ5N05MT09GUVBSLXA1eUJ3ckZ4SEkxemVtT2sxM1dSUU1raVg3R1JLTXpycFY4RA?oc=5",
+          "date": "2026-12-18T15:17:36.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme avant le procès",
+          "source": "TF1 Info",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdTBUajdENG5ZQVFnY2ppOEZqNkxhb2JMc3VtSTJhc19tc0IySHdJaERWa25fOFVZRjItTnpkdXVBX2JfOHR3SmwxR19xRWFsY2xSVHhubTVrNFN1T1lRQ2FpVUVuZURlZG01TzQ5QjhkdkU2dWI1SXQ3NmpBWVZ5cC14WGNLZ0g2clZnYWtMSC12bkJxbUZnQ0lTMXhpR2habUJBbjYwZjJJUHRxNWRnZnhBWkczcDJreG83Zk5hQWdKa1pKUEJ6YmxoYk5rdW9PSVBtZ1I5UklNT3FrMVg3bUhBODFLQzJkUUhuTXNDYw?oc=5",
+          "date": "2026-12-18T14:17:10.000Z"
+        },
+        {
+          "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
+          "source": "Notre Temps",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN3BMZ0pDSlI0VmRqeGF2T0tRZXNaMHgwRmc1eWVDQlMxREFFdVpOV3dVS3dfSElYcjB1MWtFMWwtMG9uTWMzN0lETmNNRnp4NFVFUmptWDFTSEFObEpIejFNRUh2cHAyREdlN1lNYWZKSElETXVuWmdrRVRsVjZVYTd1dWg4bE1fNkhoRXF1UGo5UWpRM2d0ZHdnRFRCSFZ5dGc4aEotd3lQWFktM1VUVXdYQTNBNlNYX1c4VFcwSHRDT3VRYmVwSS1GQjRXMnAxa0E?oc=5",
+          "date": "2026-12-18T12:21:07.000Z"
+        },
+        {
+          "titre": "Drame de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
+          "source": "Lyon Capitale",
+          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDhCRi0waWdtejdFTlpBWFdBV1hQUUhPRjNaakJBMUpseUs1d2kyQjNMaEE4VTFLelhHbHVYM1hkYUp4MC1hNERYV1habk1yTU16Z3Q3cGt1OXc0aDB1XzhBN0pGUUc5LWp5b1A2T1NSMXFFaDJvejJWYmhoVUFVT0JEdFdfb1cwSktLbGhYWm1qTDJNZ1BBWmNhM0lKbVhkRjRwYjdKM1kwZWx5aEhzVXQ2ZHhsTUlnTUtrajZCUThfbVVK?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
+          "source": "La Croix",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0V6cXpNZVFPdGFCT0J3ZnNJRWdLd3dXS0NXVV9CenY3UkxWMHdub1VfZmVrUldOeGh5eFZfdVdvOWl4SkN3a3pYUVlKMjliMHc2MWhRZFJlbS1oZXFuVHpvblhEcW5ZWVF2Y3E1bE13bkt4ZHdRNlZYcUd6dHQ0ZFN0YVpILXZGVVprRWJxdEdtN1djT1cxN2lnRWpuckZQSXhBTWxCMmRzUDVyWks4RE9oZC1qM2tOTzJwQjR4c1ZEZG41aWU1NHR1Rmg?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme",
+          "source": "franceinfo",
+          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOckNKRE1WWExPYmljSmhrWVpYS2VGdnJPWTFEMFdCeXhsTlc4bmtpeVREaDl1dmJyUmlHYk05REcxUExuYmJWUW52OUl0N19vOGNSSjlnckxrMnc1MXFXT2VtM3JYdmNHNDFHdWZUMTJpMmhrWWp5U1VIR0FKQnJ1VEhocXNHV1dzcFRXZGoxcEg5MG9Ka1BPdmhEb01wTTFReVRjY2ZhVUZkRU1QX1FpTzhTX2t3bm9JSy12QTNTQnNKdGRhU2ItY0dVZjNXMUVmMG51ai1VRjRPV01FZm9LUy1OUkd3YlpSWkttTHY2LXBpSGhvRzVtRjk0QmdlYzA?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice confirme la circonstance aggravante de racisme anti-blanc",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeGpmREpONTNEVzBCbXZ5al9GQURmME9JRWJFaUtFWkNQYjVLYXp3ZjU1dC1TbWhJaGRKcm1QOEZjWFlOWDdSMXh4S0RwZVlpVzU1YjlkRS0xZ2hmR1FGT1o0b0ZtQmF6LVNybWRsaGVpb3B5MjVoWG01OGhqM0o4d2l0dGRVNXZqQVlWT25sejZLVWdsaUZPVHN0aW51TVRjTlNXbnFNbUlmNnRTaG95amJsZ0dOTGUxR2pXV2xxZllMRzg2eFRIUXhaT1VjNEljejl4MWpQV0FqNWlsU3JfLWsycmJEQzA?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : La justice confirme le renvoi pour meurtre et la circonstance aggravante de racisme contre \"la race blanche et la nation française\"",
+          "source": "Jean-Marc Morandini",
+          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcDM1cHpzcTV4TXE2b0IwSVp6WnlaUG5sc2w3aGhqSjF4M0c5U1lKM1ZjNENNd2xRUUxuUnh2dTNKMTZRWFN6dkwzQmNaVmVYWHpSUXIxNUNUSzJPVGJGNkkyMnhiUXlXc2xCVjVjU1Jkc2hHZkY5YlR1TVdqUHpFT0I4a1BOaThwQ0VoM3FmdWRVTTlWeG5HWGkwaTBqVHZzaUl3NTJEbzdEYnNITzBOZkpmZGlIOTRNdlZWSXhZeW1IbzlyN0ZZMXdIa1dzdG42eTdfbmJ6a3BfMGk0amlOVzdSUzB5OFdoNURBdl81ZWdlNVVNcG5kV0JGY2lYWGtzT2lhOExyRWhCYmhhWjJCLW5GZ2hmSUF6UWdrbmtnLXoyN25LYklxdDhyWmVsVE1BX1BMZQ?oc=5",
+          "date": "2026-12-18T11:40:11.000Z"
+        },
+        {
+          "titre": "Mort de Thomas à Crépol : la justice confirme un procès pour meurtre avec la circonstance aggravante de racisme anti-Blancs",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUGRaSmMzOHZFeWZmVUpwdEs4c2lOaWdqMXBtbG1oM3p4Yjl3N2dvUW9EbHFNekl5RGNibnZHckZvSmJHa3puaXZ2MWJCY2tDVkd4b0tvUHJJYlcxQ0RKTW1hTVZlbEhmXzF1WEZkZkxlZHpWdTZ2c19nUFpyVjZFckxTQXJzN1l4Q0NBUGI0TVdEM21tQ3U3d2E5M013T2VNY1FfTlBqQXR4SEszM1owTTJUalJ1WHd0dzl0ak5aNEpzWHVaeUc1R1BDdlJwTWFmb0lra3NrQ3laYlR2ZFExTjZjTDFtSkdBRTJ3a2pGNUctdFlCNVZmMEhSZEMybmhqelkyZzEwN2Q?oc=5",
+          "date": "2026-12-18T10:36:49.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la justice confirme le procès aux assises et maintient le racisme anti-Blancs",
+          "source": "12actu.com",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONV9NcDJibWlQaksxOUVDd195clYwOE00RzhsMjlwMmkydWl1TkREc2J5cjhnUmhFdzNjMmhwZy13TV9UV1gzZlJSS1ZtbHBLZk1NamFjMkVFTkotS3VUMFNrWTBfc1FSUkZWLTg0UE5STFJnSVRidE9NMTlHUDlRaXE1OGlBN3oxc2s0QzBpaEF6YmVtOFZ6cmNLbTM5VFBiN3pRUndEWVk2X3ROelBrQmQwMUs1eGJFbHE1Um81Y2FDSFFxLWFTWnNTdHViS0dwRXFoZA?oc=5",
+          "date": "2026-12-18T10:25:08.000Z"
+        },
+        {
+          "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
+          "source": "tv5monde",
+          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEdkZ0FIUFFuQXBuYUZLT2xBRnhWR1ZYOEp3SkVkbTJOODJnTmFxNUhHamFLUEFmU2tXMjVuN3hJV29EX3dfQThnVWhfM2F5aWtITm1MTzJPREdpeldYamM5b1k0Zjg2X0ExRVpTakJXa2Nnd3hUN2EydEtXRktnQnI3eE4tX04wQjY5cXVJdmtVSThZMGV6Sm9iUDFrUmplc2FyREozRzg1REhrTjBlMnN0MWZQeklPOHg1NFpCTzFDTnRjWjl2UkF2UkZGcFFGQ3drWnJoMDhPQQ?oc=5",
+          "date": "2026-12-18T10:22:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas Perotto à Crépol : la cour d'appel confirme la circonstance aggravante de racisme",
+          "source": "Actu17",
+          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERucGpvNkhYTjBfS0dNUlNzdVZoRGxlSlpUUU9NcUZaV01xUmgyMUl4cXNiWnBMWXpFU09WbDRXb0dYeThtcFUyU1RVdzlXRUp1U2drQlR2aExuclZCeFdXT0k0MDJUY0gxbm1Eb3FIaUY1bEJOWUpOV3JKbFZtamcxRVpUY3hLaEFXODl6UXgzWTZPNi1CcXhDcGpqU0pBbjR4TGEwSWJMdW94aFBVem4xSHBpcm5lY296Y25kVm1GUV9USENn?oc=5",
+          "date": "2026-12-18T10:15:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
+          "source": "Le Télégramme",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQkNnNUcyWGh3dkF5MElJSlc5V3QzQnluREd1a3JNZFBGTzBxTHMtTTU0LWc1MTc1czNzQmhsTEFuX1hqMzM3Tnp0Z19vLTd4bF84bFA5T09TUlV0bllqRmZ3V25qTUt6RDRSeWpDVG5CVGQ4S1BpSGljSUhzU2E4ZU93alNHZGZJWlgxcllyMEpsN2V1U2c2TnpLR056Skxhc2FZb1RBeUU2dGxCa09IbENqLTVCakVCbzFhOTFqeDljTnQ2N04zc0FqVEdReFdmaUFud3Ixdw?oc=5",
+          "date": "2026-12-18T10:02:43.000Z"
+        },
+        {
+          "titre": "Meurtre de Thomas à Crépol : la cour d’appel se prononce ce vendredi sur la qualification de la circonstance aggravante de racisme anti-Blancs",
+          "source": "CNews",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3ZJRmdSSi1rLWFWcTRQZVFGZ2cxMXIza1VnMFNjZHYzS3A0TTlneUJQUEJuTTRHcTV6a2RXamZYNWRGZFc1dVZEdExjWjFrZTdDVnZkQUVjdzZCQnBjNHMwQVh3Y05reWs2T0RNN18ydnZ2aXBHNEV5bGRlcV9QVHk4RHFCTFNienNkMFV6RFVjNkRRYVZQY3hBUlgwOWxFRmgzdWs2cDctOEhrNFJRTEdDeFJfUQ?oc=5",
+          "date": "2026-12-18T05:01:28.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-29ed474224dccd290279",
+      "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 5,
+      "derniereReference": "2026-12-19T06:17:13.000Z",
+      "premiereReference": "2026-12-17T12:05:15.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assises du Calvados : la perpétuité prononcée pour le meurtre de Laure Feuillet à Lisieux",
+          "source": "Seven Radio",
+          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTc2OTBDR3pIOUZId3lKV0JjczlyeDVWSExPaVFHX0VsYjFEOUdZekhDX0p0LXJVeHlxZEREX05tc1o0Z0txRjdVNHlubkRnWW1rRFZlX1IwOEU0LVUxMC1CREZvdjEtck5SODdRTmtoc1ZqMWRRMkhpVUtlc0QzWUxtSXMwb2JJTHYySW9yaTJnRzBlZm5QakQwUWNmd0ZNYjJUcFo3azljRUNlcEV3S3pReU5QbmFEWmt5Q1V3?oc=5",
+          "date": "2026-12-19T06:17:13.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet : l’ex-conjoint de la bibliothécaire de Dozulé condamné à la réclusion criminelle à perpétuité",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb3ZBY0FWSEk5MF9PT2pSdU96bG9zRm14UVY5eV96Qk9HMUlDV01OOU5XTERqcWZ1RzlfN2Z1Tkd5QUhFNEl0UXZhazA1NjNFQ0ZrWmV6SlZHWjZVNjU2LVRhUUlSSHdTNmRWOE9BajNZclBIQjBXWUJ1Yk8ya1BSRXZCNjZlRmNPcm9BdjEzakk4eG1CVWZ1d1V1cDRXMnBiNlRkUXN5WFJfbUlQSm5SU2Izd2lldzA0QmRDdUZ2V3QtRjc2WUpPZ0xROFctSFNFNjVtUzhzcGZMQlBWUjJvWk82UGxETGVCVEJhS0p0Q0JJcEtDVV9JTC1VUHNqT2dLbHFfbWVTdW9GZXlxWE9CNl9NSQ?oc=5",
+          "date": "2026-12-17T20:09:00.000Z"
+        },
+        {
+          "titre": "VIDÉO. Meurtre de Laure Feuillet : retour sur les trois jours de procès d'un féminicide en Normandie",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNektYVDhZQk41RHpVZ2pmZzhMSTBIbUZUUXBqVTN5YkRVY1ZHSVlyd1VaOU1sNEs0UFpReVRzdlR6REQzcjZjcFk0aS1GX3l3cjVLTW5jTDQxTzE0OHpUcFRnZHlLaFBwdnJxdG53alo4NWtNV081RFppQ19wZWsyTjFyUW1Bd2o1Y2l3SEszNlRyYXpEMEMzVHR5U0M0eTR5YXJ2QndpcEZyZjBuQ1lWMUEtcGdrMFVOQWt0LTd1b0JPQ0R1M1Z3M3RMNVk1bTloWmlJUVBKVHRISkVtNmJmVlBEaGtQYmZYT0hKdl9FM1lCRUdnNGsyXzBJeE55TTZ1cnVTMEN4aDhfQQ?oc=5",
+          "date": "2026-12-17T19:53:49.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet : l’ex-conjoint de la bibliothécaire de Dozulé condamné à la réclusion criminelle à perpétuité",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZlEzNVRMT1pKcC1Zd29xUHJwUkcwZ2h3dXZCV0Yzcm1wYTNCOHZDMTZxajZIVzVaNTNDaVRLcFdEckVHUXpjNTNmb29uQk1zWE1ZZGxGcVBiLUNTZlpCZGxMNmYwMGQ0SXNEdHM4RUluUFNnUXFqaEdXNVI0LVB3U1ozbV9NekhRaXU2OTFJdnpvM2NRU0NOcENGUmNLSi1NYjVMTTJvMkRCUUZxOHUyUFJFVWJoRnFpUFloYkZXMzZZVnc4QWVtTmV4ZGtfUnUwd1Fqb0o4Ml8zNjM3T1liaFVoM0d2c1VxekNTOWEtZTZYbVVXQzdObjk1M1FReFhHalJhbzBTQ00yN2J0b0kwWXZDVVFYMjBGUU9UYTVwM0hmMXFwWWMtRGdaTm9hRk9sZF9v?oc=5",
+          "date": "2026-12-17T18:26:30.000Z"
+        },
+        {
+          "titre": "Meurtre de Laure Feuillet à Lisieux : perpétuité pour son ancien compagnon",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzliYmpiWndtZUE3ZTVkQWl0bzVWay1rTjJFaTdfb2NsdjhQbzZuRFFEalNFLTBESVRlMTdBeVpXMVlIRlRaM1pMT2RrMXZFRHBtVUFRU2UyaFNrLUtTVm9PVk9LVk9GbDFPWjdKeTRRVkM0SklRZlE4cVF1UTQtUGlRX3NGTnQ5NGJNVlB5RVBBajIxc0RBeHBVMThMTWxYUGdZSVZ5UERUSl9USWNkbHE0M3BROEo2aXZLWUpDT2ZxUDJR?oc=5",
+          "date": "2026-12-17T18:18:39.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTjl5aGZIanVpT2dYVkhZRFN5SkxaYUh2S3Q4ejlSVGFfcE1wUHhYUnJwczRBVFpidS1QSVZHc2MyS3pNMmFKcGFOcVh3WWR0R2VZbW1SWHp2ckVHRTZiVjRCUnFmZnNicTBPbGc4dHJYcXF6cGhfUTZhWnFvTmgxbG42ZUVCOGNsVUotSjZRdFZJa3VtNkxxT3lOeHlnSkpEbi1OV1lBNEd4NTh5Y2VyanJ2NlBvZDZ0dXloZTVFRkd2aHpYNW9yWDhSWHVUb3cxUkdkNnRVdU1ya1BJWWEtbmVVX2dDdU02NWZVVzNVWWg1SmN6TVBabFVBZmVOZVJNUDlORnRUaTMzQU1TOW9wVnpaSjJFRjg?oc=5",
+          "date": "2026-12-17T13:05:00.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet en 2023 à Lisieux : l'accusé condamné à la réclusion criminelle à perpétuité",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUM2dWx5Z3Nxb2NvNDhvSXF6eTFGYU5OaGwwekFfZmlPVUhRai00eVVfYzdsdThMZVNKZmxWMUxpOXZUMVFNN3B6UjB0blhYb054ckxMbllhTDJaaEZjTFRwM1BwbldEY0JDY21DNVFRQWphekZlVmZZN3YtV3FDLVJXczJ5Q1puRmRjZDVNT2tNZzF0a0Z5THlLWjlCZW5HOVpDdERvUmZTdGptcmV2QThFQk9WZUwxWVowMTA0akhZbHBORVlyMVYzYnF3X3cxdmF4SklFbw?oc=5",
+          "date": "2026-12-17T12:37:17.000Z"
+        },
+        {
+          "titre": "Meurtre de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’accusé",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREE2U09YT2Jhb1VsWXFDWk5HWFBtY3g1QjRWZENqazZ5UlRYSHhCNG5VaTNBMEdwMG01ZHl6aDByY3FsVDJDYWk4RHgzb3lCeXZVajRPYkJyMkdIVjRhdW9kVDU2dkd2bHdQSUM0VmYxMkZaSGlVV1hhb0h6SzBUVURBWXBFRTNpdnZ2UWw2R0tXUjFkWDFrVjNyODhsaE9iUHZnRDJ3VVZCdmNET1hfcTNQcFlVOGxDRDNZcV8weE00QUxrNGhwQzZYUlNOaDhhNFptbkF3?oc=5",
+          "date": "2026-12-17T12:30:36.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNZFB4TWh4Z3N5MTJGOEpPRTFjb2hpdGk4ZXROS1lFTF9mb283cmIycVU1T2JlQzlwY2FVbGpJOGh4VVQ0VU1jYXRhSHZsamI1Q3B2cjRyWFl4SDFTXzFnQl9vQkk3MXd1WW5yamNnUzR5TUZmbkhfME1McFBKcXNJYjB1aXJXQjdRVW96eVV4anRGZVR1RlFpZHY5MFFiaTU2OG14b3B0UmxXXzFZWk1ad0dEUXd5WVF5c1VLOVBKTW1zMDJXY0JRWW9xOW5nU2xWOEdtbXJIRnB1bzd3SEhNZkRBR1V0dmlpZzZvSWdiTlUzTURrOGNUcmVQcWFmTGpLVFBxeDVlNmdoYUN0dW8zcTdLZ1BMOEVucGlCQk9WMkVXaWt0eUdxNE8tcEZqUkFYMVhvUFN3?oc=5",
+          "date": "2026-12-17T12:05:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3cf74108cba2d373fcab",
+      "titre": "Procès du double meurtre de la Duchère à Lyon : des peines énormes pour les principaux mis en cause",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-19T06:05:07.000Z",
+      "premiereReference": "2026-12-18T14:56:39.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
+          "source": "Le Progrès",
+          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUctTWFzNzZCYlBPUzZDS000M1AzOTg0V0RRVzFXTlFkbDgtc1BELXJITWQxYktINVd1QUxkcGk3SzJrTmU4TWpWem13VFZzMEgxa1VmcC1EZjFzdU1QSG5pOHZNV2VtTFJ6RlpKa0hVVTljWDNabGhTZ0pDNUhaeExjVF83YWRab1g1NjkyLUJJNjNNaU41MHRlaGw1X0VCNkVHTThZS3p4ZmQ1eTNCUXd2WHBvY3dGc0xPZ1JFRzJPQkRla1piNkFxTnh4anhoQ280eGhaTktuNjF4dVlYTlRFM3kxdw?oc=5",
+          "date": "2026-12-19T06:05:07.000Z"
+        },
+        {
+          "titre": "Lyon. Procès de La Duchère : 30 et 18 ans de réclusion criminelle pour les principaux accusés",
+          "source": "Le Progrès",
+          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdjdXUk1XbGlWTERFempHeE0ybGIwT2NoWDFTanVyTHVjSnppSVV4QVh6QTNaZnBvVTBicG9taW9mcTFmQWpYTmxzb3d5Q3BBaEpyZWVySEFYU1k4b2NqOS15TVR3YWFhY1htbnV4WXlaNURZR1FUdTVkUVJlNERGTVVtWnRsNklPZ3JyLU1rV0ZZckwweFlXYjBmQTRnaDZ3S0hWSlZUcGt1VF9tU3I3LXdadmdneWNsM0ZFS202TndCVXFaeG5XeXpKbVdiS1FfM2pnQzkwNFNmRGVzM0ZPc0dxOEtYX1BqQTVhbUJhUkk?oc=5",
+          "date": "2026-12-18T15:52:46.000Z"
+        },
+        {
+          "titre": "Procès du double meurtre de la Duchère à Lyon : des peines énormes pour les principaux mis en cause",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTW5jOW5EN05sWTAtbmFPZ3U1X1ktVjdRZ1VDcmFSdGZZdW5kdmRxanFCOWtfUzloWFFJbV9PMmN2Y1dkT0wyWEJZRl9kVXltTS13a29tbjZuSDM5Vld6bkFvcktvLVp2UUdmT2dQaEdYSUtEZ2ZnLXlUZmFDNUhrNnBtWGZGLUgycjQ1blU4TG5lVzZ5WTRYODcyMFV5R0Z2d01lSk4wNXFyYXBQLV9wMUNGY1EybUZtYWJ3bnJfSklxcHBvR1N2VXc2VmQzekZEV1h0ekxlZ3NiWF85Qkx6NnpBOC10VEN1S2xNVDRsZks?oc=5",
+          "date": "2026-12-18T14:56:39.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-b66f5d18ec4fbaba9aa6",
+      "titre": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T04:45:02.000Z",
+      "premiereReference": "2026-12-19T04:45:02.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+          "source": "Le Monde.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSlVhYXVXR3FUWUgxV014Q0hfU2h4Ull0SHhEY1ZzdUZubm1acXJVbXkwM1p0aV9xb0F0WV9NOTRveWJ2YkF4VDI1eUQxc1RobWV3eFg5Ung4c1hHVkoxM3NZLW9OaFRVeE1CUVBKQXZHT2RXYXlUV2pyLUVBNUlCM2lIOVE1UDYtemR3N1AtMXBNVXhZX0hkTDdhX0I5eDZEOW5EQVlpek5xVnRoRzVTOXVEMl9ZemJkbXRaSG5WN1lIU1ZNRDVxVEpyMEI4bE5hNHNRc2doRW1rVy1XM3NMeHFCeU85RGozby1CdGdpampIbXhHREhIMDZucDlLMUE?oc=5",
+          "date": "2026-12-19T04:45:02.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-ab0a8c820a2649a8c108",
       "titre": "Meurtre de Malik, 19 ans, près de Bléré : 26 ans de réclusion criminelle pour sceller l’acte extrême et le procès déchirant",
@@ -182,7 +476,7 @@
       "medias": 4,
       "derniereReference": "2026-12-18T19:32:55.000Z",
       "premiereReference": "2026-12-17T12:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -233,7 +527,7 @@
       "medias": 5,
       "derniereReference": "2026-12-18T19:32:00.000Z",
       "premiereReference": "2026-12-16T08:04:20.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -322,123 +616,6 @@
           "source": "lanouvellerepublique.fr",
           "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTVVpeUx4QXQzVFZVaUhUdmxXYmdPSi1YOUVQazZqazR6Tkh4aWp3MlVMeEw4LXJMY2tkd0xoWkZ1RWVSX1UxMjNRakpCeGo2bTUyVTd2OXZFY2F6dDFTVEVnYVMxMWx1dUo0LXZUcGZDWVMtNDQyS2xfYWFfS2hteUJ1Yy0xNU16N3RCRV9udW9qaG5aY0ZDbjR1STZ0VWsyNk9QSWlSaGM3Rm1LNXIzNVZpT0RIMHZNakI0UHl3UDhiQVN3SldOM2NlUzA3cDJRSExuMzhCWGpuTGozb3VSSFVuVy1EMnhya3NPYzVVQkZrb3AxcDQwM28tME9mU2ZFcGFPa3pERFRrVmhK?oc=5",
           "date": "2026-12-18T19:27:26.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-fb18c58868ca9bd30caf",
-      "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 16,
-      "derniereReference": "2026-12-18T18:45:57.000Z",
-      "premiereReference": "2026-12-18T05:01:28.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [
-        {
-          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
-          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
-          "date": "2026-11-15T11:56:00+01:00"
-        }
-      ],
-      "references": [
-        {
-          "titre": "Mort de Thomas Perotto à Crépol : ce que change la circonstance aggravante de racisme \"contre la race blanche\" confirmée par la justice",
-          "source": "RTL",
-          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM3BMaERlVUZnbUtIMVRsMVY0U3dqZlZTbDh2bDhnMWN2aDctLWExRlFjM0d2RFdkSDczUmpOUTFqTFNYTkZiMkRfOHoxdDMwellCNzZMYUwySEdYOUtFNHc4NGxiRml2RVlpNjFVQURaSm5IVG1mR1k1Q1lldGFqNWxNTjFObnJXRmdNRlZXYTVPNTZlTk5aUUZab3VHdXo4cElGZWM2aTdTTWZ0U3JNYUw4SnhMRFJoaEQ1NllSU3dLSTBucVo3MlJqSllXbHM5ZXBpakJrb3l1enYtaUl3M1hUOEFnaHJRMWVFc3ZNbUN5NVppTEdlYWh3SU1JX2N2aU15VHRNNjNhNzRFUHhzR2tkeWNZUQ?oc=5",
-          "date": "2026-12-18T18:45:57.000Z"
-        },
-        {
-          "titre": "Affaire Thomas Perotto : la justice confirme le procès aux assises et reconnaît la circonstance aggravante de racisme",
-          "source": "VSD",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzN2T1Vad3ZrOVM2THhNTlZicHZvZ1FHV1FGc1pNbEVCNTFzdURwaERXbzNDM01ldGc0VXZuUFY5RVRTVXJ3NTA1UnYyRGZFVjM4TGw1VmIwTTBWTlhsT2x2d1M3a25RdHMteUY5OFcyeHZBVzlubHpKZEstRWF6aVpEMDRJVVhnYjB3UC1HbHdMUG5LZWxZZGlNaFFSN0tJQTlsdjdfVnJtRTJ5N1lHWkNLYXF5cUFhVHVJOUNiX29nSy1ib19aQng2YnVDMG52R1RiQQ?oc=5",
-          "date": "2026-12-18T17:02:46.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme anti-blanc",
-          "source": "Planet.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDlXLTA0MElXaUk1Vlg0QlNkMGtqMDZudkg2UnROeUF0b3p2LUJtOElYbFQ2Y2p4RUZXVy00Unh0RkJicHVJeExFb0hEeFBfUi1PQWdlQjFCTVpRZ1U3bzlmTDlRNTU0V3ZySjMtRkNRVGs1cHZrOGJ3N3FFZThUaDVaR1I1ZkhDZHgyMGFVSFVIQlpzZ09NTkRsanU1cE1kR0F3VzZ5N05MT09GUVBSLXA1eUJ3ckZ4SEkxemVtT2sxM1dSUU1raVg3R1JLTXpycFY4RA?oc=5",
-          "date": "2026-12-18T15:17:36.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice maintient la circonstance aggravante de racisme avant le procès",
-          "source": "TF1 Info",
-          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdTBUajdENG5ZQVFnY2ppOEZqNkxhb2JMc3VtSTJhc19tc0IySHdJaERWa25fOFVZRjItTnpkdXVBX2JfOHR3SmwxR19xRWFsY2xSVHhubTVrNFN1T1lRQ2FpVUVuZURlZG01TzQ5QjhkdkU2dWI1SXQ3NmpBWVZ5cC14WGNLZ0g2clZnYWtMSC12bkJxbUZnQ0lTMXhpR2habUJBbjYwZjJJUHRxNWRnZnhBWkczcDJreG83Zk5hQWdKa1pKUEJ6YmxoYk5rdW9PSVBtZ1I5UklNT3FrMVg3bUhBODFLQzJkUUhuTXNDYw?oc=5",
-          "date": "2026-12-18T14:17:10.000Z"
-        },
-        {
-          "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
-          "source": "Notre Temps",
-          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN3BMZ0pDSlI0VmRqeGF2T0tRZXNaMHgwRmc1eWVDQlMxREFFdVpOV3dVS3dfSElYcjB1MWtFMWwtMG9uTWMzN0lETmNNRnp4NFVFUmptWDFTSEFObEpIejFNRUh2cHAyREdlN1lNYWZKSElETXVuWmdrRVRsVjZVYTd1dWg4bE1fNkhoRXF1UGo5UWpRM2d0ZHdnRFRCSFZ5dGc4aEotd3lQWFktM1VUVXdYQTNBNlNYX1c4VFcwSHRDT3VRYmVwSS1GQjRXMnAxa0E?oc=5",
-          "date": "2026-12-18T12:21:07.000Z"
-        },
-        {
-          "titre": "Drame de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
-          "source": "Lyon Capitale",
-          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdDhCRi0waWdtejdFTlpBWFdBV1hQUUhPRjNaakJBMUpseUs1d2kyQjNMaEE4VTFLelhHbHVYM1hkYUp4MC1hNERYV1habk1yTU16Z3Q3cGt1OXc0aDB1XzhBN0pGUUc5LWp5b1A2T1NSMXFFaDJvejJWYmhoVUFVT0JEdFdfb1cwSktLbGhYWm1qTDJNZ1BBWmNhM0lKbVhkRjRwYjdKM1kwZWx5aEhzVXQ2ZHhsTUlnTUtrajZCUThfbVVK?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
-          "source": "La Croix",
-          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0V6cXpNZVFPdGFCT0J3ZnNJRWdLd3dXS0NXVV9CenY3UkxWMHdub1VfZmVrUldOeGh5eFZfdVdvOWl4SkN3a3pYUVlKMjliMHc2MWhRZFJlbS1oZXFuVHpvblhEcW5ZWVF2Y3E1bE13bkt4ZHdRNlZYcUd6dHQ0ZFN0YVpILXZGVVprRWJxdEdtN1djT1cxN2lnRWpuckZQSXhBTWxCMmRzUDVyWks4RE9oZC1qM2tOTzJwQjR4c1ZEZG41aWU1NHR1Rmg?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme",
-          "source": "franceinfo",
-          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOckNKRE1WWExPYmljSmhrWVpYS2VGdnJPWTFEMFdCeXhsTlc4bmtpeVREaDl1dmJyUmlHYk05REcxUExuYmJWUW52OUl0N19vOGNSSjlnckxrMnc1MXFXT2VtM3JYdmNHNDFHdWZUMTJpMmhrWWp5U1VIR0FKQnJ1VEhocXNHV1dzcFRXZGoxcEg5MG9Ka1BPdmhEb01wTTFReVRjY2ZhVUZkRU1QX1FpTzhTX2t3bm9JSy12QTNTQnNKdGRhU2ItY0dVZjNXMUVmMG51ai1VRjRPV01FZm9LUy1OUkd3YlpSWkttTHY2LXBpSGhvRzVtRjk0QmdlYzA?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice confirme la circonstance aggravante de racisme anti-blanc",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeGpmREpONTNEVzBCbXZ5al9GQURmME9JRWJFaUtFWkNQYjVLYXp3ZjU1dC1TbWhJaGRKcm1QOEZjWFlOWDdSMXh4S0RwZVlpVzU1YjlkRS0xZ2hmR1FGT1o0b0ZtQmF6LVNybWRsaGVpb3B5MjVoWG01OGhqM0o4d2l0dGRVNXZqQVlWT25sejZLVWdsaUZPVHN0aW51TVRjTlNXbnFNbUlmNnRTaG95amJsZ0dOTGUxR2pXV2xxZllMRzg2eFRIUXhaT1VjNEljejl4MWpQV0FqNWlsU3JfLWsycmJEQzA?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : La justice confirme le renvoi pour meurtre et la circonstance aggravante de racisme contre \"la race blanche et la nation française\"",
-          "source": "Jean-Marc Morandini",
-          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcDM1cHpzcTV4TXE2b0IwSVp6WnlaUG5sc2w3aGhqSjF4M0c5U1lKM1ZjNENNd2xRUUxuUnh2dTNKMTZRWFN6dkwzQmNaVmVYWHpSUXIxNUNUSzJPVGJGNkkyMnhiUXlXc2xCVjVjU1Jkc2hHZkY5YlR1TVdqUHpFT0I4a1BOaThwQ0VoM3FmdWRVTTlWeG5HWGkwaTBqVHZzaUl3NTJEbzdEYnNITzBOZkpmZGlIOTRNdlZWSXhZeW1IbzlyN0ZZMXdIa1dzdG42eTdfbmJ6a3BfMGk0amlOVzdSUzB5OFdoNURBdl81ZWdlNVVNcG5kV0JGY2lYWGtzT2lhOExyRWhCYmhhWjJCLW5GZ2hmSUF6UWdrbmtnLXoyN25LYklxdDhyWmVsVE1BX1BMZQ?oc=5",
-          "date": "2026-12-18T11:40:11.000Z"
-        },
-        {
-          "titre": "Mort de Thomas à Crépol : la justice confirme un procès pour meurtre avec la circonstance aggravante de racisme anti-Blancs",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUGRaSmMzOHZFeWZmVUpwdEs4c2lOaWdqMXBtbG1oM3p4Yjl3N2dvUW9EbHFNekl5RGNibnZHckZvSmJHa3puaXZ2MWJCY2tDVkd4b0tvUHJJYlcxQ0RKTW1hTVZlbEhmXzF1WEZkZkxlZHpWdTZ2c19nUFpyVjZFckxTQXJzN1l4Q0NBUGI0TVdEM21tQ3U3d2E5M013T2VNY1FfTlBqQXR4SEszM1owTTJUalJ1WHd0dzl0ak5aNEpzWHVaeUc1R1BDdlJwTWFmb0lra3NrQ3laYlR2ZFExTjZjTDFtSkdBRTJ3a2pGNUctdFlCNVZmMEhSZEMybmhqelkyZzEwN2Q?oc=5",
-          "date": "2026-12-18T10:36:49.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice confirme le procès aux assises et maintient le racisme anti-Blancs",
-          "source": "12actu.com",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONV9NcDJibWlQaksxOUVDd195clYwOE00RzhsMjlwMmkydWl1TkREc2J5cjhnUmhFdzNjMmhwZy13TV9UV1gzZlJSS1ZtbHBLZk1NamFjMkVFTkotS3VUMFNrWTBfc1FSUkZWLTg0UE5STFJnSVRidE9NMTlHUDlRaXE1OGlBN3oxc2s0QzBpaEF6YmVtOFZ6cmNLbTM5VFBiN3pRUndEWVk2X3ROelBrQmQwMUs1eGJFbHE1Um81Y2FDSFFxLWFTWnNTdHViS0dwRXFoZA?oc=5",
-          "date": "2026-12-18T10:25:08.000Z"
-        },
-        {
-          "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
-          "source": "tv5monde",
-          "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeEdkZ0FIUFFuQXBuYUZLT2xBRnhWR1ZYOEp3SkVkbTJOODJnTmFxNUhHamFLUEFmU2tXMjVuN3hJV29EX3dfQThnVWhfM2F5aWtITm1MTzJPREdpeldYamM5b1k0Zjg2X0ExRVpTakJXa2Nnd3hUN2EydEtXRktnQnI3eE4tX04wQjY5cXVJdmtVSThZMGV6Sm9iUDFrUmplc2FyREozRzg1REhrTjBlMnN0MWZQeklPOHg1NFpCTzFDTnRjWjl2UkF2UkZGcFFGQ3drWnJoMDhPQQ?oc=5",
-          "date": "2026-12-18T10:22:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas Perotto à Crépol : la cour d'appel confirme la circonstance aggravante de racisme",
-          "source": "Actu17",
-          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERucGpvNkhYTjBfS0dNUlNzdVZoRGxlSlpUUU9NcUZaV01xUmgyMUl4cXNiWnBMWXpFU09WbDRXb0dYeThtcFUyU1RVdzlXRUp1U2drQlR2aExuclZCeFdXT0k0MDJUY0gxbm1Eb3FIaUY1bEJOWUpOV3JKbFZtamcxRVpUY3hLaEFXODl6UXgzWTZPNi1CcXhDcGpqU0pBbjR4TGEwSWJMdW94aFBVem4xSHBpcm5lY296Y25kVm1GUV9USENn?oc=5",
-          "date": "2026-12-18T10:15:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
-          "source": "Le Télégramme",
-          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQkNnNUcyWGh3dkF5MElJSlc5V3QzQnluREd1a3JNZFBGTzBxTHMtTTU0LWc1MTc1czNzQmhsTEFuX1hqMzM3Tnp0Z19vLTd4bF84bFA5T09TUlV0bllqRmZ3V25qTUt6RDRSeWpDVG5CVGQ4S1BpSGljSUhzU2E4ZU93alNHZGZJWlgxcllyMEpsN2V1U2c2TnpLR056Skxhc2FZb1RBeUU2dGxCa09IbENqLTVCakVCbzFhOTFqeDljTnQ2N04zc0FqVEdReFdmaUFud3Ixdw?oc=5",
-          "date": "2026-12-18T10:02:43.000Z"
-        },
-        {
-          "titre": "Meurtre de Thomas à Crépol : la cour d’appel se prononce ce vendredi sur la qualification de la circonstance aggravante de racisme anti-Blancs",
-          "source": "CNews",
-          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3ZJRmdSSi1rLWFWcTRQZVFGZ2cxMXIza1VnMFNjZHYzS3A0TTlneUJQUEJuTTRHcTV6a2RXamZYNWRGZFc1dVZEdExjWjFrZTdDVnZkQUVjdzZCQnBjNHMwQVh3Y05reWs2T0RNN18ydnZ2aXBHNEV5bGRlcV9QVHk4RHFCTFNienNkMFV6RFVjNkRRYVZQY3hBUlgwOWxFRmgzdWs2cDctOEhrNFJRTEdDeFJfUQ?oc=5",
-          "date": "2026-12-18T05:01:28.000Z"
         }
       ]
     },
@@ -599,7 +776,7 @@
       "medias": 2,
       "derniereReference": "2026-12-18T16:19:00.000Z",
       "premiereReference": "2026-12-18T15:19:46.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -695,33 +872,6 @@
       ]
     },
     {
-      "id": "piste-3cf74108cba2d373fcab",
-      "titre": "Procès du double meurtre de la Duchère à Lyon : des peines énormes pour les principaux mis en cause",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
-      "derniereReference": "2026-12-18T15:52:46.000Z",
-      "premiereReference": "2026-12-18T14:56:39.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Lyon. Procès de La Duchère : 30 et 18 ans de réclusion criminelle pour les principaux accusés",
-          "source": "Le Progrès",
-          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdjdXUk1XbGlWTERFempHeE0ybGIwT2NoWDFTanVyTHVjSnppSVV4QVh6QTNaZnBvVTBicG9taW9mcTFmQWpYTmxzb3d5Q3BBaEpyZWVySEFYU1k4b2NqOS15TVR3YWFhY1htbnV4WXlaNURZR1FUdTVkUVJlNERGTVVtWnRsNklPZ3JyLU1rV0ZZckwweFlXYjBmQTRnaDZ3S0hWSlZUcGt1VF9tU3I3LXdadmdneWNsM0ZFS202TndCVXFaeG5XeXpKbVdiS1FfM2pnQzkwNFNmRGVzM0ZPc0dxOEtYX1BqQTVhbUJhUkk?oc=5",
-          "date": "2026-12-18T15:52:46.000Z"
-        },
-        {
-          "titre": "Procès du double meurtre de la Duchère à Lyon : des peines énormes pour les principaux mis en cause",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTW5jOW5EN05sWTAtbmFPZ3U1X1ktVjdRZ1VDcmFSdGZZdW5kdmRxanFCOWtfUzloWFFJbV9PMmN2Y1dkT0wyWEJZRl9kVXltTS13a29tbjZuSDM5Vld6bkFvcktvLVp2UUdmT2dQaEdYSUtEZ2ZnLXlUZmFDNUhrNnBtWGZGLUgycjQ1blU4TG5lVzZ5WTRYODcyMFV5R0Z2d01lSk4wNXFyYXBQLV9wMUNGY1EybUZtYWJ3bnJfSklxcHBvR1N2VXc2VmQzekZEV1h0ekxlZ3NiWF85Qkx6NnpBOC10VEN1S2xNVDRsZks?oc=5",
-          "date": "2026-12-18T14:56:39.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-8e43c8bff83b273cb6ec",
       "titre": "Frédéric Delamare, le beau-père incestueux de Saint-Étienne-du-Rouvray a été condamné à 30 ans de réclusion",
       "rapprochement": "titre exact",
@@ -770,7 +920,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T14:35:30.000Z",
       "premiereReference": "2026-12-18T14:35:30.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1321,90 +1471,6 @@
           "source": "Le Dauphiné Libéré",
           "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbzZkS0R0Y21CaGwzSlQzRlUzbEZZYWMwa2F5VDI0ZHMxSHNnR1RNZFdTQ3laYXg4RDBXSXFnVGJlRVcwUndlN253a2xVQkNwcllWcVJyaFJ1ZkdTTGFueEVEVmhPdVQtY2NOLTQwbXMwQWJfSWFSSFQzMkdCZ0ZCY1daUEZDdkt4Y1g0WTFPLVpFb3o2V1VUeU52LVZYcVZFR3VSMFlFNFpuTWxzUkVxYzFlOHVfR2hMZTRzV0ZteXVxR1ctdHZTQ0NJVm44a3NFbENRZXNuN2F2LTVONFNMZmRrZUU?oc=5",
           "date": "2026-12-17T20:12:41.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-29ed474224dccd290279",
-      "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 4,
-      "derniereReference": "2026-12-17T20:09:00.000Z",
-      "premiereReference": "2026-12-17T12:05:15.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Féminicide de Laure Feuillet : l’ex-conjoint de la bibliothécaire de Dozulé condamné à la réclusion criminelle à perpétuité",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb3ZBY0FWSEk5MF9PT2pSdU96bG9zRm14UVY5eV96Qk9HMUlDV01OOU5XTERqcWZ1RzlfN2Z1Tkd5QUhFNEl0UXZhazA1NjNFQ0ZrWmV6SlZHWjZVNjU2LVRhUUlSSHdTNmRWOE9BajNZclBIQjBXWUJ1Yk8ya1BSRXZCNjZlRmNPcm9BdjEzakk4eG1CVWZ1d1V1cDRXMnBiNlRkUXN5WFJfbUlQSm5SU2Izd2lldzA0QmRDdUZ2V3QtRjc2WUpPZ0xROFctSFNFNjVtUzhzcGZMQlBWUjJvWk82UGxETGVCVEJhS0p0Q0JJcEtDVV9JTC1VUHNqT2dLbHFfbWVTdW9GZXlxWE9CNl9NSQ?oc=5",
-          "date": "2026-12-17T20:09:00.000Z"
-        },
-        {
-          "titre": "VIDÉO. Meurtre de Laure Feuillet : retour sur les trois jours de procès d'un féminicide en Normandie",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNektYVDhZQk41RHpVZ2pmZzhMSTBIbUZUUXBqVTN5YkRVY1ZHSVlyd1VaOU1sNEs0UFpReVRzdlR6REQzcjZjcFk0aS1GX3l3cjVLTW5jTDQxTzE0OHpUcFRnZHlLaFBwdnJxdG53alo4NWtNV081RFppQ19wZWsyTjFyUW1Bd2o1Y2l3SEszNlRyYXpEMEMzVHR5U0M0eTR5YXJ2QndpcEZyZjBuQ1lWMUEtcGdrMFVOQWt0LTd1b0JPQ0R1M1Z3M3RMNVk1bTloWmlJUVBKVHRISkVtNmJmVlBEaGtQYmZYT0hKdl9FM1lCRUdnNGsyXzBJeE55TTZ1cnVTMEN4aDhfQQ?oc=5",
-          "date": "2026-12-17T19:53:49.000Z"
-        },
-        {
-          "titre": "Féminicide de Laure Feuillet : l’ex-conjoint de la bibliothécaire de Dozulé condamné à la réclusion criminelle à perpétuité",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZlEzNVRMT1pKcC1Zd29xUHJwUkcwZ2h3dXZCV0Yzcm1wYTNCOHZDMTZxajZIVzVaNTNDaVRLcFdEckVHUXpjNTNmb29uQk1zWE1ZZGxGcVBiLUNTZlpCZGxMNmYwMGQ0SXNEdHM4RUluUFNnUXFqaEdXNVI0LVB3U1ozbV9NekhRaXU2OTFJdnpvM2NRU0NOcENGUmNLSi1NYjVMTTJvMkRCUUZxOHUyUFJFVWJoRnFpUFloYkZXMzZZVnc4QWVtTmV4ZGtfUnUwd1Fqb0o4Ml8zNjM3T1liaFVoM0d2c1VxekNTOWEtZTZYbVVXQzdObjk1M1FReFhHalJhbzBTQ00yN2J0b0kwWXZDVVFYMjBGUU9UYTVwM0hmMXFwWWMtRGdaTm9hRk9sZF9v?oc=5",
-          "date": "2026-12-17T18:26:30.000Z"
-        },
-        {
-          "titre": "Meurtre de Laure Feuillet à Lisieux : perpétuité pour son ancien compagnon",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzliYmpiWndtZUE3ZTVkQWl0bzVWay1rTjJFaTdfb2NsdjhQbzZuRFFEalNFLTBESVRlMTdBeVpXMVlIRlRaM1pMT2RrMXZFRHBtVUFRU2UyaFNrLUtTVm9PVk9LVk9GbDFPWjdKeTRRVkM0SklRZlE4cVF1UTQtUGlRX3NGTnQ5NGJNVlB5RVBBajIxc0RBeHBVMThMTWxYUGdZSVZ5UERUSl9USWNkbHE0M3BROEo2aXZLWUpDT2ZxUDJR?oc=5",
-          "date": "2026-12-17T18:18:39.000Z"
-        },
-        {
-          "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTjl5aGZIanVpT2dYVkhZRFN5SkxaYUh2S3Q4ejlSVGFfcE1wUHhYUnJwczRBVFpidS1QSVZHc2MyS3pNMmFKcGFOcVh3WWR0R2VZbW1SWHp2ckVHRTZiVjRCUnFmZnNicTBPbGc4dHJYcXF6cGhfUTZhWnFvTmgxbG42ZUVCOGNsVUotSjZRdFZJa3VtNkxxT3lOeHlnSkpEbi1OV1lBNEd4NTh5Y2VyanJ2NlBvZDZ0dXloZTVFRkd2aHpYNW9yWDhSWHVUb3cxUkdkNnRVdU1ya1BJWWEtbmVVX2dDdU02NWZVVzNVWWg1SmN6TVBabFVBZmVOZVJNUDlORnRUaTMzQU1TOW9wVnpaSjJFRjg?oc=5",
-          "date": "2026-12-17T13:05:00.000Z"
-        },
-        {
-          "titre": "Féminicide de Laure Feuillet en 2023 à Lisieux : l'accusé condamné à la réclusion criminelle à perpétuité",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUM2dWx5Z3Nxb2NvNDhvSXF6eTFGYU5OaGwwekFfZmlPVUhRai00eVVfYzdsdThMZVNKZmxWMUxpOXZUMVFNN3B6UjB0blhYb054ckxMbllhTDJaaEZjTFRwM1BwbldEY0JDY21DNVFRQWphekZlVmZZN3YtV3FDLVJXczJ5Q1puRmRjZDVNT2tNZzF0a0Z5THlLWjlCZW5HOVpDdERvUmZTdGptcmV2QThFQk9WZUwxWVowMTA0akhZbHBORVlyMVYzYnF3X3cxdmF4SklFbw?oc=5",
-          "date": "2026-12-17T12:37:17.000Z"
-        },
-        {
-          "titre": "Meurtre de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’accusé",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREE2U09YT2Jhb1VsWXFDWk5HWFBtY3g1QjRWZENqazZ5UlRYSHhCNG5VaTNBMEdwMG01ZHl6aDByY3FsVDJDYWk4RHgzb3lCeXZVajRPYkJyMkdIVjRhdW9kVDU2dkd2bHdQSUM0VmYxMkZaSGlVV1hhb0h6SzBUVURBWXBFRTNpdnZ2UWw2R0tXUjFkWDFrVjNyODhsaE9iUHZnRDJ3VVZCdmNET1hfcTNQcFlVOGxDRDNZcV8weE00QUxrNGhwQzZYUlNOaDhhNFptbkF3?oc=5",
-          "date": "2026-12-17T12:30:36.000Z"
-        },
-        {
-          "titre": "Féminicide de Laure Feuillet : la réclusion criminelle à perpétuité requise contre l’ex-conjoint accusé d’assassinat à Lisieux",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNZFB4TWh4Z3N5MTJGOEpPRTFjb2hpdGk4ZXROS1lFTF9mb283cmIycVU1T2JlQzlwY2FVbGpJOGh4VVQ0VU1jYXRhSHZsamI1Q3B2cjRyWFl4SDFTXzFnQl9vQkk3MXd1WW5yamNnUzR5TUZmbkhfME1McFBKcXNJYjB1aXJXQjdRVW96eVV4anRGZVR1RlFpZHY5MFFiaTU2OG14b3B0UmxXXzFZWk1ad0dEUXd5WVF5c1VLOVBKTW1zMDJXY0JRWW9xOW5nU2xWOEdtbXJIRnB1bzd3SEhNZkRBR1V0dmlpZzZvSWdiTlUzTURrOGNUcmVQcWFmTGpLVFBxeDVlNmdoYUN0dW8zcTdLZ1BMOEVucGlCQk9WMkVXaWt0eUdxNE8tcEZqUkFYMVhvUFN3?oc=5",
-          "date": "2026-12-17T12:05:15.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2d7ba90105529462be96",
-      "titre": "\"Au moins, les femmes qu'il aurait connues sont tranquilles\" : Hugo Delpérié condamné à perpétuité pour le féminicide de Laure Feuillet",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-17T20:06:10.000Z",
-      "premiereReference": "2026-12-17T20:06:10.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"Au moins, les femmes qu'il aurait connues sont tranquilles\" : Hugo Delpérié condamné à perpétuité pour le féminicide de Laure Feuillet",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTmJrZ0FPOUhjVU5yZDR1cTJMaEdOeVlWdGprUnQ2UmxkcTV4dUF2N3JGaHJrU2llNFZPOHhfNG9PZ1BvYmMyaXBZVTQ5UkhLQXlBXzBPLTRTX1BSN3dkM2c5c0ZzODFjNi0weUpuRjd6M3JUYlRpMjYyUlBKYkROQTlvSXE1WWV0aU9XbXQzREZnRDJfY1lWWUlVUmUxdHpZMHNYbUdJdGx3Q3pCUEt3a1dONFZERHFXRDBncHdjYUpkNkZIQW93NnBQRzVmSHRXOVhvRUZ1Z256U1dlbnRtTkQtRzRlZEU0LW5fRWdhLWFEQVA2aURlS2lzVkpTME5zQ3VKVzJ0MldjSlgybGpNUUl5eU5PTkRqNllIUEtwMkd0cHVJc0VZajcwVXg5SFFZUEE?oc=5",
-          "date": "2026-12-17T20:06:10.000Z"
         }
       ]
     },
