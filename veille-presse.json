@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-19T14:35:42.542Z",
+  "releveLe": "2026-12-19T18:45:24.999Z",
   "reference": "2026-12-19",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,7 +17,7 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 6,
+  "nouveauxArticles": 1,
   "affaires": [
     {
       "id": "piste-2979840a88a8b1d14a68",
@@ -68,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T11:48:35.000Z",
       "premiereReference": "2026-12-19T11:48:35.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -83,13 +83,34 @@
       ]
     },
     {
+      "id": "piste-87f69310d96668dd4b70",
+      "titre": "Viol en réunion d’une jeune Deux-Sévrienne en région parisienne : deux hommes écopent de 3 et 10 ans de prison",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T11:41:12.000Z",
+      "premiereReference": "2026-12-19T11:41:12.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Viol en réunion d’une jeune Deux-Sévrienne en région parisienne : deux hommes écopent de 3 et 10 ans de prison",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTVBhUGk5TEtaX09HQjB1LVhDU3NlVTNtTGxMYnFIaGVPZU1Wd3c2SlpJMHZsVzhEVFYzMVBOX180LTJHNHNuRm5JUHUtd3N4aHZGa1pUV0hpVm01cVJwNlhkc1ZmalpMMWJDUDV2OElUZm9TZVlkc3NWSTh0TVpVN1ltSjZ5bjBQcHM4VmlDRmRxY1NPS2lhd2NabHlZclBFb3VZbGZIMHBWQ05VNW5YZG9zN3lPTjNOOVNWczBKTnREbnZ5TEhENTFtM1Fra1lQRkc1cFU3WTcxSG9yZGRGRjhUNlV1aXpYVWE1VDlKU05qaUJUR3IweVFEOF9rd1ROem9mOGJPd0tGV2E4bjhocVhXOWxfdVVEUGFKZHVB?oc=5",
+          "date": "2026-12-19T11:41:12.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-72ce1351e85f1ed257a9",
       "titre": "Viol en réunion commis par des mineurs : pourquoi plusieurs procès et quels droits pour la victime",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-19T11:21:00.000Z",
       "premiereReference": "2026-12-19T11:21:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -110,7 +131,7 @@
       "medias": 3,
       "derniereReference": "2026-12-19T09:12:34.000Z",
       "premiereReference": "2026-12-18T12:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -326,7 +347,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T07:20:45.000Z",
       "premiereReference": "2026-12-19T07:20:45.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -470,7 +491,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T02:07:19.000Z",
       "premiereReference": "2026-12-19T02:07:19.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -824,7 +845,7 @@
       "medias": 1,
       "derniereReference": "2026-12-18T17:47:00.000Z",
       "premiereReference": "2026-12-18T17:47:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
