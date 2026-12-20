@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-20T07:02:10.220Z",
+  "releveLe": "2026-12-20T13:44:06.527Z",
   "reference": "2026-12-20",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -36,6 +36,48 @@
           "titre": "Tonneins : la mère de la collégienne tuée implore la cour de ne jamais libérer l’accusé",
           "source": "Stéphane Larue News",
           "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjJSbnZ0TUxfVFVCMU56WWprQ1RrMjg2YkNkOWNsUkV3WFdCcDJiRFVKQmRYTlR0SEJkN3VPSHp0WS1qQlNZMHdGZGxSY1dwWFIxTmI0QlpOWTA3eDFNVEpHekNPUTFKYm15NjZUb1hEcG1jTHQxRElHQndDcTg4V0RUUXVpeTJ2Vk04WWxNVU53VzhZZEZ4OTdYY0dLd3FyVHBSVVBydHRjZmFPYXBNdw?oc=5",
+          "date": "2026-12-19T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6aebeeb80e8a9c9457b6",
+      "titre": "Les grands procès attendus en France en 2027",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T12:00:00.000Z",
+      "premiereReference": "2026-12-19T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Les grands procès attendus en France en 2027",
+          "source": "La Provence",
+          "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczhFc2xBcmZFcFNWdzJQNVJoSXBEVjZPbkYzS0lsUGhkOFM1VDBiaXZIZE9QU3g3VFV4cGIwci16VkJUYlpNbU1SMnJwQUlHTzRoaTN0UnA0TkJEalRhXy1EYjhPVFVYZ1BfZC14SWxVMkVneHJ2eFEwSE95LTVwVWlrWmVvWVZOQlZ6ZHBjV0NCTlBJZTkxVlQ1THYwNDlUZDU4b3JydE8xTjQ?oc=5",
+          "date": "2026-12-19T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-ace2653e12eca64c9600",
+      "titre": "Le \"monstre absolu\" accusé d'avoir tué son beau-fils attendra son procès en prison",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T12:00:00.000Z",
+      "premiereReference": "2026-12-19T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le \"monstre absolu\" accusé d'avoir tué son beau-fils attendra son procès en prison",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZDBHMDdUdEJ5SFp6VmRULU9kenh2RzZKQmk0dGZEZmRnbVNoZ0ZpZ3loeW5vVlZiNE92MkliSDdJXzlTMWJYR3h6MWNsRkFCTVdSNm9vbWVvTlhBbWI0dkY1Njhjb3BZckFIei1zaFFIV3I4SUlCT3c2SWhRXzVrNFlTN1ZqSlh3VXpXbERIUlhRMmVSdHdYNmNiR2ptSGZxX1c0S0ZTcVpsN3k4Z1c5QTBWb2RpdWh4QU9OX0pjV2VTblhHVlZqd3hPV3BIU2J2T2lxaHRZbHZwM0JJdjBENHVXWVVqMGhnQnVQZkYyaGtHT3diNGc?oc=5",
           "date": "2026-12-19T12:00:00.000Z"
         }
       ]
@@ -554,7 +596,7 @@
       "medias": 4,
       "derniereReference": "2026-12-18T22:34:45.000Z",
       "premiereReference": "2026-12-18T18:31:46.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1342,6 +1384,33 @@
     {
       "id": "piste-0a3153b62d11c5290e2e",
       "titre": "Tennis : Jean-Pierre Dartevelle rejugé en janvier pour viols devant la cour d'assises de Lons-le-Saunier",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-18T12:00:00.000Z",
+      "premiereReference": "2026-12-18T11:09:59.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Tennis : Jean-Pierre Dartevelle rejugé en janvier pour viols devant la cour d'assises de Lons-le-Saunier",
+          "source": "maCommune.info",
+          "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ1g2b1V1SE43RHc0ZTNYOUw2VjhINlVvcUdadUhyNnhxX0ZDWl9fMHVVX0VURUttWEJFVXA0TFZhaF9UUTRQbmRjTVcxQUZQUnc0WGhkTm5NX3BXd2gwZ25mN05GUGo2dmJRYk11cnRuZUZSSzM2OEFwTTBiakZNZHpiNEIyR3BaRVJYY1VDTkl5NmZFdGdqSWNPdWw3ZjJpNGRscUNWbTdiTnk0NFZyM0J3M29UeDJ4MFBHYjg1SzFNdVB2WXNpdA?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "Condamné pour viols sur une jeune joueuse, l'ancien dirigeant de la fédération de tennis Jean-Pierre Dartevelle rejugé en appel en janvier 2027",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOcEljMy1sYTVXa3IxZUM2QklhLTl2RTlxcUJkRGlsR01mN1pHTG5yNEZoVEZoU2JfUjBERDRCQzljbXo1eXN5VWxFTnZzR19Gd2h2UnQ0QzR0aW41QWxCaV9WQmJJS2NSWktlRzFINnoySWVFWG4za2FaZ0dRdlRUc0Q5Nm9nb2dub3RMT3dPYlBmczdCNXlrc21IVTd3RENhQnZIVkNneXg0dk00N1h2blVCUGlzV1NyRzhnWWM5c1JBR0RlN0ZoaDIwNGZCUXR3MDFXZkxBbFdnZWg1Tlc5MFhCcWVNNmZ3T0NNWjdSTkYwRS1GQmxUZmxDbEsxU3hRcENaaVZ4WHBVRFBhbXI0cTdXREdCdFY1ay1rSWxJWW14N0tucFc5VThuN1Z6MFZQalV2SDNfZGZuaTAwekFuQlM2aWM0LTl2X05aWGhGblJfWVlqR0gwMTF3?oc=5",
+          "date": "2026-12-18T11:09:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2d0d1b0ca5d6d23c30c7",
+      "titre": "Double narchomicide à Lyon: le principal accusé condamné à 30 ans de prison",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-18T12:00:00.000Z",
@@ -1353,9 +1422,9 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "Tennis : Jean-Pierre Dartevelle rejugé en janvier pour viols devant la cour d'assises de Lons-le-Saunier",
-          "source": "maCommune.info",
-          "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ1g2b1V1SE43RHc0ZTNYOUw2VjhINlVvcUdadUhyNnhxX0ZDWl9fMHVVX0VURUttWEJFVXA0TFZhaF9UUTRQbmRjTVcxQUZQUnc0WGhkTm5NX3BXd2gwZ25mN05GUGo2dmJRYk11cnRuZUZSSzM2OEFwTTBiakZNZHpiNEIyR3BaRVJYY1VDTkl5NmZFdGdqSWNPdWw3ZjJpNGRscUNWbTdiTnk0NFZyM0J3M29UeDJ4MFBHYjg1SzFNdVB2WXNpdA?oc=5",
+          "titre": "Double narchomicide à Lyon: le principal accusé condamné à 30 ans de prison",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXIzdUtycG45bzBVVGRteFZVVkl3QVUySk55U0hSaG8wWlI5UnZyclktcEdWSVZNaV8yeDdqWEJtSkxfdVJ5a0hEWnFOS1FnbDRvNE9QandRbmg4YUNOLUlEWVFjWEZZVnVaaU9odmlxQWROcndTNUF2U3NfSEwyMGgtaVU0ZWpYckxLMDRSRnB5ZjFFV1RRZ01zaVFrbGdVS0VReTVtbHUxVGkyNkh5WngxZTZ1NkM2cWM2QzFWQ0tOQmZTOV9zM2V3ZmJmb2Rz?oc=5",
           "date": "2026-12-18T12:00:00.000Z"
         }
       ]
