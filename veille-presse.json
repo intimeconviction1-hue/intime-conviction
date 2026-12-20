@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-19T22:30:10.603Z",
-  "reference": "2026-12-19",
+  "releveLe": "2026-12-20T07:02:10.220Z",
+  "reference": "2026-12-20",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -197,7 +197,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T08:00:02.000Z",
       "premiereReference": "2026-12-19T08:00:02.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -548,18 +548,24 @@
       ]
     },
     {
-      "id": "piste-b9863911924c6d78e414",
-      "titre": "Le violeur et meurtrier d'une collégienne de 14 ans condamné à la perpétuité dans le Lot-et-Garonne",
+      "id": "piste-e1dd927624d7266f4b75",
+      "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 3,
-      "derniereReference": "2026-12-18T21:31:03.000Z",
+      "medias": 4,
+      "derniereReference": "2026-12-18T22:34:45.000Z",
       "premiereReference": "2026-12-18T18:31:46.000Z",
-      "nouvellesReferences": 0,
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
       "articlesCouvrants": [],
       "references": [
+        {
+          "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne",
+          "source": "Yahoo Actualités",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXQ1ODAyc2dldE1HSVNaMUFpTVJuRVZNNm5vWDllSUJjRzh1MTMzOXdaYmMxRzFnV0xxREpHM0xhMVBiWExBVV93UzlZbVQxbDFsOGQ5bzA3V2RmelpPSXB5T2JRUVo3SUtZTXN3aVZGSzZpTDh3cUs3cXl6WC1uV0VpQXZwVGRWbHpvaXBWU1Roa25XaEE?oc=5",
+          "date": "2026-12-18T22:34:45.000Z"
+        },
         {
           "titre": "Le violeur et meurtrier d'une collégienne de 14 ans condamné à la perpétuité dans le Lot-et-Garonne",
           "source": "Nice-Matin",
@@ -3370,10 +3376,10 @@
     {
       "id": "piste-626afd0193a633d3542c",
       "titre": "Un ancien assistant familial de l'ASE jugé pour avoir violé six jeunes filles dans le Gard",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
+      "rapprochement": "titre exact",
+      "medias": 1,
       "derniereReference": "2026-12-15T05:32:30.000Z",
-      "premiereReference": "2026-12-13T20:26:00.000Z",
+      "premiereReference": "2026-12-15T05:32:30.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -3385,12 +3391,6 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmpVM0VXMnQ2RXdtZnJ4ME9VVDcxMzBhVEJra21feHhkeDhzOGZhRHpHMk1VMjRBbTJRdTRWUXpKd1pLbk02ZmkwNGs1SXBGS2lSRjdrTlNiQjdlNmxyamdxZDRDa3A0UGQxSlNfN2tPNzhLQzlYWnR0TjlPLXIybVJCdGMzQ2xnX2pEV3hCVzc4YzJDZmswc2x6dTlGWDR2VTZmN2ptYzd2QlZtZEVrZDdjMEpBazBHZGY4Um9JWHE4SnRYZ3VJZ2E5VERvNDUwSW1TODdyaHV1MGhSajE0dktETjlGOGh0bDVJQQ?oc=5",
           "date": "2026-12-15T05:32:30.000Z"
-        },
-        {
-          "titre": "Accusé d'avoir violé des fillettes confiées par l'aide sociale, un ancien assistant familial jugé à Montpellier",
-          "source": "Echo des Tribunes",
-          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVDVWUUdfbk0yNHdOX1BVOHlBdHRtTWZjWHNZeVpyU0JUQzd6MEp2bGtMVFBic1BfQjNSTHgwazZWX2NIRFotUHU1SWUzLXV3T2NIcTdIZWZTaXZJMF95N19xWG9fLVE1by1oaUxyUGxtV3AyZzBjUzFnX3lveVZybkNrNGR1X2JXMTJXbUY1Tko0VVVfV2JpeUg3VWNMV04xQ2g3bGhmVWM4NHNDUWJCWHdmVnE2X2phdlNnSnpHZ0prUGFHREdqdU1USXZvbHpBY1ZweDBqVE96eVR5SHVpWWs0bkd1S280QnVSWXltdW9sV1RfQVE?oc=5",
-          "date": "2026-12-13T20:26:00.000Z"
         }
       ]
     },
