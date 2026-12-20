@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-20T13:44:06.527Z",
+  "releveLe": "2026-12-20T18:46:58.931Z",
   "reference": "2026-12-20",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,56 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-0e72c0a2d04411a0ab8b",
+      "titre": "Confidences à ChatGPT, fraude présumée de 210 000 euros, meurtre de Basseau : cinq affaires qui ont marqué la semaine au tribunal d’Angoulême",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-20T15:13:12.000Z",
+      "premiereReference": "2026-12-20T15:13:12.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Confidences à ChatGPT, fraude présumée de 210 000 euros, meurtre de Basseau : cinq affaires qui ont marqué la semaine au tribunal d’Angoulême",
+          "source": "Charente Libre",
+          "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOY1JOT0pMN1pDLUJWMWdzUWNIZGxxRzkzQVgzOVd3czhHN0lDMUUxenZ2NVJlZEtWWXhJLS16eWhNaUd4VkxndHM1WWxQTWtGN0FCd0pmbnJYbU5JWTkwWnliTkRoaWdpd3VSdkpxR0M1ZzJBWVdiWFc2TGZ6SDlLOUhpbmc5bDUwb0ZqcGNkZjd6a3doXzdpX2ZyUFh0RnhvdHIwOFVwYzNPYlVMMU95Y2QyUERaQmtCNV8tcG1mdFM1bkRxaHFNeXRMTmJBSEVHOEYwRVVUU0dqbC1RRlpuMFhKTFVnR05jR0hLLWp6NVZ0WUl1Q3VwNUtOV2F2MDR4LWFheXRKZ1lXcTZQZ3J5RVZmY1ZUQ0MzWUZnWQ?oc=5",
+          "date": "2026-12-20T15:13:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-87800e740f291a6ae374",
+      "titre": "\"C'est écœurant\" : Florian M. acquitté du crime de viol et condamné à quatre ans de prison dont deux avec sursis pour agression sexuelle",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-19T12:20:11.000Z",
+      "premiereReference": "2026-12-19T07:20:45.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"C'est écœurant\" : Florian M. acquitté du crime de viol et condamné à quatre ans de prison dont deux avec sursis pour agression sexuelle",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVVRBSG0tdVU5R0tObEo2anAwTkNwakZxZ1BkLU8wSmtrMjhpa2JreWZnTEdSOGFZNzQydVpOU05hOEsxcmxieGZGOUdrbEI4XzAtbmUxQzlNdFh0TXlxVmVMNGJCQVVUb3l5emZxbnFCOU9sdkZwVmJVYjdyMFlseXFHOHBYb3VnYV9PRU5DWHN1ZXpGV0VmWkZPYmQ2Y0hRalUxYWZmT0xzX3ZGZFZRaUpQNnBBYWJHR1hYV1l3QW9vUHdfS25WMDh1YmVBMEpWTThLRmd0bHBYSkFCeExhSXkyajI3d0d6bF9oWF83ZnJ5UWdVSm1aZGlEQkNRWEIzS1NKOHRHTlRvNktIOXNsZzFya2dKMUVqUUtpN2pLWTRCcnotNXUxb2NCdWNrZGhyZmI5VWtRYWk5ZHYxSC05RTd6bkR5UQ?oc=5",
+          "date": "2026-12-19T12:20:11.000Z"
+        },
+        {
+          "titre": "Savoie. Florian Marjollet acquitté du crime de viol et condamné pour agression sexuelle",
+          "source": "Le Dauphiné Libéré",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ09Yc2taM0VENWVzTTNoUEtqSXJycHZEdTlvbzRCSl9mcDVqbTM1VklZTWF2NEtBMU1DYnJoZVg0cXIyNnBEMG1GMUtfTkF4M21YOEVpMU4zUjFhc1JCYzhtLU5MTl9LQVdUR3BuQUpUSy1BSF9XVnJnSmtrZFFDQ1JVYklzd3Z3dGhpVU9uR0ItMVZXNndkTnlmRnRjc1FVX1E1RndtTXUtMW53NGVoS2N0X09CNTE3MUpuU0FMam8zem90WUJNV2twVmllVGJlNHMzbg?oc=5",
+          "date": "2026-12-19T07:20:45.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-2979840a88a8b1d14a68",
       "titre": "Tonneins : la mère de la collégienne tuée implore la cour de ne jamais libérer l’accusé",
@@ -400,27 +448,6 @@
           "source": "CNews",
           "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3ZJRmdSSi1rLWFWcTRQZVFGZ2cxMXIza1VnMFNjZHYzS3A0TTlneUJQUEJuTTRHcTV6a2RXamZYNWRGZFc1dVZEdExjWjFrZTdDVnZkQUVjdzZCQnBjNHMwQVh3Y05reWs2T0RNN18ydnZ2aXBHNEV5bGRlcV9QVHk4RHFCTFNienNkMFV6RFVjNkRRYVZQY3hBUlgwOWxFRmgzdWs2cDctOEhrNFJRTEdDeFJfUQ?oc=5",
           "date": "2026-12-18T05:01:28.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-cfb82acc6c0c22aaf2d6",
-      "titre": "Savoie. Florian Marjollet acquitté du crime de viol et condamné pour agression sexuelle",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T07:20:45.000Z",
-      "premiereReference": "2026-12-19T07:20:45.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Savoie. Florian Marjollet acquitté du crime de viol et condamné pour agression sexuelle",
-          "source": "Le Dauphiné Libéré",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ09Yc2taM0VENWVzTTNoUEtqSXJycHZEdTlvbzRCSl9mcDVqbTM1VklZTWF2NEtBMU1DYnJoZVg0cXIyNnBEMG1GMUtfTkF4M21YOEVpMU4zUjFhc1JCYzhtLU5MTl9LQVdUR3BuQUpUSy1BSF9XVnJnSmtrZFFDQ1JVYklzd3Z3dGhpVU9uR0ItMVZXNndkTnlmRnRjc1FVX1E1RndtTXUtMW53NGVoS2N0X09CNTE3MUpuU0FMam8zem90WUJNV2twVmllVGJlNHMzbg?oc=5",
-          "date": "2026-12-19T07:20:45.000Z"
         }
       ]
     },
@@ -1388,7 +1415,7 @@
       "medias": 2,
       "derniereReference": "2026-12-18T12:00:00.000Z",
       "premiereReference": "2026-12-18T11:09:59.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
