@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-21T02:35:43.863Z",
+  "releveLe": "2026-12-21T19:23:47.495Z",
   "reference": "2026-12-21",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,92 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 4,
   "affaires": [
+    {
+      "id": "piste-1c24d42240a9ec40457b",
+      "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T17:40:45.000Z",
+      "premiereReference": "2026-12-21T17:40:45.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
+          "source": "Courrier picard",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUl3S2dZSjl4bHMwN0FtVjkzTmpxUUdPeXFhOWtSSTBrcm5raHh2U190QlhWWWRwdUVlMnpadzktODFDNFRyNnQ1QmI4NFYyeDkwVTVCSkFrdUFFRHMyNGZlQzgyLV8zVnVoMk5BdWQxOTNkRFNOaFhfR3NXSGkycmVmR1RuQUM5NEh4ZkRVWnJnU1NFT1VHY1hXcEdBUWtyNDkzUkJtSjJqZFJjUTM1QnF2UzNRaHhQNlFTeTRPRk94SGhxY3I0dDhYTnlwd0lMWHQ4VjNB?oc=5",
+          "date": "2026-12-21T17:40:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-4c65087206a3ffd1f385",
+      "titre": "« Les six jurés seront tirés au sort parmi le public » : un procès d’assises théâtralisé va se tenir à Quimper",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T15:11:43.000Z",
+      "premiereReference": "2026-12-21T15:11:43.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Les six jurés seront tirés au sort parmi le public » : un procès d’assises théâtralisé va se tenir à Quimper",
+          "source": "Le Télégramme",
+          "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUkdRSk04aDl4THJPYVZFSWtPTVIzdjJRQUxuSnNjRDc1R0NJQXE3d29tbnJMcktOY1lSTWQ1YTBtYzJaNzZlWXlOWGVTa2Zfd3BRcmt3dXdVMkRsdkpyTEZmZENBTDdvLXZ1azhvS2xBMXdFay1nTzd0dU9aM0tES1ZyRHk0RDg3bnYzWWlLSUEzcW5BeGtreUFJNVo0ZHJqMHY2SmJDVTh3MTlIaHFSc1V0UmwteUZHU0RITDdUUTFyOHZYNGN5WlNudk1aXzREZHphSkxNYjdMLWtDYWcyZGFNdUNDZTBBclJwcUltOXBZOUdxdUlDaU15dw?oc=5",
+          "date": "2026-12-21T15:11:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2e96b0700ea5f96153c0",
+      "titre": "Meurtre de Basseau : les trois hommes condamnés font appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T14:02:37.000Z",
+      "premiereReference": "2026-12-21T14:02:37.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Basseau : les trois hommes condamnés font appel",
+          "source": "Charente Libre",
+          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3J0SHItb3JPb05rc1FHQl9jREh1eEZNLUduVEJxdnZYS1FoUUVwdTM4VW52VjduUkNHc0NJRWFESHdMZjhqZEJOVkJqeDA5WklvVmJvNGpSWmdrN0UyLS10YlZibG1FWmcyMy1GbEdLeWdhckdpM3otN2pNcW9YbVk2U0pjS2NUYXByUEE1OTE3NXhCSzJNbUg0ZWdVd0RxZHNwLXVrWV9PZw?oc=5",
+          "date": "2026-12-21T14:02:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-b44edc4c9fbb1c390b0b",
+      "titre": "Viol d'une octogénaire dans le Tarn : identifié treize ans plus tard grâce à son ADN, Peter L. va être jugé devant la cour d'assises des mineurs",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T12:00:00.000Z",
+      "premiereReference": "2026-12-21T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Viol d'une octogénaire dans le Tarn : identifié treize ans plus tard grâce à son ADN, Peter L. va être jugé devant la cour d'assises des mineurs",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdk9ENDhTN0lvazd2NHNiWWlpZkRBc1JsSTNMRFFlTlJLY0swVTVCM1UzSHJrVEYtZnhJVG9oRmZYRUJLd0JBNnkxTmZ5UUJDbGRfWTdLMU51eGhhUEdZMjg2U19kd2JYMXV1WTlVUVZXam5ISlpkR3VSUDl5TGd2ZDFkdVlZT0tzYWtaTGFUWHVRcnhqZnAwNm9JbUZtLXZ4aUQzbE50eERlMXBkRk1NODZYOHZtT1c0aHBqam9HSWlvTXVSc3hDN2JGeS1qQ25jZ0FFYURoaTVwVVFtMmJnVndBOXRfbnZ6dXRsc2NXbXVncUJwUG5vYlVPTWxSSjduSjZydlJpcTBGXzRxV1d5WFBkaDczQQ?oc=5",
+          "date": "2026-12-21T12:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-74344b9a929cee4b8474",
       "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
@@ -26,7 +110,7 @@
       "medias": 1,
       "derniereReference": "2026-12-20T23:17:00.000Z",
       "premiereReference": "2026-12-20T23:17:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -277,6 +361,27 @@
           "source": "Yahoo Actualités",
           "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVS0wU0xqQXhBaUZVSTlJUEdQUnJYck1vVEdjMDVncHkxWXRFUnQxTG51c3BMT2I1UEV1cWdQZXdpRm0xN2tmWHBfelhVeFJFNi0xZHgyZ3RnNGkzWkVVbkhwQmozYlVRTE5oQTZvMjhZaWZGWkZhX05SX1V1RVYyYzgxVnBkbGFZMFBlQQ?oc=5",
           "date": "2026-12-18T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3b9176ae7a3e063f1b48",
+      "titre": "Le meurtrier de Vanesa, collégienne enlevée et violée, condamné à la réclusion criminelle à perpétuité",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-19T09:10:39.000Z",
+      "premiereReference": "2026-12-19T09:10:39.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le meurtrier de Vanesa, collégienne enlevée et violée, condamné à la réclusion criminelle à perpétuité",
+          "source": "L'Humanité",
+          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdmYzX0x5aFVrR0hyaHFvUGVYY2loTG93eTVBamNDODMyTHBDUWlYVG0xM0xObGtiZnFKUEpOd2xNaVBHQWVxZE91eUtQLXowdVZDOWZINnJxR01oSkVlRmRzX2J6T3dFZnM4cVBvaUVjRk5tT09BUV9ocVBmcnNDVU8zQk5fM2oxWUhiczAzeEVSejdBUHdva2taVWoyOUFCMkduX0NFMTJfaFkwX0tFZ291OUNZT1VKdWYxSHU5MVYtVE8tRm5BWjZ1WG9KU0J3Nk1GUUVvNjdkWWxDT2JtRTBESEV0LU83a1pF?oc=5",
+          "date": "2026-12-19T09:10:39.000Z"
         }
       ]
     },

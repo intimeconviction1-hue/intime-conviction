@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
+      "source": "Courrier picard",
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUl3S2dZSjl4bHMwN0FtVjkzTmpxUUdPeXFhOWtSSTBrcm5raHh2U190QlhWWWRwdUVlMnpadzktODFDNFRyNnQ1QmI4NFYyeDkwVTVCSkFrdUFFRHMyNGZlQzgyLV8zVnVoMk5BdWQxOTNkRFNOaFhfR3NXSGkycmVmR1RuQUM5NEh4ZkRVWnJnU1NFT1VHY1hXcEdBUWtyNDkzUkJtSjJqZFJjUTM1QnF2UzNRaHhQNlFTeTRPRk94SGhxY3I0dDhYTnlwd0lMWHQ4VjNB?oc=5",
+      "dateAlerte": "2026-12-21",
+      "publieLe": "2026-12-21T17:40:45.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« Les six jurés seront tirés au sort parmi le public » : un procès d’assises théâtralisé va se tenir à Quimper",
+      "source": "Le Télégramme",
+      "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUkdRSk04aDl4THJPYVZFSWtPTVIzdjJRQUxuSnNjRDc1R0NJQXE3d29tbnJMcktOY1lSTWQ1YTBtYzJaNzZlWXlOWGVTa2Zfd3BRcmt3dXdVMkRsdkpyTEZmZENBTDdvLXZ1azhvS2xBMXdFay1nTzd0dU9aM0tES1ZyRHk0RDg3bnYzWWlLSUEzcW5BeGtreUFJNVo0ZHJqMHY2SmJDVTh3MTlIaHFSc1V0UmwteUZHU0RITDdUUTFyOHZYNGN5WlNudk1aXzREZHphSkxNYjdMLWtDYWcyZGFNdUNDZTBBclJwcUltOXBZOUdxdUlDaU15dw?oc=5",
+      "dateAlerte": "2026-12-21",
+      "publieLe": "2026-12-21T15:11:43.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre de Basseau : les trois hommes condamnés font appel",
+      "source": "Charente Libre",
+      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3J0SHItb3JPb05rc1FHQl9jREh1eEZNLUduVEJxdnZYS1FoUUVwdTM4VW52VjduUkNHc0NJRWFESHdMZjhqZEJOVkJqeDA5WklvVmJvNGpSWmdrN0UyLS10YlZibG1FWmcyMy1GbEdLeWdhckdpM3otN2pNcW9YbVk2U0pjS2NUYXByUEE1OTE3NXhCSzJNbUg0ZWdVd0RxZHNwLXVrWV9PZw?oc=5",
+      "dateAlerte": "2026-12-21",
+      "publieLe": "2026-12-21T14:02:37.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Le meurtrier de Vanesa, collégienne enlevée et violée, condamné à la réclusion criminelle à perpétuité",
+      "source": "L'Humanité",
+      "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdmYzX0x5aFVrR0hyaHFvUGVYY2loTG93eTVBamNDODMyTHBDUWlYVG0xM0xObGtiZnFKUEpOd2xNaVBHQWVxZE91eUtQLXowdVZDOWZINnJxR01oSkVlRmRzX2J6T3dFZnM4cVBvaUVjRk5tT09BUV9ocVBmcnNDVU8zQk5fM2oxWUhiczAzeEVSejdBUHdva2taVWoyOUFCMkduX0NFMTJfaFkwX0tFZ291OUNZT1VKdWYxSHU5MVYtVE8tRm5BWjZ1WG9KU0J3Nk1GUUVvNjdkWWxDT2JtRTBESEV0LU83a1pF?oc=5",
+      "dateAlerte": "2026-12-19",
+      "publieLe": "2026-12-19T09:10:39.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
       "source": "RFI",
       "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWllGNUNwSWhwakFtbUZfR1F4UTV2VmJQb1Z4aGxkMko4bkxVeGFIT1lEblJnUGxmQ2RiU21BOWRFRDhvUWU2dy1NeVdFSXl2MFB6YUZEU29lMXpMYTB2YmxLdjJIcTZHalhRVy1ydGpERlpTWFdHQUNnX1J3a3V3WURfeHpxRGdmY21ZNFNyck95TFQtOUJCb3YySjR2UjRpT01icHhjSTlOaFRBOWZlWUJtb2FDTnZSZ3RBalRwVk4xa0tUTlRma3cyZHVlNlJNVmh3?oc=5",
@@ -2101,6 +2141,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-21T02:35:43.863Z",
-  "importeLe": "2026-12-21T02:35:43.863Z"
+  "releveLe": "2026-12-21T19:23:47.495Z",
+  "importeLe": "2026-12-21T19:23:47.495Z"
 }
