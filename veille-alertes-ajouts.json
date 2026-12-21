@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
+      "source": "RFI",
+      "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWllGNUNwSWhwakFtbUZfR1F4UTV2VmJQb1Z4aGxkMko4bkxVeGFIT1lEblJnUGxmQ2RiU21BOWRFRDhvUWU2dy1NeVdFSXl2MFB6YUZEU29lMXpMYTB2YmxLdjJIcTZHalhRVy1ydGpERlpTWFdHQUNnX1J3a3V3WURfeHpxRGdmY21ZNFNyck95TFQtOUJCb3YySjR2UjRpT01icHhjSTlOaFRBOWZlWUJtb2FDTnZSZ3RBalRwVk4xa0tUTlRma3cyZHVlNlJNVmh3?oc=5",
+      "dateAlerte": "2026-12-20",
+      "publieLe": "2026-12-20T23:17:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Affaire Crépol : la circonstance aggravante de racisme contre les Blancs validée par la justice",
       "source": "La Provence",
       "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ0NzSE1ZYjlzY3cyeWVSODl0RWxsVXdQMUVreTBhRHpESDI0ZTZZX0VxRzBDUXdHLTR1N1Q2bWdXNUZzMEJoRmQyUGZOT2Fpb0gyOG5Ra1NpWFhoYkpfRUxkR28tcFl6XzdMOTI2RjU5clZ2dkx0NWQ0RjI5b0ozeDdZTklnLXFXd2g4cUlnUlh6UXJiOUE5TDB1MmtjYTVWcVBMTV9mZUpCOW9WTDFiaFFTVldJeFRMckIxajJqei1XRVgycHkyS0dLbmg2ZUpyU19CZWxyN3BfXy1OeWU3aVIweGVaVFBxcHF1MQ?oc=5",
@@ -2091,6 +2101,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-20T22:45:32.713Z",
-  "importeLe": "2026-12-20T22:45:32.713Z"
+  "releveLe": "2026-12-21T02:35:43.863Z",
+  "importeLe": "2026-12-21T02:35:43.863Z"
 }

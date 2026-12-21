@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-20T22:45:32.713Z",
-  "reference": "2026-12-20",
+  "releveLe": "2026-12-21T02:35:43.863Z",
+  "reference": "2026-12-21",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -19,6 +19,27 @@
   ],
   "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-74344b9a929cee4b8474",
+      "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-20T23:17:00.000Z",
+      "premiereReference": "2026-12-20T23:17:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le Royaume-Uni attend le verdict de la justice dans le procès de l'affaire Pelicot britannique",
+          "source": "RFI",
+          "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWllGNUNwSWhwakFtbUZfR1F4UTV2VmJQb1Z4aGxkMko4bkxVeGFIT1lEblJnUGxmQ2RiU21BOWRFRDhvUWU2dy1NeVdFSXl2MFB6YUZEU29lMXpMYTB2YmxLdjJIcTZHalhRVy1ydGpERlpTWFdHQUNnX1J3a3V3WURfeHpxRGdmY21ZNFNyck95TFQtOUJCb3YySjR2UjRpT01icHhjSTlOaFRBOWZlWUJtb2FDTnZSZ3RBalRwVk4xa0tUTlRma3cyZHVlNlJNVmh3?oc=5",
+          "date": "2026-12-20T23:17:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-0e72c0a2d04411a0ab8b",
       "titre": "Confidences à ChatGPT, fraude présumée de 210 000 euros, meurtre de Basseau : cinq affaires qui ont marqué la semaine au tribunal d’Angoulême",
@@ -335,7 +356,7 @@
       "medias": 18,
       "derniereReference": "2026-12-19T07:47:31.000Z",
       "premiereReference": "2026-12-18T05:01:28.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -3493,27 +3514,6 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmpVM0VXMnQ2RXdtZnJ4ME9VVDcxMzBhVEJra21feHhkeDhzOGZhRHpHMk1VMjRBbTJRdTRWUXpKd1pLbk02ZmkwNGs1SXBGS2lSRjdrTlNiQjdlNmxyamdxZDRDa3A0UGQxSlNfN2tPNzhLQzlYWnR0TjlPLXIybVJCdGMzQ2xnX2pEV3hCVzc4YzJDZmswc2x6dTlGWDR2VTZmN2ptYzd2QlZtZEVrZDdjMEpBazBHZGY4Um9JWHE4SnRYZ3VJZ2E5VERvNDUwSW1TODdyaHV1MGhSajE0dktETjlGOGh0bDVJQQ?oc=5",
           "date": "2026-12-15T05:32:30.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-54b9ce48114fb56509f9",
-      "titre": "Melun : la cour criminelle juge un violeur de mineurs présumé, douze victimes recensées",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-14T13:09:00.000Z",
-      "premiereReference": "2026-12-14T13:09:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Melun : la cour criminelle juge un violeur de mineurs présumé, douze victimes recensées",
-          "source": "EVASION",
-          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazd3WnZ3cDEtdzF0U2JrczdXUjRFTXZmTXR4WjBVYmNEOXNGdEl5d2w5TEtyVVF1bEFlU0Nva3B6TldXdjNtY0VVdkVwYnY4ZWZkd1lNV2tCWThKV1pMd1FaUm5Od2xGSmtoUnItbFNwWGFFRlk4MURqNjdyNUJoSWhjT2h3alhXbjBySHNwVkZSbEVrOEdBZUhrMFdzRkdsd2dPWnpDWjV3RmtUWk9z?oc=5",
-          "date": "2026-12-14T13:09:00.000Z"
         }
       ]
     }
