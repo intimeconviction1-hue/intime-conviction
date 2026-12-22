@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-21T19:23:47.495Z",
-  "reference": "2026-12-21",
+  "releveLe": "2026-12-22T01:49:50.492Z",
+  "reference": "2026-12-22",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -17,8 +17,50 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 4,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-22d38262ccb8fad00ade",
+      "titre": "Condamné à 26 ans de réclusion pour le meurtre de Malik à La Croix-en-Touraine, l’accusé fait appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T20:00:27.000Z",
+      "premiereReference": "2026-12-21T20:00:27.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Condamné à 26 ans de réclusion pour le meurtre de Malik à La Croix-en-Touraine, l’accusé fait appel",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM3dKUkJkNW9JczRLWmVKdk15WDFqcW1kSEhxZDVmVGhhTmY4cl9wYV9sMVZiUWFIRk90MXR5YkJwa18zVXVJVURUN1F6ZEF5VERGQlN1SVM5dUZkeHpBSkQxNzA5ZHlrY0RMbERmMDVTR2EtelBlNEJkSnhFLXMtYnNyeGNwVzFVZjE0czNEMFpXNk5aQU5hcUxiLTZYaXcwMXN4X3BVekk2c1ZNdHFzdXdocGRkd0hQNzAyZG1MMFNQVUZyamRfZk5rMm9wNmF3SU91b1RiOUh3RkdWYThXYzFwZUlzZw?oc=5",
+          "date": "2026-12-21T20:00:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-922259323424dfa34ff2",
+      "titre": "Meurtre d’Hadjira à Franconville : son mari condamné à 23 ans de réclusion… « Pour les victimes, ça ne sera jamais suffisant",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-21T19:48:00.000Z",
+      "premiereReference": "2026-12-21T19:48:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre d’Hadjira à Franconville : son mari condamné à 23 ans de réclusion… « Pour les victimes, ça ne sera jamais suffisant",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNNjRQby1VZkNJaVVmNW11ZGp2VXdGRU5ZR2J4QVEyRVllakZDLUtMZW9SV0NIYWpmWnFtZ3FJRXlNRDZiUTVtZnpHOHRFaHlFWlNONnBnYTRHMFZObTVsNm00RkVsVmNmWGFCS2RVMDJYUUNKUFFFbkhWblluZTFtR0pPQU1NaDJhZ2FoUTJ5aU5BQ2V3eGNnZ0VoazJYNWVnME84aXdySGdPN2U4MmtuSWlMSktnT0lGNkEtd3Z6NEpvQ1gyRllKUmlheldLRlIza19uSHl6Q0J6UEFCVmhzOTVrWkZ3czN4b0JNSFFKS0luNThidFhqRWlxd3JMS3dvblpyLXUxbTcwVmxqSlVWOGktc3ZsOTBtaFFqeWZtVHBMbk5mbkE?oc=5",
+          "date": "2026-12-21T19:48:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-1c24d42240a9ec40457b",
       "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
@@ -26,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T17:40:45.000Z",
       "premiereReference": "2026-12-21T17:40:45.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T15:11:43.000Z",
       "premiereReference": "2026-12-21T15:11:43.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +110,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T14:02:37.000Z",
       "premiereReference": "2026-12-21T14:02:37.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -371,7 +413,7 @@
       "medias": 1,
       "derniereReference": "2026-12-19T09:10:39.000Z",
       "premiereReference": "2026-12-19T09:10:39.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -830,12 +872,12 @@
       ]
     },
     {
-      "id": "piste-6c51103a9e2c22bc9b27",
-      "titre": "\"J'ai perdu la femme que j'aimais\" : aux assises, l'accusé nie être l'auteur du meurtre de Laure Feuillet",
-      "rapprochement": "similarité de titres, à confirmer",
+      "id": "piste-c7d2d760b7fcf9f5a61b",
+      "titre": "La perpétuité pour l'auteur du meurtre de Laure Feuillet : \"c'est ce qu'on voulait\" réagit la mère de la victime",
+      "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-18T19:47:55.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
+      "premiereReference": "2026-12-18T19:47:55.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -847,12 +889,6 @@
           "source": "Actu.fr",
           "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ1RTdERHTjlZODdoNTJYaTZtUnRoVjhhNUZMeXVybGkxTUFiaHlpTzBWWVZIWl95S1dFX21LTzNTTFNVa1VPT19aWmJTSEJ4RGQ0Nm9OaE1FT0lHbTNic1FzcTh2QlllMXUycGtfbnk3NGhpM2Izb0g2UHZEMWxSY0dQZUoxeXVmQnBLRUhlNUgyZzRNbU1leFExSFk3Zzg4alJXYzk2UXQ5QlZSa2Mta1VyeXlPQWRaS0p4bUhYVEpIdTdjRXhJSmFST2VIaWhiUU9CWnZTYmVSV2NyVXlZalMyZ3VGRTdlbDlmSUVnNTMxOXUz?oc=5",
           "date": "2026-12-18T19:47:55.000Z"
-        },
-        {
-          "titre": "\"J'ai perdu la femme que j'aimais\" : aux assises, l'accusé nie être l'auteur du meurtre de Laure Feuillet",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHI4cVJKNGxQM01Vem5sT3VaNk9neEFrcU5PVVg0RTFoX3ltNnpPRUp0T0g5Qy10OUJ2MktPcmgtR0wtVDByV2hsSlhTMkZnbW04amo2VnloV0RUNE9QcjBCT0V0VmRHVzh0QjY2Y2prTVc4QVJ1Zy1Kend5TV94RkUwbzFtb1FXZ2gzeWZsdTNma2hsUEhuSlROaVEyUTVPdElEOEI4RV81cEtLQ292WjRrT2FBVS16SERWaXcxeFI3eXlDbDBsZHFnZ1l4QUVKVUxXUVcyQ2NYaUo3WUpGZUNXQVY?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
         }
       ]
     },
@@ -1982,9 +2018,9 @@
       "id": "piste-2d023cc8d3554de45937",
       "titre": "Viols avec torture ou actes de barbarie : un gendarme condamné à Tours à 20 ans de réclusion criminelle",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 9,
+      "medias": 5,
       "derniereReference": "2026-12-17T18:31:40.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
+      "premiereReference": "2026-12-16T09:13:01.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -2020,42 +2056,6 @@
           "source": "L'Humanité",
           "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZmt1S19uR25FNWYyY2VXdzBGUFJkazR5NkRqVnRKcVQtRDJSc0VObXJjY0U4YVBkREpSV3FmSzlfMnZMaldQSTdpLWpFeHdIY1lqX005Q3V2LWNGZWtBd0Jld2VudWxqeEJuV2xrNWVjM280ODF1NUZOdkVjUVdyMmxObDhMNGxJeHcyMkp2eFdtSU9GRFhoMGs3QzVkSjBfSmxCVzh6RDd1UGQ0UUVsTWJTa3VtaGduS3lyRGFaX0pQS3FodUJBMmZNTVdUdlBsRXBUMFBtVmp2QjBWcUZkRktKYzVHSGZEN0V3?oc=5",
           "date": "2026-12-16T09:13:01.000Z"
-        },
-        {
-          "titre": "Après quatre jours de procès, le gendarme condamné à vingt ans de réclusion pour des viols avec torture et actes de barbarie près de Tours",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPY19rbHk3eFdweFFfXzdLWVc0M3V5NWF6aEZQNkNpMEVFUThJYndlQ2pmVDM0RVM1MXVNNVJEUno1ZW90V0Z6QjlzWFRObi1NRWg1WlpSZVRsUVAxckJxTmJnakpNS2sxNlVyZEdnVWIwYlQ4ZGNOcFZxN2FvNGw2ai1vN2FXT2dfUllNRGVVM1ZvdDAyZDlMNU5hanIweUljemR2bHByQWplNmdxai1RSFVzQ3NfZTBVbWdKWDVFQlVnMjJKZ1ppRWZucUJGdE05a2paa3FkYW5WejB5dTlpd3VkM2hfQmcwaURUdWJjSHZ0M1ZCMVdyRDZhZ2lLamFreVI0X0NmRWhvRElHejVHQkZ3RUtsNFQzNHlkM0VLVlI3M1ZUYWc?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "Tours : Un ex-gendarme prend 20 ans de prison pour viols avec torture et actes de barbarie",
-          "source": "Yahoo Actualités",
-          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CWFdTYmVfMWtrVlhOVnFsWmlmeXBDV0NFZmRnNGJBSWlza2tIdVgzUlMtaHpWbGZ1QmxEcER0SWltRUY2cVhPd1RqTTFwa3NXblRkNG1pbmtJOWN0RUxxRU15SF9HYk02c3ZCWXc3U3pqUzVjZ3c?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "Accusé de viols avec torture et actes de barbarie près de Tours, le gendarme condamné à vingt ans de réclusion criminelle, dont douze ans de sûreté",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOSkpRU2pYck81M3hPaXlPTzFwbFMwbm02NTAzaWQzSnE0VlhYRWZnemZBSURSS3U3SGRiSHdNQXBhY3Vacy1oRFE4MklSYTdfTmZ4dlhveEp4d1ZrdjBjcVBkX0Z4dDVhd0NuLWE1ZXZsLUpxam83alRXN1R3RG9icG1saWNHOHVtVU15R1dKbjU0SVhtUmh2NUhZYUdQblBaQnpEY21SU1VVVC04Q0RQd1FuQUUtUkg5WnRCYnlVWGV5RVZSUkhrZUdEYmJzdTBuNlhkTGJoQ2poSjk5cUhVOUV4amFvamJSNkJvTkFvbTEwZkEyalg4eGktcTVDNks5dlZKaWNIUldXaElUYlM3TzJ4X3E1UXEzc0dDaWs4R0RVUC0xZmY0MUNHbGc0dlBU?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "Tours : Un gendarme condamné à 20 ans de réclusion pour des viols avec torture sur deux ex-partenaires",
-          "source": "Actu17",
-          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJ3MEFaVEtmRzRIYWVrUVRaUVlDRkoyczhjRTV5Zkw3TmRtQ2JSVUJDcUVaVmY4ZE02RW51YTE1amx0SFVYUE4xVUdEbm5YdGpCemdiSmpVR0VlV2c2Y3c0dUVMVFRNMkltOXVvMnRiejlXQ3dJSjNLTkVvWHdlU2FFNVZCd3dkZW56LTBkdGpZcXc5SHlHX3AxWlB3R0xQd2VWX2FkQ2VuakJnNzdpVUNSbW5DSWFEblBvVWh0X3pFVXBnQTBad29ITQ?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "Un ex-gendarme condamné à 20 ans de prison pour viols avec torture",
-          "source": "20 Minutes",
-          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUZzM3ZTSXU2ZmpDeUpaRkstbWdocmZWT1Rlc1VxRktWQTVjWlRvb1dCS1pRYmNZYUZaeGZPSVpna3pCZEFsejdIdjZtbzhWTHJ3OEhNc2tBa3hNaF9CTEhIWDROZTdsTFVWUkZoeVBTUXlKY2FSLWM1aEp5YVFrNk9NcFA3OWhxX0cwSEg3SF9NWFdBemRneGp0MEZxbUZCWFN3angyc1I0OFFuSl8wTjF4WVA5ZXM?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "Tours : un gendarme condamné à 20 ans de prison pour viols avec torture ou actes de barbarie",
-          "source": "Le Figaro",
-          "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYld1cnZxYU0wT2pOZTVpR3RLcFo5TWRmZDFXczZGQnQ1a0JoLTFxMGVUQUp2dUlEaXQ3bWJEeFdkbHU1ZjdhcVdTX254Zi0yZXk3TWZLZ3VkZmNDR1hwWVN1ZTZoNjdvbGVEa2VJdjEwcXVROHZZaDdOUnR4VV83Ymhjb1RIbEJFc0NxdXoxRzZydnZCeHl3TmVTTG9DanN2Zmw1WXBOWW5OcTBsOUZ5RWNsV21hc0thT0htN2VJYmZKdFYwRm9zbkJmckFXalE?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
         }
       ]
     },
@@ -2806,10 +2806,10 @@
     {
       "id": "piste-34b38a16c1bf2fbbe111",
       "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
+      "rapprochement": "titre exact",
+      "medias": 1,
       "derniereReference": "2026-12-16T19:10:10.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
+      "premiereReference": "2026-12-16T19:10:10.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -2821,12 +2821,6 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORGJlcDlwSGhnaEZEc2Z4dlBWRzR5dDN6eDZ5bmx1enluQ0xHbGliSHZEbXI0cTh0dUVZVDZqWTRhWEFFdXZDY3FhUW93N3VQblRGZzNWNFM3MHAwOGhtX1dCNVZBRFg4Nk9YbURtRWgzRUVHLXdEcFJBZExlcGVZSEhZSXdWNU10cWpGYld2M2VWM0pWRm55UmxHa3RnVXhMc3RmRjBWRHlNczJCejFJVzVnZ3A3S3lUaW9EczB6RXBnYXZfbXlZVm1uWHEzNEtMZmFDcWRxekhIWVhqdFBUcXhxU01ZdTRZaXVzdDk5X08xejJWcC00SVdjNm50SVlxQzBJRVNwM09qa1djeXFGTl9rVnJqZG5yNE4tYkJPcnBlZw?oc=5",
           "date": "2026-12-16T19:10:10.000Z"
-        },
-        {
-          "titre": "La perpétuité requise contre une femme jugée pour la mort de deux octogénaires séquestrés dans la Sarthe, 25 ans contre le fils de la victime",
-          "source": "Nice-Matin",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUHo0MjJLQ1Badm0wb1RSRjVuTHRfcThSRFlOWG9SYUc1LUpBNG1CbDkxcVV6STFaLTN5Y3FMSlBDS2FRdkFyTDNmUmNOa1lUZnIxckQ4TmVsVkQ4WWVuNF9UU1RHekNmaUI0UXVZeEh1UEgyWlE3bTZLcl9PQ1d3MEFNTFMtaTJmZ2hfbWRwR3JfenFSY1BkMWMxSXJjMzBmUlFMTU9JcVEwdm1kNDJsREhxZzcyS2FNTk1yUHlRU09OZ19QdE13T2M2bHBCb2JFYmV4bHZhQ3ZSX2VfMzFjcms1dFhqTzJ6WEZHVlZVdEU4eXlZQjhEQWw4UWxsNXNiYWFoT2JpcndKOG1RUHJNS2ZlbDFzMnM?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
         }
       ]
     },
@@ -3248,12 +3242,12 @@
       ]
     },
     {
-      "id": "piste-6cd0afd39a90d5593359",
-      "titre": "« Un mépris pour les femmes » : aux assises, le témoignage du père de l’accusé, jugé pour le féminicide de Laure Feuillet en Normandie",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
+      "id": "piste-0f9242bf0fb1b3ab3650",
+      "titre": "«Un mépris pour les femmes» : aux assises, le témoignage du père de l’accusé, jugé pour le féminicide de l’ancienne bibliothécaire de Dozulé",
+      "rapprochement": "titre exact",
+      "medias": 1,
       "derniereReference": "2026-12-16T10:46:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
+      "premiereReference": "2026-12-16T10:46:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -3265,18 +3259,6 @@
           "source": "maville.com",
           "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcmdjb05aSkZkUGR0TmlUbHZZY0hjRUg2SDBQSENoOTJTb1h5Sk5UcW9zU1VNREpTbzVrbWh4alF5bk91c0liRm9XNFAwWmZ5bU9LcDdhRXlUYlhSdFAtRlRoWnFrTTZTNF9GcEtIMFhjREVYcVZqN3d3SnF5N1ZKWElpcHZPT3hLcUVQVlhSWnpFMWtrWFBWY1E3a3VKbUFEUmZtR190LU1JMzdseVltZzFBY2JXX2ZGSHMycU1OQ1RWQlV5LVBnRGR6N2oxR3ktYkRKVjJPbVA1NEwwUWtyVFhFVTg1cUdYQ3F4NkNBb01USHVlUVc2WFFkU0RHYUpKWFhnNm1faFRYVHZTanpwdGpIWlpzZWlMLTdoU2RHVE50eHRV?oc=5",
           "date": "2026-12-16T10:46:00.000Z"
-        },
-        {
-          "titre": "« Un mépris pour les femmes » : aux assises, le témoignage du père de l’accusé, jugé pour le féminicide de Laure Feuillet en Normandie",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVzVzSWlJMmI1Wk9oQnkwMzlVOFFaQnJZWTJ0dl8wVkN2akJ2b2tmMnZDTm41MWVFbVZ0UFktM3RSNEFETHFSS3RqWVlpY2JVdnhrSExXTDQ2YWdCZEx5bzhtVzNyOENoV2pSZV9BeGpWSDBTMEhIeC1SbGxocnMzdThnMlkySVdWamo4WW43djljSkdCT3ZsMHlhbGpYOEJBQjhob0h4aFFZVDZrVUlZdjhNMXVQa2hmNDR6VC01MERvNDlSeHZNVzdaWVFMV18xWE8wVC1qMUlOYk1tbHJ6N3IycG5HaWdWb2NqOTdJVS1WYnE4TWFZbnQ5NVZJakVuTWVERGtRR1BYcEVqN083cEhkcmlmSGdQekdv?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "titre": "« Un mépris pour les femmes » : aux assises, le témoignage du père de l’accusé, jugé pour le féminicide de Laure Feuillet en Normandie",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQQ0lkZzdDbTRzWmk5MWU0RmdhUTJNbGxhVWk4SUtILXJYUnBPUjdMdXl5d29XbnJFTFVMOElzb0hCTWNmSGRKelFQenRnVVgyb2pRSTRKb01MeUYwNE92aUd1WXV6T0d3U1hneFExeDBpZnVOMTd5SUNXNG4zZEw1ZXZWTzE1V3ZwQzEzdzM1enQxXzd6ZTNYclNpdkVqc0VnS0ZtNVZUbGVDcDNqR0ZMZFRSUVdOSXR2eGVLZktzM1QtSXhZVmtEeDlpOHlzOWRDNDI2MkZ2UkdIOEtqRkZTSEJtdks3QWtkWkFhcHRscHJFc2RleEszcHpFS21FMEZ2eTV6cFNmdF9BVHhlR0RqVi1Eak9wU1VlaEp5RGlINGVoTktHQXFtUEhwZU81cFNJSWZtc0V4bjdqdw?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
         }
       ]
     },
@@ -3340,285 +3322,6 @@
           "source": "Actu.fr",
           "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzFiemE3aGt5TnMxTk13c3U2NktGSGJTX3VJdlFERjl6a1JRdURkdFpIS2hZZHBhZ0NHQno0d1JkZlVsM1JVNWR3bThZaHBFQ2gwc0FDT0RybzFKZkQ5LU0tY012aWtUb0x3akN1OVJYU19VSlNBZ1oyUjJPQ29pNDJiRDBGd0l1XzRiNmJGREZtd2t5b3NBRHVFeWNvbTlLaFdaN3pyc3JiTFViYm5XeWxNenNiVlZUYjcwSFExSzZTdw?oc=5",
           "date": "2026-12-16T10:02:47.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-3cd4dfb3f57fc7b7f414",
-      "titre": "Un homme de 85 ans condamné à sept ans de prison pour agressions sexuelles et viols sur deux fillettes de 8 ans, près de Blois",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T18:02:15.000Z",
-      "premiereReference": "2026-12-15T18:02:15.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un homme de 85 ans condamné à sept ans de prison pour agressions sexuelles et viols sur deux fillettes de 8 ans, près de Blois",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaDMwYjdFN3RJcHRCb0ItYWszUG5FMWo5Rnl0NFIxSzFOdXJrbk9uN05EbmQ5MTlTc093T1lfeENic3NHYm96eDFsT1pWTGVwTG9rVFZhdkxLWXR3UUNnMTBoTUxNZ3dZTUtNb3JkeWoyMnpvc0RtdEgzd2NfeFpxdEpXVTRseURFVmJRcXlwWXYwR0xaQ2JzMm1iLTFSQTVQWkw3ZEJQSUVDdUU1OFNHXzJFR3haWWFPZG5MeFNiUjVnV1Y3NDNkNGZVM003Vzc3Z1J0aUNWS0c4ZkotRmotOW5scUxWRWlNTDZYdmdTdWJVMkJncXRIUnp0NFdzaXlsRzVnM2JxQ2ZNT2ZJNEtfNWVuZXF2TmJJM2c?oc=5",
-          "date": "2026-12-15T18:02:15.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-1ed26c3305b1d19c04f6",
-      "titre": "« C’est une situation ubuesque » : à deux mois de son procès pour viol en Isère, un Égyptien est bloqué dans son pays natal faute de visa",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
-      "derniereReference": "2026-12-15T17:19:04.000Z",
-      "premiereReference": "2026-12-15T06:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« C’est une situation ubuesque » : à deux mois de son procès pour viol en Isère, un Égyptien est bloqué dans son pays natal faute de visa",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQSTZzM3QtYTJRbHBObmw0UVJpVmQ0RVZCLUJzX1d4cHRZQ0Fobk0xVlpoUFN0Y0NfTDJlVkcydnVWT3V6XzdFQTNIU3UzOU54SGJ1S3RVZXRfQ2xyOFQ3cGdmY2p0R29ubnlkcXVBM1RtZUEyS0RWSkplNHFoQjc3UXBtU1ZfMVhSc2pBWTNXN1E4QU9QeVFiU0ZlNlhob1pMdFltbDhVM1NRNEM1Z1FYa1JVSWtUZkpINVJFQlNSZEpqYU5IdzZubE9DZTEwQ3hMSnpDT0RjOXBKUjJHaWFVSkNNSDNPVGF1U1RwRGl2OTNISDRxenR6ME02SDdJejFXbHE4YURpeHJEMVZrb0dpZjBNYnZnRklqQTNaTlJFTl9FN0ZFZDVFS0NLMG0ydDhiWFRNbQ?oc=5",
-          "date": "2026-12-15T17:19:04.000Z"
-        },
-        {
-          "titre": "Grenoble : accusé de viol, un étudiant égyptien bloqué dans son pays faute de visa pour être jugé",
-          "source": "Grenoble Mag",
-          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjhWYjd4NVFhQXFldkptRHE4emw0M3dkcjZsUzVrV0I4NmRhX2dRMVVZdWtTMFUyeWJ1RVdjNmEtdDlHeDBlcnlkUUpxV3dxdUwwRWowclRNbVhwaWx0S0xNUzBOb1RFTUgzeVFvcktfXzNBNlVyX2hnODFyRFJTMWVnREhBWjZKdml1NXV1d041SGtYcDBtYUhkRFFBd0xxZUVpWXUwbWxjeVlmeDE0d1VLVy1EX0xQVEU1VzdUbHk3UGk0UVFEQ25MX2Q0NnNi?oc=5",
-          "date": "2026-12-15T06:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-01ea5eb0fc265256214b",
-      "titre": "\"C'est mon père, mon ami, mon copain, mon chéri, mon amant\" : à 19 ans, elle peine encore à se considérer comme une victime",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T17:16:47.000Z",
-      "premiereReference": "2026-12-15T17:16:47.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"C'est mon père, mon ami, mon copain, mon chéri, mon amant\" : à 19 ans, elle peine encore à se considérer comme une victime",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOb0NsZ2dvcHptN3pXVFVndVVRVWhZdWFhUGtNUVBHR1FoY0VyM3o0YzVoWFM5V1ZybG5Vd21wMF9wRWxKbjAzN3A0MVZZbGQwRlFuTmg1MmdpY2x4OTRpdnYxOHk5TFpialktWlZvM1MzNmo3T2N6d3c4eDBiU0JNWEJCdEk1RTJBbzc2a2lLRkZLb180ZE9IWnNRMENzUUI3UVg5SUxoMHRkejZVSVVTajcxa1FyQmNKYUJ6eVlQeUc2ZUk2eW9KQi1WOFNpcUxMazltUkpGZC1ZbmFja2hGdDFyYm5STF90c1FVbFR3bGRzb1lZN3B5dkUxM3JfMU13bWhrZHRtcmNnT0RxODBXN3RtT251VHY0em85OGZQVUVtdw?oc=5",
-          "date": "2026-12-15T17:16:47.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-47f1342a2db7025850fe",
-      "titre": "\"Il n'a cessé de mentir\" : Cédric Jubillar renvoyé devant la cour d'assises pour le meurtre de son épouse Delphine",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"Il n'a cessé de mentir\" : Cédric Jubillar renvoyé devant la cour d'assises pour le meurtre de son épouse Delphine",
-          "source": "Marie Claire",
-          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMTlxWFhobnVyWnZiNFZmWm1yZml1VXBhZmtHeEVlMFFlclUxTExCbElhOXRrQnUtNWJGYS13UXVORUdoblZOZkduMmN6R3l1a0x4ZVViM2h5NktuUnFYMmJ5Q09BYnZ4MkFrdGwybkEybWJNNXYxYXRPOUVjdjJ0d0pzRW1hbURmUTJaeHoyc0w4bEE3QnZlNWhkb0NvX3BoY0JKWk1Ma1ExU1hQQWl5MF84b2l1RXBTdGNTdVRSNjhsaTYzV2x4YWFKb1VmZ1hITWVtM2VNR0pyNWt2LTlNTWU3N3h2dUJkSlhEQkRMMHhmZkF3bU80Q1ZCS2tIWkk?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-77de9b63228e5f715209",
-      "titre": "Mort de Lilian Dejean. Abdoul Diallo fait appel de son renvoi devant les assises pour meurtre : \"On conteste l’intention homicide\"",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort de Lilian Dejean. Abdoul Diallo fait appel de son renvoi devant les assises pour meurtre : \"On conteste l’intention homicide\"",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPdVNmbFJuUzRKOVlWa1cyYTNaRDZCXzJsajRLTGZEV0tpOUlWb3Y0bTFTbUVCb253cDZWcldTYnBFQlhsX2Zpa1o1MVZwMUNkOVFHdzF3Vk4tdE5oeXVZMXBzSGIzTXN1WUZxLWhLU01oMXlKSkFHOHF3N1E2Rk4tZTlSNmMtRzBtUmxQYzZzUVMyQmF3aU9NMTc2NVMzV0tnbm1aeFY5Y05qblB2WFpwdWwxd2lhSk9nWlhSNlRzWTlQZDI5YlVkdzg3eS1RUHNUV1ppNkxhQTRSYThkb1FLN1Ixbmx5cmFxR3Nxd1dBdGFzWXAzWFYtbUx3VU1IYnRLeHdULXRFdzB5a2UyRmRTcVg4bS1vS1I4RmI3RmRjOHZPX0VBbVlyRUdYY1JLb1hWR1FJcnVrQQ?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-8bff183458f776f93195",
-      "titre": "Meurtre de Vanesa à Tonneins : « Quand il décide de la violer la première fois, il est obligé de détacher le siège auto de son bébé fixé à l’arrière », la journée du crime détaillée",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre de Vanesa à Tonneins : « Quand il décide de la violer la première fois, il est obligé de détacher le siège auto de son bébé fixé à l’arrière », la journée du crime détaillée",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPZ0hzSVc4cllCVWUwR01adElnVVBHM0Z6bDRlMjJHdXZkWVNyaEJZS3FZTUVneDhZZEZUY2VrYzM2U1FhWDQ3eWJLSEQ3bVRjVTNXRUVRRHQwZWRlUWZQQ0RKZFc5Wl9WV0VxaDZtaU5XZHpWYmY2dVdWcW1ENlgtbHV2LVEwTXNubzMyYWY3TTdhT3VxM1RTMFpHcGp0alhsUjZaNnVrT0plb0Zjb2VhdVBTOTJuNVRJRWRpZTNkZ2xYR0diYmtDM3dpOUk2b19qVThnc3NmUXN4MkdPaUFBQjZOTXUxb1Z2Z1h4WnBmRXBJQThGWElHQXIwMlJBa0pOT3pqdlRrSkN4V3BDTUF2TUtNUUpqUU1GZFVWczk5c2lQTWlPUGRidDlsMjYyNUtPd0xTMVhUNHpMRWtERGVZ?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a676caaebf773d8e3a54",
-      "titre": "« Vilain petit canard », profil abandonnique : qui est Alexandra Stier, jugée pour tentative d’assassinat sur son mari",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« Vilain petit canard », profil abandonnique : qui est Alexandra Stier, jugée pour tentative d’assassinat sur son mari",
-          "source": "L'Yonne Républicaine",
-          "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPc1ZYUVZZREJydTR0OHlZVXg0NlhNeFRzVUMtX2RjX3o1X0VZc1cxSWVkMzhWZzlpMW5MYlRWWlpHZm4zN1BtbWM2N3JwUzdqZTQtaFBCd1p4SURZOXE3X0g5WkVVTFlYYk1WNlFXR0sxZ1lNUEZ1OS12RjlKcnQ3emdFYlJBY19CY2ZFNXBTeDVoVmFwZ2hVNUF2aWtNVUN2N2Z0bC1FdjA5eUtLMDdkVUdNMGI5WUVfQlF5bXc3U0gzNjJNdkZTMEV3VldWYWM0RHBLdklNNTdabXZlbWllMGRqVjRiZGtic2RIVU5GNnRfai1XNTBWY1NTRQ?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a817f028afdafed657e8",
-      "titre": "Cour d’assises de la Vienne : 12 ans de réclusion pour la trentenaire accusée de tentative de meurtre",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Cour d’assises de la Vienne : 12 ans de réclusion pour la trentenaire accusée de tentative de meurtre",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2RDQTJDTmZLZW51WUNlbzU0XzV5UDl0bkFVOFFvcWlWOGtEWU9Zb0pnT0FMQlZLMGs4ZHVXVlZINVlFajBwNDdrUkJIUlBfQzlCSGV0THZKTUVQckJub1oxWnlLdmVpazVIb1czUU5qTkdkQm96Ykx5RTFqU3l4eVNPRFRJbEk3dHdST1lmUGJZbFVSeDU2X0ZvMmVvcHhuWUx1aWRtbWpVVG9IYk9VakpmdENiLU5HM0RaOUo1SmR0VHV4U2dIZEVmT3FSdGxXS1g4anBOd3RhcDRnd1FnZXhtbkJDclhEVGFj?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-c18a8a3f4b5a603421b7",
-      "titre": "Affaire Jubillar : un coup de téléphone entre un ex co-détenu de Cédric Jubillar et sa mère intrigue la justice",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Affaire Jubillar : un coup de téléphone entre un ex co-détenu de Cédric Jubillar et sa mère intrigue la justice",
-          "source": "Marie Claire",
-          "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNamFMRVV4TWkyYXN4WkxKb0FiMW02TGFFUHlZanBRNDJHMWxCSDludTVYLVdUczlFOGVZS2F6OFNrTzdrbGw1bnNOUFIzdGFlLVlsM2l3cUVnZUZsemNPNnpISUNMbW0xMlNrUVZyYzZvQVBvWU04UVp2WFJkWVIycHdqa0RvZlQ2OWtRRkxqV3I3RUNSZUJlTVYwZzNnZDYxYnREaVhJMnVoOERPVkdIT2N4MThCOU9Ta2NIWURJUkQ5aWswZ0VLUzl2XzhGamFuMW8wWTF6ZjJHMm5oNVRuQTVKa2I4YXZLR3hqM2hYSTlNZXA3djFFSDZFTQ?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-df7bb8e123680b73e16c",
-      "titre": "\"S'il veut quelque chose, il prend jusqu'à la vie\" - Début de procès accablant pour l'assassin présumé de Laure Feuillet",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T12:00:00.000Z",
-      "premiereReference": "2026-12-15T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"S'il veut quelque chose, il prend jusqu'à la vie\" - Début de procès accablant pour l'assassin présumé de Laure Feuillet",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVWRFWTUyalBYYjlDVmhROEQxS3dOTlQ4ak9lYWc3SXh0S2xVNmhFVkl0MVp5YUdLalN5U3k4aWNCMzNFcUE5cHQ1NFM2M0ltcE0wd2JaNHV4d0Z0SEdxRWpDdzlHZWx3dXowVXRXclJFNTdicldxZ24tSVFvaUJDaFlNb1B0Q2JRYlB0bXpqZjFvMTRKRm1aOHRKdmRVNDFFMmdfOXVSSTQ3M2RxQS02SmdIWGVic3ZFOTBRSlBaaHRxYWluYTlpN2t1MnRab04yTW5ETzI4UDBZSDZ3M1VBOE9KWGVJUDB2UzNMTG1oZjBPbUN0NVBFZEhwR0hsdw?oc=5",
-          "date": "2026-12-15T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-10b6d0057f5cb62b2d1f",
-      "titre": "Acquitté pour une victime mais condamné pour deux autres : l’ex-gendarme réserviste de Pornic écope de dix ans de prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T10:34:18.000Z",
-      "premiereReference": "2026-12-15T10:34:18.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Acquitté pour une victime mais condamné pour deux autres : l’ex-gendarme réserviste de Pornic écope de dix ans de prison",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeW5jZ04zdm9EUmp1MHJnX3RyUVVybzFrakQ4OWtTX3dTZEFYenJ1VkF2bEhoaE5BYVFqVmYxZ2VlY2FhenV6RnZER1V6OEItMUo0VFhvWWxyN2JmUzN4V1d6WWxyc2doUjlaRGhQejNnTlZmMER1TWlzVThndkx1VWVWcW5paGFWOWJEOF9mV2d0V19WcEFQZzlURlhVOGhrMEtMcG9oOW5FUW52Mm14Z2dIMjVWa0dHREl5d2F4Smdqbmc0X2g1N1MwZEdsOTdVcEszcDROM0dzS3FNdXJ4VDdWU1lneWpwNUw4dkMtQkY1X3JCXzlXTXJZZ3hwRWFlY3VWcWxJQkc?oc=5",
-          "date": "2026-12-15T10:34:18.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a954665b3bf83f880819",
-      "titre": "Melun : un homme jugé pour viols et agressions sexuelles sur mineurs",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T06:50:00.000Z",
-      "premiereReference": "2026-12-15T06:50:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Melun : un homme jugé pour viols et agressions sexuelles sur mineurs",
-          "source": "mesinfos",
-          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUd3OFd5YTFxejc1NDQzdnY4Z25Md1l4emdDS09fV2IwX0tNMXJhbV9rS1pzZkZWWDRneW1hWU5Lbm5VZ1g5RDR3WWJGV1pWVVFFZjRlSlk0cDhMSW9yeFJFZTNWT3dUdEZ2S0RFVkNVaWJqUTZ2TkVFQXdYaUkzU3RKVEc5bTdOWUxOZGFLQThpQ1hZNVIxeWJIcUhfRW45YW9PZERsUzhzZmRoQ3pR?oc=5",
-          "date": "2026-12-15T06:50:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-626afd0193a633d3542c",
-      "titre": "Un ancien assistant familial de l'ASE jugé pour avoir violé six jeunes filles dans le Gard",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-15T05:32:30.000Z",
-      "premiereReference": "2026-12-15T05:32:30.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un ancien assistant familial de l'ASE jugé pour avoir violé six jeunes filles dans le Gard",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmpVM0VXMnQ2RXdtZnJ4ME9VVDcxMzBhVEJra21feHhkeDhzOGZhRHpHMk1VMjRBbTJRdTRWUXpKd1pLbk02ZmkwNGs1SXBGS2lSRjdrTlNiQjdlNmxyamdxZDRDa3A0UGQxSlNfN2tPNzhLQzlYWnR0TjlPLXIybVJCdGMzQ2xnX2pEV3hCVzc4YzJDZmswc2x6dTlGWDR2VTZmN2ptYzd2QlZtZEVrZDdjMEpBazBHZGY4Um9JWHE4SnRYZ3VJZ2E5VERvNDUwSW1TODdyaHV1MGhSajE0dktETjlGOGh0bDVJQQ?oc=5",
-          "date": "2026-12-15T05:32:30.000Z"
         }
       ]
     }
