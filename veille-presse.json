@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-22T17:10:53.187Z",
+  "releveLe": "2026-12-22T22:24:28.087Z",
   "reference": "2026-12-22",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,125 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 11,
+  "nouveauxArticles": 6,
   "affaires": [
+    {
+      "id": "piste-19e901905e958f55821b",
+      "titre": "De Raqqa aux assises, le long retour de Margaux Dubreuil",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T18:53:05.000Z",
+      "premiereReference": "2026-12-22T18:53:05.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "De Raqqa aux assises, le long retour de Margaux Dubreuil",
+          "source": "Le Singulier",
+          "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzNDUWpiV21HN2tNdDBFNFBudUd2WTM1UG1FQU9Bb1lPeVNIQnNlZGNYM24tQ3MzRjFFcUhHOHAtVldCM3owS0dUbHlFZ2ljbUQ4emRlb3JiYWx4WVB3MnNYYnp2WDJjNlhlczBEd2s5Z3lKN3M4Z2ZESUFvOUFNNFhpYzdwNWRVMjcw?oc=5",
+          "date": "2026-12-22T18:53:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6bcd5b28754ebb2fe33e",
+      "titre": "Meurtre d'un couple de retraités à Chahaignes en Sarthe : l'un des accusés fait appel, il y aura donc un deuxième procès",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T18:12:21.000Z",
+      "premiereReference": "2026-12-22T18:12:21.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre d'un couple de retraités à Chahaignes en Sarthe : l'un des accusés fait appel, il y aura donc un deuxième procès",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUjJvOW1JSExsRjY3VTN1LVB3YmxXM0xJaGd2ektHNlVsaUxqXzdrZkpXOHRQMDBwa1A4Tlp3cUd0N01ldlBqTmo3UTcxSWRWWUQwMmhDN0k3TDRfempub3VOXzlsLUo5ZmJrdllXWXlOdFpSQ2NIQ19iekxrSGhVOXd1RVYyQ25GbkpKVEcweml3YVFpa2NlektMQV9RdEM4dzNSTW9Cdzh5QTNJOVVMWDVFdnpGQ3RRczR0SThQWDZfbUtvVUp5Y1RXa0ljRFpPemxRU016NUxYX3B0bW9mXzVhOUY5VTNfczRnZWttaUFQSlNxeklWMHZ4OWFTeEw1TVlmcjkzdWNuVnVfcEE?oc=5",
+          "date": "2026-12-22T18:12:21.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-bdb765fef7125262625b",
+      "titre": "Margaux Dubreuil : le Pnat demande son renvoi aux assises spéciales",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T18:05:46.000Z",
+      "premiereReference": "2026-12-22T18:05:46.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Margaux Dubreuil : le Pnat demande son renvoi aux assises spéciales",
+          "source": "Sud Radio",
+          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ042QWFmRG5sOGFnbHROM0p3R05WeXZwUU5qbkNqSnpqWDVIcFk3OHpwWC1VVHZuOEtGdWk4VGV5UnJrNGZ3aC1jckNJX2dSVHJxMHNncTV2Y2R0YnJEY3JWSEp3ZWFYN1RNU2w2T0xTdzdkZERRUVVCOVBzWDlZdVJYNFczOUowYUpGRGxsZ3hmT28zNFJlSEdMQXE3dWxpYzQyMkRPNk5rbWV1VDAw?oc=5",
+          "date": "2026-12-22T18:05:46.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-06c5bcbc3379b5f2beb5",
+      "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-22T17:57:03.000Z",
+      "premiereReference": "2026-12-16T19:10:10.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOandIS2ZyZlBKTGZKSndtLTdsckxIdm03dVpZTk50bllDNks5RTFZUG9ub21RR25OejVBcFRNVFMtNlcwM0ZHQXFhUndrVXVUdnppbEV4WUFlX2JzYVJPS3czSklVQmNadnM3NnZpcmpJcFZRX3RSUkhfdnYyZEdwNkx2RndBY3JSTlJTTEFZY1ZpNUVvbktQNHZtUTRqSjdIWDJ3R2E5VTNna25iTlgzaUhKQU1DcXdrbWpmWDBESXVmOTJGUHVSZW9sSjlrUThhOEhiaVRzdEJUbGF1dGg3cmRsMUhzMUZzN1NUQk5UV2g0ZWgyc2F5TW9DZzBjLUlMdEhxVjVrNWZ5RVR1NDh0WmhMWkh6YmhxemttempkWHpaX2RF?oc=5",
+          "date": "2026-12-22T17:57:03.000Z"
+        },
+        {
+          "titre": "Deux accusés condamnés après la mort de deux octogénaires en Sarthe",
+          "source": "www.prudencia.media",
+          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT05GbWxJSk5xdUg5a3VtdTgwRllVX1k3U1M4dlQ0UmkxYVE2Nk5FeG5NS3d2cUdvRW0zNFNMUzNfUVRZVnZwSnp6eG9UNUdGVHBiUmFBbjVpVF85dThkNjJiT3NPMVVaeFc0YmVoTWZ5YzZFdEJQV2hOVTZXQ2w4ZUtmY1A5VWtYd05MNWZaUjJEcGU4dlhpTXQwN3hQU3gxUm1wRmJuMHEyMWxoZFFmMGZYYw?oc=5",
+          "date": "2026-12-17T17:18:17.000Z"
+        },
+        {
+          "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORGJlcDlwSGhnaEZEc2Z4dlBWRzR5dDN6eDZ5bmx1enluQ0xHbGliSHZEbXI0cTh0dUVZVDZqWTRhWEFFdXZDY3FhUW93N3VQblRGZzNWNFM3MHAwOGhtX1dCNVZBRFg4Nk9YbURtRWgzRUVHLXdEcFJBZExlcGVZSEhZSXdWNU10cWpGYld2M2VWM0pWRm55UmxHa3RnVXhMc3RmRjBWRHlNczJCejFJVzVnZ3A3S3lUaW9EczB6RXBnYXZfbXlZVm1uWHEzNEtMZmFDcWRxekhIWVhqdFBUcXhxU01ZdTRZaXVzdDk5X08xejJWcC00SVdjNm50SVlxQzBJRVNwM09qa1djeXFGTl9rVnJqZG5yNE4tYkJPcnBlZw?oc=5",
+          "date": "2026-12-16T19:10:10.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-afb8b7538972e15f3fc6",
+      "titre": "Scandale pédocriminel au sein de l'aide sociale à l'enfance de Montauban, un homme et son ex-compagne renvoyés devant la Cour d'Assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T17:39:59.000Z",
+      "premiereReference": "2026-12-22T17:39:59.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Scandale pédocriminel au sein de l'aide sociale à l'enfance de Montauban, un homme et son ex-compagne renvoyés devant la Cour d'Assises",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWk9ZWENYeXozTkpyLTMzQUVVWVMtRDN3SU9ENWJmTzlxRDNkdlJNOEdxU0czNlM0MnVOOXFjM0Flekp3aXZNMkR0WWRGX3BZc296TXRCaEhvc1ZLUExxN3BWWGhRbHpmYm5DeEFpLWFwNnN3MHhlY24zMGNIMFI5cVpCZ3FhNXdhQTZ0dGJHcXlhd2FBa1JGSW56NTI4Z2tyYlU3bmxLLUpSeklXSERfLXlOY0Q1dWZRUGhHUDZGZTFSaWVfb3JLZ3l3UG55RDBtSXlHYkQ2Y0J6ZVhHaTczOWl2Znp2ZEl1RWcyZldpRzYyaDU0N18tWUNOZVBsUFp5cGJEWGY0Tm0ybFFnOHktR2d3bzQ5T21xaHRIa29yZzk4YnlxbGRYUnJGQ3JDV0xacXlVVkhZTnBVb0RqTFBab0lTTQ?oc=5",
+          "date": "2026-12-22T17:39:59.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-5b86850562a12a547b98",
       "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
@@ -26,7 +143,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T16:12:32.000Z",
       "premiereReference": "2026-12-22T16:12:32.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -41,13 +158,34 @@
       ]
     },
     {
+      "id": "piste-465045e8f7df41187d8a",
+      "titre": "A l’issue d’un mois de procès, « l’hyperviolence » qui a ensanglanté La Duchère hante toujours les habitants",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T16:00:06.000Z",
+      "premiereReference": "2026-12-22T16:00:06.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "A l’issue d’un mois de procès, « l’hyperviolence » qui a ensanglanté La Duchère hante toujours les habitants",
+          "source": "Mediacités",
+          "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEFtY3RsbVhPLWNkNHRpdXNFa3VOblRacmttVi1BUkE3MkZXYld4UlFZXzJzb2hiZEJMWGRsMk5nOFR5dTBZOXh0YXhPU0lxQnVHaS1jX0hPOEk1dE5xYmcyNEEwZm1VcWZyd1lCQUN0UU5ENEZGSFYyZFRSZVBaS1FDRDZtMjdVbDdOZ2dNdTVuYlJ2dFpIeUNuMEdBd3JGTDhnNU1ZU3FhUEhjZzZSa3ZVTGM3TWhPU2lob0tQdV9fcjV1N2FwbS1jVzdqaDBTd2dQVUVnZ2FUbV9reDVRT3NHQVhOb3lj?oc=5",
+          "date": "2026-12-22T16:00:06.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-a9446179d6b18432e249",
       "titre": "Après plus de 40 ans de violences sexuelles sur des fillettes de son entourage, un homme condamné à dix ans de réclusion en Seine-et-Marne",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-22T15:35:04.000Z",
       "premiereReference": "2026-12-22T15:35:04.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +206,7 @@
       "medias": 6,
       "derniereReference": "2026-12-22T15:20:00.000Z",
       "premiereReference": "2026-12-16T08:04:20.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -137,7 +275,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T14:56:27.000Z",
       "premiereReference": "2026-12-22T14:56:27.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -158,7 +296,7 @@
       "medias": 3,
       "derniereReference": "2026-12-22T14:46:05.000Z",
       "premiereReference": "2026-12-16T11:30:19.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -203,7 +341,7 @@
       "medias": 3,
       "derniereReference": "2026-12-22T14:18:00.000Z",
       "premiereReference": "2026-12-22T12:00:00.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -236,7 +374,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T13:51:56.000Z",
       "premiereReference": "2026-12-22T13:51:56.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -257,7 +395,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T13:45:58.000Z",
       "premiereReference": "2026-12-22T13:45:58.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -326,7 +464,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T11:50:04.000Z",
       "premiereReference": "2026-12-22T11:50:04.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1160,7 +1298,7 @@
       "medias": 5,
       "derniereReference": "2026-12-18T22:34:45.000Z",
       "premiereReference": "2026-12-18T18:31:46.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -2492,57 +2630,6 @@
       ]
     },
     {
-      "id": "piste-3ea2d75b8aed0fbd1993",
-      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 6,
-      "derniereReference": "2026-12-17T17:18:17.000Z",
-      "premiereReference": "2026-12-16T10:36:59.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Deux accusés condamnés après la mort de deux octogénaires en Sarthe",
-          "source": "www.prudencia.media",
-          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT05GbWxJSk5xdUg5a3VtdTgwRllVX1k3U1M4dlQ0UmkxYVE2Nk5FeG5NS3d2cUdvRW0zNFNMUzNfUVRZVnZwSnp6eG9UNUdGVHBiUmFBbjVpVF85dThkNjJiT3NPMVVaeFc0YmVoTWZ5YzZFdEJQV2hOVTZXQ2w4ZUtmY1A5VWtYd05MNWZaUjJEcGU4dlhpTXQwN3hQU3gxUm1wRmJuMHEyMWxoZFFmMGZYYw?oc=5",
-          "date": "2026-12-17T17:18:17.000Z"
-        },
-        {
-          "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
-          "source": "Europe 1",
-          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHhBVHBISkd4X3FuVFpNVDJjWi1zR25IWHFlTFVwR2pJQ0R1a1REVEV5UW5VNWk5d0RkLWFhSTJHXzN1NjNsSlp5U0JnOWpZT2RPS1VaaWhNak9GaTdZZnVzMFFEVUw0bTFOTGEtZndDRkxPWUFMT1BjRnE5TUZ0SHFtaldtRFZvc045ZkR3OXAzZ29Zek81QWZVZjhyMl9GN28tNmw1U05BVy0yNmo0emJZYUN3WmpCX2poLUI0VzVDLUVtOUc4NDhJRWx1eUxHUDdHcE9qSnFnTHlkOHdBTUgyZWRyLVNubDNMRWhPdw?oc=5",
-          "date": "2026-12-16T21:27:00.000Z"
-        },
-        {
-          "titre": "Octogénaires séquestrés dans la Sarthe : les deux accusés condamnés à 27 et 20 ans de prison",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnhSamQyVWJKUUtVU3VJYTlGLVc5amx2S3JBalVuaTJzSEkwZXMxajhldzk3TFZiUGdmdnNEQnJnSk5YUWtjaTNkdUdxeGR4eWVwdUxKTDBBYVJrdlBVRTg1bFF6N0psVFVaX05OMklRZloybjFJZzNkNmJhQnI0OUk4SmhYaDNmUG1IQlJzaDVGNVJqSmgtZDJDcDJGYlowU05aU2lvZFE0SzZqOGQxei1ZQlQ3MHozdG5odVlJaHk0Y1QwYzcxZFBtZUIzYWkwQUxqTU1NSjNZRHg5TTBkWXVqbTYzY0pESmxXNEJ6Ym1MRjQtUnVRSXpWQlZ1UHRa?oc=5",
-          "date": "2026-12-16T20:52:26.000Z"
-        },
-        {
-          "titre": "Chahaignes (Sarthe) : 27 et 20 ans de réclusion pour la mort d’un couple d’octogénaires",
-          "source": "Stéphane Larue News",
-          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUl4TjE3aUNqZ2V3LUxORkxMZTNmMmhZTGo2ZnNEWEdUcHZuY1piejZSMW1LVUdyMUx3cVMtSERGdlc0dWd4ZEJlWGFGUzhhSXZmZl9vYkFtMVNVcmV2cW9TMTFqbjVlNlJibHBLXzRqbzIzQmpNa1BVaDdXWXJtVm9UWFZLa0ExV05VVk1OMUVland0YkJvZUl3UFFRM0MyRkg0ZEo1bUZqVkxJ?oc=5",
-          "date": "2026-12-16T19:28:55.000Z"
-        },
-        {
-          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeDZfYnZ5QVlaUVEzRHdTUFI2XzRHSmo2S2d4WTB4S0lnM0FyOTA2Q1ZYRVlQejhQLWhsa0xHUm1iUnBqcWY5Si05YUUyZHFNY3BheC1rclplT1hQQmxTU0cybEo5UDJZQWRBbVlRM2ducldqekxzUk9WR3V6RXR4ZTNGNExydmx6X1hSUVROS0tfbUxRZmRpVFdTcWVxcGhZZUc2YWFhVmU4WlhvNVFEZDBsSGdXT2VJcV9HdWJHWVJhVmJidWJEUXh6a3p2dE5feWVjd2YyMXFiNU9fYkFTVEtBVFF6am9mY1N3UlFHT0tUVFNvR0g2dkFB?oc=5",
-          "date": "2026-12-16T17:23:59.000Z"
-        },
-        {
-          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : en prison, l’accusée « brûle un cierge tous les dimanches » pour les deux victimes",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYUduRG1xVmpibkxtZjBqeG1Xc2dGdExPV1hvVHN1Q1JyZGNxTFRMQTU5b3BWZmFxUGdsVm9iemZWRDVkNHhYRi16VXo4cXFWLW5YOXNkR2RUWW1FeTBTa1VQMEJ3N01mTVNxRDB4a0JxRHAyT2s5WVFRQnlFNWducHIzZ3JUT1plRDczSWh2bWU4YTczY2wxakdLb2ItTGxTVzNSdFl3WHdOVHF0MUVaODNBd0c4RlhpeTNQVWlfSlFoLTVqQjFJY0tVWXZwTkgtM3k0SGhUSWFBTmY2TXNMM2ZtQ3FLbTFwVlM5MkN2ZlNBYUJmbmE2RTlLYWpzMDE3ZnVSNXdweUxvZVdtVTdwdF9DREg4aXhuUHhYRGlNVXNGbGlmY080YWRYVQ?oc=5",
-          "date": "2026-12-16T10:36:59.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-1f28296d7024a69bc1e5",
       "titre": "Meurtre de Vanesa, 14 ans, à Tonneins : \"Au bout d'une heure à réfléchir, je voulais la faire disparaître\" Face à la cour, l'accusé Romain Chevrel raconte l'horreur sans une once d'émotion",
       "rapprochement": "titre exact",
@@ -2906,6 +2993,51 @@
       ]
     },
     {
+      "id": "piste-3ea2d75b8aed0fbd1993",
+      "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 5,
+      "derniereReference": "2026-12-16T21:27:00.000Z",
+      "premiereReference": "2026-12-16T10:36:59.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Deux octogénaires séquestrés et morts après des mois de violences : les accusés condamnés à 27 et 20 ans de prison",
+          "source": "Europe 1",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVHhBVHBISkd4X3FuVFpNVDJjWi1zR25IWHFlTFVwR2pJQ0R1a1REVEV5UW5VNWk5d0RkLWFhSTJHXzN1NjNsSlp5U0JnOWpZT2RPS1VaaWhNak9GaTdZZnVzMFFEVUw0bTFOTGEtZndDRkxPWUFMT1BjRnE5TUZ0SHFtaldtRFZvc045ZkR3OXAzZ29Zek81QWZVZjhyMl9GN28tNmw1U05BVy0yNmo0emJZYUN3WmpCX2poLUI0VzVDLUVtOUc4NDhJRWx1eUxHUDdHcE9qSnFnTHlkOHdBTUgyZWRyLVNubDNMRWhPdw?oc=5",
+          "date": "2026-12-16T21:27:00.000Z"
+        },
+        {
+          "titre": "Octogénaires séquestrés dans la Sarthe : les deux accusés condamnés à 27 et 20 ans de prison",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORnhSamQyVWJKUUtVU3VJYTlGLVc5amx2S3JBalVuaTJzSEkwZXMxajhldzk3TFZiUGdmdnNEQnJnSk5YUWtjaTNkdUdxeGR4eWVwdUxKTDBBYVJrdlBVRTg1bFF6N0psVFVaX05OMklRZloybjFJZzNkNmJhQnI0OUk4SmhYaDNmUG1IQlJzaDVGNVJqSmgtZDJDcDJGYlowU05aU2lvZFE0SzZqOGQxei1ZQlQ3MHozdG5odVlJaHk0Y1QwYzcxZFBtZUIzYWkwQUxqTU1NSjNZRHg5TTBkWXVqbTYzY0pESmxXNEJ6Ym1MRjQtUnVRSXpWQlZ1UHRa?oc=5",
+          "date": "2026-12-16T20:52:26.000Z"
+        },
+        {
+          "titre": "Chahaignes (Sarthe) : 27 et 20 ans de réclusion pour la mort d’un couple d’octogénaires",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUl4TjE3aUNqZ2V3LUxORkxMZTNmMmhZTGo2ZnNEWEdUcHZuY1piejZSMW1LVUdyMUx3cVMtSERGdlc0dWd4ZEJlWGFGUzhhSXZmZl9vYkFtMVNVcmV2cW9TMTFqbjVlNlJibHBLXzRqbzIzQmpNa1BVaDdXWXJtVm9UWFZLa0ExV05VVk1OMUVland0YkJvZUl3UFFRM0MyRkg0ZEo1bUZqVkxJ?oc=5",
+          "date": "2026-12-16T19:28:55.000Z"
+        },
+        {
+          "titre": "Assassinat d'un couple d'octogénaires en Sarthe : les deux principaux accusés condamnés à 27 et 20 ans de prison",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeDZfYnZ5QVlaUVEzRHdTUFI2XzRHSmo2S2d4WTB4S0lnM0FyOTA2Q1ZYRVlQejhQLWhsa0xHUm1iUnBqcWY5Si05YUUyZHFNY3BheC1rclplT1hQQmxTU0cybEo5UDJZQWRBbVlRM2ducldqekxzUk9WR3V6RXR4ZTNGNExydmx6X1hSUVROS0tfbUxRZmRpVFdTcWVxcGhZZUc2YWFhVmU4WlhvNVFEZDBsSGdXT2VJcV9HdWJHWVJhVmJidWJEUXh6a3p2dE5feWVjd2YyMXFiNU9fYkFTVEtBVFF6am9mY1N3UlFHT0tUVFNvR0g2dkFB?oc=5",
+          "date": "2026-12-16T17:23:59.000Z"
+        },
+        {
+          "titre": "Assassinat d’un couple d’octogénaires en Sarthe : en prison, l’accusée « brûle un cierge tous les dimanches » pour les deux victimes",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOYUduRG1xVmpibkxtZjBqeG1Xc2dGdExPV1hvVHN1Q1JyZGNxTFRMQTU5b3BWZmFxUGdsVm9iemZWRDVkNHhYRi16VXo4cXFWLW5YOXNkR2RUWW1FeTBTa1VQMEJ3N01mTVNxRDB4a0JxRHAyT2s5WVFRQnlFNWducHIzZ3JUT1plRDczSWh2bWU4YTczY2wxakdLb2ItTGxTVzNSdFl3WHdOVHF0MUVaODNBd0c4RlhpeTNQVWlfSlFoLTVqQjFJY0tVWXZwTkgtM3k0SGhUSWFBTmY2TXNMM2ZtQ3FLbTFwVlM5MkN2ZlNBYUJmbmE2RTlLYWpzMDE3ZnVSNXdweUxvZVdtVTdwdF9DREg4aXhuUHhYRGlNVXNGbGlmY080YWRYVQ?oc=5",
+          "date": "2026-12-16T10:36:59.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-7a72090a7d97e2485d88",
       "titre": "« Chaque coup porté était potentiellement létal » : à Rennes, 18 ans de prison pour tentative de meurtre, pas pour un crime homophobe",
       "rapprochement": "titre exact",
@@ -3067,27 +3199,6 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ3FkYlJVSlAySm1ROGstSFlLcWJ5dFE4VVJ2XzhJUG5jTDRDaWpZV3ZVajQ3VU1PVGZvb0o2cVRzRmFrUlNJbXMyTVlsWEJZLVZYWmtUbGpMMFpTblBHc1hTNkU3OTR0RkQ0d2F0S3l5YmRxYmJWY2xwXzlDa0VPejRRY19KVmdObUd5LVNyOW55Z0pXMmVZVVBFcnZHRjUxalNWVHdmaXluZHdfdlVJTzdud1poVFBYRFltVGRrY09EN3I0eGVqTF9HWXZOY252eVNTY3lQdXlvTjVJTGNYMEtXWmxsbnROTTYxZXhZcl9vOTFwVzVOY0V2M2JhYVRUc0tFQ18zSGd6aXRjclE?oc=5",
           "date": "2026-12-16T19:30:30.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-34b38a16c1bf2fbbe111",
-      "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-16T19:10:10.000Z",
-      "premiereReference": "2026-12-16T19:10:10.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre et séquestration de deux octogénaires en Sarthe : réclusion criminelle pour les deux accusés, le fils acquitté",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORGJlcDlwSGhnaEZEc2Z4dlBWRzR5dDN6eDZ5bmx1enluQ0xHbGliSHZEbXI0cTh0dUVZVDZqWTRhWEFFdXZDY3FhUW93N3VQblRGZzNWNFM3MHAwOGhtX1dCNVZBRFg4Nk9YbURtRWgzRUVHLXdEcFJBZExlcGVZSEhZSXdWNU10cWpGYld2M2VWM0pWRm55UmxHa3RnVXhMc3RmRjBWRHlNczJCejFJVzVnZ3A3S3lUaW9EczB6RXBnYXZfbXlZVm1uWHEzNEtMZmFDcWRxekhIWVhqdFBUcXhxU01ZdTRZaXVzdDk5X08xejJWcC00SVdjNm50SVlxQzBJRVNwM09qa1djeXFGTl9rVnJqZG5yNE4tYkJPcnBlZw?oc=5",
-          "date": "2026-12-16T19:10:10.000Z"
         }
       ]
     },

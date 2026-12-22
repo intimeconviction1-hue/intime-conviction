@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "titre": "De Raqqa aux assises, le long retour de Margaux Dubreuil",
+      "source": "Le Singulier",
+      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzNDUWpiV21HN2tNdDBFNFBudUd2WTM1UG1FQU9Bb1lPeVNIQnNlZGNYM24tQ3MzRjFFcUhHOHAtVldCM3owS0dUbHlFZ2ljbUQ4emRlb3JiYWx4WVB3MnNYYnp2WDJjNlhlczBEd2s5Z3lKN3M4Z2ZESUFvOUFNNFhpYzdwNWRVMjcw?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T18:53:05.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre d'un couple de retraités à Chahaignes en Sarthe : l'un des accusés fait appel, il y aura donc un deuxième procès",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUjJvOW1JSExsRjY3VTN1LVB3YmxXM0xJaGd2ektHNlVsaUxqXzdrZkpXOHRQMDBwa1A4Tlp3cUd0N01ldlBqTmo3UTcxSWRWWUQwMmhDN0k3TDRfempub3VOXzlsLUo5ZmJrdllXWXlOdFpSQ2NIQ19iekxrSGhVOXd1RVYyQ25GbkpKVEcweml3YVFpa2NlektMQV9RdEM4dzNSTW9Cdzh5QTNJOVVMWDVFdnpGQ3RRczR0SThQWDZfbUtvVUp5Y1RXa0ljRFpPemxRU016NUxYX3B0bW9mXzVhOUY5VTNfczRnZWttaUFQSlNxeklWMHZ4OWFTeEw1TVlmcjkzdWNuVnVfcEE?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T18:12:21.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Margaux Dubreuil : le Pnat demande son renvoi aux assises spéciales",
+      "source": "Sud Radio",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ042QWFmRG5sOGFnbHROM0p3R05WeXZwUU5qbkNqSnpqWDVIcFk3OHpwWC1VVHZuOEtGdWk4VGV5UnJrNGZ3aC1jckNJX2dSVHJxMHNncTV2Y2R0YnJEY3JWSEp3ZWFYN1RNU2w2T0xTdzdkZERRUVVCOVBzWDlZdVJYNFczOUowYUpGRGxsZ3hmT28zNFJlSEdMQXE3dWxpYzQyMkRPNk5rbWV1VDAw?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T18:05:46.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOandIS2ZyZlBKTGZKSndtLTdsckxIdm03dVpZTk50bllDNks5RTFZUG9ub21RR25OejVBcFRNVFMtNlcwM0ZHQXFhUndrVXVUdnppbEV4WUFlX2JzYVJPS3czSklVQmNadnM3NnZpcmpJcFZRX3RSUkhfdnYyZEdwNkx2RndBY3JSTlJTTEFZY1ZpNUVvbktQNHZtUTRqSjdIWDJ3R2E5VTNna25iTlgzaUhKQU1DcXdrbWpmWDBESXVmOTJGUHVSZW9sSjlrUThhOEhiaVRzdEJUbGF1dGg3cmRsMUhzMUZzN1NUQk5UV2g0ZWgyc2F5TW9DZzBjLUlMdEhxVjVrNWZ5RVR1NDh0WmhMWkh6YmhxemttempkWHpaX2RF?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T17:57:03.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Scandale pédocriminel au sein de l'aide sociale à l'enfance de Montauban, un homme et son ex-compagne renvoyés devant la Cour d'Assises",
+      "source": "France 3 Régions",
+      "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWk9ZWENYeXozTkpyLTMzQUVVWVMtRDN3SU9ENWJmTzlxRDNkdlJNOEdxU0czNlM0MnVOOXFjM0Flekp3aXZNMkR0WWRGX3BZc296TXRCaEhvc1ZLUExxN3BWWGhRbHpmYm5DeEFpLWFwNnN3MHhlY24zMGNIMFI5cVpCZ3FhNXdhQTZ0dGJHcXlhd2FBa1JGSW56NTI4Z2tyYlU3bmxLLUpSeklXSERfLXlOY0Q1dWZRUGhHUDZGZTFSaWVfb3JLZ3l3UG55RDBtSXlHYkQ2Y0J6ZVhHaTczOWl2Znp2ZEl1RWcyZldpRzYyaDU0N18tWUNOZVBsUFp5cGJEWGY0Tm0ybFFnOHktR2d3bzQ5T21xaHRIa29yZzk4YnlxbGRYUnJGQ3JDV0xacXlVVkhZTnBVb0RqTFBab0lTTQ?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T17:39:59.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "A l’issue d’un mois de procès, « l’hyperviolence » qui a ensanglanté La Duchère hante toujours les habitants",
+      "source": "Mediacités",
+      "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEFtY3RsbVhPLWNkNHRpdXNFa3VOblRacmttVi1BUkE3MkZXYld4UlFZXzJzb2hiZEJMWGRsMk5nOFR5dTBZOXh0YXhPU0lxQnVHaS1jX0hPOEk1dE5xYmcyNEEwZm1VcWZyd1lCQUN0UU5ENEZGSFYyZFRSZVBaS1FDRDZtMjdVbDdOZ2dNdTVuYlJ2dFpIeUNuMEdBd3JGTDhnNU1ZU3FhUEhjZzZSa3ZVTGM3TWhPU2lob0tQdV9fcjV1N2FwbS1jVzdqaDBTd2dQVUVnZ2FUbV9reDVRT3NHQVhOb3lj?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T16:00:06.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
       "source": "ici.fr",
       "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV1RxTjFVNHhST0ZkWjJOYWFYdk5vVW45UzlYNHVBNHA0Z3lZYmJEOEJBRUxZSlV3RXZXaV9qc1ZvdjlObEI5TnBzX2ZUVmNfcGFlY3ZlLWhXaDl5STNvZUpIWWszS2g4eFoxU09LeWE1MDVXNjQ4ZGo3NVZxaWs3bEI1NkQwYnlhUXlEN1IyOTJHbVhadnpHbFhHbUs2TGhGVW9sTTlwMlJlUGNCNzVJOWdhR0FiTEJFRmNJMC12Ykc1SzBlVHpkQWRpdEUxby0zR2dMTktXNy03MWVIYkNVR2lzeVBhYXhDdHlMN1lhRkFvYzZfNWg0cThfLUVLVXlzcDJB?oc=5",
@@ -2301,6 +2361,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-22T17:10:53.187Z",
-  "importeLe": "2026-12-22T17:10:53.187Z"
+  "releveLe": "2026-12-22T22:24:28.087Z",
+  "importeLe": "2026-12-22T22:24:28.087Z"
 }
