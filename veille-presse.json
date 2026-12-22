@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-22T09:29:35.680Z",
+  "releveLe": "2026-12-22T17:10:53.187Z",
   "reference": "2026-12-22",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,15 +17,15 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 3,
+  "nouveauxArticles": 11,
   "affaires": [
     {
-      "id": "piste-a1c795c6d8ee25442c7b",
-      "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
+      "id": "piste-5b86850562a12a547b98",
+      "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
       "rapprochement": "titre exact",
       "medias": 1,
-      "derniereReference": "2026-12-22T07:36:08.000Z",
-      "premiereReference": "2026-12-22T07:36:08.000Z",
+      "derniereReference": "2026-12-22T16:12:32.000Z",
+      "premiereReference": "2026-12-22T16:12:32.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -33,10 +33,310 @@
       "articlesCouvrants": [],
       "references": [
         {
+          "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV1RxTjFVNHhST0ZkWjJOYWFYdk5vVW45UzlYNHVBNHA0Z3lZYmJEOEJBRUxZSlV3RXZXaV9qc1ZvdjlObEI5TnBzX2ZUVmNfcGFlY3ZlLWhXaDl5STNvZUpIWWszS2g4eFoxU09LeWE1MDVXNjQ4ZGo3NVZxaWs3bEI1NkQwYnlhUXlEN1IyOTJHbVhadnpHbFhHbUs2TGhGVW9sTTlwMlJlUGNCNzVJOWdhR0FiTEJFRmNJMC12Ykc1SzBlVHpkQWRpdEUxby0zR2dMTktXNy03MWVIYkNVR2lzeVBhYXhDdHlMN1lhRkFvYzZfNWg0cThfLUVLVXlzcDJB?oc=5",
+          "date": "2026-12-22T16:12:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a9446179d6b18432e249",
+      "titre": "Après plus de 40 ans de violences sexuelles sur des fillettes de son entourage, un homme condamné à dix ans de réclusion en Seine-et-Marne",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T15:35:04.000Z",
+      "premiereReference": "2026-12-22T15:35:04.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Après plus de 40 ans de violences sexuelles sur des fillettes de son entourage, un homme condamné à dix ans de réclusion en Seine-et-Marne",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQWkFuVkpySzZvV3lKQlZSZ2E0T1dsN2x2SWxkbmROUVJjOVp4TjMtalZZWWhhS3Z3cUdGTEpiMnNDc0NfVklOUWNfd1dnVUFqSHpZOW50T3VtSFBRTmRFZEozeVZaTnd2YVBCV0I0eFhqS3gtUWRyal9WNTBRT2pYTEk0N2tSbjVtalEyQVJ3b1lNQWpYbm14OGJkUnhMYVpScV9WWGo4aEJ2QnNyNzNxRWd5YmRlNkpTeU9FWnJzdGpieTNsWU5aVmU3ZDdvN0xPMzMzWEhGTldOREE0MHdBa0hpRWROcXRwR2czTERpNTRVS203SEhMNHNGM3hlbGdXam5FdDJUUkFXUkhzZ2tYYW80TGR5WVplRV9qMWNTT0k3bC1rR1ZGZF9haW1fOXVuRjhyWUpkSTROUHBUZTlwd2lCUFpOLVdQNS1iaWxLSHI?oc=5",
+          "date": "2026-12-22T15:35:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6cbb012e5a8054c2e972",
+      "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 6,
+      "derniereReference": "2026-12-22T15:20:00.000Z",
+      "premiereReference": "2026-12-16T08:04:20.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Vanesa à Tonneins : Romain Chevrel condamné à perpétuité",
+          "source": "Le Nouveau Détective",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkdndXBQZWphMXpLa3hpcjc3S2RwOFpBa1JmQU9DdWNrT0lOUi1ldS13Z1dMZ1FwR2lRY3Y4VnVmRjJubTAySG5LbDZEOVZGUWhYWWp4Zmo1MTRaRm1UckxqZnllNVdKQ3ItQlZXYmJGWllhMXgwYjlnanhUNGY2cDVJVU9FTjZyc1hMbUJnamMzTmpGUnFqWjhMcEhjX3h6SkN3TUZTalNyZEtzTWc?oc=5",
+          "date": "2026-12-22T15:20:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU01UkJMbGNUdE14b1BpdGRsM25ibkhYRG02NWVjSGhlYmhWaENlcGlEM3huTHFpdGRyS1I0NFRXXzZGczFLb216ODdkazFVRTh1STVZRkhjcUpxMkJoLWZTNWs0enc2MXhodjBnTl9XNGZ6ZThqcUNSN0Q3TE9lSTZxWE1kakJINmM5RG05S0tZTVZmY1l0ZDVVLWR6WmpfcnViSnZhVUJlRGtDSHMzbEFjZGRxV1NaLWM4elh6Y1luN2V3dXNDYlB1eGNjUWZsdDBaNzlYSTZDRUVSRFpWQU5VMllEUzRYS0x6emdNUDlwWmlxXzlyX2JQc0lFdw?oc=5",
+          "date": "2026-12-18T19:32:00.000Z"
+        },
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX3VfTkdDOHpfcGlsOEMwQ09FVzViR0JXNU56U1B0V3o2Nm4tMUNkai1QRDdqUjlUWE9fVFlpTmZ6ZnJxLUR6WU9LTl9FcHlQWW1kTU1pZ0RWdUEyQ2ppUThfVWhNRmhHM1NzYXhzQ3FKOVZuOUZvcjluNFVNVmdZMFUyc0YwUWlfcjVpaDk1M3Y1MTBVRFVkYzNtTUdzeFNXcVZxU0h1d05xVndHMTFXZmlkdkh5MUZINTJGRWVsR19ueVRRM0tNNUcwN0hmNThQM0xSdFhiU0tWbUhVRmlBWkN4REJIXzhOdTYxd1FJSWdwbExWSVluWldQeVFDX25QS214aVhZclkzeDJHOVVFMw?oc=5",
+          "date": "2026-12-18T18:32:01.000Z"
+        },
+        {
+          "titre": "Meurtre de Vanesa en Lot-et-Garonne : Romain Chevrel condamné à la réclusion criminelle à perpétuité",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSkYwbWd4ekVzaTRkcmR1RDEzMzdMQUhWcW5CVWRoNDJJVzNsZDFyN2xkRjhCQXJwQ0xuODVRRl9jM1BubjFIN1lHWVpUVTVSM2NDSHdDbFZwejItcVRHN3Fic3BfaWdjQU5qTEpKeTRvdnNSaHZHY1ZrdGZfeXRQbzdzSzQ3QTN1YThvZndKYWpaaXYwNkZVSkdNVUFwQXhqSGJoTENIU2tRaFZqLVBFZlpsaFdaeGxWOGYtSmtyT1o3MDZGMDNVVTI4Sk1Ga3M5ckY2VU5zYmtiVWFCUVZtblN4dFNaM2pYNHpNSVZxQQ?oc=5",
+          "date": "2026-12-18T17:58:50.000Z"
+        },
+        {
+          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQakRURWoxRGRxd2lMZllvVjdENnhCZEFFQ0doSEdUU0JnNXluaUcxNXNOeEJPcDBNWWZ2SGZKTm9HVjVzdnBfLUhBdzJqbDRDaGZEaEI0V3htOElodGRFRTM0dVhuZjZyTHJVZzV3OFBpTmRybGRma3dCdm9DeXR5elFDRTN2SjhuN0tNSEFucEpSOUJDeXdsLXFLODAwMVlJOExLeThCdy00bWY2Z2dHOE9ER3ZLY1BEajFiWVlNUUxvNnVlQ3Q2Z3k2QjJkRmpzS0xSUkg1Tl9QQm9FSk4tTndaVGYtNXo0NFNvVUtKSl90TXdCWXJkWFVB?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWEJCbWVDTTVoV1RYQ2tGdTNlNTVQRFdXSUpVMkRJaHB4eGlTNVNJQ2swLWdZSGJkc0lRRHc5b3hJblV4cWQ2aTV6VVdSYVNBSzFLQUdEN1g1ZjZJT1lFaVVjejI0YWF0WmRvaEk1MXhwZlNXUXM4YzZWdjJnakJ6bzZXaHp1SlF5M0FtSWlJWFZOTkhWNHFZcDJwdWxvajA0bzVTVlBYQU5hR2xCRDlJcl81NjFzMVlvVDZjR0ctZTJMRWM4UnJxbVh0U21tX05iMWpJVzNBbFJyQkZETjdnaU9JYmRyeDRGdS1nWC1RNks2alJBT1NqM0ZYQTR5YV9tZUZjTHMwZw?oc=5",
+          "date": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la quatrième journée du procès d’assises de Romain Chevrel",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUZiUm1EZjEzNWJVaUpFdE1kRkVCbUlpZnFQZzQ0eHhBQVZGMDV3WGxUdDhramVOTDlMeGpmXzNld2dybUpoc0ZJNzBHZGxvSHZWRTQ4dUFYLXRjeDJ6TW10M0tNSEI2YjJkT2h0QzhwVFRpanZfaFlXbDZ4aHowbFlUNG81VHF0dkVKM2wtZ29rUGFhMFA3S0toZkpzTl9ubmZLbks4SFk4MmlSU0JLNTlDakgyLTZ5aUxJUXZaZF9IUQ?oc=5",
+          "date": "2026-12-17T08:18:39.000Z"
+        },
+        {
+          "titre": "Assises d’Agen : « Il m’a détruite », une ex-compagne de Romain Chevrel témoigne",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0l0eDZTOVY0d0RDbnBHdERUM0hidEZJeXFXTE80QWVxVzR0dFdHeFNwSWo3RTZFbXgwRXRZbUpxdVYxV2xfNDJ6eUNQckRaV0JkUEdYMG44VmVVN3M3YzREbEtwcjZyek5UYVV1dFY0TUxaWGxTYTZRUmZaU1hkZzFjMEUtRkg2cUUxaElxbVQwcTVrWmluWW80NGhlWGc?oc=5",
+          "date": "2026-12-16T21:58:00.000Z"
+        },
+        {
+          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la troisième journée du procès de Romain Chevrel",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVF9ieUk0WmNXYXRmSlFHS0ZXQ3Bzb24tcjFxdDJnN0ozNF8wc2FRUW5mT1JrdHNKUXNTcTRFd1dTSGFPVGRUWWFBM1ZMZG5rOVFCQkozdDNHemNrT3p5cWlUdUxZcUtsLUIxSUlfd1BKdjMtd2haQ1lfU216YVdNX2o4SExKQ2xTVjBkd0lvbEcwMzd4cm5JWTVyTUZwRXhSTVJRRjVfYnhrZlBOamE3RDE4TGlKdV9MX0ExLWg5SzFfaVdiYTM3N2lGcTlnZ1hHV2xyZHVpeXFtNEhEMGtFSU94SUZZX3Z1VWFNWDl2NkhsTmdkb2VtSmh2eWVpdF94S1A0Ym5vblVMc0puZnhjTWc3cFljRFE?oc=5",
+          "date": "2026-12-16T08:04:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-bf449cc8ec3562378a89",
+      "titre": "Le parquet national antiterroriste demande le renvoi devant la cour d'assises spéciale de la Nantaise Margaux Dubreuil, une \"revenante\" djihadiste",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T14:56:27.000Z",
+      "premiereReference": "2026-12-22T14:56:27.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le parquet national antiterroriste demande le renvoi devant la cour d'assises spéciale de la Nantaise Margaux Dubreuil, une \"revenante\" djihadiste",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPclFJanNwTEFlMWNQNDA3WUF5M3VLTGJWaDJFNUxZMG0yUkRlOGRLTm9ySXJGdlNvSS02MWFxZVhTLXBndWJxQlhzZGRCb05hY3dpZ1M2RndVZ1VyT2cxbFZJbHg3TmRyc1dSWWxfc244X3lmTEdzVER3d1FvOThLQzBIRGJpR3gycjVEcTRMYTZSeUJpa3NHSTdOWlRnSTFXS0xqTVpHMGtZemQ2dlEwaW5fRFFBLUVONUtNeTBsUUlnTnlCdkdxOEhKRFdTTl9BUHJabGlabW1pSjVFbzVtQWIwMnNuTVRSS2dGOUYyUjFZNGRERzVFN0JjMXFOcTdLaTJVUVI3dWRyZElOT0tjenZkN254NDhRdjU1enNidWEtUVFIbzF4ZTdYTEdKNHhBdXd4Z1JaRXh3UFpXZTBmYUJkN0NIYnUxNUFRV2V3aW1UTnpfS1E?oc=5",
+          "date": "2026-12-22T14:56:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0d3fb3408483d6002407",
+      "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-22T14:46:05.000Z",
+      "premiereReference": "2026-12-16T11:30:19.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mort de deux octogénaires. Condamné pour séquestration ayant entraîné la mort du couple, Alexandre Pacouret fait appel, Stéphanie Valès non",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUWZ2SC0wY0gwVjFBUUVwcTVnY2w2UlFtOVRMTzRlcU40WHVCNEpUUjRtUDcxbm1ncVdEaVdhd3lDQndaS0RIbTk4LVhSMHBuWTZGQUFQY0hpZGRDSlRKeEsxMTdPVkJHdDd2ajU4bWJOdmFDU3ZvNUNLS1FfcmN2ZEtqTmN0TUxGTjNlQi10aXN1WUJza1o3WDIxbTI2cHoySUplMXhYT0dvb1h5MlZoaFRnbnA4OVFkZ1Z1Uzh3ZGlSNFZFNHNwZi1VQThpWWdncXctS2xFUmxqY0puQzZwQ05VdnpDdnVXeXVNZ1dMQm1qUXRpQkhRZ1lrRlY0LW03TTVjQU14MVM1UzM4bmZYazhoSnduSlZrZU1PN01maElwU2xKblVVb0VURk9qZ3V6VnFDN0pMNk4tT1Q2dHc?oc=5",
+          "date": "2026-12-22T14:46:05.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQ2RhQW02NEYwOEhyVTdHV3JYNGtiODdZblpWWVhnUHBic1MwVTQ5b3ZDN3V2R3NRenNVSHBBVm1KNjkyaTlkMGI4NUh5TmU3am1VQ3drcFg1Q3lqZTd0QTNXUFJzNUx0b2N5NV94M09ULXVzX1RUWFZhRnZZU1Q5YkhqMENmUWd1Qm1XblIxRzBFZTRVS1ZGQzNfemJNQ0l5QkRvQWNLRmVodG1nUms3eUM4ZnZ2Wl9lMU5tTVpUVlJHbzQtck1hU05BQm9NRjBKcWUxQVliVndQQVBZV3NPUjJLdkFncHgxbVdfQXFiNzlPaERUTEgxaXdFcWVDX0wzRjM3bW1scjNxRXFnTTNyMWE3V3VQM1JKWFlqcEJwV3VZZ0NhaEk4SHNqdmpFUQ?oc=5",
+          "date": "2026-12-16T19:12:46.000Z"
+        },
+        {
+          "titre": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
+          "source": "Libération",
+          "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcmdjY0QyaTE0NXFxTEdsRmxOOG5oTzFFOEx4a3pfSXp1TEZCUGFKMTlILUtEVzRHSlI0NWZyY2pqYmlQVkVRYXNvMHZETzhrMzNXVGk5S1hDdmwzaGdiOWZ4RzlvMElIMzM1LTAwY2EtZHgtYVRnWkRpNjMyVnFFYzZ5Q0tJS3JuS00xLWtjdDRMYlZNVkhUUjBVX1RGcmRveWFERTJQQmd1TW9BQVZHT1ZISFB6dWJ4cVVTLUotTjJOR21YdnVpWWRHREM0aEVHTk9vQnZEX2JiZFJkdnpjRmxLWnNRMnlERTh0anc5TlRudmQ2Tnd4UlZScTlUak9XczFOQ3UxdFAwcGd5OHFfTzU1SHVoWVRUS0dBU0pZeFJQcnZXMU80SDN4dGZXbmNMUGlPTldKcWtrTWVUWnJtSndjVjczUFoy?oc=5",
+          "date": "2026-12-16T19:11:05.000Z"
+        },
+        {
+          "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
+          "date": "2026-12-16T18:57:16.000Z"
+        },
+        {
+          "titre": "Double assassinat de Chahaignes : Alexandre Pacouret veut des vérifications, Stéphanie Valès demande pardon",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1NJQlNYY055RXhaQ2RDazJ3Zk80dmxTU3VDb3FTSGVyczQzTU84WFJrY1J4Z1dRMjVBbkotUUZVbS1SckZzN0ZoRTdEWVdveVVWVEFHb2FYMW9yY1Q1alBSeVRmVy1aVzdqdWtPZ3Jaak9MMXZ3S1BOTlRXa1lxYUR2OFlOWVhQOWFxei1oekNyUnE2UXlxQnJYNzFrSlpFVlZUUTY0REVPM0JBQzh6SVVjd1hFanJWLVdjZXMyYUd5TWw5a2JkbVBDYXN3dkIyWXRtQUFVbC11dGhMSzdMeXd3cU1PalFQekZaa0F0U04zWGpXN3RRNA?oc=5",
+          "date": "2026-12-16T11:30:19.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-15b82f9386417c28e2f3",
+      "titre": "Le parquet antiterroriste demande un procès pour Margaux Dubreuil, figure des « revenantes » de Daesh",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-22T14:18:00.000Z",
+      "premiereReference": "2026-12-22T12:00:00.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Etat islamique : procès requis pour Margaux Dubreuil, figure des «revenantes» du jihadisme",
+          "source": "Libération",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSW15UEUxS2RaYW9nWkpkTFVjU0FLZmVYSUNGWnR4VTM5djVueGdFNkRJeFktSDVYcUp5Y1FQMFBfZ2hILUFrMmJBb0ZiQUM4cFBBeEFxWlYzVU9MbGp3ald0d2ZuV0UwTUZjd25BTzhoWUxxQlVTdVFxTlN0LW9tTlFnWHdTSERHUVlKTHJQNFFxLWJoUmNJcmcxdHNmaG5oM18zVGZEYmQ0V3J1eGZ5dWVhMHJUTmZFUnY0dWpubEZmR0NsM3FGSl9iU1dVcURQMzhhTElyc0Q1NThkMy1HTW9rMEJ6aU1Bd29ILTJBc1N5UkpSTzVQUWRUWVRfOUpE?oc=5",
+          "date": "2026-12-22T14:18:00.000Z"
+        },
+        {
+          "titre": "Djihadisme : le parquet antiterroriste demande un procès pour Margaux Dubreuil, rapatriée de Syrie",
+          "source": "Europe 1",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTEJObmRsaXU3czZ0SnNEQXViMW1KanJwRnhvS2dobmE0RE9WUlFKRWxzZzI2eWd2OGNDSTVDQmk3R0l5S2Z2Q0JqWU5PTHFOenJvTVp1WEt2cVZnelhlU01mR1ROVjhpd2czeDBIVkEyLWRTdFlZbDlnOU5UTU8xMTVqTTlaUjk1RGlIeHd1bUVOMXFmbEpudm1YcXJRNGdKdm5POTBzVjFXbDZtVTN3Qi01MWtWSExwc3dMZmI3ZkFmUF9RR0hGbUl5T2xnZnBSQlFLbDU5WnI?oc=5",
+          "date": "2026-12-22T12:31:07.000Z"
+        },
+        {
+          "titre": "Le parquet antiterroriste demande un procès pour Margaux Dubreuil, figure des « revenantes » de Daesh",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOanVWSkNHMFVtRVJjcU9Pb3l3ZTBTdjI0QWdnRmVsUFhkMUxiREVSX1lDb2J0OWpWNW1DWUFFaklfVlVVUVhZMF9nV3gwYlUyMkI3M0piRnZwTWppRWZNYzd5V3dGMFBIdm9Jdk9VUUVzY19Rc3BXc0JvMXM2VzU5U1dXOVNDYmczYngxS1ZwLVBsUXNYNEl6N3p0YlRlQWdNNjA5VWZVd0dXWmoxZDRIa3NYOEtqenZIWVlkT3piY3p2QVNQY0otOHg5cklhbjhMb3E5YXZISnFVTmt4emttalhzZEdvQUVC?oc=5",
+          "date": "2026-12-22T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2fd8dcb410182067e9d0",
+      "titre": "Meurtre d'Aline Tricoire, en 2023, en Vendée : son ex-conjoint, condamné à la perpétuité, ne fait pas appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T13:51:56.000Z",
+      "premiereReference": "2026-12-22T13:51:56.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre d'Aline Tricoire, en 2023, en Vendée : son ex-conjoint, condamné à la perpétuité, ne fait pas appel",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbGVsazNLYjQtN01ZdFdYVjhCbmdVS2ZPdUtrM29TQ1JVZnBkS3NJVlBiWVFobmNDY2Vld25CZFFiQVNkUWJuSGNHSzdqYVFqM01OVHBBb0pwbUFpYzB6UEgtVUt5SEc1bDdXY3RjV1hCRDMzbjVKRHkyMDZfekE2S2lIbzNhRktTd3VfLUgycW9oSkg2ZkNzTVdieEZOaHhpZE9XZ1hRVTNoRXhyNGIxdU43VnlfTzVWcHpfX0wtbzdXVVMzV09PRlJPU0pyclR0U0NHRzZlb0pGd01qSDRydWNEWE85SEZTZzBOR244c0lHNkZVWkYweWhZWHBjODBT?oc=5",
+          "date": "2026-12-22T13:51:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0fb71343ab62a8413ca1",
+      "titre": "Un homme condamné à 23 ans de prison pour avoir tué son épouse, elle avait porté plainte pour violences conjugales quelques mois avant",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T13:45:58.000Z",
+      "premiereReference": "2026-12-22T13:45:58.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Un homme condamné à 23 ans de prison pour avoir tué son épouse, elle avait porté plainte pour violences conjugales quelques mois avant",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOR25VZHV3WHdlUXR1S0xCTXZ0MmdhSU1PRzB1N25Jc3lPbDN1SjhVM3dCU2NDY1BRYlFpVndYSk9JS0c4NmRISC1zV1NNRG5KbGJycEVpMkp3YXB6VE9hdlNUVXFrNUNJbUtxeE1NMHQ3RDBnU0N0UjRKRFJxX1ZURlE1NHFwUkp3TTJzejNVOGRlbW52cjhKQUdLLTdsbUZzUW9aR1dXaEszaWJ4Y1FMcnM0cW13MHhkRVZfbFRocDE0MGlfX2RrLThyOFBCMjVWeVhGcm94bTFMVEdoSjFQOFljT1c3Mk1PZU1VYjE4bVZHSTEzSWdXanJGS0xaQVgtUDlhWmpKNnNNaTktVi1YYUdJdk5sOVBTSzRGV3YwQ2RIdjZtU1RNd25vblFjaV8yek92MlpyZms1aV9xUFgxS1ZTa0E?oc=5",
+          "date": "2026-12-22T13:45:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a1c795c6d8ee25442c7b",
+      "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-22T12:00:00.000Z",
+      "premiereReference": "2026-12-22T07:36:08.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
+          "source": "France 24",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUpPb2RkV3Z6WDNyWEdTUEJIYTBEVzJUNXE3OG5TbWR0RGZqMWNHS21rSlJ4MjZGWENGcEJvb3c3SWg2VEtOZnVaUXh0M0tRaEFERmxaWHFvN3A4SWJ6WnNHQ0g3X1VHY1JGZzBOdHVBNHJEeklzLTVFZzd3TnJRSjF3eE9MRHNlTlVqUm1qVWFtaHoyN3F2Y0praTBVRmpoUFUtV25laUlubmNfTTgzN3hMSEpydnN4RnFpWEVTcjZHM3JDUWItVUYzeGZKOE9aa21ueA?oc=5",
+          "date": "2026-12-22T12:00:00.000Z"
+        },
+        {
           "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
           "source": "Notre Temps",
           "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VKdmt3LVdTeUMtX2oyaEFGNkExYlNGc1BDX2xSemJfMU1xNXJoS2lyaWp1MzVtQzRKbUJfTFZFTWFROS1KUENOay1NMmtCYnBTTjZSRUF0NXhRYmtrNVBEaE82dDhsRWpyd2xKUWhBc3FBTGFPYkxNTGlHR1Z5eE95Vk1MV2JUbkpzMmdpNzdXQ19ybUpROElOVkg5YnFGOE1xOGpoeXNYVzk1UTRkQ05iSQ?oc=5",
           "date": "2026-12-22T07:36:08.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-201cf57166358f33b03a",
+      "titre": "Justice : à quoi ressemble l’expérience marquante et éprouvante des jurés populaires aux assises ?",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T12:00:00.000Z",
+      "premiereReference": "2026-12-22T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Justice : à quoi ressemble l’expérience marquante et éprouvante des jurés populaires aux assises ?",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbEdtUG9jbUVaNkpvcG9MZ0hzcnZ3SkpQYzUtcWtVS3FYTi10T0U5cDJOT1A2aXJNZFZZSVlQYnphTm9GdHl2X0EwSTFNb3d4M2h1aWw2WktYSGRIN3JQWmxabWp0S210LWczcExRcm01Z29rMEt5aXFCbk5qR2Zlc2NVcFU3VHBfUjE0TjZ1bEZZT3ItTXFYYmhpOG9EZWFTY1haT2FoZWs5ZFJJMGdQMkVLZll2bGNhZy0xVmloNUM5Mk14ZjdYRE5tbHFpblZuRG4zblNn?oc=5",
+          "date": "2026-12-22T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3632ca28060df6806fd1",
+      "titre": "Vers un procès devant la cour d'assises spéciale pour Margaux Dubreuil, Nantaise partie en Syrie pour rejoindre Daesh",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T11:50:04.000Z",
+      "premiereReference": "2026-12-22T11:50:04.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Vers un procès devant la cour d'assises spéciale pour Margaux Dubreuil, Nantaise partie en Syrie pour rejoindre Daesh",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObUlKdHJ3ZWx0TzJaRUxwSjRxeWVTcE10M1ZKeEpuQW9lQ0FscjdDSVlDMW9rd3A5ek40VXJ2bktrc3ZvZi1VY01IWDJWT2V6MlZ2T2lQSlFSdWZVbk5TeExjd2hxeE9EakJFcVYwRXNqUGhJNXlHVHJoNjI2YlRCMEt4Mk8tUzRFOUpWdW9GYmZKV0puaVVQYndlOXJac3lvbkJ6SnhHUXY5cGNodGNhVTUyMUkzZjMzU0dhU1hFSmVhcTIzaXpjQmYwT1lNOVR2RVdLWGNRdXNRYVNZSGlwQ3hBZW1WQlE2WmFueFJxcTFDc2xLY1YxS3kxcHpuR1ROUzJySnc5YXpIRkU3TnR5SHdMUnNnZw?oc=5",
+          "date": "2026-12-22T11:50:04.000Z"
         }
       ]
     },
@@ -47,7 +347,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T06:00:02.000Z",
       "premiereReference": "2026-12-22T06:00:02.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +368,7 @@
       "medias": 1,
       "derniereReference": "2026-12-22T06:00:00.000Z",
       "premiereReference": "2026-12-22T06:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -857,15 +1157,21 @@
       "id": "piste-e1dd927624d7266f4b75",
       "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 4,
+      "medias": 5,
       "derniereReference": "2026-12-18T22:34:45.000Z",
       "premiereReference": "2026-12-18T18:31:46.000Z",
-      "nouvellesReferences": 0,
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
       "articlesCouvrants": [],
       "references": [
+        {
+          "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne",
+          "source": "tv5monde",
+          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTRRWEVLQlNkRTZKS3NzN3hMamNuRXRkTEw5NUx0REtkR1JDVlYzUGRSY0ZOSkxtdlRrY216ZHJTNTk1VXJKQzU2QVU2UUpZQXZOWGd0clgyQlh0WTJIYk05Y3VXUTJwelpPVjNsblRKLWs2RnF2ZHhDUjV1WEQ0ZGpPWG1qd1JwSmR3VkwzbDVuS0p5NThTZHY3NWRVWnk3dUNYZWxvY0JZN3k4X2dGMUgtVFJ0R2dIY3FJUw?oc=5",
+          "date": "2026-12-18T22:34:45.000Z"
+        },
         {
           "titre": "Lot-et-Garonne : perpétuité pour le violeur et meurtrier d'une collégienne",
           "source": "Yahoo Actualités",
@@ -1003,69 +1309,6 @@
           "source": "La Libre.be",
           "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ1pDejBBOHk4dnkxRkVJNGF3RWRQNU9YenEyX3ZZREdOQkdzRWVQRXJwVXFSVlpsUWFDTFo4ZV9RcTBzdm5RcThHTGhXaVZVbU1WaVVnVUtRdE1GYUNpWGd1VGlza0ZaQzM3aFl6LXprOGU5TlpsaVk5bE5zaWdnY29aR25QU0pYMWFLWjdDc01iNEtORTZyY1Y1TDNkZk5jM2tZX0RVWlR3QnVuLWtHMXFWVE4zWUtveHdKTUxyVi1SRDBEWHJoam11dFNIUXc5MlNTaDdfZDU0Tk9QZmU5T3ZTX2c2N2d2N3Q5bEFR?oc=5",
           "date": "2026-12-17T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-6cbb012e5a8054c2e972",
-      "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 5,
-      "derniereReference": "2026-12-18T19:32:00.000Z",
-      "premiereReference": "2026-12-16T08:04:20.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU01UkJMbGNUdE14b1BpdGRsM25ibkhYRG02NWVjSGhlYmhWaENlcGlEM3huTHFpdGRyS1I0NFRXXzZGczFLb216ODdkazFVRTh1STVZRkhjcUpxMkJoLWZTNWs0enc2MXhodjBnTl9XNGZ6ZThqcUNSN0Q3TE9lSTZxWE1kakJINmM5RG05S0tZTVZmY1l0ZDVVLWR6WmpfcnViSnZhVUJlRGtDSHMzbEFjZGRxV1NaLWM4elh6Y1luN2V3dXNDYlB1eGNjUWZsdDBaNzlYSTZDRUVSRFpWQU5VMllEUzRYS0x6emdNUDlwWmlxXzlyX2JQc0lFdw?oc=5",
-          "date": "2026-12-18T19:32:00.000Z"
-        },
-        {
-          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX3VfTkdDOHpfcGlsOEMwQ09FVzViR0JXNU56U1B0V3o2Nm4tMUNkai1QRDdqUjlUWE9fVFlpTmZ6ZnJxLUR6WU9LTl9FcHlQWW1kTU1pZ0RWdUEyQ2ppUThfVWhNRmhHM1NzYXhzQ3FKOVZuOUZvcjluNFVNVmdZMFUyc0YwUWlfcjVpaDk1M3Y1MTBVRFVkYzNtTUdzeFNXcVZxU0h1d05xVndHMTFXZmlkdkh5MUZINTJGRWVsR19ueVRRM0tNNUcwN0hmNThQM0xSdFhiU0tWbUhVRmlBWkN4REJIXzhOdTYxd1FJSWdwbExWSVluWldQeVFDX25QS214aVhZclkzeDJHOVVFMw?oc=5",
-          "date": "2026-12-18T18:32:01.000Z"
-        },
-        {
-          "titre": "Meurtre de Vanesa en Lot-et-Garonne : Romain Chevrel condamné à la réclusion criminelle à perpétuité",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSkYwbWd4ekVzaTRkcmR1RDEzMzdMQUhWcW5CVWRoNDJJVzNsZDFyN2xkRjhCQXJwQ0xuODVRRl9jM1BubjFIN1lHWVpUVTVSM2NDSHdDbFZwejItcVRHN3Fic3BfaWdjQU5qTEpKeTRvdnNSaHZHY1ZrdGZfeXRQbzdzSzQ3QTN1YThvZndKYWpaaXYwNkZVSkdNVUFwQXhqSGJoTENIU2tRaFZqLVBFZlpsaFdaeGxWOGYtSmtyT1o3MDZGMDNVVTI4Sk1Ga3M5ckY2VU5zYmtiVWFCUVZtblN4dFNaM2pYNHpNSVZxQQ?oc=5",
-          "date": "2026-12-18T17:58:50.000Z"
-        },
-        {
-          "titre": "Meurtre de Vanesa, 14 ans, dans le Lot-et-Garonne : Romain Chevrel condamné à perpétuité aux assises d’Agen",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQakRURWoxRGRxd2lMZllvVjdENnhCZEFFQ0doSEdUU0JnNXluaUcxNXNOeEJPcDBNWWZ2SGZKTm9HVjVzdnBfLUhBdzJqbDRDaGZEaEI0V3htOElodGRFRTM0dVhuZjZyTHJVZzV3OFBpTmRybGRma3dCdm9DeXR5elFDRTN2SjhuN0tNSEFucEpSOUJDeXdsLXFLODAwMVlJOExLeThCdy00bWY2Z2dHOE9ER3ZLY1BEajFiWVlNUUxvNnVlQ3Q2Z3k2QjJkRmpzS0xSUkg1Tl9QQm9FSk4tTndaVGYtNXo0NFNvVUtKSl90TXdCWXJkWFVB?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : jour de verdict à la cour d’assises de Lot-et-Garonne, quelle peine pour Romain Chevrel ?",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWEJCbWVDTTVoV1RYQ2tGdTNlNTVQRFdXSUpVMkRJaHB4eGlTNVNJQ2swLWdZSGJkc0lRRHc5b3hJblV4cWQ2aTV6VVdSYVNBSzFLQUdEN1g1ZjZJT1lFaVVjejI0YWF0WmRvaEk1MXhwZlNXUXM4YzZWdjJnakJ6bzZXaHp1SlF5M0FtSWlJWFZOTkhWNHFZcDJwdWxvajA0bzVTVlBYQU5hR2xCRDlJcl81NjFzMVlvVDZjR0ctZTJMRWM4UnJxbVh0U21tX05iMWpJVzNBbFJyQkZETjdnaU9JYmRyeDRGdS1nWC1RNks2alJBT1NqM0ZYQTR5YV9tZUZjTHMwZw?oc=5",
-          "date": "2026-12-18T12:00:00.000Z"
-        },
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la quatrième journée du procès d’assises de Romain Chevrel",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUZiUm1EZjEzNWJVaUpFdE1kRkVCbUlpZnFQZzQ0eHhBQVZGMDV3WGxUdDhramVOTDlMeGpmXzNld2dybUpoc0ZJNzBHZGxvSHZWRTQ4dUFYLXRjeDJ6TW10M0tNSEI2YjJkT2h0QzhwVFRpanZfaFlXbDZ4aHowbFlUNG81VHF0dkVKM2wtZ29rUGFhMFA3S0toZkpzTl9ubmZLbks4SFk4MmlSU0JLNTlDakgyLTZ5aUxJUXZaZF9IUQ?oc=5",
-          "date": "2026-12-17T08:18:39.000Z"
-        },
-        {
-          "titre": "Assises d’Agen : « Il m’a détruite », une ex-compagne de Romain Chevrel témoigne",
-          "source": "Stéphane Larue News",
-          "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0l0eDZTOVY0d0RDbnBHdERUM0hidEZJeXFXTE80QWVxVzR0dFdHeFNwSWo3RTZFbXgwRXRZbUpxdVYxV2xfNDJ6eUNQckRaV0JkUEdYMG44VmVVN3M3YzREbEtwcjZyek5UYVV1dFY0TUxaWGxTYTZRUmZaU1hkZzFjMEUtRkg2cUUxaElxbVQwcTVrWmluWW80NGhlWGc?oc=5",
-          "date": "2026-12-16T21:58:00.000Z"
-        },
-        {
-          "titre": "DIRECT. Meurtre de la jeune Vanesa à Tonneins : revivez la troisième journée du procès de Romain Chevrel",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVF9ieUk0WmNXYXRmSlFHS0ZXQ3Bzb24tcjFxdDJnN0ozNF8wc2FRUW5mT1JrdHNKUXNTcTRFd1dTSGFPVGRUWWFBM1ZMZG5rOVFCQkozdDNHemNrT3p5cWlUdUxZcUtsLUIxSUlfd1BKdjMtd2haQ1lfU216YVdNX2o4SExKQ2xTVjBkd0lvbEcwMzd4cm5JWTVyTUZwRXhSTVJRRjVfYnhrZlBOamE3RDE4TGlKdV9MX0ExLWg5SzFfaVdiYTM3N2lGcTlnZ1hHV2xyZHVpeXFtNEhEMGtFSU94SUZZX3Z1VWFNWDl2NkhsTmdkb2VtSmh2eWVpdF94S1A0Ym5vblVMc0puZnhjTWc3cFljRFE?oc=5",
-          "date": "2026-12-16T08:04:20.000Z"
         }
       ]
     },
@@ -2824,45 +3067,6 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ3FkYlJVSlAySm1ROGstSFlLcWJ5dFE4VVJ2XzhJUG5jTDRDaWpZV3ZVajQ3VU1PVGZvb0o2cVRzRmFrUlNJbXMyTVlsWEJZLVZYWmtUbGpMMFpTblBHc1hTNkU3OTR0RkQ0d2F0S3l5YmRxYmJWY2xwXzlDa0VPejRRY19KVmdObUd5LVNyOW55Z0pXMmVZVVBFcnZHRjUxalNWVHdmaXluZHdfdlVJTzdud1poVFBYRFltVGRrY09EN3I0eGVqTF9HWXZOY252eVNTY3lQdXlvTjVJTGNYMEtXWmxsbnROTTYxZXhZcl9vOTFwVzVOY0V2M2JhYVRUc0tFQ18zSGd6aXRjclE?oc=5",
           "date": "2026-12-16T19:30:30.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-0d3fb3408483d6002407",
-      "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 3,
-      "derniereReference": "2026-12-16T19:12:46.000Z",
-      "premiereReference": "2026-12-16T11:30:19.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort de deux octogénaires : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, 20 ans contre Alexandre Pacouret",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQ2RhQW02NEYwOEhyVTdHV3JYNGtiODdZblpWWVhnUHBic1MwVTQ5b3ZDN3V2R3NRenNVSHBBVm1KNjkyaTlkMGI4NUh5TmU3am1VQ3drcFg1Q3lqZTd0QTNXUFJzNUx0b2N5NV94M09ULXVzX1RUWFZhRnZZU1Q5YkhqMENmUWd1Qm1XblIxRzBFZTRVS1ZGQzNfemJNQ0l5QkRvQWNLRmVodG1nUms3eUM4ZnZ2Wl9lMU5tTVpUVlJHbzQtck1hU05BQm9NRjBKcWUxQVliVndQQVBZV3NPUjJLdkFncHgxbVdfQXFiNzlPaERUTEgxaXdFcWVDX0wzRjM3bW1scjNxRXFnTTNyMWE3V3VQM1JKWFlqcEJwV3VZZ0NhaEk4SHNqdmpFUQ?oc=5",
-          "date": "2026-12-16T19:12:46.000Z"
-        },
-        {
-          "titre": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
-          "source": "Libération",
-          "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcmdjY0QyaTE0NXFxTEdsRmxOOG5oTzFFOEx4a3pfSXp1TEZCUGFKMTlILUtEVzRHSlI0NWZyY2pqYmlQVkVRYXNvMHZETzhrMzNXVGk5S1hDdmwzaGdiOWZ4RzlvMElIMzM1LTAwY2EtZHgtYVRnWkRpNjMyVnFFYzZ5Q0tJS3JuS00xLWtjdDRMYlZNVkhUUjBVX1RGcmRveWFERTJQQmd1TW9BQVZHT1ZISFB6dWJ4cVVTLUotTjJOR21YdnVpWWRHREM0aEVHTk9vQnZEX2JiZFJkdnpjRmxLWnNRMnlERTh0anc5TlRudmQ2Tnd4UlZScTlUak9XczFOQ3UxdFAwcGd5OHFfTzU1SHVoWVRUS0dBU0pZeFJQcnZXMU80SDN4dGZXbmNMUGlPTldKcWtrTWVUWnJtSndjVjczUFoy?oc=5",
-          "date": "2026-12-16T19:11:05.000Z"
-        },
-        {
-          "titre": "VIDÉO. Mort de deux octogénaires : après les condamnations de Stéphanie Valès et Alexandre Pacouret, les avocats réagissent à chaud",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZkRldHJ2SUVLSy1QMFRZQzZFYU9TR05tcm14U012RWtkeEtkWGQzZzNSdE0yYS1tUUZHU3MwYzY0SHl5akZSbTNva3lrbk40UnF4Y2NxaXVFSWtQSDZ4akYxa2lvc0gzazlIUk1iUUNyNVM2OFd1UGxONy1DTGktaGtYUUZNTFF4Wm0tcHBCUHY5UUlhaTBfNUlMM253N1Q5b3NoTEhQX0JhMGZsT1ZEb3N2OU5lTjRHRUk4RXBfa2lVaG55NFRwcE5TSGhqa1A5cHp6ZVc4cGprWnFoczFUdTdJZlJiSmVnc2s4NExSN2dTay1LcW01dXVsT1NRMHM4M3FBYktEWXo5ZzBTWVN4dVJEMnlWRmlicmFlZnFyZVFiNGV4ODhPSlJYamQ0ZDhaNXNYWmljbkFxaDJrV0N4cVROelZKVHM?oc=5",
-          "date": "2026-12-16T18:57:16.000Z"
-        },
-        {
-          "titre": "Double assassinat de Chahaignes : Alexandre Pacouret veut des vérifications, Stéphanie Valès demande pardon",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1NJQlNYY055RXhaQ2RDazJ3Zk80dmxTU3VDb3FTSGVyczQzTU84WFJrY1J4Z1dRMjVBbkotUUZVbS1SckZzN0ZoRTdEWVdveVVWVEFHb2FYMW9yY1Q1alBSeVRmVy1aVzdqdWtPZ3Jaak9MMXZ3S1BOTlRXa1lxYUR2OFlOWVhQOWFxei1oekNyUnE2UXlxQnJYNzFrSlpFVlZUUTY0REVPM0JBQzh6SVVjd1hFanJWLVdjZXMyYUd5TWw5a2JkbVBDYXN3dkIyWXRtQUFVbC11dGhMSzdMeXd3cU1PalFQekZaa0F0U04zWGpXN3RRNA?oc=5",
-          "date": "2026-12-16T11:30:19.000Z"
         }
       ]
     },
