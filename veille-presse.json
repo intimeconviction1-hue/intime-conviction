@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-22T01:49:50.492Z",
+  "releveLe": "2026-12-22T09:29:35.680Z",
   "reference": "2026-12-22",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,71 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 3,
   "affaires": [
+    {
+      "id": "piste-a1c795c6d8ee25442c7b",
+      "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T07:36:08.000Z",
+      "premiereReference": "2026-12-22T07:36:08.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
+          "source": "Notre Temps",
+          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VKdmt3LVdTeUMtX2oyaEFGNkExYlNGc1BDX2xSemJfMU1xNXJoS2lyaWp1MzVtQzRKbUJfTFZFTWFROS1KUENOay1NMmtCYnBTTjZSRUF0NXhRYmtrNVBEaE82dDhsRWpyd2xKUWhBc3FBTGFPYkxNTGlHR1Z5eE95Vk1MV2JUbkpzMmdpNzdXQ19ybUpROElOVkg5YnFGOE1xOGpoeXNYVzk1UTRkQ05iSQ?oc=5",
+          "date": "2026-12-22T07:36:08.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-ae36ad4d1bb0d7b1b9c0",
+      "titre": "« Pendant 40 ans, il a pu croire au crime parfait » : l’oncle violeur de Dammartin-en-Goële écope de 10 ans de prison",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T06:00:02.000Z",
+      "premiereReference": "2026-12-22T06:00:02.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Pendant 40 ans, il a pu croire au crime parfait » : l’oncle violeur de Dammartin-en-Goële écope de 10 ans de prison",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMkw0WVNVY3d6emhoTGotTVZxTTRwMFByWVZBajVZQmo0MXJRVUl1cVBNRzl2ZlhDTVlMRm9WZHY4c1VrTk5qZVR2OE8wZVdrMExBalljR1JaTV9qeEU1eWlQdUFCcUVmQWZ4cVAwT29UX0F2dXhuN0ZpbG11S0FsM0tSV2R5Q0gwa3g2ZHNINXBkRG4xcDFSQndzNjNIWWlBMV9iODZSS2p1MU5uN1hlcFpaaE1YLXNJX0duOFI4bGRKY2lpWm1MLS1WRGkwaG5PNjJOWjV1TFd1MWRfcmUzYUZDRWVPa01JRFJHZkRzR3M1VVpnRnNoWGhwMVRRdG43MEI5MFRaUUUzZw?oc=5",
+          "date": "2026-12-22T06:00:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6ac19839e903b4c85f6b",
+      "titre": "Rétrospective Brabant wallon – mars 2026 | Procès d'assises Lancini-Simaz: 30 ans de réclusion",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T06:00:00.000Z",
+      "premiereReference": "2026-12-22T06:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Rétrospective Brabant wallon – mars 2026 | Procès d'assises Lancini-Simaz: 30 ans de réclusion",
+          "source": "L'Avenir",
+          "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNjUwQlAzRVE1MHlRQW5FMjB0d0wwYTVNcU5QZkJKQU9WTkxaMTRXcWFzclY5WUJhLWZ0U210QXhmRENJUFFvdC11YjF4MXVzWTdGRXh1QXZqdDVqak5SWkxVQlBJNXZtTl8tOHRxcXZsMVk0b3JRWm13MTVQNUtiMV9hREpaWjA5a1pKZFB0dVRuNHpNOWtvcDdzY0F5U0dOdlhhUmFmN01pMDFoc2hvT21KZ3k5MXBXLXNjNEY2ZkEySV9pLWlOTnJhUEJ5dG84TEFrU09KZ1ZIemx4VVN4blBOZExHSkhydmZnajlFMUhfQm4zaWg0Qk40UmZvQjlTSzc4?oc=5",
+          "date": "2026-12-22T06:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-22d38262ccb8fad00ade",
       "titre": "Condamné à 26 ans de réclusion pour le meurtre de Malik à La Croix-en-Touraine, l’accusé fait appel",
@@ -26,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T20:00:27.000Z",
       "premiereReference": "2026-12-21T20:00:27.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +110,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T19:48:00.000Z",
       "premiereReference": "2026-12-21T19:48:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
