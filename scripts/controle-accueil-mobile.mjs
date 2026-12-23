@@ -94,8 +94,8 @@ async function mesurer(article, nom, largeurAttendue) {
   if (lien.x < -2 || lien.right > largeurAttendue + 2 || !contient(couverture, lien) || !contient(couverture, image) || image.width <= 0 || image.height <= 0) {
     erreurs.push(`${nom}: image ou titre hors de la couverture`);
   }
-  if (mobile && principale) {
-    // Une mobile : titre superposé à la photo principale.
+  if (principale) {
+    // Une : titre superposé à la photographie principale sur ordinateur et mobile.
     if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.height - couverture.height) > 2 || !contient(image, lien) || image.height < 350)
       erreurs.push(`${nom}: couverture principale ou titre superposé incorrect`);
   } else if (mobile) {

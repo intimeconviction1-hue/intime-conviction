@@ -334,9 +334,12 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
         <div class="manchette-accueil" style={`--photo-manchette: url("${photoManchette ? '/illustrations-articles/manchette-accueil.webp' : '/illustrations/manchette-fronton.webp'}")${photoManchetteMobile ? '; --photo-manchette-mobile: url("/illustrations-articles/manchette-mobile-assises.webp")' : ''}`}>
           <div class="cadre manchette-interieur">
             <div class="manchette-identite">
+            <svg class="sceau-assises" aria-hidden="true" focusable="false" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="48" r="44" stroke-width="1"/><circle cx="48" cy="48" r="40" stroke-width=".6"/><path d="M48 20v56M32 77h32M40 72h16M17 33q15-9 31-2 16-7 31 2M21 34l-12 25h24L21 34ZM75 34 63 59h24L75 34ZM9 59q12 19 24 0M63 59q12 19 24 0"/><circle cx="48" cy="20" r="3" fill="currentColor"/><path d="M35 81h26M15 22l6-5M75 17l6 5" stroke-width=".8"/></svg>
+            <div class="manchette-typographie">
           <Marque class="marque"><a href="/" aria-label="Intime Conviction, accueil"><span class="marque-mot">Intime <span class="marque-conviction">Conviction</span></span></a></Marque>
               <p class="signature">Le journal des cours d’assises</p>
               <p class="manchette-promesse">Procès · Audiences · Verdicts</p>
+            </div>
             </div>
             {(photoManchette || photoManchetteMobile) && <span class:list={['manchette-credit', {'manchette-credit-mobile': !photoManchette}]}>Photothèque Intime Conviction · Archives</span>}
           </div>
@@ -864,6 +867,62 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .navigation-principale .navigation-entree[data-section-active="true"] > a { box-shadow: inset 3px 0 var(--rouge-journal); }
       .navigation-principale .navigation-rubriques > ul { border-top-width:1px; }
     }
-</style>
+
+    /* Édition Assises — identité imprimée, photographie de la photothèque et sceau original. */
+    .entete-accueil .manchette-accueil { background:#f7f2e8; }
+    .entete-accueil .manchette-identite { display:flex; align-items:center; gap:clamp(.65rem,1.8vw,1.6rem); width:min(80%, 66rem); }
+    .sceau-assises { flex:0 0 auto; width:clamp(54px,7vw,100px); height:auto; color:#801d32; }
+    .manchette-typographie { display:flex; flex-direction:column; min-width:0; }
+    .entete-accueil .manchette-identite .signature { order:-1; color:#2a2220; margin:0 0 .45rem; font:700 clamp(.65rem,1.15vw,.95rem)/1.3 var(--serif); letter-spacing:.13em; }
+    .entete-accueil .manchette-identite .marque a { color:#231a18; font-size:clamp(2rem,4.85vw,4.95rem); font-weight:750; text-transform:uppercase; letter-spacing:-.05em; }
+    .entete-accueil .manchette-identite .marque-conviction { color:#801d32; font-style:normal; }
+    .entete-accueil .manchette-promesse { color:#801d32; }
+    .entete-accueil .manchette-accueil::before { width:48%; background-image:linear-gradient(90deg,#f7f2e8 0%,#f7f2e8e8 15%,#f7f2e870 40%,transparent 72%),var(--photo-manchette); }
+    .entete-accueil .manchette-interieur { min-height:clamp(140px,14vw,200px); }
+    .entete .bande-navigation, .entete.entete-accueil .bande-navigation { background:#74152b; border-block:1px solid #53101e; }
+    .entete .bande-navigation .navigation-entree > a,
+    .entete .bande-navigation .navigation-entree > details > summary,
+    .entete .bande-navigation-interieur > :is(button,a) { color:#fffaf0; }
+    .entete .bande-navigation .navigation-entree > a:hover,
+    .entete .bande-navigation .navigation-entree > details > summary:hover,
+    .entete .bande-navigation-interieur > :is(button,a):hover,
+    .entete .bande-navigation-interieur > button[aria-expanded="true"],
+    .entete .bande-navigation .navigation-entree[data-section-active="true"] > a,
+    .entete .bande-navigation .navigation-entree > details[open] > summary { background:#541020; color:#fff; box-shadow:inset 0 -3px #f1c8b3; }
+    .entete .bande-navigation :is(a,summary,button):focus-visible { outline-color:#f5d6ad; }
+    .entete .bande-navigation .navigation-rubriques > ul { background:#f7f2e8; color:#231a18; border-top-color:#801d32; }
+    .entete .bande-navigation .navigation-rubriques > ul a { color:#231a18; }
+    .entete .bande-navigation .navigation-rubriques > ul a:hover { background:#eaded4; color:#74152b; }
+    .entete .bande-navigation .navigation-rubriques > ul a:focus-visible { outline-color:#74152b; }
+    @media(min-width:64rem) {
+      .entete .bande-navigation .navigation-entree > a { font:700 1rem/1.2 var(--serif); }
+      .entete .bande-navigation .navigation-entree + .navigation-entree { border-inline-start:1px solid #f5d6ad35; }
+      .entete .bande-navigation .navigation-entree { flex:1 1 auto; justify-content:center; }
+    }
+    @media(min-width:40.01rem) and (max-width:63.99rem) {
+      .entete-accueil .manchette-identite { width:80%; }
+      .entete-accueil .manchette-identite .marque a { font-size:clamp(2rem,5vw,3.8rem); }
+    }
+    @media(max-width:63.99rem) {
+      .entete .bande-navigation .navigation-principale { background:#f7f2e8; }
+      .entete .bande-navigation .navigation-entree > a,
+      .entete .bande-navigation .navigation-entree > details > summary { color:#282125; }
+      .entete .bande-navigation .navigation-entree > a:hover,
+      .entete .bande-navigation .navigation-entree > details > summary:hover,
+      .entete .bande-navigation .navigation-entree[data-section-active="true"] > a,
+      .entete .bande-navigation .navigation-entree > details[open] > summary { color:#74152b; background:#eaded4; box-shadow:inset 3px 0 #74152b; }
+      .entete .bande-navigation .navigation-principale :is(a,summary):focus-visible { outline-color:#74152b; }
+    }
+    @media(max-width:40rem) {
+      .entete-accueil .manchette-interieur { min-height:0; }
+      .entete-accueil .manchette-identite { width:100%; justify-content:center; gap:.55rem; }
+      .sceau-assises { width:clamp(37px,12vw,50px); }
+      .entete-accueil .manchette-identite .marque a { font-size:clamp(1.55rem,7.2vw,2.7rem); line-height:1; text-wrap:balance; }
+      .entete-accueil .manchette-identite .signature { font-size:clamp(.59rem,2.35vw,.76rem); margin:0 0 .35rem; letter-spacing:.06em; }
+      .entete-accueil .manchette-accueil::before { width:100%; background-image:var(--photo-manchette-mobile,var(--photo-manchette)); }
+      .entete .bande-navigation .navigation-acces-mobile { color:#fffaf0; }
+    }
+
+  </style>
   </body>
 </html>
