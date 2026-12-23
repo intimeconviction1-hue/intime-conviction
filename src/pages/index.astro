@@ -9,6 +9,7 @@ import { CULTURE } from '../lib/culture.mjs';
 import { RUBRIQUES, rubrique } from '../lib/rubriques.mjs';
 import { tousLesArticles, dateLongue } from '../lib/articles.mjs';
 import { articleVisible } from '../lib/article-visible.mjs';
+import { debutDerniereSemaineEditoriale } from '../lib/edition-accueil.mjs';
 
 const articles = await tousLesArticles();
 const maintenant = Date.now();
@@ -26,12 +27,13 @@ const derniereEdition = articles.filter(a => articleVisible(a.data, maintenant) 
 const originalDuJour = article => estOriginal(article) && jourParis.format(article.data.date) === derniereEdition;
 const articlesVerifies = articles.filter(({data}) => articleVisible(data, maintenant))
   .sort((a,b) => Number(originalDuJour(b)) - Number(originalDuJour(a)) || dateEditoriale(b.data) - dateEditoriale(a.data));
-// La une éditoriale privilégie les articles des sept derniers jours.
-// Les archives historiques restent dans leur bloc dédié plus bas.
+// La une privilégie la dernière semaine réellement publiée, même en cas de
+// pause éditoriale. Les dates originales restent affichées et les archives plus
+// anciennes conservent leur bloc dédié. Aucun texte non validé ne peut entrer.
 const dateParis = new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' });
-const debutSemaine = new Date(dateParis.format(new Date()) + 'T00:00:00Z');
-debutSemaine.setUTCDate(debutSemaine.getUTCDate() - 6);
-const limiteRecente = debutSemaine.toISOString().slice(0, 10);
+const limiteRecente = debutDerniereSemaineEditoriale(
+  articlesVerifies.map(({data}) => dateEditoriale(data)), maintenant
+);
 const articlesPourUne = articlesVerifies.filter(article => dateParis.format(dateEditoriale(article.data)) >= limiteRecente);
 // Une même affaire ne doit pas occuper deux emplacements du carrousel.
 // Les chroniques transversales sont écartées si elles reprennent une affaire
