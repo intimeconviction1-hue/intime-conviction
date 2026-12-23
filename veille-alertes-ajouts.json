@@ -1,6 +1,56 @@
 {
   "articles": [
     {
+      "titre": "Rapatriement des femmes de Daech : près de quatre ans après son retour, Margaux Dubreuil risque les assises",
+      "source": "Politique Matin",
+      "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFIzdWtBMnhUU3ltZFppVTlhRDNUWE9TaFBCYmIyMXlHRlRzZDZpYXNNMWRab256QUtSNkJxT0NKNXk5YlctMmtBWHp6Vlg2V0d4eWVPeHJ5SDJSOW9Id3AwMzRySmV1cF9rQzhKUm9LOE5hS3NmTjlhdDdvdUdaWFlNdm5fZXZhdVZDR0RJNC1zbTQ?oc=5",
+      "dateAlerte": "2026-12-23",
+      "publieLe": "2026-12-23T05:30:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Tentative d’assassinat à Roubaix en 2020 : il y aura un procès en appel",
+      "source": "La Voix du Nord",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHlyVWhWX2tJaGJDTnNtYV9PTDFnY1ZVQkE4bWpKOUl1WW5BLUM5NTlacDNNS1YyOUpKeTB3cnZIR0tlNzFvVThQbXhqcmN6Q1EwU0VfeTRGeEVWWVRSRS12YXduTHVKbTJlTzB4b1pEcVlxa1BUaVZacHFQR2RkV2JCMWo1YkQyMDNPTnRhN0l5SkhoYXNiSWV2WTFHN1E4WEFLdFBReVBzNkp4UUZhWHRWbWxNbFVQWEZFRy1RNA?oc=5",
+      "dateAlerte": "2026-12-23",
+      "publieLe": "2026-12-23T05:00:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Qui est Margaux Dubreuil, cette figure djihadiste revenue en France ?",
+      "source": "20 Minutes",
+      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckxteEFsSXhWWVJtNTF1ZWVDSVU3cUx3VVk0dmVnWEV0akpaLVlrZ01FSXdQWng5RFJERk9sVG0tQm1ERTVMek8zXzk0Y1RMNDBOTmp6b2lyWnVhT1k2LU5CZ1M3S2FXTVlNTVN0dlM3dUJQVHljTTl5V1VNS3NrN05MU0tlNGJjSTFfZFVmYkFBTzFEd0tjTVFSb1FjTWtjQTVwalBia1RiUTEyRFA0QmRkNlhUT1VfTnBhRjFyV1U3LV9LWUNpLXlMd3h2MHpQdGc?oc=5",
+      "dateAlerte": "2026-12-22",
+      "publieLe": "2026-12-22T11:47:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
+      "source": "tv5monde",
+      "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWlSZEt3ZHNZbVdMTnlXZmJJT3RVQUgzMk1ZU2EySy1NMWUzMUtEcXZwZzdZOW50ODJmNWJMRlB1aUZfcGJQaXpfd1VUb3dKQ0FPd0REbGdURjlGSEFDZHBVMHVPMC1wU0hPMzZLZU1Kc0M2cXNvRDd0UldkNjAxTFBzX05QT0lKU2hIUlhUNHpoNkh6N2hsRkxpRjc1RVVpY1lSY1lJQXYzeTNROWhsU3FhZWlqV3cxTE04TUhlR1pOQUtjdlhJMVZMTHRfZw?oc=5",
+      "dateAlerte": "2026-12-18",
+      "publieLe": "2026-12-18T13:01:33.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+      "source": "Les Dernières Nouvelles d'Alsace",
+      "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVZrZERqSTd3SWlsMVIzOVVPekRRcG1ELVFyX0szaTdtT3FvVkdpcFI0ODB5QmZRRFhJcTg4MUt0OXBaSmszNXk0bUJDeUVZNFRLQ3gxcFduVWhJSEI5MlFFclRtSV9OVEg4RnE1U201LS1oRjdyYU9RTTBPT004Y3JDcDMzRzZvZ2l4QVJBdUszTFI2Q2tjanpJajhBcmpSTHNMdkZxcDhvREVwUF96VlI3bDh0Q2VXT3NyWXJzOUtZOExPZUFhdnVHMW5qajJiWXJoNDV6LThGMUhuT2cxeVhxaTY5NVk1WWtZR0VCX2dybGpZbkhPR25iQk0?oc=5",
+      "dateAlerte": "2026-12-18",
+      "publieLe": "2026-12-18T11:54:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
       "source": "maville.com",
       "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPekRkbHU0UWRXRUp0MW82VGJ0ZmdJOUt2UWFlQUVkN25xWDFxN3R0VXQ5UXEwNm9NcFpsVWVTdUhlZk01S2xRZU5ycExJUkpBbGxCYWc0WmZFWGZKa3ZFTXY3RS1IVF84Yi1uWk1hd244Q1o3eEx2Nm1meEtJTmJ0R1NJVFlzRVJZWElTUTZxSWtMUWs4UGhfR0t2cGVYRU1YZ2k1WTBSWlFsSldaTW4wX04tczRpSkhTVWtxQmlYc05DUDloSmNMOUNlNVBMVnlfWGw0LUdOb2hXaXJsMnJSMDhMbkdmSnNVZDJmaF9QY2s5SWlrZXJteEVQckY2bl91bUo2RzM5R081S21S?oc=5",
@@ -2381,6 +2431,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-23T02:52:00.403Z",
-  "importeLe": "2026-12-23T02:52:00.403Z"
+  "releveLe": "2026-12-23T10:49:30.555Z",
+  "importeLe": "2026-12-23T10:49:30.555Z"
 }

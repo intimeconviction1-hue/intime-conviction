@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-23T02:52:00.403Z",
+  "releveLe": "2026-12-23T10:49:30.555Z",
   "reference": "2026-12-23",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,50 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-c855dabc80e562d98437",
+      "titre": "Rapatriement des femmes de Daech : près de quatre ans après son retour, Margaux Dubreuil risque les assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-23T05:30:00.000Z",
+      "premiereReference": "2026-12-23T05:30:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Rapatriement des femmes de Daech : près de quatre ans après son retour, Margaux Dubreuil risque les assises",
+          "source": "Politique Matin",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFIzdWtBMnhUU3ltZFppVTlhRDNUWE9TaFBCYmIyMXlHRlRzZDZpYXNNMWRab256QUtSNkJxT0NKNXk5YlctMmtBWHp6Vlg2V0d4eWVPeHJ5SDJSOW9Id3AwMzRySmV1cF9rQzhKUm9LOE5hS3NmTjlhdDdvdUdaWFlNdm5fZXZhdVZDR0RJNC1zbTQ?oc=5",
+          "date": "2026-12-23T05:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-03a7acb9ca41e6bb4c49",
+      "titre": "Tentative d’assassinat à Roubaix en 2020 : il y aura un procès en appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-23T05:00:00.000Z",
+      "premiereReference": "2026-12-23T05:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Tentative d’assassinat à Roubaix en 2020 : il y aura un procès en appel",
+          "source": "La Voix du Nord",
+          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHlyVWhWX2tJaGJDTnNtYV9PTDFnY1ZVQkE4bWpKOUl1WW5BLUM5NTlacDNNS1YyOUpKeTB3cnZIR0tlNzFvVThQbXhqcmN6Q1EwU0VfeTRGeEVWWVRSRS12YXduTHVKbTJlTzB4b1pEcVlxa1BUaVZacHFQR2RkV2JCMWo1YkQyMDNPTnRhN0l5SkhoYXNiSWV2WTFHN1E4WEFLdFBReVBzNkp4UUZhWHRWbWxNbFVQWEZFRy1RNA?oc=5",
+          "date": "2026-12-23T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-06c5bcbc3379b5f2beb5",
       "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
@@ -26,7 +68,7 @@
       "medias": 3,
       "derniereReference": "2026-12-22T18:57:00.000Z",
       "premiereReference": "2026-12-17T17:18:17.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -101,7 +143,7 @@
       "medias": 6,
       "derniereReference": "2026-12-22T18:05:46.000Z",
       "premiereReference": "2026-12-22T12:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -415,6 +457,27 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObUlKdHJ3ZWx0TzJaRUxwSjRxeWVTcE10M1ZKeEpuQW9lQ0FscjdDSVlDMW9rd3A5ek40VXJ2bktrc3ZvZi1VY01IWDJWT2V6MlZ2T2lQSlFSdWZVbk5TeExjd2hxeE9EakJFcVYwRXNqUGhJNXlHVHJoNjI2YlRCMEt4Mk8tUzRFOUpWdW9GYmZKV0puaVVQYndlOXJac3lvbkJ6SnhHUXY5cGNodGNhVTUyMUkzZjMzU0dhU1hFSmVhcTIzaXpjQmYwT1lNOVR2RVdLWGNRdXNRYVNZSGlwQ3hBZW1WQlE2WmFueFJxcTFDc2xLY1YxS3kxcHpuR1ROUzJySnc5YXpIRkU3TnR5SHdMUnNnZw?oc=5",
           "date": "2026-12-22T11:50:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-38386b1024e758b41ef9",
+      "titre": "Qui est Margaux Dubreuil, cette figure djihadiste revenue en France ?",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-22T11:47:00.000Z",
+      "premiereReference": "2026-12-22T11:47:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Qui est Margaux Dubreuil, cette figure djihadiste revenue en France ?",
+          "source": "20 Minutes",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckxteEFsSXhWWVJtNTF1ZWVDSVU3cUx3VVk0dmVnWEV0akpaLVlrZ01FSXdQWng5RFJERk9sVG0tQm1ERTVMek8zXzk0Y1RMNDBOTmp6b2lyWnVhT1k2LU5CZ1M3S2FXTVlNTVN0dlM3dUJQVHljTTl5V1VNS3NrN05MU0tlNGJjSTFfZFVmYkFBTzFEd0tjTVFSb1FjTWtjQTVwalBia1RiUTEyRFA0QmRkNlhUT1VfTnBhRjFyV1U3LV9LWUNpLXlMd3h2MHpQdGc?oc=5",
+          "date": "2026-12-22T11:47:00.000Z"
         }
       ]
     },
@@ -1634,10 +1697,10 @@
       "id": "piste-3ca67253d98cbf367c62",
       "titre": "Le renvoi en procès de Gérard Depardieu pour un viol dont l'accuse Charlotte Arnould va être étudié par la Cour de cassation",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 10,
+      "medias": 11,
       "derniereReference": "2026-12-18T16:03:05.000Z",
       "premiereReference": "2026-12-18T11:43:00.000Z",
-      "nouvellesReferences": 0,
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1662,16 +1725,16 @@
           "date": "2026-12-18T13:11:00.000Z"
         },
         {
+          "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXhQN0lRWGRScDVaR01Nci1tTC1pYVJScHlGbVcyakhyR053Zng3RWV4S0VNbzdweVVUdUEyVzVBb25wLTAzU1RTSElGLXItVGJCZ21sSUQxTFdkV19vUS11cHNlRWFXMEpnRTNXcWZyem1YMkt1V0ZiT2UzeUFpSjU1RndwZlBybVdoUGdxMW53Y0JoNjVjbzdSYTFZRFpjc29xUl9XN3RzMHctVDFxdEY0RThmRXNzYWI3bWNqOEF3LUtVU3BEZ0FiSV9tU0dnblI1VE5lVTM?oc=5",
+          "date": "2026-12-18T13:05:02.000Z"
+        },
+        {
           "titre": "Renvoi de Depardieu en procès pour viol sur Charlotte Arnould: la Cour de cassation saisie",
           "source": "La Libre.be",
           "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOFJNTElLaV92MDhYMkEzSkZwNWVsaFJtV1cwaElvTXljWGRVY3h5Z2VJRVNMRFB4SmJ6NU1VVWtPdmdpSldpQm5RN0V5NnM1UEFDcW5xQU9WV0VYMTRHbUw2X1d3c0RIN1lZZ3ZSS3FpM05zaTNoSktTZEhxWFpsQ2NUS0FiVUhaeXFaQlVTYkVwekpUbFhqQ3dTYzRvOUlvb0duRzBhS1RFaHlDaWV6SGxPUnpDNnJ1Ty16NE1VSUtpX0pob1hJQVI4RXVfVzdPR0N1d2tKQnl1dF9WNXNpNmR4ME5LbXAtTzBSWUpMMEJ6VGpKTE9wUFdjOTlIVHRaeEE?oc=5",
           "date": "2026-12-18T12:52:00.000Z"
-        },
-        {
-          "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
-          "source": "France 24",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXVyOEFVcWRneVJycG1jekxKcUUtV2VVTWt0a1ZLM0IxR0RHajB4YXhRQ2NROVA1WE5oQ0VLNlFfLS04LUxGRTFoWWl6SFhUVERfLVNmUURnMWp4VWRNa0pVeGF0TDhpNWI2dExkZ282MVVneXdXcFA5RE5RUlp2S0QxWHhlMVVHRWMxNHFpamFqQ05WN0NrejNVVkgxTlRvU2pDaWQ3RnBncjFVZHduRkNWZVVfNDF4bnMwcU9lSUk2LVdUQ2lLMnZ1MW5aWjVvc2FKVlo3NGQ?oc=5",
-          "date": "2026-12-18T12:45:48.000Z"
         },
         {
           "titre": "Renvoi de Depardieu en procès pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
@@ -1684,6 +1747,12 @@
           "source": "L'Alsace",
           "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdk02U05Cd3REU1JUcy0tbnVUeFNOT2RXVWVRaHVfNDlabXg5NElULV8xUFBBVzNVWDFzTHVESU1JdXVnMjNMLVZmWW9yZ0pPMHFySlhDb08zb3VveFJZaFBBV0NldFdMaDg5RjNMdUlidTk1b2p4Y0Z2bXMtSWpTdkdRWHZfdy13ZnN5aXg0TFhGUFJqS1h1NmVlVnRwYXY0Y2pOQWFLbnJIUHljenc4NVFPZzc1ZGFqckZ2ZWZOcVlQZjhxSXZ4RFNJZWJEaUFOTDMtNEhLWWF6Vi1kZi05RVVnbmZuVjhJQWwxUzUyUUNMakVKNDFEd3BfckR4eWFCN0E?oc=5",
           "date": "2026-12-18T11:57:21.000Z"
+        },
+        {
+          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+          "source": "Les Dernières Nouvelles d'Alsace",
+          "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVZrZERqSTd3SWlsMVIzOVVPekRRcG1ELVFyX0szaTdtT3FvVkdpcFI0ODB5QmZRRFhJcTg4MUt0OXBaSmszNXk0bUJDeUVZNFRLQ3gxcFduVWhJSEI5MlFFclRtSV9OVEg4RnE1U201LS1oRjdyYU9RTTBPT004Y3JDcDMzRzZvZ2l4QVJBdUszTFI2Q2tjanpJajhBcmpSTHNMdkZxcDhvREVwUF96VlI3bDh0Q2VXT3NyWXJzOUtZOExPZUFhdnVHMW5qajJiWXJoNDV6LThGMUhuT2cxeVhxaTY5NVk1WWtZR0VCX2dybGpZbkhPR25iQk0?oc=5",
+          "date": "2026-12-18T11:54:00.000Z"
         },
         {
           "titre": "Gérard Depardieu : la Cour de cassation devra se prononcer sur le renvoi en procès de l’acteur pour viol sur Charlotte Arnould",
@@ -1853,23 +1922,35 @@
       ]
     },
     {
-      "id": "piste-6c34a2706ff5211b2787",
-      "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-18T13:05:02.000Z",
-      "premiereReference": "2026-12-18T13:05:02.000Z",
-      "nouvellesReferences": 0,
+      "id": "piste-683e22eeaaf433e19ee3",
+      "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-18T13:01:33.000Z",
+      "premiereReference": "2026-12-18T12:45:48.000Z",
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXhQN0lRWGRScDVaR01Nci1tTC1pYVJScHlGbVcyakhyR053Zng3RWV4S0VNbzdweVVUdUEyVzVBb25wLTAzU1RTSElGLXItVGJCZ21sSUQxTFdkV19vUS11cHNlRWFXMEpnRTNXcWZyem1YMkt1V0ZiT2UzeUFpSjU1RndwZlBybVdoUGdxMW53Y0JoNjVjbzdSYTFZRFpjc29xUl9XN3RzMHctVDFxdEY0RThmRXNzYWI3bWNqOEF3LUtVU3BEZ0FiSV9tU0dnblI1VE5lVTM?oc=5",
-          "date": "2026-12-18T13:05:02.000Z"
+          "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
+          "source": "tv5monde",
+          "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWlSZEt3ZHNZbVdMTnlXZmJJT3RVQUgzMk1ZU2EySy1NMWUzMUtEcXZwZzdZOW50ODJmNWJMRlB1aUZfcGJQaXpfd1VUb3dKQ0FPd0REbGdURjlGSEFDZHBVMHVPMC1wU0hPMzZLZU1Kc0M2cXNvRDd0UldkNjAxTFBzX05QT0lKU2hIUlhUNHpoNkh6N2hsRkxpRjc1RVVpY1lSY1lJQXYzeTNROWhsU3FhZWlqV3cxTE04TUhlR1pOQUtjdlhJMVZMTHRfZw?oc=5",
+          "date": "2026-12-18T13:01:33.000Z"
+        },
+        {
+          "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
+          "source": "DHnet",
+          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSUZZTG5JbVp3b0xSMHRGWWpYRkd5bEZFWk1feE1oZGEzcmlORVRfRHFKblNKQlBabDE4OUh5aU1SUVI4WnF2Sl92ZENHMkY2UDRTdHFiZHQ2dk9QRDRHOUhka1hKTllscl9TeldFOEFUMjZsVFVjbDBHSnF6enhwOFlCMHNaeVlta1NWQjk1V2w4N1BVQnEzb094YmhKM2ZsTUFkOFIwV3ZCZkNuOWpGQjJEYk9VNGVVY1Jpa2NNYjJTeXZBcVVFb21EYnVnYTFueFdiMG9oM0ZHQjN0ci1HRmk5b0Itd2Fzb2tmck1yaEVqRmlIUGxORjdvRnhMcVNTRWhwY21SMDZMcl9ReUNtTHJzVmt3WTZLYzhCZnV3SG5oMXZXTlhqaGhRUkdwV2pGdUFV?oc=5",
+          "date": "2026-12-18T12:47:00.000Z"
+        },
+        {
+          "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
+          "source": "France 24",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQXVyOEFVcWRneVJycG1jekxKcUUtV2VVTWt0a1ZLM0IxR0RHajB4YXhRQ2NROVA1WE5oQ0VLNlFfLS04LUxGRTFoWWl6SFhUVERfLVNmUURnMWp4VWRNa0pVeGF0TDhpNWI2dExkZ282MVVneXdXcFA5RE5RUlp2S0QxWHhlMVVHRWMxNHFpamFqQ05WN0NrejNVVkgxTlRvU2pDaWQ3RnBncjFVZHduRkNWZVVfNDF4bnMwcU9lSUk2LVdUQ2lLMnZ1MW5aWjVvc2FKVlo3NGQ?oc=5",
+          "date": "2026-12-18T12:45:48.000Z"
         }
       ]
     },
@@ -1909,27 +1990,6 @@
           "source": "France 3 Régions",
           "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVGM1dG03OWJiTkZIRXdOTC1WWUt6cWREYlBjZXpxdV9TMnB0R0p4Ql8zeERzUmhBbWkxcFR6b1hNVW5xLURpR3YzYmxjWG54RnNYbDh0R09yUGxNc29kZWIybjhUVVZzcV9XdHFUN0QxOUFLV0RkQXZTZ1ZFd3VsQTJCVWNMdHlQX3hMQWV0OWxteHZsZWJzNUFqVGQ2aVN5RGRZaW84cU5xV2hZVkg2TW5QejdGbFZqcEpKMEgtNzdpY1VNejc3V0VnRjY5WEo5ODZyUHc1bXBaVXdHa3cxMDY4RWI0RFB2a2c4VThIZUZ5Xy1PRVd5bTdaNzBxUHRIdDVuNk5WZHQzNjVOOXhlRWZ3?oc=5",
           "date": "2026-12-18T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-1edaf622c13edf2eae7d",
-      "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-18T12:47:00.000Z",
-      "premiereReference": "2026-12-18T12:47:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "La Cour de cassation devra trancher : le renvoi de Depardieu en procès pour viols est entre les mains de la plus haute juridiction française",
-          "source": "DHnet",
-          "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSUZZTG5JbVp3b0xSMHRGWWpYRkd5bEZFWk1feE1oZGEzcmlORVRfRHFKblNKQlBabDE4OUh5aU1SUVI4WnF2Sl92ZENHMkY2UDRTdHFiZHQ2dk9QRDRHOUhka1hKTllscl9TeldFOEFUMjZsVFVjbDBHSnF6enhwOFlCMHNaeVlta1NWQjk1V2w4N1BVQnEzb094YmhKM2ZsTUFkOFIwV3ZCZkNuOWpGQjJEYk9VNGVVY1Jpa2NNYjJTeXZBcVVFb21EYnVnYTFueFdiMG9oM0ZHQjN0ci1HRmk5b0Itd2Fzb2tmck1yaEVqRmlIUGxORjdvRnhMcVNTRWhwY21SMDZMcl9ReUNtTHJzVmt3WTZLYzhCZnV3SG5oMXZXTlhqaGhRUkdwV2pGdUFV?oc=5",
-          "date": "2026-12-18T12:47:00.000Z"
         }
       ]
     },
