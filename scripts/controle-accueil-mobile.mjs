@@ -21,7 +21,12 @@ async function ouvrirAccueil(page) {
     const url = new URL(base);
     url.searchParams.set('controle-visuel', String(Date.now()));
     const response = await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 30_000 });
-    if (response?.ok() && await page.locator('.une-reportages > article:not([hidden])').count() === 3) return;
+    const nombre = await page.locator('.une-reportages > article:not([hidden])').count();
+    if (response?.ok() && nombre === 3) return;
+    // Un aperçu statique local ne va pas changer après sa compilation : échec
+    // immédiat et diagnostic explicite, sans attendre trois minutes.
+    if (['localhost', '127.0.0.1'].includes(url.hostname))
+      throw new Error(`Aperçu local : ${nombre} articles visibles en Une au lieu de 3 (HTTP ${response?.status() ?? 'inconnu'}).`);
     await attendre(5_000);
   } while (Date.now() < fin);
   throw new Error('La nouvelle une n’est pas disponible sur le site public.');
@@ -94,8 +99,8 @@ async function mesurer(article, nom, largeurAttendue) {
   if (lien.x < -2 || lien.right > largeurAttendue + 2 || !contient(couverture, lien) || !contient(couverture, image) || image.width <= 0 || image.height <= 0) {
     erreurs.push(`${nom}: image ou titre hors de la couverture`);
   }
-  if (mobile && principale) {
-    // Une mobile : titre superposé à la photo principale.
+  if (principale) {
+    // Une : titre superposé à la photographie principale sur ordinateur et mobile.
     if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.height - couverture.height) > 2 || !contient(image, lien) || image.height < 350)
       erreurs.push(`${nom}: couverture principale ou titre superposé incorrect`);
   } else if (mobile) {
