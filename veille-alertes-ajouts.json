@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
+      "source": "www.prudencia.media",
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnlyNHhiaE1kNHQ4bVc3VGpueHQ3M1NBYngxdU9UcmY2YldkYUlqZTFwMHRpUGJHa1dyZjFsbHlSR3BZU0dnOHdNVTV1SFJqOXI0amJDWEdlSHdVdlg3dEtQMEhQWHo5cEFMUEowY0xaWlRzXzV0TjNGVGhSblFUMnR2aF9hSlBleDlveDdIdE5TNW1IYWJJQVY3bHVZWGtsUmFNVlVidm5fejhqallYdDZnd00?oc=5",
+      "dateAlerte": "2026-12-24",
+      "publieLe": "2026-12-24T00:53:32.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Le parquet général se pourvoit en cassation sur le racisme anti-Blancs",
       "source": "20 Minutes",
       "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3BURTZPeV9YaE9HQkQ1QUVpcXVpNzUweXVDSlFoNWJRcHp2b2VjX2dyYUNDNEFiVG44YVZieVdVR21ZOE1YSEl4MGMxRkEyOEcxbmlRWWhQLTY0RHdYLTBESkI3RXVmZkY5UDRoYVk4WXB1OU9wMTQyRGJGMjFpeXhXbXRYcXFaQVBoNFAzVnNZMHpkWlJoRi1JSzdUb1BoZml4V1RoVk5nWkE2bk82bzJ3eEc3MGdyN0ZFcm9Ub3BUbWRzRGdvYnVRMXIwRUF3RHF0c3VxMTBPVjRmNWc?oc=5",
@@ -2511,6 +2521,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-23T23:28:15.555Z",
-  "importeLe": "2026-12-23T23:28:15.555Z"
+  "releveLe": "2026-12-24T03:40:34.159Z",
+  "importeLe": "2026-12-24T03:40:34.159Z"
 }

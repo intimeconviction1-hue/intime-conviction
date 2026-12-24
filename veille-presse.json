@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-23T23:28:15.555Z",
+  "releveLe": "2026-12-24T03:40:34.159Z",
   "reference": "2026-12-24",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,35 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-a512b500cec314e8655e",
+      "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-24T00:53:32.000Z",
+      "premiereReference": "2026-12-24T00:53:32.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
+          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
+          "date": "2026-11-15T11:56:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
+          "source": "www.prudencia.media",
+          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnlyNHhiaE1kNHQ4bVc3VGpueHQ3M1NBYngxdU9UcmY2YldkYUlqZTFwMHRpUGJHa1dyZjFsbHlSR3BZU0dnOHdNVTV1SFJqOXI0amJDWEdlSHdVdlg3dEtQMEhQWHo5cEFMUEowY0xaWlRzXzV0TjNGVGhSblFUMnR2aF9hSlBleDlveDdIdE5TNW1IYWJJQVY3bHVZWGtsUmFNVlVidm5fejhqallYdDZnd00?oc=5",
+          "date": "2026-12-24T00:53:32.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-deaa981e1f49d5e38657",
       "titre": "Le parquet général se pourvoit en cassation sur le racisme anti-Blancs",
@@ -26,7 +53,7 @@
       "medias": 1,
       "derniereReference": "2026-12-23T20:24:00.000Z",
       "premiereReference": "2026-12-23T20:24:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +74,7 @@
       "medias": 2,
       "derniereReference": "2026-12-23T19:10:00.000Z",
       "premiereReference": "2026-12-23T18:10:56.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -74,7 +101,7 @@
       "medias": 1,
       "derniereReference": "2026-12-23T18:40:31.000Z",
       "premiereReference": "2026-12-23T18:40:31.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1856,7 +1883,7 @@
       "medias": 14,
       "derniereReference": "2026-12-18T13:39:47.000Z",
       "premiereReference": "2026-12-18T11:43:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
