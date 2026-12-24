@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-24T10:54:41.817Z",
+  "releveLe": "2026-12-24T17:55:06.374Z",
   "reference": "2026-12-24",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,77 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-e3c5383d2f1c5f9de09f",
+      "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-24T17:08:47.000Z",
+      "premiereReference": "2026-12-24T17:08:47.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZyUWhYNDlxNWotT0xINlVQOGhzTy1pWUNnM01NZzBNcDlnNVB6UU9vR0hTaEtmemh2Z2R1dWlRRVc1NmNYT2RFNnUxdHpWUGtYTEhTQlBJcjRiR21uMDVqLXktMllxR0J4RkpsT3p3VHJlOFJNV0JSY3ZnSkxzZUNzWTFEQUxnNkRMdDlGZXM2czhUazNqM3l5aEozMjRtYnhZZ2pOSEVwNU8yeTJ5VE1rcDZyOVRoLW5mVjN1MTRwN0g1RmpPLUJsZ1RSY1JxNzZVa2ZCZ2d5dFZjemdobnVkZndrWjVmaWhVMGxn?oc=5",
+          "date": "2026-12-24T17:08:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-72b849f8ac074f959ae3",
+      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-24T12:40:00.000Z",
+      "premiereReference": "2026-12-24T11:40:03.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
+          "date": "2026-12-24T12:40:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
+          "date": "2026-12-24T11:40:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-892ac3187d83f30571ad",
+      "titre": "Condamné à 15 ans de prison pour viols et recherché par Interpol, un médecin breton interpellé après deux ans de cavale",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-24T12:09:00.000Z",
+      "premiereReference": "2026-12-24T12:09:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Condamné à 15 ans de prison pour viols et recherché par Interpol, un médecin breton interpellé après deux ans de cavale",
+          "source": "Whatsupdoc",
+          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVkxfYXNQOTRJTFlubVBvRFBoUlF4cDc4WFNQNFJSYlhwS0xSMkxGWU5nQV82TkRqWEEwMjZ4MlhpSDJQNEo0RlE3T2VfSmdNVW1fTDBZSlBjU0Z5TWNoa1dZemZ2UzNIUE42ZUFwTHBYUjVLWno1ZFdKOGpiT1hSWG1tdnVWS2laSldpSThYNjZDMUxBUk1JTUppQTVrM2FQYXFjaUk5eFZKTGQ3dHNxUXpGUkIxRjlVT3Ruanc4MUUyZy1MbnQ4NGFiSQ?oc=5",
+          "date": "2026-12-24T12:09:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-d72543064e5df29fe176",
       "titre": "Suicide forcé non reconnu, enquête classée sans suite : faire reconnaître les violences du conjoint et indemniser la famille",
@@ -26,7 +95,7 @@
       "medias": 1,
       "derniereReference": "2026-12-24T05:36:00.000Z",
       "premiereReference": "2026-12-24T05:36:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -94,7 +163,7 @@
       "rapprochement": "similarité de titres, à confirmer",
       "medias": 2,
       "derniereReference": "2026-12-23T19:10:00.000Z",
-      "premiereReference": "2026-12-23T18:10:56.000Z",
+      "premiereReference": "2026-12-23T12:00:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -112,6 +181,12 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQYVFOQ3FWNXVKRVc5QXF2MDFuaDVGYzBNRjJKZnRuQWcyZC1ZbV9uR1A0QW1GSHVpVFdHMXZ0R0JSUFBzajBNWllvMXdlRlRFOUlZbjFVQ0dTWVdnOWtYNm9NQjZ0a0stVXdlNExTSkVjS25EOFlsVDh3SGk2T2M0QW9GM0dxT2R1MHdtYVRNRmdkVWxRYThEd3NwSWVDTWc5anNPUzhaWTM3ZDVLYUdrdGluRlVYWWRhWFluZk5md29pdTVTS1k2WHdFYzlDanl0VnZZR1J5RFZ2VWZNVjNTb1RiT0dzbU1WSlRXSzZJZGJlYVFNc2RCQ0R1NXBDNjc3SzExNjVmX2h0a3ByMXlRVFNZd2JDWklyQkJaOE8zM0RhRGhQamtSUW9TYkMtYTNKbm1GZ3BESQ?oc=5",
           "date": "2026-12-23T18:10:56.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. « Une forme d’aveu » : Christophe Raulé s’est désisté de son appel, coupable définitivement du meurtre d’Iris Coëtmen",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOODZfVmxlalRVa2p0VDZzeUVEU0d5alhDcTV0S2l2MUcwRFpTOEw3UEhiX3NybXRGRlRRVVhSNy1uSlBmS2tfUDMxYnR4VDJFMFpabTVRQlhia3Q2Z05aMDZLTVlPOHZRcVJzcll3RE9Xc2FReHFIRV9SNHhiLW9QSjF3VVJ5Tm9hT3lEZFkyQTJsM1Q1Vl9WTXBwbzFWNlRhYTZDTEwyVkdQNGpzMWh2OE1CcHE3WXYtUUpvWWYybmEyZmJ2WFh0VlplZlV2cE5XdW9kci11c0R4YzVrcU83dHA1TE5fLUNvajJabzRENFFFcnphQ1lueDIySmEzamJrWjU1Q3VfekRtYVoydjBtUWh6ODkxZVhC?oc=5",
+          "date": "2026-12-23T12:00:00.000Z"
         }
       ]
     },
@@ -293,6 +368,33 @@
       ]
     },
     {
+      "id": "piste-e038e155122177f2656c",
+      "titre": "Affaire Crépol : rejet du mobile raciste et pourvoi en cassation, le procureur général conteste le renvoi devant les assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-23T12:00:00.000Z",
+      "premiereReference": "2026-12-23T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
+          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
+          "date": "2026-11-15T11:56:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "Affaire Crépol : rejet du mobile raciste et pourvoi en cassation, le procureur général conteste le renvoi devant les assises",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNdjJHZzNnMW1kcEQzUjhqaGZydDBtcXNaT3ZFT2NYbkg5UVVJWTVURWotYUlnSWNudDkwUVdoQlM2Q0s5bGZEclFaSHhwclhvaXVEcnh3WmpLQktLZDBuM3NiVjZ3UEVFbzkzX0wzTUFLQUhNUkxNVkZYZmRDRzJaaTh3LUFQRXVUekdvNjBuT2p1eGxkNXJnVkhvc2lDTjFUYUJidXlYdFk2dXB6UFRkRGRDdjdSLWpETkxGQllOVXlHNzBLWEx0VjNuQUxhTXJMRnBzUzZ5TkVfdTB0c0FHSWVHRjdNYXNmQmVvelBvN3VGcWpUbDd3VFRHWGF3NzNaakswT1kxaEtoS00ta3dDYWVOWWJwSW5QQlA4bGQ1SkN1eDlYYy02VFFOVTZsa3VJRTlpVk9WVGw?oc=5",
+          "date": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-c855dabc80e562d98437",
       "titre": "Rapatriement des femmes de Daech : près de quatre ans après son retour, Margaux Dubreuil risque les assises",
       "rapprochement": "titre exact",
@@ -340,7 +442,7 @@
       "rapprochement": "titre exact",
       "medias": 2,
       "derniereReference": "2026-12-22T18:57:00.000Z",
-      "premiereReference": "2026-12-22T17:57:03.000Z",
+      "premiereReference": "2026-12-22T12:00:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -358,6 +460,12 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOandIS2ZyZlBKTGZKSndtLTdsckxIdm03dVpZTk50bllDNks5RTFZUG9ub21RR25OejVBcFRNVFMtNlcwM0ZHQXFhUndrVXVUdnppbEV4WUFlX2JzYVJPS3czSklVQmNadnM3NnZpcmpJcFZRX3RSUkhfdnYyZEdwNkx2RndBY3JSTlJTTEFZY1ZpNUVvbktQNHZtUTRqSjdIWDJ3R2E5VTNna25iTlgzaUhKQU1DcXdrbWpmWDBESXVmOTJGUHVSZW9sSjlrUThhOEhiaVRzdEJUbGF1dGg3cmRsMUhzMUZzN1NUQk5UV2g0ZWgyc2F5TW9DZzBjLUlMdEhxVjVrNWZ5RVR1NDh0WmhMWkh6YmhxemttempkWHpaX2RF?oc=5",
           "date": "2026-12-22T17:57:03.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires en Sarthe : condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDN3Qko2SzFPTXF6UEJyZ0RTTHlqTFZwbERVSlFYNEU3Zk5zbmRVZXh4dERCVFVrblhHek1sSEZFczNTQXZJcmRkYVVxd2xLSHdZc19FMkp0Uk05eHhWN0phVW1COGh6MG1OcjM5SlZLMkZuem00blRlNWxGbU1LNmJoRThTSHpwVS1HTGVPWXJaZm41dXQzc3VFSVJLVUlRc1dGYVNaTU5MelBKVWtDUHlFb2FLNFl0RVZSSl96MVY1V3NfMmdPVnlwdFdhdVN6SGhoS1M2U0pQR3REWHhqamlVSTR1NG5qR1d4UEx5Qmg1VWZoSy1WX3hkRTVHUXhEdjAwQ2czZTBYTVFVQThXcjhR?oc=5",
+          "date": "2026-12-22T12:00:00.000Z"
         }
       ]
     },
@@ -1772,7 +1880,7 @@
       "medias": 6,
       "derniereReference": "2026-12-18T16:03:05.000Z",
       "premiereReference": "2026-12-18T11:54:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
