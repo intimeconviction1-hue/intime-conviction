@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-24T03:40:34.159Z",
+  "releveLe": "2026-12-24T10:54:41.817Z",
   "reference": "2026-12-24",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,29 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-d72543064e5df29fe176",
+      "titre": "Suicide forcé non reconnu, enquête classée sans suite : faire reconnaître les violences du conjoint et indemniser la famille",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-24T05:36:00.000Z",
+      "premiereReference": "2026-12-24T05:36:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Suicide forcé non reconnu, enquête classée sans suite : faire reconnaître les violences du conjoint et indemniser la famille",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQak1WMDlQR21Xem03NTBndTBUZGhuQkUxbEUycmx3Rl82ZW1Qc3RJcVd2NkZndHVQWWZwT0hZYk8wc2pydzZvX25EUkFya0VnRjhuSG1FTnJmc1VhZ1FSS2JPcXFPYnZtWGdpd3VPa3lnVjJWWTZ6QWl4cVFLbHlIYjFENE9KRVE2eUUyUHNCU0xLUE1CQmJFVHZfV3FleTctRnJ3UGROQ294YWhOOGo1Wk1CQkNzNjBGMWVDTDZIMA?oc=5",
+          "date": "2026-12-24T05:36:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-a512b500cec314e8655e",
       "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-24T00:53:32.000Z",
       "premiereReference": "2026-12-24T00:53:32.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1745,13 +1766,13 @@
       ]
     },
     {
-      "id": "piste-3ca67253d98cbf367c62",
-      "titre": "Le renvoi en procès de Gérard Depardieu pour un viol dont l'accuse Charlotte Arnould va être étudié par la Cour de cassation",
-      "rapprochement": "titre exact",
-      "medias": 2,
+      "id": "piste-defe309e8ffd897cfe35",
+      "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 6,
       "derniereReference": "2026-12-18T16:03:05.000Z",
-      "premiereReference": "2026-12-18T16:03:05.000Z",
-      "nouvellesReferences": 0,
+      "premiereReference": "2026-12-18T11:54:00.000Z",
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1768,6 +1789,30 @@
           "source": "BFM",
           "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNS1hU0ZNZkphMTFPUnJhWmxFRVVuZnctcDl6Y2x6SFFWMUQ2UlZVck5ObVR6Z0o5dG5jTkJwZURNX2M2b2pud3hMRXI3Y0d5VnRaRGdwRkJWT1BBMEtjZzc3bHdIVzNnYWUtNVlLelM2V0xhUTBEQmoyNXo2NDBOQklaT3dnVkhRRU5fTWlwU0hibW1tUU1sOXRDOE9JeXN5eGZad3J4WVg0VFQtREtMeGoybG1KdWJQQVdBbHQyLWM2eE1JTkRiOHJwMEpWZXRWVE5tYTdGUzFqOEFDNHhxMExhNmJ6eTJFLXVleDRUSWI1Ync5a0xVUFIwYUJKOTg2QmNvMFRTeTYyT2FsOVNF?oc=5",
           "date": "2026-12-18T16:03:05.000Z"
+        },
+        {
+          "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
+          "source": "lanouvellerepublique.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXhQN0lRWGRScDVaR01Nci1tTC1pYVJScHlGbVcyakhyR053Zng3RWV4S0VNbzdweVVUdUEyVzVBb25wLTAzU1RTSElGLXItVGJCZ21sSUQxTFdkV19vUS11cHNlRWFXMEpnRTNXcWZyem1YMkt1V0ZiT2UzeUFpSjU1RndwZlBybVdoUGdxMW53Y0JoNjVjbzdSYTFZRFpjc29xUl9XN3RzMHctVDFxdEY0RThmRXNzYWI3bWNqOEF3LUtVU3BEZ0FiSV9tU0dnblI1VE5lVTM?oc=5",
+          "date": "2026-12-18T13:05:02.000Z"
+        },
+        {
+          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+          "source": "L'Alsace",
+          "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdk02U05Cd3REU1JUcy0tbnVUeFNOT2RXVWVRaHVfNDlabXg5NElULV8xUFBBVzNVWDFzTHVESU1JdXVnMjNMLVZmWW9yZ0pPMHFySlhDb08zb3VveFJZaFBBV0NldFdMaDg5RjNMdUlidTk1b2p4Y0Z2bXMtSWpTdkdRWHZfdy13ZnN5aXg0TFhGUFJqS1h1NmVlVnRwYXY0Y2pOQWFLbnJIUHljenc4NVFPZzc1ZGFqckZ2ZWZOcVlQZjhxSXZ4RFNJZWJEaUFOTDMtNEhLWWF6Vi1kZi05RVVnbmZuVjhJQWwxUzUyUUNMakVKNDFEd3BfckR4eWFCN0E?oc=5",
+          "date": "2026-12-18T11:57:21.000Z"
+        },
+        {
+          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+          "source": "Vosges Matin",
+          "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMnAwRHdnMnFkbXE1WWhlVVhtU0x4ejlDSHQ4MHk3VnU0ZjMycVh4Smh1OU53LVhVRGVBUFJuZzA0NVpIZ3U1WFNEZDlWLVdYZ2dmZDZNSkxoenFiRE9lRkhVZXVHc0FnMm91end5LVZvQWZMNHdCcTVSSWJNT2R4R1h2R0NOQjBNaFlLaFdyMFVaam4yUGRkdWxkNjhySURuX0k4ZWx4YmZHeFpNaDdNbWZOaVhYVEFpY1UyWU1wYmRsRUVTUjRpTTJidWtLcXRhdkN4cGFCcC02RUU0akdVcWVhSlhrYUpOZE45R3JpSmhUU1M4QVFfZGtsWUIxckkwNW1BTmVUNA?oc=5",
+          "date": "2026-12-18T11:54:00.000Z"
+        },
+        {
+          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
+          "source": "Les Dernières Nouvelles d'Alsace",
+          "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVZrZERqSTd3SWlsMVIzOVVPekRRcG1ELVFyX0szaTdtT3FvVkdpcFI0ODB5QmZRRFhJcTg4MUt0OXBaSmszNXk0bUJDeUVZNFRLQ3gxcFduVWhJSEI5MlFFclRtSV9OVEg4RnE1U201LS1oRjdyYU9RTTBPT004Y3JDcDMzRzZvZ2l4QVJBdUszTFI2Q2tjanpJajhBcmpSTHNMdkZxcDhvREVwUF96VlI3bDh0Q2VXT3NyWXJzOUtZOExPZUFhdnVHMW5qajJiWXJoNDV6LThGMUhuT2cxeVhxaTY5NVk1WWtZR0VCX2dybGpZbkhPR25iQk0?oc=5",
+          "date": "2026-12-18T11:54:00.000Z"
         }
       ]
     },
@@ -1880,7 +1925,7 @@
       "id": "piste-683e22eeaaf433e19ee3",
       "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 14,
+      "medias": 11,
       "derniereReference": "2026-12-18T13:39:47.000Z",
       "premiereReference": "2026-12-18T11:43:00.000Z",
       "nouvellesReferences": 0,
@@ -1900,12 +1945,6 @@
           "source": "Paris Match",
           "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2ZBU3ZBR1FaTzc4WGZLUHltSnNRbkVuQzhsYTd5am9kRzRnLV9VcDN6LXU2WDJPdU9sMnM5V3FRVFh1a0JOT2E3dDk1NEdpOVE1dWhLZWN2cmMwMzRCSlViT3hrSV9qaHJlT1JPWmNHVzB1ZTRxY1JXei1WdFRUdmVSZE4zdW1TZm12T0FzQWJjWERQRVJid1h4VE1xYlFEbGhlMi03NVo0dDMyUTR1UTNNa2pJZ3k5?oc=5",
           "date": "2026-12-18T13:11:00.000Z"
-        },
-        {
-          "titre": "Procès pour viol de Gérard Depardieu : les deux parties saisissent la Cour de cassation",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXhQN0lRWGRScDVaR01Nci1tTC1pYVJScHlGbVcyakhyR053Zng3RWV4S0VNbzdweVVUdUEyVzVBb25wLTAzU1RTSElGLXItVGJCZ21sSUQxTFdkV19vUS11cHNlRWFXMEpnRTNXcWZyem1YMkt1V0ZiT2UzeUFpSjU1RndwZlBybVdoUGdxMW53Y0JoNjVjbzdSYTFZRFpjc29xUl9XN3RzMHctVDFxdEY0RThmRXNzYWI3bWNqOEF3LUtVU3BEZ0FiSV9tU0dnblI1VE5lVTM?oc=5",
-          "date": "2026-12-18T13:05:02.000Z"
         },
         {
           "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de cassation",
@@ -1942,18 +1981,6 @@
           "source": "Sud Ouest",
           "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN2l1OWRyZDhjc21sT1V4eEE2azYyUkNKX2xiSmFqQmtURjlHVHVWM2NSendpUzZyMzFnQnQ5LU5OT3JCWExrM1ptc3FXaUl1LXNpT1Z5SWlJaFN0TGZTS2VsT1ZQWnZUUVFSNG5oUE1WN2pTM0x5TVA1ajBJeFRCU3EybWRaMF9QNmRCTHVPUXVOd0F0TThJRjdOWmY5VUxOcmxGeXBHbWVuelA0OE1CMDY3M1c1UFZVOXhlUlpmQU9lM2F1eFVyeHMxeDlVWGVtZFdXOWp2c25BWjh0eFNPSXM3QmRrczB0TGFURUtuWG9RTEZ6dzZHS1FOdHh6XzVndVE?oc=5",
           "date": "2026-12-18T12:14:30.000Z"
-        },
-        {
-          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
-          "source": "L'Alsace",
-          "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdk02U05Cd3REU1JUcy0tbnVUeFNOT2RXVWVRaHVfNDlabXg5NElULV8xUFBBVzNVWDFzTHVESU1JdXVnMjNMLVZmWW9yZ0pPMHFySlhDb08zb3VveFJZaFBBV0NldFdMaDg5RjNMdUlidTk1b2p4Y0Z2bXMtSWpTdkdRWHZfdy13ZnN5aXg0TFhGUFJqS1h1NmVlVnRwYXY0Y2pOQWFLbnJIUHljenc4NVFPZzc1ZGFqckZ2ZWZOcVlQZjhxSXZ4RFNJZWJEaUFOTDMtNEhLWWF6Vi1kZi05RVVnbmZuVjhJQWwxUzUyUUNMakVKNDFEd3BfckR4eWFCN0E?oc=5",
-          "date": "2026-12-18T11:57:21.000Z"
-        },
-        {
-          "titre": "Renvoi en procès de Gérard Depardieu pour viol sur Charlotte Arnould : la Cour de cassation saisie par les deux parties",
-          "source": "Les Dernières Nouvelles d'Alsace",
-          "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVZrZERqSTd3SWlsMVIzOVVPekRRcG1ELVFyX0szaTdtT3FvVkdpcFI0ODB5QmZRRFhJcTg4MUt0OXBaSmszNXk0bUJDeUVZNFRLQ3gxcFduVWhJSEI5MlFFclRtSV9OVEg4RnE1U201LS1oRjdyYU9RTTBPT004Y3JDcDMzRzZvZ2l4QVJBdUszTFI2Q2tjanpJajhBcmpSTHNMdkZxcDhvREVwUF96VlI3bDh0Q2VXT3NyWXJzOUtZOExPZUFhdnVHMW5qajJiWXJoNDV6LThGMUhuT2cxeVhxaTY5NVk1WWtZR0VCX2dybGpZbkhPR25iQk0?oc=5",
-          "date": "2026-12-18T11:54:00.000Z"
         },
         {
           "titre": "Gérard Depardieu : la Cour de cassation devra se prononcer sur le renvoi en procès de l’acteur pour viol sur Charlotte Arnould",
