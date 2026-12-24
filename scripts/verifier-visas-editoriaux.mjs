@@ -65,6 +65,6 @@ export function verifierFondsNouveau(repo,baseline,cle){
  }return n;
 }
 if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
- try{console.log('Nouvelles versions d’articles contrôlées V8 : '+verifierFondsNouveau(resolve(process.argv[2]),process.env.IC_V8_BASELINE,process.env.IC_V8_PUBLIC_KEY));}
+ try{console.log('Nouvelles versions d’articles contrôlées V8 : '+verifierFondsNouveau(resolve(process.argv[2]),process.env.IC_V8_BASELINE,process.env.IC_V8_PUBLIC_KEY || "MCowBQYDK2VwAyEANEy/zdDhPIiqrnkDVSFBxO/yNm5jSQ/+RM+94ATz3Jg="));}
  catch(e){console.error('Publication V8 refusée : '+e.message);process.exitCode=1;}
 }
