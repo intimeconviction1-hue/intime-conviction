@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "titre": "Patrick Bruel : l'un de ses proches amis condamné à 7 ans de prison pour viol",
+      "source": "Yahoo Actualités",
+      "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92MkNQYUkyMUtsdEZ0cS03OThpRWtkTms1cElPYUI4cWVpaXVNZFd4cTBCbmloM3V6QWY3TGZyd3RYY2dtVGpfc0pqZkRtOUFZZWFudXJidHpibGxiVnZVN1dRUWZCQndFRFhNQ2FXR2FwN0J5VDdLSmxMYw?oc=5",
+      "dateAlerte": "2026-12-21",
+      "publieLe": "2026-12-21T23:30:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Le renvoi de Depardieu en procès pour viols entre les mains de la Cour de Cassation",
+      "source": "Le Nouvel Obs",
+      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWU0Z2JsYUZ1UTVmdktWVmlXQmV4b2c2TG93NHU0SjdfSkpqdFlITzl0dXUtbUprQS01YlBHbkh0M2EzdzF1Q3dKV2loZV96Q3JyN0Z5T1NoS2V3LVR5Ymc4YTFyMkdKRmlUdlp0dlRXOWIyRnhNVnNnLTVDVHA1bU9QdC1CdmJQRmREQjNfbG5MSlAzcVZlUHZRSnF1d0U5WFFGczdHNWJhMGh0M3F6UTZyakhzQk1UY0J4ZXh0WlBCcGRvRTQweEtBbkhWTGpzZmpmRmNnV1o?oc=5",
+      "dateAlerte": "2026-12-18",
+      "publieLe": "2026-12-18T16:18:42.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
       "source": "ici.fr",
       "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZyUWhYNDlxNWotT0xINlVQOGhzTy1pWUNnM01NZzBNcDlnNVB6UU9vR0hTaEtmemh2Z2R1dWlRRVc1NmNYT2RFNnUxdHpWUGtYTEhTQlBJcjRiR21uMDVqLXktMllxR0J4RkpsT3p3VHJlOFJNV0JSY3ZnSkxzZUNzWTFEQUxnNkRMdDlGZXM2czhUazNqM3l5aEozMjRtYnhZZ2pOSEVwNU8yeTJ5VE1rcDZyOVRoLW5mVjN1MTRwN0g1RmpPLUJsZ1RSY1JxNzZVa2ZCZ2d5dFZjemdobnVkZndrWjVmaWhVMGxn?oc=5",
@@ -2591,6 +2611,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-24T17:55:06.374Z",
-  "importeLe": "2026-12-24T17:55:06.374Z"
+  "releveLe": "2026-12-24T23:13:16.736Z",
+  "importeLe": "2026-12-24T23:13:16.736Z"
 }
