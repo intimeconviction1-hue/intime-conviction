@@ -89,6 +89,14 @@ jobs:
         env:
           IC_ARTICLES: articles-prives/articles
 
+      - name: Vérifier les visas signés de chaque nouvelle publication originale
+        env:
+          IC_V8_BASELINE: 5569a0b88e121453d1761831469b70520086c257
+          IC_V8_PUBLIC_KEY: ${{ vars.IC_V8_PUBLIC_KEY }}
+        run: |
+          git -C articles-prives fetch --no-tags --depth=1 origin "$IC_V8_BASELINE"
+          node scripts/verifier-visas-editoriaux.mjs articles-prives
+
       - run: npm test
 
       - name: Tester la collecte privée avant publication
