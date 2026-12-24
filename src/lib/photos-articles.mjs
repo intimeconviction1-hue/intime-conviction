@@ -1,4 +1,5 @@
 import photoLyon from '../assets/cour-assises-lyon.webp';
+import { choisirPhotoUne } from './photo-une.mjs';
 import photoMontpellier from '../assets/cour-assises-montpellier.webp';
 import croquisCodeRosiers from '../assets/code-procedure-penale-croquis.webp';
 import photoCodePenal1810 from '../assets/code-penal-1810.webp';
@@ -422,4 +423,21 @@ export function photoPourArticle(data, imagesDejaVues = new Set()) {
     % illustrationsArticle.length;
   const choix = [...illustrationsArticle.slice(index), ...illustrationsArticle.slice(0, index)];
   return choix.find(illustration => !imagesDejaVues.has(illustration.image.src)) ?? photo ?? choix[0];
+}
+
+/* Couverture documentaire déjà au catalogue. Le fichier public est la copie
+ * octet pour octet de src/assets/cour-assises-lyon.webp, à une adresse stable. */
+const palaisLyonUne = {
+  image: {...photoLyon, src:'/illustrations/assises-lyon-archives.webp'},
+  lieu: 'Colonnes du palais de justice historique de Lyon · Photographie d’archives, hors des deux audiences annoncées',
+  auteur: 'Gonedelyon',
+  source: 'https://commons.wikimedia.org/wiki/File:Colonnes_du_Palais_de_justice_de_Lyon.JPG',
+  licence: 'CC BY-SA 3.0', lienLicence: 'https://creativecommons.org/licenses/by-sa/3.0/',
+};
+const photosDocumentairesUne = [
+  illustrationAssises, photoAssisesParis, photoPalaisBlois, photoPalaisAix, palaisLyonUne,
+].map(photo => ({...photo, lieu:'Photographie d’illustration, hors audience de l’article · ' + photo.lieu}));
+export function photoPourUne(data, imagesDejaVues = new Set()) {
+  const specifique = data.chemin === '/viol-couple-lyon-quimper-16-decembre-2026/12/2026/' ? palaisLyonUne : null;
+  return choisirPhotoUne([photoPourArticle(data, imagesDejaVues), specifique, ...photosDocumentairesUne], imagesDejaVues);
 }
