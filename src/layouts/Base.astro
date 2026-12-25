@@ -923,6 +923,98 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .entete .bande-navigation .navigation-acces-mobile { color:#fffaf0; }
     }
 
-  </style>
+  
+    /* ÉDITION DE POCHE — identité de presse, architecture réelle et navigation.
+       Toutes les destinations, les crédits et le comportement du menu restent identiques. */
+    @media (max-width:40rem) {
+      .avec-fond .entete-accueil { border-top:4px solid #74152b; background:#f7f2e8; }
+      .entete-accueil .manchette-accueil { background:#f7f2e8; border-bottom:1px solid #cbbba9; }
+      .entete-accueil .manchette-accueil::before {
+        inset:0 0 0 auto; width:51%; height:100%;
+        background-image:linear-gradient(90deg,#f7f2e8 0%,#f7f2e8f5 12%,#f7f2e878 43%,transparent 80%),var(--photo-manchette-mobile,var(--photo-manchette));
+        background-position:center,64% 42%;
+        background-size:cover;
+      }
+      .entete-accueil .manchette-interieur {
+        display:flex; align-items:center; min-height:clamp(148px,42vw,210px);
+        padding:14px 12px 25px; width:100%;
+      }
+      .entete-accueil .manchette-identite {
+        display:grid; grid-template-columns:clamp(32px,10vw,55px) minmax(0,1fr);
+        justify-content:start; align-items:center; gap:clamp(7px,2.4vw,14px);
+        width:100%; min-width:0; text-align:left;
+      }
+      .sceau-assises { width:100%; color:#74152b; align-self:center; }
+      .manchette-typographie { min-width:0; align-items:flex-start; }
+      .entete-accueil .manchette-identite .signature {
+        display:block; font:750 clamp(.58rem,2.35vw,.8rem)/1.2 var(--sans);
+        color:#4b332e; letter-spacing:.075em; margin:0 0 6px;
+        border-bottom:1px solid #bca58b; padding-bottom:5px;
+      }
+      .entete-accueil .manchette-identite .marque a {
+        font:800 clamp(1.95rem,9.5vw,3.8rem)/.87 var(--serif);
+        letter-spacing:-.055em; text-transform:uppercase; text-wrap:normal;
+        color:#211813; text-shadow:0 0 12px #f7f2e8,0 0 5px #f7f2e8;
+      }
+      .entete-accueil .manchette-identite .marque-conviction { display:block; color:#801d32; }
+      .entete-accueil .manchette-identite .manchette-promesse {
+        margin-top:7px; color:#74152b; font:750 clamp(.58rem,2.1vw,.72rem)/1.3 var(--sans);
+        letter-spacing:.08em;
+      }
+      .entete-accueil .manchette-promesse::after { display:none; }
+      .entete-accueil .manchette-credit {
+        bottom:4px; right:6px; max-width:calc(100% - 12px);
+        padding:2px 4px; background:#241912e8; color:#fff9ed;
+        font:500 .585rem/1.3 var(--sans);
+      }
+      /* Deux lignes compactes : date et réseaux, puis recherche. */
+      .entete-accueil .barre-services { background:#f1e8db; border-top:0; }
+      .entete-accueil .services-interieur { padding-inline:12px; }
+      .entete-accueil .services-edition { min-height:44px; }
+      .entete-accueil .services-edition .edition-date { color:#30231f; font:650 .7rem/1.35 var(--sans); }
+      .entete-accueil .reseaux-entete a { color:#74152b; width:34px; min-height:44px; }
+      .entete-accueil .services-interieur .liens-entete { border-top:1px solid #cfbfae; }
+      .entete-accueil .recherche-entete input { font:500 1rem/1.25 var(--sans); padding-inline:0; }
+      .entete-accueil .recherche-entete button { flex-basis:44px; color:#74152b; }
+      .entete .bande-navigation, .entete.entete-accueil .bande-navigation {
+        background:#74152b; border-block:1px solid #53101e;
+      }
+      .entete .bande-navigation-interieur > :is(button,a) {
+        color:#fff8ec; min-height:46px; font:750 .82rem/1.25 var(--sans);
+        letter-spacing:.025em; padding-inline:12px;
+      }
+      .entete .navigation-interactive .navigation-principale {
+        max-height:min(65vh,28rem); border:1px solid #bfa78f;
+        box-shadow:0 12px 24px #29131b30;
+      }
+      .entete .navigation-principale .navigation-entree > a { font:720 1.08rem/1.25 var(--serif); }
+      .entete .navigation-principale .navigation-rubriques > ul a { font-size:.86rem; }
+      .entete:not(.entete-accueil) .barre {
+        border-top:4px solid #74152b; background:#f7f2e8; padding-inline:14px;
+      }
+      .entete:not(.entete-accueil) .identite-journal .marque a {
+        font-weight:800; letter-spacing:-.06em;
+      }
+      body { padding-bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+      .journal-mobile-tabs {
+        padding:3px 4px calc(3px + env(safe-area-inset-bottom,0px));
+        background:#291c20; border-top:2px solid #b78468; color:#fff8ec;
+        box-shadow:0 -4px 16px #28182024;
+      }
+      .journal-mobile-tabs a {
+        position:relative; gap:3px; min-height:58px; color:#f0e5d7;
+        font:650 clamp(.575rem,2.5vw,.71rem)/1.2 var(--sans);
+      }
+      .journal-mobile-tabs a svg { width:22px; height:22px; }
+      .journal-mobile-tabs a[aria-current="page"] {
+        color:#fff8ec; background:#74152b; border-radius:4px;
+      }
+      .journal-mobile-tabs a[aria-current="page"]::before {
+        content:""; position:absolute; inset:0 26% auto; height:2px; background:#ecc6a3;
+      }
+      .journal-mobile-tabs a:focus-visible { outline-color:#fff8ec; }
+    }
+
+</style>
   </body>
 </html>
