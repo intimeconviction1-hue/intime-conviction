@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-24T23:13:16.736Z",
+  "releveLe": "2026-12-25T03:20:43.926Z",
   "reference": "2026-12-25",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,7 +17,7 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 1,
   "affaires": [
     {
       "id": "piste-e3c5383d2f1c5f9de09f",
@@ -85,6 +85,27 @@
           "source": "Whatsupdoc",
           "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVkxfYXNQOTRJTFlubVBvRFBoUlF4cDc4WFNQNFJSYlhwS0xSMkxGWU5nQV82TkRqWEEwMjZ4MlhpSDJQNEo0RlE3T2VfSmdNVW1fTDBZSlBjU0Z5TWNoa1dZemZ2UzNIUE42ZUFwTHBYUjVLWno1ZFdKOGpiT1hSWG1tdnVWS2laSldpSThYNjZDMUxBUk1JTUppQTVrM2FQYXFjaUk5eFZKTGQ3dHNxUXpGUkIxRjlVT3Ruanc4MUUyZy1MbnQ4NGFiSQ?oc=5",
           "date": "2026-12-24T12:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3c51b0d38faeffef42a9",
+      "titre": "Chaumont-en-Vexin. L'homme d'affaires, ami de Patrick Bruel, Hervé Taïeb condamné à 7 ans de prison pour viol",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-24T09:02:28.000Z",
+      "premiereReference": "2026-12-24T09:02:28.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Chaumont-en-Vexin. L'homme d'affaires, ami de Patrick Bruel, Hervé Taïeb condamné à 7 ans de prison pour viol",
+          "source": "Oise Hebdo",
+          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSjM5ZVhrN253Z3FWcUtSR1pyaXdTY3pVcWpLRlNuVFY1Um5ZZzUyVmdTUWNZTGNkX1JPU3MzZlEwTkx4dFlQYlhKT3hGUTQxWE1kLWNYaWF2WXR2ei05Sjlfa2dodHdtUFBFNnBmZHB5dVE2RDFHdDRqVUxjYmtXcHlXWnF0ME05NFNYRnpjZTdyQTVrMGhPYU9kUHpjZTBtVFBfS0RzOWsxQm1xR2lMMy1pZWFud0ZZa0RWWElHcmc4QVdWSnZWUWZRU01XbFoyTURkcVFtRkY?oc=5",
+          "date": "2026-12-24T09:02:28.000Z"
         }
       ]
     },
@@ -767,7 +788,7 @@
       "medias": 1,
       "derniereReference": "2026-12-21T23:30:00.000Z",
       "premiereReference": "2026-12-21T23:30:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
