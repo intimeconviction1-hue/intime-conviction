@@ -1,0 +1,105 @@
+/* Salon d'assises — direction 2026
+   Crème, bordeaux, encre. Header autoritaire. Pas de marteau.
+   Chargé depuis ConsentementEditorial, présent sur toutes les pages. */
+:root {
+  --papier-journal: #F4EFE6;
+  --surface-journal: #EBE4D8;
+  --encre-journal: #1A1412;
+  --rouge-journal: #6B1D2A;
+  --pierre-journal: #C6B89F;
+  --filet-journal: #D9CEC0;
+  --papier: #F4EFE6;
+  --encre: #1A1412;
+  --rouge: #6B1D2A;
+  --action: #6B1D2A;
+  --action-survol: #4A121C;
+  --filet: #D9CEC0;
+}
+
+.entete-accueil .barre-services,
+.entete:not(.entete-accueil),
+.avec-fond .entete:not(.entete-accueil) {
+  background: #6B1D2A !important;
+  background-image: none !important;
+  color: #F4EFE6 !important;
+  border-top: 0 !important;
+  --encre-journal: #F4EFE6;
+  --encre-2: #E8D4CE;
+  --rouge-journal: #F4EFE6;
+  --surface-journal: #541620;
+  --action-survol: #F4EFE6;
+}
+
+.entete-accueil {
+  background: #F4EFE6 !important;
+  border-top: 0 !important;
+  color: #1A1412;
+}
+
+.entete-accueil .barre-services .recherche-entete,
+.entete:not(.entete-accueil) .recherche-entete {
+  border: 1px solid #F4EFE6 !important;
+}
+
+.entete-accueil .barre-services .recherche-entete input,
+.entete-accueil .barre-services .recherche-entete button,
+.entete:not(.entete-accueil) .recherche-entete input,
+.entete:not(.entete-accueil) .recherche-entete button,
+.entete-accueil .barre-services .reseaux-entete a,
+.entete:not(.entete-accueil) .reseaux-entete a,
+.entete:not(.entete-accueil) .marque a {
+  color: #F4EFE6 !important;
+}
+
+.entete-accueil .barre-services .recherche-entete input::placeholder {
+  color: #E8D4CE;
+}
+
+.bande-navigation,
+.entete-accueil .bande-navigation {
+  background: #6B1D2A !important;
+  border-color: #541620 !important;
+  --encre-journal: #F4EFE6;
+  --rouge-journal: #F4EFE6;
+  --surface-journal: #541620;
+  --action-survol: #F4EFE6;
+}
+
+.bande-navigation :is(a, summary, button) {
+  color: #F4EFE6 !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .72rem !important;
+  font-weight: 700 !important;
+}
+
+.bande-navigation a[aria-current="page"] {
+  background: transparent !important;
+  box-shadow: inset 0 -2px #F4EFE6 !important;
+  color: #F4EFE6 !important;
+}
+
+.bande-navigation :is(a, summary, button):hover {
+  background: #541620 !important;
+  color: #F4EFE6 !important;
+}
+
+.entete-accueil .manchette-accueil { background: #F4EFE6 !important; }
+.entete-accueil .manchette-identite .marque a { color: #1A1412 !important; }
+.entete-accueil .manchette-identite .marque-conviction { color: #6B1D2A !important; font-style: italic; }
+.entete-accueil .manchette-identite .signature,
+.manchette-promesse { color: #6B1D2A !important; }
+
+body, .ouverture, .surface-lecture { background: #F4EFE6; color: #1A1412; }
+
+.pied {
+  background: #1A1412 !important;
+  border-top: 8px solid #6B1D2A !important;
+}
+
+.une-rubrique, .etiquette {
+  background: #6B1D2A;
+  color: #F4EFE6;
+}
+
+::selection { background: #6B1D2A; color: #F4EFE6; }
