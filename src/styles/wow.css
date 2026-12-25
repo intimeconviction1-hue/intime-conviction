@@ -1,0 +1,178 @@
+/* ============================================================
+   WOW AUDIT 2026 — couche d’impact premium
+   Objectif : présence, contraste, tension éditoriale, micro-interactions
+   ============================================================ */
+
+:root {
+  --wow-shadow: 0 18px 50px rgba(23, 23, 26, 0.12);
+  --wow-shadow-hover: 0 24px 60px rgba(23, 23, 26, 0.18);
+  --wow-radius: 2px;
+}
+
+/* Header plus massif et plus affirmé */
+.entete,
+.avec-fond .entete {
+  border-bottom-width: 5px !important;
+  border-bottom-color: var(--rouge-journal, #801D32) !important;
+}
+
+.barre {
+  min-height: clamp(120px, 14vw, 160px) !important;
+}
+
+.marque a {
+  font-size: clamp(2.4rem, 7vw, 6.8rem) !important;
+  letter-spacing: -0.08em !important;
+  line-height: 0.92 !important;
+}
+
+/* Navigation : hover plus net */
+.rubriques-nav a {
+  transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.rubriques-nav a:hover {
+  transform: translateY(-1px);
+}
+
+/* Une : plus cinématographique */
+.une-entete h2 {
+  font-size: clamp(2.8rem, 6.2vw, 5.6rem) !important;
+  letter-spacing: -0.07em !important;
+  font-weight: 700 !important;
+}
+
+.une-reportages .une-couverture img {
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.article-redaction-une:hover .une-couverture img {
+  transform: scale(1.03);
+}
+
+.une-reportages article:first-child h3 {
+  font-size: clamp(2rem, 3.6vw, 3.8rem) !important;
+  letter-spacing: -0.055em !important;
+}
+
+.une-edito h3 a,
+.une-reportages .une-edito a {
+  transition: color 180ms ease;
+}
+
+/* Cartes / listes : lift subtil */
+.rubrique-carte,
+.greffe-accueil-cartes li a,
+.role > li,
+.nouvelles li {
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.rubrique-carte:hover,
+.greffe-accueil-cartes li a:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--wow-shadow);
+}
+
+/* Titres de section plus affirmés */
+.titre-section :is(h1, h2),
+.selection-entete h2,
+.greffe-accueil-entete h2 {
+  letter-spacing: -0.06em !important;
+}
+
+.titre-section {
+  border-top-width: 4px !important;
+  margin-top: clamp(3rem, 6vw, 5.5rem) !important;
+}
+
+/* Articles : lecture premium */
+.article {
+  max-width: 44rem !important;
+}
+
+.article h1 {
+  font-size: clamp(2.3rem, 5.2vw, 4.4rem) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.045em !important;
+}
+
+.corps {
+  font-size: clamp(1.18rem, 1.15vw + 0.9rem, 1.32rem) !important;
+  line-height: 1.78 !important;
+}
+
+.corps > p:first-of-type {
+  font-size: 1.08em;
+}
+
+/* Progression de lecture plus visible */
+.lecture-progression {
+  height: 4px !important;
+  background: linear-gradient(90deg, var(--rouge-journal, #801D32), #c43a52) !important;
+}
+
+/* Boutons / actions */
+button,
+.recherche-lien {
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+button:hover,
+.recherche-lien:hover {
+  transform: translateY(-1px);
+}
+
+/* Guide assises & blocs sombres */
+.guide-assises,
+.video-accueil-lien {
+  box-shadow: var(--wow-shadow);
+  transition: box-shadow 220ms ease, transform 220ms ease;
+}
+
+.guide-assises:hover,
+.video-accueil-lien:hover {
+  box-shadow: var(--wow-shadow-hover);
+  transform: translateY(-2px);
+}
+
+/* Pied plus monumental */
+.pied {
+  border-top-width: 8px !important;
+  border-top-color: var(--rouge-journal, #801D32) !important;
+}
+
+.pied-nom {
+  letter-spacing: -0.09em !important;
+}
+
+/* Accessibilité motion */
+@media (prefers-reduced-motion: reduce) {
+  .une-reportages .une-couverture img,
+  .rubrique-carte,
+  .greffe-accueil-cartes li a,
+  .guide-assises,
+  .video-accueil-lien,
+  button,
+  .recherche-lien,
+  .rubriques-nav a {
+    transition: none !important;
+    transform: none !important;
+  }
+  .article-redaction-une:hover .une-couverture img {
+    transform: none !important;
+  }
+}
+
+/* Mobile : densifier sans écraser */
+@media (max-width: 47.99rem) {
+  .barre {
+    min-height: 96px !important;
+  }
+  .une-entete h2 {
+    font-size: clamp(2.2rem, 10vw, 3.4rem) !important;
+  }
+  .article h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem) !important;
+  }
+}
