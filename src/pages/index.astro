@@ -445,4 +445,105 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .une-reportages article:not(:first-child) .une-couverture img { border-radius:0; }
   }
 
+
+  /* ÉDITION DE POCHE — composition de quotidien et rythme de lecture.
+     Les trois emplacements, les textes et les crédits d'origine sont conservés. */
+  @media(max-width:40rem) {
+    .ouverture,.surface-lecture { background:#f7f2e8; }
+    .ouverture-interieur,.journal-corps { padding-inline:clamp(12px,3.8vw,22px); }
+    .ouverture-interieur { padding-top:13px; }
+    .une-entete { margin-bottom:10px; padding:0 0 6px; border-bottom:3px double #801d32; gap:10px; }
+    .une-entete h2 { font:800 clamp(1.8rem,8vw,2.6rem)/1 var(--serif); letter-spacing:-.045em; }
+    .une-entete::after { content:""; flex:1; height:1px; background:#b9a58f; margin-bottom:3px; }
+    .une-reportages { gap:0; }
+    .article-redaction-une:not([hidden]) + .article-redaction-une:not([hidden]) { margin-top:0; }
+    .une-reportages article:first-child { border-bottom:3px double #b8a590; padding-bottom:4px; }
+    .une-reportages article:first-child .une-couverture {
+      min-height:clamp(24rem,110vw,32rem); border:1px solid #33251e; overflow:hidden;
+      background:#211a18; box-shadow:0 4px 12px #3620141c;
+    }
+    .une-reportages article:first-child .une-couverture img { object-position:center 38%; }
+    .une-reportages article:first-child .une-couverture::after {
+      background:linear-gradient(0deg,#211a18 0%,#211a18f8 28%,#211a18ce 48%,#211a1840 73%,transparent 100%);
+    }
+    .une-reportages article:first-child .une-edito {
+      padding:clamp(14px,4.6vw,24px); padding-top:clamp(7rem,34vw,12rem);
+      background:none;
+    }
+    .une-reportages article:first-child .une-rubrique {
+      font:750 .66rem/1.3 var(--sans); letter-spacing:.055em;
+      padding:.35rem .5rem; border-inline-start:3px solid #e6b9a2;
+    }
+    .une-reportages article:first-child .une-edito h3 {
+      font:760 clamp(1.9rem,8.35vw,3.45rem)/.99 var(--serif);
+      margin:.65rem 0 .45rem; letter-spacing:-.055em; color:#fffaf0;
+      text-wrap:pretty; overflow-wrap:break-word;
+    }
+    .une-reportages article:first-child .une-chapeau {
+      border-top:1px solid #e8c9a776; padding-top:.7rem; margin:.85rem 0 0;
+      font:470 clamp(.88rem,3.75vw,1.05rem)/1.48 var(--sans); color:#fff8ed;
+    }
+    .une-credit { min-height:42px; padding:2px 0; align-items:center; gap:2px 8px; font:550 .7rem/1.45 var(--sans); color:#6b534b; }
+    .une-credit details { max-width:100%; }
+    .une-credit details[open] { flex-basis:100%; text-align:left; }
+    .une-credit summary { min-height:44px; color:#74152b; }
+    .une-reportages article:not(:first-child) { padding:13px 0 2px; border-bottom:1px solid #cdbfae; }
+    .une-reportages article:not(:first-child) .une-couverture { gap:12px; grid-template-columns:minmax(0,34%) minmax(0,1fr); }
+    .une-reportages article:not(:first-child) .une-couverture img { border:1px solid #c8b7a4; }
+    .une-reportages article:not(:first-child) .une-rubrique {
+      font:750 clamp(.56rem,2.35vw,.67rem)/1.2 var(--sans);
+      letter-spacing:.035em; padding:.35rem .45rem;
+    }
+    .une-reportages article:not(:first-child) .une-edito h3 {
+      font:735 clamp(1.3rem,5.55vw,2rem)/1.04 var(--serif); letter-spacing:-.035em;
+      margin:.45rem 0 0; text-wrap:pretty; overflow-wrap:break-word;
+    }
+    /* Les publications récentes deviennent un fil de journal, avec une
+       première photographie pleine largeur et des dépêches compactes ensuite. */
+    .journal-corps > section,.journal-corps > .outils-accueil,.fil-du-journal { margin-block:1.55rem; }
+    .journal-corps h2 { font:760 clamp(1.85rem,7.6vw,2.55rem)/1 var(--serif); letter-spacing:-.045em; }
+    .dernieres-publications,.selection,.greffe-accueil,.univers { border-top:3px double #801d32; padding-top:.65rem; }
+    div.selection-entete,.greffe-accueil-entete { gap:2px 12px; margin-bottom:.75rem; }
+    div.selection-entete>a,.greffe-accueil-entete>a { display:inline-flex; align-items:center; min-height:44px; font-size:.79rem; }
+    .dernieres-publications :global(.articles-illustres) { grid-template-columns:minmax(0,1fr); gap:0; }
+    .dernieres-publications :global(.articles-illustres > li) { min-width:0; padding:12px 0; border-bottom:1px solid #cdbfae; }
+    .dernieres-publications :global(.articles-illustres > li:first-child) { padding-top:0; padding-bottom:15px; }
+    .dernieres-publications :global(.articles-illustres > li:first-child h3) { font:740 clamp(1.75rem,7.5vw,2.4rem)/1.04 var(--serif); letter-spacing:-.035em; }
+    .dernieres-publications :global(.articles-illustres > li:not(:first-child)) { display:grid; grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr); grid-template-areas:"photo date" "photo titre" "texte texte"; gap:4px 12px; align-items:start; }
+    .dernieres-publications :global(.articles-illustres > li:not(:first-child) > figure) { grid-area:photo; min-width:0; }
+    .dernieres-publications :global(.articles-illustres > li:not(:first-child) > .meta) { grid-area:date; }
+    .dernieres-publications :global(.articles-illustres > li:not(:first-child) > h3) { grid-area:titre; margin:0; font:700 clamp(1.25rem,5.1vw,1.8rem)/1.06 var(--serif); letter-spacing:-.025em; overflow-wrap:break-word; }
+    .dernieres-publications :global(.articles-illustres > li:not(:first-child) > .extrait) { grid-area:texte; margin:.4rem 0 0; }
+    .dernieres-publications :global(.articles-illustres .meta) { font-size:.68rem; line-height:1.4; margin:.4rem 0; color:#6b534b; }
+    .dernieres-publications :global(.articles-illustres .extrait) { font:450 .89rem/1.55 var(--sans); }
+    .dernieres-publications :global(.visuel-assises) { background:transparent; }
+    .dernieres-publications :global(.visuel-assises figcaption) { padding:4px 0; font-size:.65rem; color:#6b534b; overflow-wrap:anywhere; }
+    .dernieres-publications :global(.visuel-assises .credits-photo) { margin-left:.25rem; }
+    .dernieres-publications :global(.credits-photo summary) { color:#74152b; }
+    nav.selection-entete { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1px; background:#b48e79; padding:1px; margin:1.6rem 0; }
+    nav.selection-entete > a { justify-content:center; text-align:center; min-height:56px; padding:8px; background:#f2e6d5; font:740 .85rem/1.25 var(--sans); color:#74152b; }
+    .guide-assises { background:#291c20; border:1px solid #7d503f; box-shadow:0 4px 12px #3320151a; }
+    .guide-assises img { aspect-ratio:16/9; }
+    .guide-assises figcaption { color:#f2e3d1; font-size:.68rem; }
+    .guide-assises-texte { padding:1rem 1rem .7rem; }
+    .guide-assises h2 { color:#fff8ec; }
+    .guide-assises-texte p { color:#e7d9c8; font:450 .9rem/1.55 var(--sans); }
+    .guide-assises li a { min-height:44px; align-items:center; color:#fff8ec; border-color:#9c7462; }
+    .selection :global(.articles-illustres) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 12px; }
+    .selection :global(.articles-illustres > li) { min-width:0; padding:0 0 12px; }
+    .selection :global(.articles-illustres h3) { font:700 1.18rem/1.12 var(--serif); overflow-wrap:break-word; }
+    .selection :global(.articles-illustres .meta) { font-size:.66rem; }
+    .selection :global(.visuel-assises figcaption) { padding:4px 0; font-size:.65rem; overflow-wrap:anywhere; }
+    .greffe-accueil-cartes { gap:9px; }
+    .greffe-accueil-cartes a { padding:14px; background:#efe5d6; border-inline-start:3px solid #801d32; border-top:1px solid #cbbba8; }
+    .rubriques { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 13px; }
+    .rubrique-carte { min-width:0; padding:12px 0; border-top:1px solid #ad8f79; }
+    .rubrique-carte h3 { font:760 clamp(1.2rem,4.9vw,1.6rem)/1.08 var(--serif); letter-spacing:-.035em; }
+    .rubrique-carte h3 a { min-height:44px; align-items:center; }
+    .rubrique-carte .rubrique-description { font:450 .8rem/1.5 var(--sans); color:#513e35; margin:.35rem 0 0; }
+    .outils-accueil { background:#efe5d6; padding:13px; border-top:3px double #801d32; }
+    .outils-accueil ul { gap:6px; }
+    .outils-accueil a { background:#f8f2e8; border-color:#cbbba8; min-height:50px; }
+  }
+
 </style>

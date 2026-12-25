@@ -334,3 +334,29 @@ a.pied-nom{padding-block:1px}
   border-top: 2px solid var(--rouge-journal);
   font-size: .8rem;
 }
+
+
+/* Édition de poche : continuité typographique sur les pages de lecture. */
+@media(max-width:40rem) {
+  .article { margin-block:1.5rem 0; }
+  .article h1 {
+    font-size:clamp(2rem,9.1vw,3.45rem); line-height:1.02;
+    letter-spacing:-.048em; font-weight:720; text-wrap:pretty;
+    margin:.7rem 0 1.1rem;
+  }
+  .article > .meta { border-block:1px solid #c9b8a3; color:#615145; padding-block:.8rem; }
+  .article .corps { font-size:1.16rem; line-height:1.75; margin-top:1.8rem; }
+  .article .corps :is(h2,h3) { line-height:1.15; letter-spacing:-.025em; }
+  .article .corps blockquote {
+    border-block:1px solid #c9b8a3; border-inline-start:3px solid #801d32;
+    padding:.9rem 0 .9rem .9rem; margin:1.5rem 0;
+    font-size:1.25rem; color:#51372c;
+  }
+  .article .outils-lecture { padding:.35rem 0; border-bottom:1px solid #c9b8a3; }
+  .titre-page { margin-top:1.65rem; padding-bottom:1.25rem; border-bottom:3px double #801d32; }
+  .titre-page h1 { font-size:clamp(2.15rem,9.2vw,3.6rem); font-weight:720; line-height:1.03; }
+  .titre-page .sous-titre { font-size:1.16rem; }
+  .pied { padding-top:2.5rem; }
+  .pied-nom { font-size:clamp(2.2rem,10vw,3.4rem); line-height:.98; }
+  .pied > .cadre { gap:1.5rem; }
+}

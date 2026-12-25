@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { tousLesArticles, dateLongue } from '../../lib/articles.mjs';
 import { articleVisible } from '../../lib/article-visible.mjs';
 import { RUBRIQUES, rubrique } from '../../lib/rubriques.mjs';
-import { photoPourArticle } from '../../lib/photos-articles.mjs';
+import { photoPourArticle, photoPourUne } from '../../lib/photos-articles.mjs';
 import { creditPhoto } from '../../lib/credit-photo.mjs';
 import { getImage } from 'astro:assets';
 import { DATE_CONTROLE_AGENDA, SESSIONS_AGENDA, AUDIENCES_A_RECONFIRMER, sessionsAvenir, dateLocaleAgenda, provenancePeriode, contactCourAppel } from '../../lib/agenda-sessions.mjs';
@@ -23,11 +23,14 @@ const dernierePublication = new Date(articlesVisibles.reduce((date, {data}) => M
 const articles = articlesVisibles.sort((a,b) => Math.max(+b.data.date, +b.data.dateMiseAJour <= now ? +b.data.dateMiseAJour : 0) - Math.max(+a.data.date, +a.data.dateMiseAJour <= now ? +a.data.dateMiseAJour : 0)).slice(0,20);
 const photoManchetteMobile = existsSync('public/illustrations-articles/manchette-mobile-assises.webp');
 const imagesApp = new Set<string>();
-const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
-  const photo = photoPourArticle(data, imagesApp);
+const photosApp = new Map(await Promise.all(articles.map(async ({data}, i) => {
+  // Les vedettes de l’application reprennent la règle documentaire de la Une web.
+  // Les archives des articles et leurs illustrations de fond ne sont pas modifiées.
+  const photo = i < 3 ? (photoPourUne(data, imagesApp) ?? photoPourUne(data)) : photoPourArticle(data, imagesApp);
+  if (!photo) throw new Error('Photographie documentaire de Une indisponible : '+data.chemin);
   imagesApp.add(photo.image.src);
   const image = photo.image;
-  const variants = image.variants?.length ? image.variants : image.format
+  const variants = image.variants?.length ? image.variants : i >= 3 && image.format
     ? await Promise.all([...new Set([180,360,640,960].map(w=>Math.min(w,image.width)))].filter(w=>w>0).map(async width=>({width,src:(await getImage({src:image,width,format:'webp',quality:84})).src})))
     : [];
   return [data.chemin,{...photo,srcset:variants.map(v=>v.src+' '+v.width+'w').join(', ')}] as const;
@@ -47,7 +50,7 @@ const photosApp = new Map(await Promise.all(articles.map(async ({data}) => {
 <title>Intime Conviction | Application</title>
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">Intime Conviction</a><p>LE JOURNAL DES COURS D’ASSISES</p><p class="app-promesse">Procès · Audiences · Verdicts</p><div class="app-manchette"><div class="app-manchette-photo" role="img" aria-label={photoManchetteMobile ? "Voûte et colonnes à l’entrée d’une salle d’assises" : "Architecture judiciaire, illustration d’archives"} style={photoManchetteMobile ? '--photo-app: url("/illustrations-articles/manchette-mobile-assises.webp")' : undefined}></div>{photoManchetteMobile && <small class="app-manchette-credit">Photothèque Intime Conviction · Archives</small>}</div></header>
+<a class="skip" href="#contenu">Aller au contenu</a><header><a href="/app/" class="brand">Intime <span>Conviction</span></a><p>LE JOURNAL DES COURS D’ASSISES</p><p class="app-promesse">Procès · Audiences · Verdicts</p><div class="app-manchette"><div class="app-manchette-photo" role="img" aria-label={photoManchetteMobile ? "Voûte et colonnes à l’entrée d’une salle d’assises" : "Architecture judiciaire, illustration d’archives"} style={photoManchetteMobile ? '--photo-app: url("/illustrations-articles/manchette-mobile-assises.webp")' : undefined}></div>{photoManchetteMobile && <small class="app-manchette-credit">Photothèque Intime Conviction · Archives</small>}</div></header>
 <div id="intro-app" hidden aria-hidden="true"></div>
 <script is:inline>
 (() => {
@@ -620,4 +623,120 @@ button,summary{touch-action:manipulation}
  main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
  .filtre{min-height:44px}
 }
+
+
+/* ÉDITION DE POCHE — la PWA reprend la même identité que le journal web.
+   Le carrousel, les filtres, les favoris et le mode de lecture restent natifs. */
+@media(max-width:640px) {
+  :global(html[data-ic-theme="clair"] body) { background:#f7f2e8; color:#291c20; }
+  header {
+    position:relative; isolation:isolate; display:flex; flex-direction:column;
+    justify-content:center; align-items:flex-start; text-align:left;
+    min-height:clamp(148px,42vw,210px); padding:calc(14px + env(safe-area-inset-top,0px)) 15px 25px;
+    background:#f7f2e8; color:#291c20; border-top:4px solid #74152b; border-bottom:1px solid #cbbba9;
+  }
+  header .brand {
+    position:relative; z-index:1; display:block; text-align:left; padding:0;
+    font:800 clamp(1.95rem,9.5vw,3.8rem)/.87 'Newsreader Variable',Georgia,serif;
+    color:#291c20; text-transform:uppercase; letter-spacing:-.055em;
+    text-shadow:0 0 12px #f7f2e8,0 0 5px #f7f2e8;
+  }
+  header .brand span { display:block; color:#801d32; }
+  header p { z-index:1; margin:0; }
+  header p:first-of-type {
+    order:-1; color:#49372e; font-weight:750;
+    margin-bottom:6px; padding-bottom:5px; border-bottom:1px solid #bca58b;
+    letter-spacing:.075em; font-size:clamp(9px,2.4vw,12px);
+  }
+  header .app-promesse {
+    color:#74152b; font-size:11px; letter-spacing:.08em;
+    margin:7px 0 0; font-weight:750;
+  }
+  .app-manchette { position:absolute; inset:0; z-index:-1; pointer-events:none; }
+  .app-manchette-photo {
+    position:absolute; inset:0 0 0 auto; width:55%; height:100%;
+    background-image:linear-gradient(90deg,#f7f2e8 0%,#f7f2e8f5 12%,#f7f2e878 43%,transparent 80%),var(--photo-app,url('/illustrations/manchette-fronton.webp'));
+    background-position:center,64% 42%; background-size:cover;
+  }
+  .app-manchette-credit {
+    bottom:4px; right:6px; background:#241912e8; color:#fff9ed;
+    font-size:9px; line-height:1.3;
+  }
+  main { padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right)); padding-top:14px; }
+  .tete-fil-app { border-bottom:3px double #801d32; padding-bottom:5px; }
+  .tete-fil-app h1 {
+    margin:0; color:#801d32; font:800 clamp(1.8rem,8vw,2.6rem)/1 'Newsreader Variable',Georgia,serif;
+    text-transform:uppercase; letter-spacing:-.04em;
+  }
+  .date-edition { margin:9px 0 6px; font-size:.72rem; color:#5e4c40; }
+  #actualiser-app { border-radius:4px; color:#801d32; }
+  .filtre { border:1px solid #b9a58f; background:#f7f2e8; color:#49372e; border-radius:4px; font-weight:650; }
+  .filtre[aria-pressed="true"] { background:#74152b; color:#fff8ec; border-color:#74152b; }
+  .rubriques-app { padding:6px 1px 9px; }
+  .resultats { color:#5e4c40; font-size:.72rem; }
+  .carrousel-slide a {
+    position:relative; isolation:isolate; display:flex; align-items:flex-end; overflow:hidden;
+    min-height:clamp(22rem,99vw,30rem); border:1px solid #33251e;
+    background:#211a18; color:#fff8ec; box-shadow:0 4px 12px #3620141c;
+  }
+  .carrousel-slide img {
+    position:absolute; inset:0; width:100%; height:100%; aspect-ratio:auto;
+    object-fit:cover; object-position:center 38%; z-index:-2; border-radius:0;
+  }
+  .carrousel-slide a::after {
+    content:""; position:absolute; inset:0; z-index:-1;
+    background:linear-gradient(0deg,#211a18 0%,#211a18f8 28%,#211a18ca 48%,#211a1840 73%,transparent 100%);
+  }
+  .carrousel-texte {
+    width:100%; padding:clamp(7rem,32vw,11rem) 16px 16px; border:0; background:transparent;
+  }
+  .carrousel-texte .rubrique {
+    display:inline-block; background:#801d32; color:#fff8ec;
+    padding:4px 7px; border-inline-start:3px solid #e6b9a2;
+    font-size:.65rem; letter-spacing:.04em;
+  }
+  .carrousel-texte h2 {
+    color:#fff8ec; font:760 clamp(1.8rem,7.7vw,3.2rem)/1.02 'Newsreader Variable',Georgia,serif;
+    letter-spacing:-.04em; margin:.65rem 0 .45rem; overflow-wrap:break-word;
+  }
+  .carrousel-texte time { color:#f4e3d1; font-weight:600; }
+  .carrousel-slide .credit { color:#5e4c40; margin:7px 0 0; font-size:.7rem; }
+  .carrousel-slide .favori { border-color:#801d32; color:#801d32; min-height:44px; }
+  .carrousel-slide .favori[aria-pressed="true"] { background:#801d32; color:#fff8ec; }
+  .carrousel-controles button { border-color:#b9a58f; border-radius:4px; }
+  .carrousel-controles button[aria-current] { background:#801d32; color:#fff8ec; }
+  .titre-fil { border-top:3px double #801d32; font:760 1.8rem/1.05 'Newsreader Variable',Georgia,serif; }
+  #actualites article h2 { font:730 clamp(1.2rem,4.9vw,1.65rem)/1.09 'Newsreader Variable',Georgia,serif; letter-spacing:-.025em; }
+  #actualites article img { border:1px solid #c8b7a4; }
+  main>section:not(#actualites) h1 {
+    font:760 clamp(1.95rem,8.5vw,2.8rem)/1.04 'Newsreader Variable',Georgia,serif;
+    letter-spacing:-.04em; padding-bottom:10px; border-bottom:3px double #801d32;
+  }
+  .explorer a { border-radius:0; background:#efe5d6; border-color:#c8b7a4; border-inline-start:3px solid #801d32; }
+  .juridictions-app-liste li,.journal-vide { border-radius:0; border-color:#c8b7a4; }
+  nav {
+    background:#291c20; color:#fff8ec; border-top:2px solid #b78468;
+    box-shadow:0 -4px 16px #28182024; padding-block:3px calc(3px + env(safe-area-inset-bottom,0px));
+  }
+  nav a { color:#f0e5d7; gap:3px; min-height:60px; }
+  nav a[aria-current="page"] { color:#fff8ec; background:#74152b; border-radius:4px; box-shadow:inset 0 3px 0 #ecc6a3; }
+  nav a:focus-visible { outline:2px solid #fff8ec; outline-offset:-3px; }
+  :global(html[data-ic-theme="sombre"]) header { background:#211a18; color:#fff8ec; border-top-color:#801d32; }
+  :global(html[data-ic-theme="sombre"]) header .brand { color:#fff8ec; text-shadow:0 0 10px #211a18,0 0 4px #211a18; }
+  :global(html[data-ic-theme="sombre"]) header .brand span { color:#e7ad9e; }
+  :global(html[data-ic-theme="sombre"]) header p:first-of-type,
+  :global(html[data-ic-theme="sombre"]) header .app-promesse { color:#e8c9a7; }
+  :global(html[data-ic-theme="sombre"]) .app-manchette-photo {
+    background-image:linear-gradient(90deg,#211a18 0%,#211a18f5 12%,#211a1878 43%,transparent 80%),var(--photo-app,url('/illustrations/manchette-fronton.webp'));
+  }
+  :global(html[data-ic-theme="sombre"]) .tete-fil-app h1 { color:#e8c9a7; }
+  :global(html[data-ic-theme="sombre"]) :is(.date-edition,.resultats,.carrousel-slide .credit) { color:#c8c0bb; }
+  :global(html[data-ic-theme="sombre"]) .carrousel-slide a { background:#211a18; color:#fff8ec; }
+  :global(html[data-ic-theme="sombre"]) .carrousel-texte .rubrique { color:#fff8ec; }
+  :global(html[data-ic-theme="sombre"]) .carrousel-slide .favori { color:#e8c9a7; border-color:#e8c9a7; }
+  :global(html[data-ic-theme="sombre"]) .carrousel-slide .favori[aria-pressed="true"] { color:#fff8ec; border-color:#801d32; }
+  :global(html[data-ic-theme="sombre"]) nav { background:#291c20; color:#fff8ec; }
+  :global(html[data-ic-theme="sombre"]) nav a[aria-current="page"] { background:#74152b; color:#fff8ec; }
+}
+
 </style>

@@ -32,9 +32,30 @@ for (const [nom,moteur] of Object.entries({chromium,firefox,webkit})) {
               await page.keyboard.press('Escape');
               if(await menu.getAttribute('aria-expanded')!=='false') throw Error('Menu clavier non refermé');
             }
+            // Contrôle de contraste des surfaces unies sur mobile (WCAG AA).
+            // L'ancienne manchette claire sur papier passait les seuls tests de géométrie.
+            const contrastes = width<=640 ? await page.evaluate((accueil)=>{
+              const selectors=[
+                ...(accueil?['.barre-services .edition-date','.barre-services .reseaux-entete a','.barre-services .recherche-entete input','.barre-services .recherche-entete button']:['.identite-journal .marque a','.identite-journal .marque-conviction','.identite-journal .signature','.identite-meta .edition-date','.identite-meta .reseaux-entete a','.barre .recherche-entete input','.barre .recherche-entete button']),
+                '.navigation-bouton-rubriques','.navigation-acces-mobile','.journal-mobile-tabs a'
+              ];
+              const rgb=value=>{const parts=value.match(/[\d.]+/g);return parts?.slice(0,3).map(Number)??[];};
+              const luminance=channels=>channels.map(c=>{const s=c/255;return s<=.04045?s/12.92:((s+.055)/1.055)**2.4;}).reduce((sum,c,i)=>sum+c*[.2126,.7152,.0722][i],0);
+              const measure=(el,selector,pseudo=null)=>{
+                const fg=getComputedStyle(el,pseudo).color;
+                let bg='rgb(255,255,255)';
+                for(let p=el;p;p=p.parentElement){const c=getComputedStyle(p).backgroundColor;if(c!=='transparent'&&!/^rgba\([^)]*,\s*0\)$/.test(c)){bg=c;break;}}
+                const a=luminance(rgb(fg)),b=luminance(rgb(bg));
+                return {selector:selector+(pseudo||''),texte:el.textContent?.trim().slice(0,70)||el.getAttribute('aria-label')||'',fg,bg,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
+              };
+              const rows=selectors.flatMap(selector=>[...document.querySelectorAll(selector)].filter(el=>el.getBoundingClientRect().width>0).flatMap(el=>[measure(el,selector),...(el.matches('input')?[measure(el,selector,'::placeholder')]:[])]));
+              return rows;
+            },route==='/') : [];
+            const mauvais=contrastes.filter(c=>!Number.isFinite(c.ratio)||c.ratio<4.5);
             await page.screenshot({path:dir+'/'+label+'.png',animations:'disabled'});
+            if(width<=640&&(!contrastes.length||mauvais.length)) throw Error('Contraste AA mobile : '+JSON.stringify(mauvais));
             if(exceptions.length) throw Error(exceptions.join('; '));
-            resultats.push({label,ok:true,...dimensions});
+            resultats.push({label,ok:true,...dimensions,contrastes});
           }catch(e){erreurs.push(label+': '+e.message);resultats.push({label,ok:false});}
           finally{await page.close().catch(()=>{});}
       }
@@ -80,3 +101,4 @@ if(erreurs.some(e=>e.startsWith('webkit-375-annuaire:'))){
 await writeFile(dir+'/rapport.json',JSON.stringify({resultats,erreurs},null,2));
 console.log(JSON.stringify({total:resultats.length,erreurs},null,2));
 if(erreurs.length)process.exitCode=1;
+

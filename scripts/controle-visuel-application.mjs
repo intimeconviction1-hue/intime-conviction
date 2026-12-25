@@ -36,6 +36,31 @@ try{
      report.push({width,height,theme,screen,metrics,failures});
     }
     await check('une','#actualites');
+    // La Une de l'application est documentaire, locale et créditée,
+    // comme celle du site. Éviter la régression des illustrations générées.
+    const vedettes=await page.locator('.carrousel-slide').evaluateAll(slides=>slides.map(slide=>{
+      const img=slide.querySelector('img'), credit=slide.querySelector('.credit')?.textContent?.trim()||'';
+      return {src:img?.getAttribute('src')||'',alt:img?.alt||'',credit};
+    }));
+    assert.equal(vedettes.length,3,'Trois vedettes attendues');
+    assert.equal(new Set(vedettes.map(x=>x.src)).size,3,'Photos de Une dupliquées');
+    assert.ok(vedettes.every(x=>x.src.startsWith('/')&&!x.src.startsWith('//')&&x.alt&&x.credit&&!/g[ée]n[ée]r[ée]|visuel cr[ée][ée]|croquis|dessin|tableau historique|page de titre|num[ée]risation|illustration graphique/iu.test(x.alt+' '+x.credit)),'Une de l’application non documentaire ou crédit absent');
+    assert.ok(await page.locator('.carrousel-slide img').first().evaluate(async img=>{try{await img.decode();return img.complete&&img.naturalWidth>0}catch{return false}}),'Photo principale non décodée');
+    if(width<=640){
+     const contrastes=await page.locator('nav[aria-label="Navigation principale"] a').evaluateAll(nodes=>{
+      const rgb=value=>value.match(/[\d.]+/g).slice(0,3).map(Number);
+      const luminance=channels=>channels.map(c=>{const s=c/255;return s<=.04045?s/12.92:((s+.055)/1.055)**2.4;}).reduce((sum,c,i)=>sum+c*[.2126,.7152,.0722][i],0);
+      return nodes.map(el=>{
+       const fg=getComputedStyle(el).color;
+       let bg='rgb(255,255,255)';
+       for(let p=el;p;p=p.parentElement){const c=getComputedStyle(p).backgroundColor;if(c!=='transparent'&&!/^rgba\([^)]*,\s*0\)$/.test(c)){bg=c;break;}}
+       const a=luminance(rgb(fg)),b=luminance(rgb(bg));
+       return {texte:el.textContent.trim(),fg,bg,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)};
+      });
+     });
+     report.at(-1).contrastesNavigation=contrastes;
+     if(contrastes.some(x=>!Number.isFinite(x.ratio)||x.ratio<4.5))report.at(-1).failures.push('Contraste AA de la navigation mobile insuffisant');
+    }
     const duplicates=await page.locator('#actualites article:visible').evaluateAll(cards=>cards.filter(c=>c.dataset.vedette==='true').length);
     assert.equal(duplicates,0,'Vedettes répétées dans le fil');
     const next=page.locator('#suivant-app');
@@ -94,3 +119,4 @@ try{
 const failures=report.filter(r=>r.failures.length);
 console.log(JSON.stringify({scenarios:report.length,anomalies:failures},null,2));
 assert.equal(failures.length,0,'Anomalies UI/UX : consulter le rapport et les captures');
+
