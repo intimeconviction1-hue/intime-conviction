@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-25T11:01:36.210Z",
+  "releveLe": "2026-12-25T17:55:19.016Z",
   "reference": "2026-12-25",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,77 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-447b0a2f451d195a1fbe",
+      "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-25T16:34:29.000Z",
+      "premiereReference": "2026-12-25T16:24:55.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Un médecin condamné pour viols a été interpellé à Lille après 2 ans de cavale",
+          "source": "Femme Actuelle",
+          "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3BLTXJWV0haM3k4OTZXUDU0M05NbC1IWmIwWUIyQjFDZFJtel9BNFdiZ0I1cnZjN1pObkFiempYVnhhNVppdzBPSXZpU3RPTXpfeHZKdndSRW1PT0ZhMG5VeE4tRVJpY3R2YWZvMUN1SGh2VXJ4NWZxMzM5RFlTbHp5cnpvYndyVkJSQTNrajFtQWozS25iNUxFNzM0X3ZzcnptSHhzcWxQOW83enpCazBiRGN5b1BaVGFOUW5WakRzUVZMWjZOWg?oc=5",
+          "date": "2026-12-25T16:34:29.000Z"
+        },
+        {
+          "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkcxZmNrcFFIOWxXa1lod0NuYXkwQjMxa3FzZURYYS1MR1JqRDQySHRMSXMwWnRzalZpVXhpODVoZGF5RVlpVHBoNVozT05yT1ozT1prTHNiMzZRODB4UEhNdnR1S2RSM3lKczdKLVB5MzZxLVNUdmZhNTZmRkcwOV9NOTVwSjRnMnJydVUtcGdrdHY3Y0dHYnRkSXk0Ym9fQ2JsaXhERlNacDc1aEhVVVlSaHlmMmg5UWNtU3ZmRUkzMFRqZVl5ZTQ1dkE1M2swc2k2TWJlLWhfMFlX?oc=5",
+          "date": "2026-12-25T16:24:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7062368d5ae57173f743",
+      "titre": "Accusé de viols et d'attouchements sur trois de ses enfants, Cosimo D., chauffeur routier à la retraite, est condamné en appel à 14 ans de réclusion criminelle",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-25T16:01:00.000Z",
+      "premiereReference": "2026-12-25T16:01:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Accusé de viols et d'attouchements sur trois de ses enfants, Cosimo D., chauffeur routier à la retraite, est condamné en appel à 14 ans de réclusion criminelle",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMWk4Ykg1amNoNHhTODEzek5EU0V0S2loR1VwUDI1RFR2NFRSWWxXeWk2TlQ4Vm5vdU9mWkNjMnNKV2hscV9rZFVwLUszaWFtaFdLVHk2cndVQzNVRFlsUXNtbkVfR0NTNExpZEFOeF9LQW9samFHS01kZHR0bnpKMDdFMDVFUjMzWnZ0TGJSd1V0dG5MUlJoa1dXb2NjUHpTOXg5cUtuQkEzUmE5ZE5hVEpoU19ITTQ2WlJ1cEstdk9qbFdyaWpKeUhaUUxuYVN1RnpwMmNrcE9kMDFzbllEZmNLSTJYZm1Ld1RmZlh4RVNjTDhjMmVlcUlDMGQtVUlmNE5TWHo3WlFjNjFXMTNYbFNKMEQzNzh4OUF5Zw?oc=5",
+          "date": "2026-12-25T16:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0fd9300a174917f6a4a3",
+      "titre": "Accusé de violences avec arme sans avoir touché personne : contester les poursuites, la peine et l'interdiction de détenir une arme",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-25T13:28:00.000Z",
+      "premiereReference": "2026-12-25T13:28:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Accusé de violences avec arme sans avoir touché personne : contester les poursuites, la peine et l'interdiction de détenir une arme",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU1obU1RVHVMZXJJOU5SRTZpd24xUjNwUnpESzQ0SEpuS2dYWmJaUS1vWUNCVEoxN25pejhHU1RwU09BYVN6ZjNxd2dLOE5LR0hvSVdvemV1c05nT2xib3Q0ZTRwYVJ5MFE4aWdxci00cHhNbklraC05RTVlVl91a1JGSWlpMUxWSzdhWFByR0RPanlMUXNwOGNKOTR5OGpFT0YtUEc2Q0ZHMk9NVEswX1hHdVYtb3U2eU5R?oc=5",
+          "date": "2026-12-25T13:28:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-07f826575cc12ff9af47",
       "titre": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
@@ -26,7 +95,7 @@
       "medias": 1,
       "derniereReference": "2026-12-25T10:02:00.000Z",
       "premiereReference": "2026-12-25T10:02:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +116,7 @@
       "medias": 1,
       "derniereReference": "2026-12-25T04:38:00.000Z",
       "premiereReference": "2026-12-25T04:38:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -100,6 +169,12 @@
           "source": "maville.com",
           "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
           "date": "2026-12-24T12:40:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
+          "date": "2026-12-24T12:00:00.000Z"
         },
         {
           "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
@@ -244,6 +319,12 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQYVFOQ3FWNXVKRVc5QXF2MDFuaDVGYzBNRjJKZnRuQWcyZC1ZbV9uR1A0QW1GSHVpVFdHMXZ0R0JSUFBzajBNWllvMXdlRlRFOUlZbjFVQ0dTWVdnOWtYNm9NQjZ0a0stVXdlNExTSkVjS25EOFlsVDh3SGk2T2M0QW9GM0dxT2R1MHdtYVRNRmdkVWxRYThEd3NwSWVDTWc5anNPUzhaWTM3ZDVLYUdrdGluRlVYWWRhWFluZk5md29pdTVTS1k2WHdFYzlDanl0VnZZR1J5RFZ2VWZNVjNTb1RiT0dzbU1WSlRXSzZJZGJlYVFNc2RCQ0R1NXBDNjc3SzExNjVmX2h0a3ByMXlRVFNZd2JDWklyQkJaOE8zM0RhRGhQamtSUW9TYkMtYTNKbm1GZ3BESQ?oc=5",
           "date": "2026-12-23T18:10:56.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. « Une forme d’aveu » : Christophe Raulé s’est désisté de son appel, coupable définitivement du meurtre d’Iris Coëtmen",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVWg0cmRHSURyZHZKNUJqSS1JWHFWZlQ2ZzloemNfQjFHYzV2dTJ0dDFtZ0I2TnRLNGcyd0RiN0QtekZfYW5YUUhON2hPRXVIM2tWQ2ptTkF2TktNOXNaNGhva29Qb2tWOGFnZDdhTzB2X05JbGdGT3dGeHZVWms3MjQxUHlNRF9xcDhheGx4b2NVVVBFdkwwaXNlcWNfNFlmRmNZbUp1VW9sTFJLNThLeGlLUDRZQkIxQ2ZJZThuU0VOVmgwZS0yT0pJQl9lOEg4cmk1QU5rRERhQm9rbXRwOTl2d2NLM2dxaWZsQlV3N1VjV3hHcG41eXQ0QnhsSDBKRnlCYVk4RERQdHQtckRMNjJURmw0SG50aThJ?oc=5",
+          "date": "2026-12-23T12:00:00.000Z"
         },
         {
           "titre": "INFO OUEST-FRANCE. « Une forme d’aveu » : Christophe Raulé s’est désisté de son appel, coupable définitivement du meurtre d’Iris Coëtmen",
