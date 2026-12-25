@@ -1015,6 +1015,69 @@ const courant = href => Astro.url.pathname === href.split('#')[0] ? 'page' : und
       .journal-mobile-tabs a:focus-visible { outline-color:#fff8ec; }
     }
 
+
+    /* ÉDITION DE POCHE — pages intérieures : les anciennes variables de la
+       manchette sombre ne doivent jamais colorer en clair le nouveau papier. */
+    @media(max-width:40rem) {
+      .entete:not(.entete-accueil) {
+        --encre-journal:#291c20;
+        --encre-2:#5e4c40;
+        --rouge-journal:#801d32;
+        --surface-journal:#eadbcc;
+        --action-survol:#74152b;
+        background:#f7f2e8; color:#291c20; border-top:4px solid #74152b;
+      }
+      .entete:not(.entete-accueil) .barre {
+        border-top:0; background:#f7f2e8; padding:13px 14px 0; gap:0;
+      }
+      .entete:not(.entete-accueil) .identite-journal .marque a {
+        display:block; width:100%; min-height:44px;
+        color:#291c20; text-transform:uppercase;
+        font:800 clamp(1.6rem,7.85vw,3rem)/1.04 var(--serif);
+        letter-spacing:-.055em; padding:0; text-align:center;
+        text-shadow:none;
+      }
+      .entete:not(.entete-accueil) .identite-journal .marque-conviction {
+        color:#801d32; font-style:normal;
+      }
+      .entete:not(.entete-accueil) .identite-journal .marque a:hover,
+      .entete:not(.entete-accueil) .identite-journal .marque a:focus-visible { color:#74152b; }
+      .entete:not(.entete-accueil) .identite-meta {
+        display:grid; grid-template-columns:minmax(0,1fr) auto;
+        gap:0 6px; margin:0;
+      }
+      .entete:not(.entete-accueil) .identite-journal .signature {
+        display:block; grid-column:1/-1; margin:0 0 4px; padding:0 0 6px;
+        color:#49372e; font:750 .65rem/1.35 var(--sans);
+        letter-spacing:.085em; text-align:center; border-bottom:1px solid #d5c3af;
+      }
+      .entete:not(.entete-accueil) .edition-date {
+        color:#5d4c40; font:650 .7rem/1.35 var(--sans);
+        overflow-wrap:break-word;
+      }
+      .entete:not(.entete-accueil) .edition-date time { white-space:normal; }
+      .entete:not(.entete-accueil) .reseaux-entete { gap:0; margin:0; }
+      .entete:not(.entete-accueil) .reseaux-entete a {
+        color:#74152b; width:34px; min-height:44px;
+      }
+      .entete:not(.entete-accueil) .liens-entete { border-top:1px solid #d5c3af; }
+      .entete:not(.entete-accueil) .recherche-entete {
+        border:0; min-width:0; width:100%; color:#291c20;
+      }
+      .entete:not(.entete-accueil) .recherche-entete input {
+        color:#291c20; font-size:1rem; padding-inline:0; background:transparent;
+      }
+      .entete:not(.entete-accueil) .recherche-entete input::placeholder { color:#5e4c40; opacity:1; }
+      .entete:not(.entete-accueil) .recherche-entete button { color:#74152b; flex-basis:44px; }
+      .entete:not(.entete-accueil) .barre :is(a,button,input):focus-visible {
+        outline-color:#74152b; outline-offset:-2px;
+      }
+      .entete .bande-navigation .navigation-acces-mobile[aria-current="page"] {
+        color:#fff8ec; background:#541020; box-shadow:inset 0 -3px #f1c8b3;
+      }
+    }
+
 </style>
   </body>
 </html>
+
