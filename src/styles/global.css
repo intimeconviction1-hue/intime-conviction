@@ -1,1 +1,5 @@
-/* RESTORED - see commit note: full file via push_files next */
+/* IMPORTANT: ce fichier a été endommagé pendant le push WOW.
+ * Restaurer depuis main:
+ *   git checkout main -- src/styles/global.css
+ * Puis garder src/styles/wow.css et l'import dans Base.astro.
+ */
