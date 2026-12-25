@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-25T17:55:19.016Z",
-  "reference": "2026-12-25",
+  "releveLe": "2026-12-25T23:10:42.201Z",
+  "reference": "2026-12-26",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -17,8 +17,29 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-536a4587e28ef89ea313",
+      "titre": "Antoine Devulder arrêté à Lille : son procès pour viols peut être entièrement refait",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-25T16:53:34.000Z",
+      "premiereReference": "2026-12-25T16:53:34.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Antoine Devulder arrêté à Lille : son procès pour viols peut être entièrement refait",
+          "source": "Stéphane Larue News",
+          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTBLV2RCbXRuQWR0eUUyTjhLc19LRUNVa2UzOHV4cjBnUlQ3S0UtQ09hdHc1TW1vOG1VWHVfZkRCckJCY1F5OThvYVgzc2xkdWJnRnlxWHZpSTcwNS1URF9QOTNnQ2RxY2I1QkJjYUxwdFpDLU5WcmJfSEMzVGoycTdXNEdMLUhCMTdWNUlVSjA0N3p4X0dLQWNuaGhSWmIyTDlGcmF2My1LbGo2V2c?oc=5",
+          "date": "2026-12-25T16:53:34.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-447b0a2f451d195a1fbe",
       "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
@@ -26,7 +47,7 @@
       "medias": 2,
       "derniereReference": "2026-12-25T16:34:29.000Z",
       "premiereReference": "2026-12-25T16:24:55.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,13 +68,52 @@
       ]
     },
     {
+      "id": "piste-72b849f8ac074f959ae3",
+      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-25T16:13:55.000Z",
+      "premiereReference": "2026-12-24T11:40:03.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Recherché depuis deux ans par la justice, un ancien médecin du Finistère interpellé à Lille",
+          "source": "Alouette",
+          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzNUeGI2djJWMl9CM1FzRG0xYm91WUluWVlLbDRiNjE2R013anVYMnVicF9qRkhHcEdOU1FNLURoTFE0eFp3X2U4RUVmaVBMT3lKclhPdl96cTNVQkVjZkRDV0NLT1E2SlBJazM3SXV3U0F1aHJNTlI2OUxXdVQ2MHFtbjMzWTZ6cHZlcDl6QXhoaGhwbUs1TWpLWVBvWnpOMUtXV1JrRExHRTljLXRSd2hqQS0?oc=5",
+          "date": "2026-12-25T16:13:55.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
+          "date": "2026-12-24T12:40:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
+          "date": "2026-12-24T12:00:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
+          "date": "2026-12-24T11:40:03.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-7062368d5ae57173f743",
       "titre": "Accusé de viols et d'attouchements sur trois de ses enfants, Cosimo D., chauffeur routier à la retraite, est condamné en appel à 14 ans de réclusion criminelle",
       "rapprochement": "titre exact",
       "medias": 1,
       "derniereReference": "2026-12-25T16:01:00.000Z",
       "premiereReference": "2026-12-25T16:01:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -74,7 +134,7 @@
       "medias": 1,
       "derniereReference": "2026-12-25T13:28:00.000Z",
       "premiereReference": "2026-12-25T13:28:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -148,39 +208,6 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZyUWhYNDlxNWotT0xINlVQOGhzTy1pWUNnM01NZzBNcDlnNVB6UU9vR0hTaEtmemh2Z2R1dWlRRVc1NmNYT2RFNnUxdHpWUGtYTEhTQlBJcjRiR21uMDVqLXktMllxR0J4RkpsT3p3VHJlOFJNV0JSY3ZnSkxzZUNzWTFEQUxnNkRMdDlGZXM2czhUazNqM3l5aEozMjRtYnhZZ2pOSEVwNU8yeTJ5VE1rcDZyOVRoLW5mVjN1MTRwN0g1RmpPLUJsZ1RSY1JxNzZVa2ZCZ2d5dFZjemdobnVkZndrWjVmaWhVMGxn?oc=5",
           "date": "2026-12-24T17:08:47.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-72b849f8ac074f959ae3",
-      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-24T12:40:00.000Z",
-      "premiereReference": "2026-12-24T11:40:03.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
-          "date": "2026-12-24T12:40:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
-          "date": "2026-12-24T12:00:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
-          "date": "2026-12-24T11:40:03.000Z"
         }
       ]
     },
@@ -1090,417 +1117,6 @@
           "source": "Charente Libre",
           "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOY1JOT0pMN1pDLUJWMWdzUWNIZGxxRzkzQVgzOVd3czhHN0lDMUUxenZ2NVJlZEtWWXhJLS16eWhNaUd4VkxndHM1WWxQTWtGN0FCd0pmbnJYbU5JWTkwWnliTkRoaWdpd3VSdkpxR0M1ZzJBWVdiWFc2TGZ6SDlLOUhpbmc5bDUwb0ZqcGNkZjd6a3doXzdpX2ZyUFh0RnhvdHIwOFVwYzNPYlVMMU95Y2QyUERaQmtCNV8tcG1mdFM1bkRxaHFNeXRMTmJBSEVHOEYwRVVUU0dqbC1RRlpuMFhKTFVnR05jR0hLLWp6NVZ0WUl1Q3VwNUtOV2F2MDR4LWFheXRKZ1lXcTZQZ3J5RVZmY1ZUQ0MzWUZnWQ?oc=5",
           "date": "2026-12-20T15:13:12.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-87800e740f291a6ae374",
-      "titre": "\"C'est écœurant\" : Florian M. acquitté du crime de viol et condamné à quatre ans de prison dont deux avec sursis pour agression sexuelle",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
-      "derniereReference": "2026-12-19T12:20:11.000Z",
-      "premiereReference": "2026-12-19T07:20:45.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"C'est écœurant\" : Florian M. acquitté du crime de viol et condamné à quatre ans de prison dont deux avec sursis pour agression sexuelle",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVVRBSG0tdVU5R0tObEo2anAwTkNwakZxZ1BkLU8wSmtrMjhpa2JreWZnTEdSOGFZNzQydVpOU05hOEsxcmxieGZGOUdrbEI4XzAtbmUxQzlNdFh0TXlxVmVMNGJCQVVUb3l5emZxbnFCOU9sdkZwVmJVYjdyMFlseXFHOHBYb3VnYV9PRU5DWHN1ZXpGV0VmWkZPYmQ2Y0hRalUxYWZmT0xzX3ZGZFZRaUpQNnBBYWJHR1hYV1l3QW9vUHdfS25WMDh1YmVBMEpWTThLRmd0bHBYSkFCeExhSXkyajI3d0d6bF9oWF83ZnJ5UWdVSm1aZGlEQkNRWEIzS1NKOHRHTlRvNktIOXNsZzFya2dKMUVqUUtpN2pLWTRCcnotNXUxb2NCdWNrZGhyZmI5VWtRYWk5ZHYxSC05RTd6bkR5UQ?oc=5",
-          "date": "2026-12-19T12:20:11.000Z"
-        },
-        {
-          "titre": "Savoie. Florian Marjollet acquitté du crime de viol et condamné pour agression sexuelle",
-          "source": "Le Dauphiné Libéré",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ09Yc2taM0VENWVzTTNoUEtqSXJycHZEdTlvbzRCSl9mcDVqbTM1VklZTWF2NEtBMU1DYnJoZVg0cXIyNnBEMG1GMUtfTkF4M21YOEVpMU4zUjFhc1JCYzhtLU5MTl9LQVdUR3BuQUpUSy1BSF9XVnJnSmtrZFFDQ1JVYklzd3Z3dGhpVU9uR0ItMVZXNndkTnlmRnRjc1FVX1E1RndtTXUtMW53NGVoS2N0X09CNTE3MUpuU0FMam8zem90WUJNV2twVmllVGJlNHMzbg?oc=5",
-          "date": "2026-12-19T07:20:45.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2979840a88a8b1d14a68",
-      "titre": "Tonneins : la mère de la collégienne tuée implore la cour de ne jamais libérer l’accusé",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T12:00:00.000Z",
-      "premiereReference": "2026-12-19T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Tonneins : la mère de la collégienne tuée implore la cour de ne jamais libérer l’accusé",
-          "source": "Stéphane Larue News",
-          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjJSbnZ0TUxfVFVCMU56WWprQ1RrMjg2YkNkOWNsUkV3WFdCcDJiRFVKQmRYTlR0SEJkN3VPSHp0WS1qQlNZMHdGZGxSY1dwWFIxTmI0QlpOWTA3eDFNVEpHekNPUTFKYm15NjZUb1hEcG1jTHQxRElHQndDcTg4V0RUUXVpeTJ2Vk04WWxNVU53VzhZZEZ4OTdYY0dLd3FyVHBSVVBydHRjZmFPYXBNdw?oc=5",
-          "date": "2026-12-19T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-327263da8f8849def723",
-      "titre": "Lyon : jusqu'à 30 ans de prison au procès des fusillades meurtrières de La Duchère",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T12:00:00.000Z",
-      "premiereReference": "2026-12-19T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Lyon : jusqu'à 30 ans de prison au procès des fusillades meurtrières de La Duchère",
-          "source": "Lyon Mag",
-          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGR1eVFYSFd6MGlXNERKMThUMlNSMlpjN1VPc2JBY0FnUUEwTkktOWphRUtBcUY0WERjdWNCd2RmZ242UUI2WHRSaWVnU0ktTDd4cTZfWnZobzhieS1HSDNoTWxTTlBwVDMyaklXVWpCZTVNeWNBb3J6YWhxdVdoR3k1UHJOd3FicFVRU0duNTJOMGNUTHc?oc=5",
-          "date": "2026-12-19T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-6aebeeb80e8a9c9457b6",
-      "titre": "Les grands procès attendus en France en 2027",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T12:00:00.000Z",
-      "premiereReference": "2026-12-19T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Les grands procès attendus en France en 2027",
-          "source": "La Provence",
-          "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczhFc2xBcmZFcFNWdzJQNVJoSXBEVjZPbkYzS0lsUGhkOFM1VDBiaXZIZE9QU3g3VFV4cGIwci16VkJUYlpNbU1SMnJwQUlHTzRoaTN0UnA0TkJEalRhXy1EYjhPVFVYZ1BfZC14SWxVMkVneHJ2eFEwSE95LTVwVWlrWmVvWVZOQlZ6ZHBjV0NCTlBJZTkxVlQ1THYwNDlUZDU4b3JydE8xTjQ?oc=5",
-          "date": "2026-12-19T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-ace2653e12eca64c9600",
-      "titre": "Le \"monstre absolu\" accusé d'avoir tué son beau-fils attendra son procès en prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T12:00:00.000Z",
-      "premiereReference": "2026-12-19T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Le \"monstre absolu\" accusé d'avoir tué son beau-fils attendra son procès en prison",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZDBHMDdUdEJ5SFp6VmRULU9kenh2RzZKQmk0dGZEZmRnbVNoZ0ZpZ3loeW5vVlZiNE92MkliSDdJXzlTMWJYR3h6MWNsRkFCTVdSNm9vbWVvTlhBbWI0dkY1Njhjb3BZckFIei1zaFFIV3I4SUlCT3c2SWhRXzVrNFlTN1ZqSlh3VXpXbERIUlhRMmVSdHdYNmNiR2ptSGZxX1c0S0ZTcVpsN3k4Z1c5QTBWb2RpdWh4QU9OX0pjV2VTblhHVlZqd3hPV3BIU2J2T2lxaHRZbHZwM0JJdjBENHVXWVVqMGhnQnVQZkYyaGtHT3diNGc?oc=5",
-          "date": "2026-12-19T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-cee8a4d850749088ff06",
-      "titre": "Viol en réunion de Milly en 2020 à Champigny-sur-Marne : deux hommes condamnés à dix ans et trois ans de prison ferme",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T12:00:00.000Z",
-      "premiereReference": "2026-12-19T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Viol en réunion de Milly en 2020 à Champigny-sur-Marne : deux hommes condamnés à dix ans et trois ans de prison ferme",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOXy02LVFmQlFGV0FpQVQxN180RnpraGxKcDBsTnpwVUZEYnhib05tajBsZGFCMmhhdEx6QmJOVnBWLXJJbVlmZDAtbTk1Tm41UWRkLWZpaVJJNS10Vy02T2JTSkxOTjU3N3BocW5IREhHNUJ0WGhkM0lXSm55dnVBOVFHUkExeG9aMjlnM2Z3QmxZVDBwSTFPVWJxd0V6WTBWNllkaUZ0X20yZHY1ZVhNNWpyUHpnVVNnUVJaQkdpWEZ4MEZIMTlISG1Scnppb1BhZEttU0dJcDRrZkItSDZFM1EzS3h1M2RlTkJFdzF6UWtBTm81X2EyaWtoNC1Nd3M4ajUtQi1jQk51LUsxdHRF?oc=5",
-          "date": "2026-12-19T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-fb514a3db66aa8ee9451",
-      "titre": "Procès du meurtre de Fabrice B. à Bry-sur-Marne : l’accusé condamné à 18 ans de réclusion",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T11:48:35.000Z",
-      "premiereReference": "2026-12-19T11:48:35.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Procès du meurtre de Fabrice B. à Bry-sur-Marne : l’accusé condamné à 18 ans de réclusion",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSEdqU2wtd3FvcXZUOGFIak9MNWE2RTJaYWxsZ0ZhZ05BUXNQQm5NOHVScjJWdy1QaGpwUG5UVGlzRWM5dm5GdVlzX0NCeWtRWmtxdm5VbDdPZncwRE1ZTHhyZDVyNE9XeG85SmpNZWVUMEpSQnlqYXRpbm92M2h1U0RpdzU1ODFIdTBEVEc3SUxKRURRdjhCYUpjOWFSTFcwR1B1SDNnSHlMYzBIN2Q4bVlia0UzZ2xDd0xTLV9BeWlmVnl5TklCbXNDS1BDbEN0UHZQVFZiWWdqS0pLbXpPRW03Y01iZVVRdWJDb3BjWHR3ekhidy1BRmNn?oc=5",
-          "date": "2026-12-19T11:48:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-87f69310d96668dd4b70",
-      "titre": "Viol en réunion d’une jeune Deux-Sévrienne en région parisienne : deux hommes écopent de 3 et 10 ans de prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T11:41:12.000Z",
-      "premiereReference": "2026-12-19T11:41:12.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Viol en réunion d’une jeune Deux-Sévrienne en région parisienne : deux hommes écopent de 3 et 10 ans de prison",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTVBhUGk5TEtaX09HQjB1LVhDU3NlVTNtTGxMYnFIaGVPZU1Wd3c2SlpJMHZsVzhEVFYzMVBOX180LTJHNHNuRm5JUHUtd3N4aHZGa1pUV0hpVm01cVJwNlhkc1ZmalpMMWJDUDV2OElUZm9TZVlkc3NWSTh0TVpVN1ltSjZ5bjBQcHM4VmlDRmRxY1NPS2lhd2NabHlZclBFb3VZbGZIMHBWQ05VNW5YZG9zN3lPTjNOOVNWczBKTnREbnZ5TEhENTFtM1Fra1lQRkc1cFU3WTcxSG9yZGRGRjhUNlV1aXpYVWE1VDlKU05qaUJUR3IweVFEOF9rd1ROem9mOGJPd0tGV2E4bjhocVhXOWxfdVVEUGFKZHVB?oc=5",
-          "date": "2026-12-19T11:41:12.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-72ce1351e85f1ed257a9",
-      "titre": "Viol en réunion commis par des mineurs : pourquoi plusieurs procès et quels droits pour la victime",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T11:21:00.000Z",
-      "premiereReference": "2026-12-19T11:21:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Viol en réunion commis par des mineurs : pourquoi plusieurs procès et quels droits pour la victime",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUJIdUI5U21BUnhFYUR5ZTJkei1OQ0FsTGVGNzl2a1VmQjFwS3ljaVdRdkJLSTFBVmxUQ1NSMTRpZUwyUlQ3d0lZdUFyMDBRelpseFdjLTU0X1BBMjFXVFdRajBoR0Vwekk2bjlreWNCb0dTT2NRMnI3NUlzVGdoanpQeV9MeXEwNjBQVnNYajdRX2stLUVKSFhBRno?oc=5",
-          "date": "2026-12-19T11:21:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-8280ec87c0a8ef21a34a",
-      "titre": "Attentat de la basilique de Nice : l’auteur condamné en appel à la perpétuité réelle",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T09:12:34.000Z",
-      "premiereReference": "2026-12-19T09:12:34.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Attentat de la basilique de Nice : l’auteur condamné en appel à la perpétuité réelle",
-          "source": "Aleteia",
-          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY19rREFfaF9faVRQUVUtZmpibVZaUUc2ckZXNC1tYUhPNlhzUTdXU0NjakVZcGxTMEFydVZxSTRGU3QybVFWSnhHMXhna0Iwc0Z2dUhQQnV3UDNGMDJTWVBLMmZDdGFoRVhsRVR3Z3pkV3BTbVpiNmRrbjRRLWRnQ19xc3JoZ0stbVlSSzVwNzNCQVV1RHZIeG15WUxiN21DT0N2ckVjQmdXUlhKMjVWNUZ6TG5tSlE?oc=5",
-          "date": "2026-12-19T09:12:34.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-3b9176ae7a3e063f1b48",
-      "titre": "Le meurtrier de Vanesa, collégienne enlevée et violée, condamné à la réclusion criminelle à perpétuité",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T09:10:39.000Z",
-      "premiereReference": "2026-12-19T09:10:39.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Le meurtrier de Vanesa, collégienne enlevée et violée, condamné à la réclusion criminelle à perpétuité",
-          "source": "L'Humanité",
-          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdmYzX0x5aFVrR0hyaHFvUGVYY2loTG93eTVBamNDODMyTHBDUWlYVG0xM0xObGtiZnFKUEpOd2xNaVBHQWVxZE91eUtQLXowdVZDOWZINnJxR01oSkVlRmRzX2J6T3dFZnM4cVBvaUVjRk5tT09BUV9ocVBmcnNDVU8zQk5fM2oxWUhiczAzeEVSejdBUHdva2taVWoyOUFCMkduX0NFMTJfaFkwX0tFZ291OUNZT1VKdWYxSHU5MVYtVE8tRm5BWjZ1WG9KU0J3Nk1GUUVvNjdkWWxDT2JtRTBESEV0LU83a1pF?oc=5",
-          "date": "2026-12-19T09:10:39.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-d4c262e2befe57a46c4d",
-      "titre": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T08:19:00.000Z",
-      "premiereReference": "2026-12-19T08:19:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Acquitté de viol mais condamné pour agression sexuelle : que signifie ce verdict et faut-il faire appel",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZHZHbXNybGNNQ3VSZ1MzQTdnOE5ka2tXZlFmcUxlUnFTR0s5am1FNzJvOFBHR01VdkN0RGd1Mm9Tc01YWm5aX3NUN2g5ZFMxa2tHcWdnOXBJRk9KNnQwNzFQdExvNWg4a1JyZ0UtZngxdWlMUzZfZy1pWGRQM1lwY3lBSEhZMERROTQ2X1JrNVg?oc=5",
-          "date": "2026-12-19T08:19:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2cf134add8d5aad1748c",
-      "titre": "Un ingénieur ayant travaillé sur le Charles-de-Gaulle condamné pour tentative de meurtre",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T08:00:02.000Z",
-      "premiereReference": "2026-12-19T08:00:02.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un ingénieur ayant travaillé sur le Charles-de-Gaulle condamné pour tentative de meurtre",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3RYd3RDT25PMklVYmdIUERwdU5tSUhDN25wbHo2aEFzWU9aMzJkYXU0bXJrcnBnejM3TUxOS2JkLW9tNjV0ZHFjQTlTTDc3bkN2MGJhMDl2aW1ra0JKUndDRDI4QUoxTGtDWmNmUWs1dEtPTE9oTFJjNjZwRGFKV3RKSEpsZjV0SzJ2S1EzYVdnbm11TEVnZVpUNUMzT2U3YnBpNkVYU1NrWGdXZE9OVk9INXVFeFdHWDRRRlZ3WUlYUW1meWtlSjFjWQ?oc=5",
-          "date": "2026-12-19T08:00:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b541140f58e2062bc89e",
-      "titre": "\"J'ai une personnalité antisociale\" : qui est Hugo Delpérié, condamné pour le meurtre de Laure Feuillet ?",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T07:56:01.000Z",
-      "premiereReference": "2026-12-19T07:56:01.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"J'ai une personnalité antisociale\" : qui est Hugo Delpérié, condamné pour le meurtre de Laure Feuillet ?",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM3hVa183S0hud3hBVERZanREaGhqYkdzVDRvX1lpQzEwTlpuLUxlWFkzNHJjMllyN2drYUJtaUhETk5HQk9sYV9WLXBTMGo4WmxDUTJsT0pOUmd3VVpRTW95aFlmVU9Jb1BkYVFYYVV3UHlvTFdPODFqdTctTWRRQ09KWERMYmg4dE9tQkRJZkFDTjd5dmRRc0dNLUxpLWpNM3p4QlJOVnJEZFY0V3BsZW5pM0FmckxrQlpTb1JlQWhEdEtnTGRJSUYzR1N0WVNBSE1JamQ4bjl2cVVQWFpMbDR4R0tFQQ?oc=5",
-          "date": "2026-12-19T07:56:01.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-c481a48c871618dc157a",
-      "titre": "Meurtre de Thomas à Crépol : la justice valide la circonstance aggravante de racisme anti-Blancs contre les onze accusés",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T07:47:31.000Z",
-      "premiereReference": "2026-12-19T07:47:31.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [
-        {
-          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
-          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
-          "date": "2026-11-15T11:56:00+01:00"
-        }
-      ],
-      "references": [
-        {
-          "titre": "Meurtre de Thomas à Crépol : la justice valide la circonstance aggravante de racisme anti-Blancs contre les onze accusés",
-          "source": "Epoch Times",
-          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYmdGMlpuY3NXcHo4cEpwT1hIeU9ORXlCN2Jlei1sdkNoeDlaSGhqWTd5QjJfYjY4dkhYU1ZrOXBMczdhc1BBY2EyemdhcWYzeHNXSjBaN1N3cklRMEUwa3NFZlVzNTFfMVVfajAxcUowcjZEMVhQRDluMW9tRThxSWJJcXJiUm9pUGtNS1RHOHpYZTBWMGdZWUlSYjRsMC1CVXZFeGc2ajFHYno5NDdpTkFBMlNhdGhJN1pscTlFZ3RFZ2NmMkZMZXZ6cjh0U1d2WFUyVDc5Zmh6Y1JvOUZVRF84c1hxTnVjcW96eXBR?oc=5",
-          "date": "2026-12-19T07:47:31.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-e303152a87ebe72bd326",
-      "titre": "Assises du Calvados : la perpétuité prononcée pour le meurtre de Laure Feuillet à Lisieux",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T06:17:13.000Z",
-      "premiereReference": "2026-12-19T06:17:13.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assises du Calvados : la perpétuité prononcée pour le meurtre de Laure Feuillet à Lisieux",
-          "source": "Seven Radio",
-          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTc2OTBDR3pIOUZId3lKV0JjczlyeDVWSExPaVFHX0VsYjFEOUdZekhDX0p0LXJVeHlxZEREX05tc1o0Z0txRjdVNHlubkRnWW1rRFZlX1IwOEU0LVUxMC1CREZvdjEtck5SODdRTmtoc1ZqMWRRMkhpVUtlc0QzWUxtSXMwb2JJTHYySW9yaTJnRzBlZm5QakQwUWNmd0ZNYjJUcFo3azljRUNlcEV3S3pReU5QbmFEWmt5Q1V3?oc=5",
-          "date": "2026-12-19T06:17:13.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-44dd280d1ea051c99a00",
-      "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T06:05:07.000Z",
-      "premiereReference": "2026-12-19T06:05:07.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Métropole de Lyon. Procès de la Duchère : des peines lourdes pour les principaux accusés, trois personnes acquittées",
-          "source": "Le Progrès",
-          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUctTWFzNzZCYlBPUzZDS000M1AzOTg0V0RRVzFXTlFkbDgtc1BELXJITWQxYktINVd1QUxkcGk3SzJrTmU4TWpWem13VFZzMEgxa1VmcC1EZjFzdU1QSG5pOHZNV2VtTFJ6RlpKa0hVVTljWDNabGhTZ0pDNUhaeExjVF83YWRab1g1NjkyLUJJNjNNaU41MHRlaGw1X0VCNkVHTThZS3p4ZmQ1eTNCUXd2WHBvY3dGc0xPZ1JFRzJPQkRla1piNkFxTnh4anhoQ280eGhaTktuNjF4dVlYTlRFM3kxdw?oc=5",
-          "date": "2026-12-19T06:05:07.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b66f5d18ec4fbaba9aa6",
-      "titre": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T04:45:02.000Z",
-      "premiereReference": "2026-12-19T04:45:02.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
-          "source": "Le Monde.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSlVhYXVXR3FUWUgxV014Q0hfU2h4Ull0SHhEY1ZzdUZubm1acXJVbXkwM1p0aV9xb0F0WV9NOTRveWJ2YkF4VDI1eUQxc1RobWV3eFg5Ung4c1hHVkoxM3NZLW9OaFRVeE1CUVBKQXZHT2RXYXlUV2pyLUVBNUlCM2lIOVE1UDYtemR3N1AtMXBNVXhZX0hkTDdhX0I5eDZEOW5EQVlpek5xVnRoRzVTOXVEMl9ZemJkbXRaSG5WN1lIU1ZNRDVxVEpyMEI4bE5hNHNRc2doRW1rVy1XM3NMeHFCeU85RGozby1CdGdpampIbXhHREhIMDZucDlLMUE?oc=5",
-          "date": "2026-12-19T04:45:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-39385f7f3bb77320c362",
-      "titre": "Meurtre de la jeune Vanesa en Lot-et-Garonne : la réclusion à perpétuité requise aux assises",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-19T02:07:19.000Z",
-      "premiereReference": "2026-12-19T02:07:19.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre de la jeune Vanesa en Lot-et-Garonne : la réclusion à perpétuité requise aux assises",
-          "source": "Seven Radio",
-          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHd3eHEzam5BSUFZMWN5c1dEWkUzR2doa0tvTDE5Z2VJcmRvUWpxLXdtN056X0xPX2lmT1IwUkNzNE5VUTczZ0dweGJVWGFUTDF5X0VmcUtOb2VWbWpmcGI4eEYwSzllX1d6c1dlTG95V1FKZG9mcnRYUTJ3UnFPbGJWb2hzQjM3U2ppSVVMcjlpd00yRHFkS2JxS2daNXRZazJyOEpzM2R1S0hQbmpaVXhkVGFnYzdkcXU3enZJMUliZw?oc=5",
-          "date": "2026-12-19T02:07:19.000Z"
         }
       ]
     }
