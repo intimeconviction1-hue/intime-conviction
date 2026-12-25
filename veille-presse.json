@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-25T03:20:43.926Z",
+  "releveLe": "2026-12-25T11:01:36.210Z",
   "reference": "2026-12-25",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,50 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-07f826575cc12ff9af47",
+      "titre": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-25T10:02:00.000Z",
+      "premiereReference": "2026-12-25T10:02:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFBNMGRZVzN4LVBoNEZUd2J0b0JEOVpLMjZYd3FFdXJFaFA4N0F1N0s3YWN3d3BXZ2NsS2VXRDhwQ2RldGl1bnlnbmJid1pneUNGTkFoT2tUZVZtSkZjbWVfQjVmQkRkQjNGallXeTZDTG9aNjF4MVVoZ3BnVjFnNUxDb0o1M0M4NzRNUlFjWEdScVk?oc=5",
+          "date": "2026-12-25T10:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-48f0f51b3870ddd42b4e",
+      "titre": "Tentative de meurtre requalifiée en violences : contester le renvoi devant le tribunal correctionnel et obtenir un procès aux assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-25T04:38:00.000Z",
+      "premiereReference": "2026-12-25T04:38:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Tentative de meurtre requalifiée en violences : contester le renvoi devant le tribunal correctionnel et obtenir un procès aux assises",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFJ2dnd5cnJ2UllzYmZVOUtwSXNackpMVFVBZW1rQzRlTW9hTWU3ak5ncmJTX0V4VFU3My10R0RrUGZVaUl4anp6NXQ5V2NnT2VsYUU1eHM0NVEwM3NvOERJbWM5WlpyYTNxQ0V1by1DUDhFTWQ3eWdoN3J3bHJ1Y0pMeEx5eFZucUFyY3pCMXBJbFcyMmo3RVZJR0lmc1ZMZ0RRWlNQb0hZVWowMTF1RGhTVW5iUQ?oc=5",
+          "date": "2026-12-25T04:38:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-e3c5383d2f1c5f9de09f",
       "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
@@ -95,7 +137,7 @@
       "medias": 1,
       "derniereReference": "2026-12-24T09:02:28.000Z",
       "premiereReference": "2026-12-24T09:02:28.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
