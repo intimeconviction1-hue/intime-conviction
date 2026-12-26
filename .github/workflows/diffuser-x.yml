@@ -33,7 +33,7 @@ jobs:
           node-version: '24'
 
       - name: Contrôler les accroches avant toute publication
-        run: node --test social-studio/x/x-copy.test.mjs social-studio/x/x-publication-state.test.mjs
+        run: node --test social-studio/x/x-copy.test.mjs social-studio/x/x-publication-state.test.mjs social-studio/x/x-horaires.test.mjs
 
       - name: Restaurer la liste anti-doublons
         env:

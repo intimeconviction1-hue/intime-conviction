@@ -7,28 +7,11 @@ export function contentFingerprint(article) {
   return articleKey(JSON.stringify([article.title, article.excerpt, text]));
 }
 
+// Un article déjà connu ne repart jamais, même modifié : son accroche n'a été validée qu'une fois.
 export function publicationCandidates(articles, state, now = Date.now()) {
-  // Activation explicite : ne pas rediffuser les anciennes mises à jour.
-  state.updatesSince ??= '2026-11-20T00:00:00+01:00';
-  const candidates = [];
-  for (const article of articles) {
-    const previous = state.seen[articleKey(article.url)];
-    if (!previous) {
-      if (article.time >= now - 14 * 86400000) candidates.push({ ...article, isUpdate: false });
-      continue;
-    }
-    const updated = article.updatedTime;
-    const afterLastPost = updated > Date.parse(previous.updatedAt || previous.queuedAt || state.initializedAt);
-    if (Number.isFinite(updated) && updated <= now && updated >= article.time &&
-        updated >= Date.parse(state.updatesSince) && afterLastPost &&
-        previous.fingerprint !== article.fingerprint) {
-      candidates.push({ ...article, isUpdate: true });
-    } else if (!previous.fingerprint && (!Number.isFinite(updated) || updated < Date.parse(state.updatesSince) || !afterLastPost)) {
-      // Mémoriser l'existant sans le republier. Une erreur d'envoi reste réessayable.
-      previous.fingerprint = article.fingerprint;
-    }
-  }
-  return candidates.sort((a, b) => (a.isUpdate ? a.updatedTime : a.time) - (b.isUpdate ? b.updatedTime : b.time) || a.url.localeCompare(b.url));
+  return articles
+    .filter(a => !state.seen[articleKey(a.url)] && a.time >= now - 14 * 86400000)
+    .sort((a, b) => a.time - b.time || a.url.localeCompare(b.url));
 }
 
 export function markQueued(state, article, id, now = Date.now()) {

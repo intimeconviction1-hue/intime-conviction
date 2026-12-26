@@ -15,9 +15,6 @@ test('Refuse un article sans accroche, une adresse externe et un texte trop long
   assert.throws(() => composeXPost({ title: 'Faux', accroche, url: 'https://example.com/article' }), /hors du domaine/);
   assert.throws(() => composeXPost({ title: 'Titre', accroche: 'x'.repeat(300), url }), /trop long/);
 });
-test('Identifie une mise à jour', () => {
-  assert.match(composeXPost({ title: 'Titre', accroche, url, isUpdate: true }), /^Mise à jour · Deux versions/);
-});
 test('Une accroche de longueur maximale tient dans un message X', () => {
-  assert.ok(composeXPost({ title: 'Titre', accroche: 'x'.repeat(200), url, isUpdate: true }));
+  assert.ok(composeXPost({ title: 'Titre', accroche: 'x'.repeat(200), url }));
 });
