@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-25T23:10:42.201Z",
+  "releveLe": "2026-12-26T03:19:34.462Z",
   "reference": "2026-12-26",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,29 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-54fc2a1e99cf4a31c5e4",
+      "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-26T02:20:00.000Z",
+      "premiereReference": "2026-12-26T02:20:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcE92djJZeDFnU1FuRGpWVEZqZzNvN0FWTm02WjZxQVJjMXpFT0RmWGJNZ1NkdUdRcTIzYUhOOVVXd0tRUDFVdzI1dG5oUklKcmdTTVRXbXBuNTBDZzJJbFZBVm54MnN4c3RuU1Y3YkZPVklYWHdhRFVxbUZqQTBxZ25ENXVTQVVub1pTVUI3YWZnN1R3d1B1Vi1rZjVLOUo5QzR2S1d4aV9BUDNELXRaN1V6TlJjSTVnTXB0bGVCS0llbDNp?oc=5",
+          "date": "2026-12-26T02:20:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-536a4587e28ef89ea313",
       "titre": "Antoine Devulder arrêté à Lille : son procès pour viols peut être entièrement refait",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-25T16:53:34.000Z",
       "premiereReference": "2026-12-25T16:53:34.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -74,7 +95,7 @@
       "medias": 3,
       "derniereReference": "2026-12-25T16:13:55.000Z",
       "premiereReference": "2026-12-24T11:40:03.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
