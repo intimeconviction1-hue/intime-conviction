@@ -33,7 +33,7 @@ jobs:
           node-version: '24'
 
       - name: Contrôler les accroches avant toute publication
-        run: node --test scripts/x-copy.test.mjs scripts/x-publication-state.test.mjs
+        run: node --test social-studio/x/x-copy.test.mjs social-studio/x/x-publication-state.test.mjs
 
       - name: Restaurer la liste anti-doublons
         env:
@@ -55,7 +55,7 @@ jobs:
           IC_ARTICLES: articles-prives/articles
           X_PUBLICATION_STATE: .x-publications.json
           X_MAX_PER_RUN: '5'
-        run: node scripts/diffuser-x.mjs
+        run: node social-studio/x/diffuser-x.mjs
 
       - name: Sauvegarder la protection anti-doublons
         if: always()
