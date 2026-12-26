@@ -27,7 +27,7 @@ function collect(dir) {
       if (!a.titre || !a.date || !/^\/[^?#]+\/$/.test(a.chemin || '')) return [];
       const time = Date.parse(a.date);
       if (!Number.isFinite(time) || time > Date.now() + 300000) return [];
-      const article = { url: new URL(a.chemin, site).href, title: a.titre.trim(), excerpt: (a.extrait || '').trim(), time, updatedTime: Date.parse(a.dateMiseAJour), html: a.html };
+      const article = { url: new URL(a.chemin, site).href, title: a.titre.trim(), excerpt: (a.extrait || '').trim(), accroche: (a.accrocheX || '').trim(), time, updatedTime: Date.parse(a.dateMiseAJour), html: a.html };
       article.fingerprint = contentFingerprint(article);
       return [article];
     } catch (error) {
@@ -87,7 +87,9 @@ async function main() {
   const state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
   if (state.version !== 2 || !state.seen || typeof state.seen !== 'object')
     throw new Error('État X invalide : arrêt par sécurité.');
-  const candidates = publicationCandidates(articles, state);
+  const detectes = publicationCandidates(articles, state);
+  const candidates = detectes.filter(a => a.accroche);
+  for (const a of detectes) if (!a.accroche) console.log('Sans accroche validée, non diffusé : ' + a.url);
   if (!dryRun) fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n');
   if (candidates.length && !dryRun && (!apiKey || !channelId))
     throw new Error('BUFFER_API_KEY ou BUFFER_CHANNEL_ID manquant.');

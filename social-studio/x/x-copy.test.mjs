@@ -1,36 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { composeXPost } from './x-copy.mjs';
+const url = 'https://www.intimeconviction.fr/test/11/2026/';
+const accroche = 'Deux versions, une seule vérité. Aux jurés de la trouver. #CourAssises';
 
-test('Accroche journalistique, lien mesurable et aucune invention', () => {
-  const article = {
-    title:'À Caro, les coups entendus au téléphone face à la version d’un geste de défense',
-    excerpt:'À Vannes, Arsène Marchand reconnaît des violences contre son voisin, mort en septembre 2021, mais conteste avoir voulu le tuer. Témoignages et traces matérielles interrogent son récit d’une défense.',
-    url:'https://www.intimeconviction.fr/caro-coups-au-telephone-version-defense/11/2026/'
-  };
-  const texte=composeXPost(article);
-  assert.match(texte,/À Caro,/);
-  assert.match(texte,/À Vannes,/);
-  assert.match(texte,/utm_source=x/);
-  assert.match(texte,/utm_medium=social/);
-  assert.match(texte,/utm_campaign=articles_redaction/);
-  assert.ok(!texte.includes('incroyable'));
-  assert.ok(texte.replace(/https?:\/\/[^\s]+/g,'x'.repeat(23)).length<=280);
+test('Diffuse l’accroche validée et un lien mesurable, sans recopier le titre', () => {
+  const texte = composeXPost({ title: 'Titre de l’article', excerpt: 'Chapeau.', accroche, url });
+  assert.ok(texte.startsWith(accroche + '\n\nhttps://'));
+  assert.ok(!texte.includes('Titre de l’article'));
+  for (const x of [/utm_source=x/, /utm_medium=social/, /utm_campaign=articles_redaction/]) assert.match(texte, x);
 });
-
-test('Ne répète pas exactement le titre en guise de contexte',()=>{
-  const texte=composeXPost({title:'Un article',excerpt:'Un article',url:'https://www.intimeconviction.fr/test/11/2026/'});
-  assert.equal(texte.split('\n\n').length,2);
+test('Refuse un article sans accroche, une adresse externe et un texte trop long', () => {
+  assert.throws(() => composeXPost({ title: 'Titre', url }), /Accroche validée absente/);
+  assert.throws(() => composeXPost({ title: 'Faux', accroche, url: 'https://example.com/article' }), /hors du domaine/);
+  assert.throws(() => composeXPost({ title: 'Titre', accroche: 'x'.repeat(300), url }), /trop long/);
 });
-
-test('Résiste aux titres longs et rejette les URL externes',()=>{
-  const texte=composeXPost({title:'Titre '.repeat(70),excerpt:'Résumé '.repeat(50),url:'https://www.intimeconviction.fr/test/11/2026/'});
-  assert.ok(texte.replace(/https?:\/\/[^\s]+/g,'x'.repeat(23)).length<=280);
-  assert.throws(()=>composeXPost({title:'Faux',url:'https://example.com/article'}),/hors du domaine/);
+test('Identifie une mise à jour', () => {
+  assert.match(composeXPost({ title: 'Titre', accroche, url, isUpdate: true }), /^Mise à jour · Deux versions/);
 });
-
-test('Identifie une mise à jour sans inventer ni dépasser le format X', () => {
-  const texte = composeXPost({ title: 'Titre '.repeat(70), excerpt: 'Contexte '.repeat(50), url: 'https://www.intimeconviction.fr/test/11/2026/', isUpdate: true });
-  assert.match(texte, /^Mise à jour · /);
-  assert.ok(texte.replace(/https?:\/\/[^\s]+/g, 'x'.repeat(23)).length <= 280);
+test('Une accroche de longueur maximale tient dans un message X', () => {
+  assert.ok(composeXPost({ title: 'Titre', accroche: 'x'.repeat(200), url, isUpdate: true }));
 });
