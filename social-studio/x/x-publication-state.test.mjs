@@ -61,7 +61,7 @@ test('Chaîne complète : attendre la version publique, conserver un échec, pui
     const update = new Date(Date.now() - 60000).toISOString();
     const publication = new Date(Date.now() - 86400000).toISOString();
     const url = 'https://www.intimeconviction.fr/caro/11/2026/';
-    writeFileSync(join(root, 'caro.json'), JSON.stringify({ auteur: 'Rédaction d’Intime Conviction', titre: 'Caro : douze ans de réclusion', extrait: 'Une décision susceptible d’appel.', chemin: '/caro/11/2026/', date: publication, dateMiseAJour: update, html: '<p>Le verdict vérifié.</p>' }));
+    writeFileSync(join(root, 'caro.json'), JSON.stringify({ auteur: 'Rédaction d’Intime Conviction', titre: 'Caro : douze ans de réclusion', extrait: 'Une décision susceptible d’appel.', accrocheX: 'Caro, un geste de défense ? Les jurés ont tranché. #CourAssises', chemin: '/caro/11/2026/', date: publication, dateMiseAJour: update, html: '<p>Le verdict vérifié.</p>' }));
     writeFileSync(statePath, JSON.stringify({ version: 2, initializedAt: publication, seen: { [articleKey(url)]: { bufferPostId: 'previous', queuedAt: publication } } }));
     const mockPath = join(dir, 'mock.mjs');
     writeFileSync(mockPath, `import fs from 'node:fs';
@@ -87,6 +87,6 @@ test('Chaîne complète : attendre la version publique, conserver un échec, pui
     assert.equal(run('success').status, 0);
     const calls = readFileSync(callsPath, 'utf8').trim().split('\n').map(JSON.parse);
     assert.equal(calls.length, 2); // Un échec, un succès, aucune republication.
-    assert.match(calls[1].variables.input.text, /^Mise à jour · Caro/);
+    assert.match(calls[1].variables.input.text, /^Mise à jour · Caro, un geste/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
