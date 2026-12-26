@@ -13,7 +13,7 @@ export function composeXPost(article) {
   // Seule l'accroche validée avec l'article est diffusée : jamais de texte fabriqué à l'envoi.
   const accroche = String(article.accroche || '').trim();
   if (!accroche) throw new Error('Accroche validée absente.');
-  const publication = (article.isUpdate ? 'Mise à jour · ' : '') + accroche + '\n\n' + url.href;
+  const publication = accroche + '\n\n' + url.href;
   // X ramène les URL à 23 caractères environ, quelle que soit leur longueur réelle.
   const longueurX = publication.replace(/https?:\/\/[^\s]+/g, 'x'.repeat(23)).length;
   if (longueurX > 280) throw new Error('Texte trop long pour X : ' + longueurX);

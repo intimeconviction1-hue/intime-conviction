@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { articleKey, contentFingerprint, publicationCandidates, markQueued } from './x-publication-state.mjs';
 import { composeXPost } from './x-copy.mjs';
+import { prochainCreneau } from './x-horaires.mjs';
 
 const root = process.env.IC_ARTICLES || 'articles-prives/articles';
 const statePath = process.env.X_PUBLICATION_STATE || '.x-publications.json';
@@ -43,16 +44,11 @@ async function pageIsPublic(article) {
     const res = await fetch(url, { signal: AbortSignal.timeout(18000), headers: { 'User-Agent': 'IntimeConviction-X-Publisher/1.0' } });
     if (!res.ok) return false;
     const html = await res.text();
-    if (article.isUpdate) {
-      const modified = html.match(/<meta\b[^>]*property=["']article:modified_time["'][^>]*content=["']([^"']+)/i)?.[1];
-      if (Date.parse(modified) !== article.updatedTime) return false;
-    }
     return /<html[\s>]/i.test(html) && !/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(html);
   } catch { return false; }
 }
 
-async function schedule(a, n) {
-  const dueAt = new Date(Date.now() + (n + 1) * 8 * 60_000).toISOString();
+async function schedule(a, dueAt) {
   const query = `mutation CreatePost($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id text dueAt } }
@@ -99,12 +95,18 @@ async function main() {
       console.log('Page non accessible, report : ' + a.url);
       continue;
     }
-    if (dryRun) { console.log('Simulation : ' + a.url); continue; }
+    if (dryRun) {
+      state.dernierCreneau = prochainCreneau(Date.now(), state.dernierCreneau);
+      console.log('Simulation : ' + a.url + ' ; prévu ' + state.dernierCreneau);
+      continue;
+    }
     try {
-      const post = await schedule(a, count);
+      const dueAt = prochainCreneau(Date.now(), state.dernierCreneau);
+      const post = await schedule(a, dueAt);
       markQueued(state, a, post.id);
+      state.dernierCreneau = dueAt;
       fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n');
-      console.log((a.isUpdate ? 'Mise à jour programmée : ' : 'Programmé : ') + a.url + ' ; Buffer post ' + post.id + (post.dueAt ? ' ; prévu ' + post.dueAt : ''));
+      console.log('Programmé : ' + a.url + ' ; Buffer post ' + post.id + ' ; prévu ' + dueAt);
       count++;
       await sleep(300);
     } catch (error) {
@@ -116,6 +118,6 @@ async function main() {
       break;
     }
   }
-  console.log('Bilan : ' + count + ' publication(s) programmée(s), ' + candidates.length + ' article(s) ou mise(s) à jour détecté(s).');
+  console.log('Bilan : ' + count + ' publication(s) programmée(s), ' + candidates.length + ' article(s) à diffuser détecté(s).');
 }
 await main();
