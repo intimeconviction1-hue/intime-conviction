@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-26T03:19:34.462Z",
+  "releveLe": "2026-12-26T16:37:47.761Z",
   "reference": "2026-12-26",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,50 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-37aa1ee6848bb100baca",
+      "titre": "Victime de violences conjugales poursuivie pour avoir tué son conjoint : faire reconnaître la légitime défense et obtenir l'acquittement",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-26T16:05:00.000Z",
+      "premiereReference": "2026-12-26T16:05:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Victime de violences conjugales poursuivie pour avoir tué son conjoint : faire reconnaître la légitime défense et obtenir l'acquittement",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWhVZUYyUTlKT180d0dJT3VieVI0dVRlSzNCc29SQWhxcGFlcktNVHU0VUp0eHoxbzY5VWJjZXFYRFhZaEJkQzFraFNjdkVmdU5vVzMzSlQ5ZUVoQXdnZy0tWVh4SWx6UFVpWU5ldjcwZWRDdVY2bzhyNmk3ZjdpeUJ4WVFFZmdnU1RlVlZWZk8?oc=5",
+          "date": "2026-12-26T16:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-21db51187fa09e7d52a5",
+      "titre": "Effacement du casier refusé pour agression sexuelle : condamné pour des faits commis entre 18 et 21 ans, demander le retrait du bulletin n° 1",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-26T14:57:00.000Z",
+      "premiereReference": "2026-12-26T14:57:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Effacement du casier refusé pour agression sexuelle : condamné pour des faits commis entre 18 et 21 ans, demander le retrait du bulletin n° 1",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFg3U2N1bGdqOHhWRzBySnBVSENvOXJ0OWZUVC0xcGJuZHNiR2dqT1NmQzdUc0hUWW4zNEd3Rko2WGxVRTRoWXBNVmk0eVEyX2JlSnB3WkV0bDJIWDlvaFA4NEZqQWNyT0JpazhiNVlaQkg2NGVVRm41ekJ5VVNMU0toRnk0Y0FHZTk2TmZMSHZXcVBpdjlQWTl5V2s1eExjUFRqMmFKNnJWemM?oc=5",
+          "date": "2026-12-26T14:57:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-54fc2a1e99cf4a31c5e4",
       "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
@@ -26,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-26T02:20:00.000Z",
       "premiereReference": "2026-12-26T02:20:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
