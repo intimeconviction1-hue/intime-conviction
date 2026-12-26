@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/diagnostic-buffer-metrics.mjs'
+      - 'social-studio/x/diagnostic-buffer-metrics.mjs'
       - '.github/workflows/diagnostic-buffer-metrics.yml'
   workflow_dispatch:
   schedule:
@@ -32,7 +32,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: 6a2e623338b557934593b475
           X_PUBLICATION_STATE: .x-publications.json
-        run: node scripts/diagnostic-buffer-metrics.mjs
+        run: node social-studio/x/diagnostic-buffer-metrics.mjs
       - name: Conserver le diagnostic
         if: always()
         uses: actions/upload-artifact@v4
