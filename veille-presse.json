@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-26T16:37:47.761Z",
+  "releveLe": "2026-12-26T20:24:36.839Z",
   "reference": "2026-12-26",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,7 +17,7 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 1,
   "affaires": [
     {
       "id": "piste-37aa1ee6848bb100baca",
@@ -26,7 +26,7 @@
       "medias": 1,
       "derniereReference": "2026-12-26T16:05:00.000Z",
       "premiereReference": "2026-12-26T16:05:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-26T14:57:00.000Z",
       "premiereReference": "2026-12-26T14:57:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
