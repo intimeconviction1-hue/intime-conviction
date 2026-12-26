@@ -672,6 +672,26 @@
     "4a2e934015de6bd4b9a31f9d2f9cb86eaec198fdbbb6a5842ad04d41ba7f3820": {
       "baseline": true,
       "fingerprint": "aea8c45725fefbc64f1c43b4861576d1b4e44318208c9d4e89caa985c7e64ef3"
+    },
+    "4f2b82fd08f91d1f400160c0cdad9b47512e84c8711cc1176eaf43aa4c7ec6a6": {
+      "baseline": true,
+      "fingerprint": "0f86bf432658a4f4682a956cca0d979a5a87aea892b69ebf32f6bcaf2c46e27d"
+    },
+    "5cb0af0cfad93c49780fa7ba1fcd576f11dfd6ddc8f25eb377cd060c4048cb67": {
+      "baseline": true,
+      "fingerprint": "f4109d24afac527275c28ceb80a8e7199473d3842b317d363bfa036acf7d45aa"
+    },
+    "28a4dfbc19873eab9338ced346fc8afdd832a0ec13189150487afc970cc47fd5": {
+      "baseline": true,
+      "fingerprint": "5c6871d6ba2b83c364e322fa6a1e23a96f4fe21cb061f035f90296c59473d782"
+    },
+    "ceb18eed53ca3af77cfed6efe02fa2e07f9120c158aa5948b9ef143d8990c09d": {
+      "baseline": true,
+      "fingerprint": "a7eb47a5291ae71912df1b2b37ff32cbae06e6d6eb46d2bc0af74c4f85d05e91"
+    },
+    "99ac6fb6caecddfac691ea45cc696bfd50bb6522486a69dae32012147dc012a8": {
+      "baseline": true,
+      "fingerprint": "f5b2031917e4fb604757a04c00218d47563c3968a812b6e7317cfc1bbdfa8bb7"
     }
   },
   "updatesSince": "2026-11-20T00:00:00+01:00"
