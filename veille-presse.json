@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-27T19:06:02.465Z",
-  "reference": "2026-12-27",
+  "releveLe": "2026-12-27T23:13:17.091Z",
+  "reference": "2026-12-28",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -14,11 +14,59 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 19
+      "nombre": 21
     }
   ],
-  "nouveauxArticles": 3,
+  "nouveauxArticles": 4,
   "affaires": [
+    {
+      "id": "piste-4ada63c16eafe2c9a5ac",
+      "titre": "Accusé de séquestration par votre conjoint, un débiteur ou un proche : contester la plainte, éviter la cour d'assises et limiter la peine",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-27T21:52:00.000Z",
+      "premiereReference": "2026-12-27T21:52:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Accusé de séquestration par votre conjoint, un débiteur ou un proche : contester la plainte, éviter la cour d'assises et limiter la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1ZTLXd0SmhfV29qYlk0TUR5Q1dSUElieXZxTzB3MkNKMDBDSkNiMFgzSThENFJFYnVQZEFZODJ2NE9tMTRsMHZDOHB6alVpaWxuOS1fMU5HNWFJSnMzcGduUWRWZ0xsQVJ1djNuRjVNZmJrTlpKWnZsV2M3bU1VaVhCOFRLNUJjZnNiVGJkenhhQ1hFckptS3FQTWNybXgxZlVhNGpWN3kzLWtSMDJMb0dxeURDQTMzUEQzc1V4WWlSemhZ?oc=5",
+          "date": "2026-12-27T21:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-5555f91d6b181721ae50",
+      "titre": "Bousculade à un concert, organisateur mis en cause : contester l'homicide involontaire et limiter la peine",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 1,
+      "derniereReference": "2026-12-27T21:51:00.000Z",
+      "premiereReference": "2026-12-27T03:38:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Bousculade à un concert, organisateur mis en cause : contester l'homicide involontaire et limiter la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODJrcDRHb05fUjZMSloxOXhwWm5HVE9QMXdzcTVJTTVHYzdLa1ZZb3luZm95anl0QnhaMXpIbW9PTE81ZTZVQ3BzOGtEclhvbnpSWTFTMktUdGJXNE55b1Q4RmZEbTZoOV9KUmpnS2I4elMyV19KWlhHWWl0ckJHN3I0NDExTDd5el9jSW1LajhOYi0zdDctLXpwS1BubWlUU3IzUA?oc=5",
+          "date": "2026-12-27T21:51:00.000Z"
+        },
+        {
+          "titre": "Mis en cause après l'overdose d'un ami, d'un proche ou d'un invité : contester l'homicide involontaire et réduire la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlBIUXJSdS1obENBMVlmajR5aGgwX1BYUFhFaWdwME1GOWtQb1FCWnVrMXhsQ1dmMG1KdVdlTGMxdzlhRXZpVS1hNC1KbnlfWHhxQ2o5c0prYmxsa3E1bEZrRTFMOWRnYkNUaDZhSDVOdV9GWTZJd1UzN1ZURW1QcXZ1RXNuSm5qRnBoRHhxdjJYMUM5cDZhc1ZoeEhBNjVQejIxc2szdFFGOWp6SHNUX2dn?oc=5",
+          "date": "2026-12-27T03:38:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-dffbd7929e1172c6a365",
       "titre": "Pays de Châteaubriant. Huit ans après avoir violé sa compagne, il est condamné à deux ans de bracelet électronique",
@@ -26,7 +74,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T13:16:05.000Z",
       "premiereReference": "2026-12-27T13:16:05.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -79,27 +127,6 @@
           "source": "lanouvellerepublique.fr",
           "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjlfSGpGUno5a050a19VODNVM3JsRXlIeHVrdmRvV0lnMFRYeWswY1RVRGNUbVlITzRBcGJHbW9HcElaak9McGVfMW0tRk03QTdXRFBUTThKalpuWUFZT2s2ZUgtQkZZOHBvQ2tBYVNSM0x6ajNwRGJ0LUg0RGt6SnphS29vQTd6R2dDZXd4Mk5qb2hBVTdUdWVfcUVza2JNSktWWXN5eHB1OFY3azBwUEV0SlBtajVRWWpMUXdiR0FkNklELWJMVGpxVzhLTGpWZzdPZlgwZE1WcEJqTFVkSjZ2NFhwU3V2Q0J2ajB5bFQ?oc=5",
           "date": "2026-12-27T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-84a5c507ebffbd132e1a",
-      "titre": "Mis en cause après l'overdose d'un ami, d'un proche ou d'un invité : contester l'homicide involontaire et réduire la peine",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-27T03:38:00.000Z",
-      "premiereReference": "2026-12-27T03:38:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mis en cause après l'overdose d'un ami, d'un proche ou d'un invité : contester l'homicide involontaire et réduire la peine",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlBIUXJSdS1obENBMVlmajR5aGgwX1BYUFhFaWdwME1GOWtQb1FCWnVrMXhsQ1dmMG1KdVdlTGMxdzlhRXZpVS1hNC1KbnlfWHhxQ2o5c0prYmxsa3E1bEZrRTFMOWRnYkNUaDZhSDVOdV9GWTZJd1UzN1ZURW1QcXZ1RXNuSm5qRnBoRHhxdjJYMUM5cDZhc1ZoeEhBNjVQejIxc2szdFFGOWp6SHNUX2dn?oc=5",
-          "date": "2026-12-27T03:38:00.000Z"
         }
       ]
     },
@@ -254,10 +281,10 @@
       "id": "piste-447b0a2f451d195a1fbe",
       "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 2,
+      "medias": 4,
       "derniereReference": "2026-12-25T16:34:29.000Z",
-      "premiereReference": "2026-12-25T16:24:55.000Z",
-      "nouvellesReferences": 0,
+      "premiereReference": "2026-12-25T16:13:55.000Z",
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -271,48 +298,21 @@
         },
         {
           "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
+          "source": "Yahoo Actualités",
+          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjB4dzlWNWRIYU9GUFQ2dWZQSEVjQm9sekJHUDR2U0ExRkk2OTFwQ1c2Q2ItUk1PVk9ZaVQ1LXE0ZkRvRFpTR3pCSmNXRjZnUGZfaWQ1VHRHbFdROGxLQWptV0N1ejlOLWdORFp1WHpqa1d5QTZWUWVXVVJSV0F6LVBoNA?oc=5",
+          "date": "2026-12-25T16:24:55.000Z"
+        },
+        {
+          "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
           "source": "BFM",
           "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkcxZmNrcFFIOWxXa1lod0NuYXkwQjMxa3FzZURYYS1MR1JqRDQySHRMSXMwWnRzalZpVXhpODVoZGF5RVlpVHBoNVozT05yT1ozT1prTHNiMzZRODB4UEhNdnR1S2RSM3lKczdKLVB5MzZxLVNUdmZhNTZmRkcwOV9NOTVwSjRnMnJydVUtcGdrdHY3Y0dHYnRkSXk0Ym9fQ2JsaXhERlNacDc1aEhVVVlSaHlmMmg5UWNtU3ZmRUkzMFRqZVl5ZTQ1dkE1M2swc2k2TWJlLWhfMFlX?oc=5",
           "date": "2026-12-25T16:24:55.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-72b849f8ac074f959ae3",
-      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 3,
-      "derniereReference": "2026-12-25T16:13:55.000Z",
-      "premiereReference": "2026-12-24T11:40:03.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
+        },
         {
           "titre": "Recherché depuis deux ans par la justice, un ancien médecin du Finistère interpellé à Lille",
           "source": "Alouette",
           "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzNUeGI2djJWMl9CM1FzRG0xYm91WUluWVlLbDRiNjE2R013anVYMnVicF9qRkhHcEdOU1FNLURoTFE0eFp3X2U4RUVmaVBMT3lKclhPdl96cTNVQkVjZkRDV0NLT1E2SlBJazM3SXV3U0F1aHJNTlI2OUxXdVQ2MHFtbjMzWTZ6cHZlcDl6QXhoaGhwbUs1TWpLWVBvWnpOMUtXV1JrRExHRTljLXRSd2hqQS0?oc=5",
           "date": "2026-12-25T16:13:55.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
-          "date": "2026-12-24T12:40:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
-          "date": "2026-12-24T12:00:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
-          "date": "2026-12-24T11:40:03.000Z"
         }
       ]
     },
@@ -418,6 +418,39 @@
           "source": "ici.fr",
           "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZyUWhYNDlxNWotT0xINlVQOGhzTy1pWUNnM01NZzBNcDlnNVB6UU9vR0hTaEtmemh2Z2R1dWlRRVc1NmNYT2RFNnUxdHpWUGtYTEhTQlBJcjRiR21uMDVqLXktMllxR0J4RkpsT3p3VHJlOFJNV0JSY3ZnSkxzZUNzWTFEQUxnNkRMdDlGZXM2czhUazNqM3l5aEozMjRtYnhZZ2pOSEVwNU8yeTJ5VE1rcDZyOVRoLW5mVjN1MTRwN0g1RmpPLUJsZ1RSY1JxNzZVa2ZCZ2d5dFZjemdobnVkZndrWjVmaWhVMGxn?oc=5",
           "date": "2026-12-24T17:08:47.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-72b849f8ac074f959ae3",
+      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-24T12:40:00.000Z",
+      "premiereReference": "2026-12-24T11:40:03.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
+          "date": "2026-12-24T12:40:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
+          "date": "2026-12-24T12:00:00.000Z"
+        },
+        {
+          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
+          "date": "2026-12-24T11:40:03.000Z"
         }
       ]
     },
@@ -1007,9 +1040,9 @@
       "id": "piste-a1c795c6d8ee25442c7b",
       "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
       "rapprochement": "titre exact",
-      "medias": 3,
+      "medias": 2,
       "derniereReference": "2026-12-22T12:00:00.000Z",
-      "premiereReference": "2026-12-21T12:00:00.000Z",
+      "premiereReference": "2026-12-22T07:36:08.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -1027,12 +1060,6 @@
           "source": "Notre Temps",
           "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VKdmt3LVdTeUMtX2oyaEFGNkExYlNGc1BDX2xSemJfMU1xNXJoS2lyaWp1MzVtQzRKbUJfTFZFTWFROS1KUENOay1NMmtCYnBTTjZSRUF0NXhRYmtrNVBEaE82dDhsRWpyd2xKUWhBc3FBTGFPYkxNTGlHR1Z5eE95Vk1MV2JUbkpzMmdpNzdXQ19ybUpROElOVkg5YnFGOE1xOGpoeXNYVzk1UTRkQ05iSQ?oc=5",
           "date": "2026-12-22T07:36:08.000Z"
-        },
-        {
-          "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
-          "source": "Lepetitjournal.com",
-          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGw0NTZCY0Y3bVhha0d0N3ZlRjdlbExVNThFRjg3aG9WWTZBWlhDWVNwdTloZ25SdXo0dzBRTjhUWGpLeTRZX1Q4NEtIa1NMZ2ttWTFldWphNlBrekFlVXhMbjNhbTR6MzRxZGs0V2I0SkRxcDU4VEFYTHhxVkZ5MGM3eGRuaGdBNjJQek14bjdvTmxEMVpjTVB2OTdiY1A5UnlieWhKWEFyeG5HTGpiSThxcGdzV0RUMjZTOGRaUQ?oc=5",
-          "date": "2026-12-21T12:00:00.000Z"
         }
       ]
     },
@@ -1138,153 +1165,6 @@
           "source": "L'Avenir",
           "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNjUwQlAzRVE1MHlRQW5FMjB0d0wwYTVNcU5QZkJKQU9WTkxaMTRXcWFzclY5WUJhLWZ0U210QXhmRENJUFFvdC11YjF4MXVzWTdGRXh1QXZqdDVqak5SWkxVQlBJNXZtTl8tOHRxcXZsMVk0b3JRWm13MTVQNUtiMV9hREpaWjA5a1pKZFB0dVRuNHpNOWtvcDdzY0F5U0dOdlhhUmFmN01pMDFoc2hvT21KZ3k5MXBXLXNjNEY2ZkEySV9pLWlOTnJhUEJ5dG84TEFrU09KZ1ZIemx4VVN4blBOZExHSkhydmZnajlFMUhfQm4zaWg0Qk40UmZvQjlTSzc4?oc=5",
           "date": "2026-12-22T06:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-aed6d9232497f1d85f25",
-      "titre": "Patrick Bruel : l'un de ses proches amis condamné à 7 ans de prison pour viol",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T23:30:00.000Z",
-      "premiereReference": "2026-12-21T23:30:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Patrick Bruel : l'un de ses proches amis condamné à 7 ans de prison pour viol",
-          "source": "Yahoo Actualités",
-          "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92MkNQYUkyMUtsdEZ0cS03OThpRWtkTms1cElPYUI4cWVpaXVNZFd4cTBCbmloM3V6QWY3TGZyd3RYY2dtVGpfc0pqZkRtOUFZZWFudXJidHpibGxiVnZVN1dRUWZCQndFRFhNQ2FXR2FwN0J5VDdLSmxMYw?oc=5",
-          "date": "2026-12-21T23:30:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-22d38262ccb8fad00ade",
-      "titre": "Condamné à 26 ans de réclusion pour le meurtre de Malik à La Croix-en-Touraine, l’accusé fait appel",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T20:00:27.000Z",
-      "premiereReference": "2026-12-21T20:00:27.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Condamné à 26 ans de réclusion pour le meurtre de Malik à La Croix-en-Touraine, l’accusé fait appel",
-          "source": "lanouvellerepublique.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM3dKUkJkNW9JczRLWmVKdk15WDFqcW1kSEhxZDVmVGhhTmY4cl9wYV9sMVZiUWFIRk90MXR5YkJwa18zVXVJVURUN1F6ZEF5VERGQlN1SVM5dUZkeHpBSkQxNzA5ZHlrY0RMbERmMDVTR2EtelBlNEJkSnhFLXMtYnNyeGNwVzFVZjE0czNEMFpXNk5aQU5hcUxiLTZYaXcwMXN4X3BVekk2c1ZNdHFzdXdocGRkd0hQNzAyZG1MMFNQVUZyamRfZk5rMm9wNmF3SU91b1RiOUh3RkdWYThXYzFwZUlzZw?oc=5",
-          "date": "2026-12-21T20:00:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-922259323424dfa34ff2",
-      "titre": "Meurtre d’Hadjira à Franconville : son mari condamné à 23 ans de réclusion… « Pour les victimes, ça ne sera jamais suffisant",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T19:48:00.000Z",
-      "premiereReference": "2026-12-21T19:48:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre d’Hadjira à Franconville : son mari condamné à 23 ans de réclusion… « Pour les victimes, ça ne sera jamais suffisant",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNNjRQby1VZkNJaVVmNW11ZGp2VXdGRU5ZR2J4QVEyRVllakZDLUtMZW9SV0NIYWpmWnFtZ3FJRXlNRDZiUTVtZnpHOHRFaHlFWlNONnBnYTRHMFZObTVsNm00RkVsVmNmWGFCS2RVMDJYUUNKUFFFbkhWblluZTFtR0pPQU1NaDJhZ2FoUTJ5aU5BQ2V3eGNnZ0VoazJYNWVnME84aXdySGdPN2U4MmtuSWlMSktnT0lGNkEtd3Z6NEpvQ1gyRllKUmlheldLRlIza19uSHl6Q0J6UEFCVmhzOTVrWkZ3czN4b0JNSFFKS0luNThidFhqRWlxd3JMS3dvblpyLXUxbTcwVmxqSlVWOGktc3ZsOTBtaFFqeWZtVHBMbk5mbkE?oc=5",
-          "date": "2026-12-21T19:48:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-1c24d42240a9ec40457b",
-      "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T17:40:45.000Z",
-      "premiereReference": "2026-12-21T17:40:45.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Le patron du château de Bertichères et ami de Patrick Bruel condamné à 7 ans de prison pour viol",
-          "source": "Courrier picard",
-          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUl3S2dZSjl4bHMwN0FtVjkzTmpxUUdPeXFhOWtSSTBrcm5raHh2U190QlhWWWRwdUVlMnpadzktODFDNFRyNnQ1QmI4NFYyeDkwVTVCSkFrdUFFRHMyNGZlQzgyLV8zVnVoMk5BdWQxOTNkRFNOaFhfR3NXSGkycmVmR1RuQUM5NEh4ZkRVWnJnU1NFT1VHY1hXcEdBUWtyNDkzUkJtSjJqZFJjUTM1QnF2UzNRaHhQNlFTeTRPRk94SGhxY3I0dDhYTnlwd0lMWHQ4VjNB?oc=5",
-          "date": "2026-12-21T17:40:45.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-4c65087206a3ffd1f385",
-      "titre": "« Les six jurés seront tirés au sort parmi le public » : un procès d’assises théâtralisé va se tenir à Quimper",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T15:11:43.000Z",
-      "premiereReference": "2026-12-21T15:11:43.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« Les six jurés seront tirés au sort parmi le public » : un procès d’assises théâtralisé va se tenir à Quimper",
-          "source": "Le Télégramme",
-          "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUkdRSk04aDl4THJPYVZFSWtPTVIzdjJRQUxuSnNjRDc1R0NJQXE3d29tbnJMcktOY1lSTWQ1YTBtYzJaNzZlWXlOWGVTa2Zfd3BRcmt3dXdVMkRsdkpyTEZmZENBTDdvLXZ1azhvS2xBMXdFay1nTzd0dU9aM0tES1ZyRHk0RDg3bnYzWWlLSUEzcW5BeGtreUFJNVo0ZHJqMHY2SmJDVTh3MTlIaHFSc1V0UmwteUZHU0RITDdUUTFyOHZYNGN5WlNudk1aXzREZHphSkxNYjdMLWtDYWcyZGFNdUNDZTBBclJwcUltOXBZOUdxdUlDaU15dw?oc=5",
-          "date": "2026-12-21T15:11:43.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2e96b0700ea5f96153c0",
-      "titre": "Meurtre de Basseau : les trois hommes condamnés font appel",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T14:02:37.000Z",
-      "premiereReference": "2026-12-21T14:02:37.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre de Basseau : les trois hommes condamnés font appel",
-          "source": "Charente Libre",
-          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3J0SHItb3JPb05rc1FHQl9jREh1eEZNLUduVEJxdnZYS1FoUUVwdTM4VW52VjduUkNHc0NJRWFESHdMZjhqZEJOVkJqeDA5WklvVmJvNGpSWmdrN0UyLS10YlZibG1FWmcyMy1GbEdLeWdhckdpM3otN2pNcW9YbVk2U0pjS2NUYXByUEE1OTE3NXhCSzJNbUg0ZWdVd0RxZHNwLXVrWV9PZw?oc=5",
-          "date": "2026-12-21T14:02:37.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-b44edc4c9fbb1c390b0b",
-      "titre": "Viol d'une octogénaire dans le Tarn : identifié treize ans plus tard grâce à son ADN, Peter L. va être jugé devant la cour d'assises des mineurs",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-21T12:00:00.000Z",
-      "premiereReference": "2026-12-21T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Viol d'une octogénaire dans le Tarn : identifié treize ans plus tard grâce à son ADN, Peter L. va être jugé devant la cour d'assises des mineurs",
-          "source": "ladepeche.fr",
-          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdk9ENDhTN0lvazd2NHNiWWlpZkRBc1JsSTNMRFFlTlJLY0swVTVCM1UzSHJrVEYtZnhJVG9oRmZYRUJLd0JBNnkxTmZ5UUJDbGRfWTdLMU51eGhhUEdZMjg2U19kd2JYMXV1WTlVUVZXam5ISlpkR3VSUDl5TGd2ZDFkdVlZT0tzYWtaTGFUWHVRcnhqZnAwNm9JbUZtLXZ4aUQzbE50eERlMXBkRk1NODZYOHZtT1c0aHBqam9HSWlvTXVSc3hDN2JGeS1qQ25jZ0FFYURoaTVwVVFtMmJnVndBOXRfbnZ6dXRsc2NXbXVncUJwUG5vYlVPTWxSSjduSjZydlJpcTBGXzRxV1d5WFBkaDczQQ?oc=5",
-          "date": "2026-12-21T12:00:00.000Z"
         }
       ]
     }
