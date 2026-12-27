@@ -51,7 +51,7 @@ jobs:
       - name: Programmer les messages validés
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          LINKEDIN_CHANNEL_ID: A_RENSEIGNER
+          LINKEDIN_CHANNEL_ID: 6b313cf1ff36e1dda2fe164b
           IC_ARTICLES: articles-prives/articles
           LINKEDIN_STATE: .linkedin-publications.json
           LINKEDIN_MAX_PER_RUN: '5'
