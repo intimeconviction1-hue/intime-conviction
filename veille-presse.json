@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-27T13:54:50.105Z",
+  "releveLe": "2026-12-27T19:06:02.465Z",
   "reference": "2026-12-27",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,11 +14,32 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 24
+      "nombre": 19
     }
   ],
   "nouveauxArticles": 3,
   "affaires": [
+    {
+      "id": "piste-dffbd7929e1172c6a365",
+      "titre": "Pays de Châteaubriant. Huit ans après avoir violé sa compagne, il est condamné à deux ans de bracelet électronique",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-27T13:16:05.000Z",
+      "premiereReference": "2026-12-27T13:16:05.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Pays de Châteaubriant. Huit ans après avoir violé sa compagne, il est condamné à deux ans de bracelet électronique",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWksxRlNGeVh5Uk1yaDBicmxGVTY1M1JlRFZod295elBCM0RPb25wQ2FkWFFhc0tNenlvbjk0dWhGSFh1ZUN5UUpFOXBMN1JSRE4xMDJ0aVNuR1hodVVtaW9HYmtWeTljTHJpaHY2NmhYeDVwZlJjVFRfblhEODM2QXVBMnZSanExaTBfQWVoTTMtQzNpYmRHWFpmU0hYd2lUWUhFVkhmRXhqN0NOaWZmU2pBMjZ2TUhNdkduN2syX0h6dGprdWQxVTd3Z2loeVdJTGxfT1hhOFlGLTktSWZ4YTdYaDBaenkzSjZ5Qmw4X3pUZXJ0Q1J5eTFNVFFjcFdQZDNUOVUwY1JuTXhDendxLUNpYlpHOER5bFhsbUh3?oc=5",
+          "date": "2026-12-27T13:16:05.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-14801ce3935de8af63b3",
       "titre": "Cour d’appel, cours d’assises… Nos dernières perles judiciaires de l’année 2026",
@@ -110,7 +131,7 @@
       "medias": 1,
       "derniereReference": "2026-12-26T22:12:00.000Z",
       "premiereReference": "2026-12-26T22:12:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
