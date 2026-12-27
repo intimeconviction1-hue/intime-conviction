@@ -28,14 +28,19 @@ const schema = {
       <p class="sur-titre">La sélection de la rédaction</p>
       <h2 id="selection-video">Poursuivre le regard</h2>
       <ul class="videos">
-        {VIDEOS.slice(1).map((v,i) => <li id={'video-'+v.videoId}>
+        {VIDEOS.slice(1).map(v => <li id={'video-'+v.videoId}>
           <article>
-            <div class="numero" aria-hidden="true"><span>▶</span>{String(i+2).padStart(2,'0')}</div>
-            <div>
+            <div class="vignette" data-lecteur>
+              <button type="button" class="lancer" data-lancer-video={v.videoId} data-titre={v.titre} aria-label={'Lire la vidéo : '+v.titre}>
+                <img src={'/culture/miniatures/'+v.videoId+'.webp'} alt="" width="800" height="450" loading="lazy" decoding="async" />
+                <span class="lecture" aria-hidden="true">▶</span>
+              </button>
+            </div>
+            <div class="details">
               <p class="nature">{v.type}</p>
               <h3>{v.titre}</h3>
               <p>{v.presentation}</p>
-              <p class="source">Source : {v.source}</p>
+              <p class="source">Source : {v.source} · Miniature YouTube</p>
               <a class="voir" href={`https://www.youtube.com/watch?v=${v.videoId}`} target="_blank" rel="noopener noreferrer">Voir sur YouTube <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
             </div>
           </article>
@@ -74,17 +79,23 @@ const schema = {
 .video-intro>p:last-child{max-width:64ch;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.5;color:var(--encre-2);margin:0}
 .autres{margin-top:3rem}
 .autres h2{font-size:clamp(2rem,4vw,3.4rem);margin:.35rem 0 1.5rem}
-.videos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
-.videos li{border-top:1px solid var(--filet);padding:1.3rem 0}
-.videos article{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem}
-.numero{font:800 .9rem/1 var(--sans);color:var(--encre-2);display:flex;flex-direction:column;gap:.6rem}
-.numero span{display:grid;place-items:center;width:2.4rem;height:2.4rem;background:#222;color:#ffe100}
+.videos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.videos li{min-width:0;border:1px solid var(--filet);background:var(--papier)}
+.videos article{height:100%;display:flex;flex-direction:column}
+.vignette{position:relative;aspect-ratio:16/9;background:#202222;overflow:hidden}
+.lancer{display:block;width:100%;height:100%;border:0;padding:0;position:relative;background:#202222;cursor:pointer}
+.lancer img{display:block;width:100%;height:100%;object-fit:contain}
+.lecture{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;background:#ffe100;color:#171818;font:800 1rem/1 var(--sans);padding-left:.15rem;box-shadow:0 2px 12px #0006}
+.lancer:hover .lecture,.lancer:focus-visible .lecture{background:#fff}
+.vignette :global(iframe){position:absolute;inset:0;width:100%;height:100%;border:0}
+.details{padding:1.2rem;display:flex;flex-direction:column;align-items:start;flex:1}
 .nature{margin:0;color:var(--encre-2)}
 .videos h3{font-size:clamp(1.45rem,2.4vw,2rem);margin:.45rem 0}
 .videos article p:not(.nature){font-size:1rem;line-height:1.55;margin:.4rem 0;color:var(--encre-2)}
 .videos article .source,.note{font:500 .8rem/1.6 var(--sans)}
-.voir{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font:700 .8rem/1.4 var(--sans);text-decoration:underline;text-underline-offset:3px}
+.voir{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;margin-top:auto;font:700 .8rem/1.4 var(--sans);text-decoration:underline;text-underline-offset:3px}
 .note{color:var(--encre-2);margin-top:2rem}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:700px){.video-dossier{padding:1.2rem 0 3rem}.videos{grid-template-columns:1fr}.fil{margin-bottom:1.3rem}}
+@media(max-width:950px){.videos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.video-dossier{padding:1.2rem 0 3rem}.videos{grid-template-columns:1fr}.fil{margin-bottom:1.3rem}}
 </style>
