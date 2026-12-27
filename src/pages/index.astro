@@ -119,8 +119,8 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
           </div>
           <div class="une-editoriale-grille">
             <div class="une-reportages">
-              {articlesUne.map(({data, photo, repere, titre}, i) => (
-                <article class="article-redaction-une" id={`article-une-${i}`}>
+              {articlesUne.slice(0, 1).map(({data, photo, repere, titre}, i) => (
+                <article class="article-redaction-une article-principal" id={`article-une-${i}`}>
                   <div class="une-couverture">
                     <img src={photo.image.src} srcset={imagesResponsivesUne[i]} sizes={i === 0 ? "(max-width: 768px) 100vw, 62vw" : "(max-width: 480px) 100vw, (max-width: 768px) 50vw, 38vw"} width={photo.image.width} height={photo.image.height}
                       alt={photo.lieu} loading={i === 0 ? 'eager' : 'lazy'} decoding="async"
@@ -138,6 +138,27 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
                   </div>
                 </article>
               ))}
+              <div class="une-secondaires">
+              {articlesUne.slice(1).map(({data, photo, repere, titre}, i) => (
+                <article class="article-redaction-une article-secondaire" id={`article-une-${i + 1}`}>
+                  <div class="une-couverture">
+                    <img src={photo.image.src} srcset={imagesResponsivesUne[i + 1]} sizes="(max-width: 768px) 36vw, 15vw" width={photo.image.width} height={photo.image.height}
+                      alt={photo.lieu} loading="lazy" decoding="async"
+                      />
+                    <div class="une-edito">
+                      <span class="une-rubrique">{rubrique(data.rubrique).libelle}</span>
+                      {repere && <p class="repere-proces">{repere}</p>}
+                      <h3><a href={data.chemin}>{titre}</a></h3>
+                      {data.extrait && <p class="une-chapeau">{data.extrait}</p>}
+                    </div>
+                  </div>
+                  <div class="une-credit">
+                    <span>{dateEditoriale(data) > data.date && 'Mis à jour le '}<time datetime={dateEditoriale(data).toISOString()}>{dateLongue(dateEditoriale(data))}</time></span>
+                    <details><summary>Crédits photo</summary><span>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence) && <>{lieuSansRedite(photo.lieu, photo.auteur, photo.licence)} · </>}<a href={photo.source}>{photo.auteur}</a> · <a href={photo.lienLicence}>{photo.licence}</a></span></details>
+                  </div>
+                </article>
+              ))}
+              </div>
             </div>
 
           </div>
@@ -295,18 +316,18 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
   .une-credit details span { display: block; margin-top: .35rem; }
   .une-credit details a { text-decoration: underline; }
   .une-reportages{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(1rem,2.5vw,2rem);align-items:start}
-  .une-reportages article:first-child{grid-row:span 2}
+  .une-reportages .article-principal{grid-row:span 2}
   .une-reportages .une-couverture{display:block;min-height:0;background:none;color:var(--encre-journal)}
   .une-reportages .une-couverture::after{display:none}
   .une-reportages .une-couverture img{position:static;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
   .une-reportages .une-edito{position:static;padding:.8rem 0 0}
   .une-reportages .une-edito h3{font-size:clamp(1.35rem,2vw,2rem);color:var(--encre-journal)}
-  .une-reportages article:first-child h3{font-size:clamp(1.8rem,3vw,3.35rem)}
+  .une-reportages .article-principal h3{font-size:clamp(1.8rem,3vw,3.35rem)}
   .une-reportages .une-edito a{color:inherit}
   .une-reportages .une-rubrique{background:var(--rouge-journal);color:#fff}
   .une-reportages .une-chapeau{color:var(--encre-2)}
-  .une-reportages article:not(:first-child) .une-chapeau{display:none}
-  @media(max-width:48rem){.une-reportages{grid-template-columns:repeat(2,minmax(0,1fr))}.une-reportages article:first-child{grid-column:1/-1}}
+  .une-reportages .article-secondaire .une-chapeau{display:none}
+  @media(max-width:48rem){.une-reportages{grid-template-columns:repeat(2,minmax(0,1fr))}.une-reportages .article-principal{grid-column:1/-1}}
   @media(max-width:30rem){.une-reportages{grid-template-columns:1fr}}
 
 
@@ -379,19 +400,19 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .une-entete { margin-bottom: .65rem; }
     .une-entete h2 { font-size: 2.4rem; }
     .une-reportages { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; }
-    .une-reportages article:first-child { grid-column: auto; grid-row: auto; }
-    .une-reportages article:first-child .une-couverture { position: relative; display: flex; align-items: flex-end; min-height: 22rem; background: #19171a; color: #fff; border-radius: 6px; }
-    .une-reportages article:first-child .une-couverture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-    .une-reportages article:first-child .une-couverture::after { display: block; background: linear-gradient(0deg,#19171a 0%,#19171af0 20%,#19171a70 65%,#19171a10 100%); }
-    .une-reportages article:first-child .une-edito { padding: 1rem; }
-    .une-reportages article:first-child .une-edito h3 { font-size: clamp(1.7rem,7vw,2.4rem); line-height: 1.06; color: #fff; overflow-wrap: anywhere; }
-    .une-reportages article:first-child .une-chapeau { color: #f4efe7; font-size: .9rem; }
+    .une-reportages .article-principal { grid-column: auto; grid-row: auto; }
+    .une-reportages .article-principal .une-couverture { position: relative; display: flex; align-items: flex-end; min-height: 22rem; background: #19171a; color: #fff; border-radius: 6px; }
+    .une-reportages .article-principal .une-couverture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+    .une-reportages .article-principal .une-couverture::after { display: block; background: linear-gradient(0deg,#19171a 0%,#19171af0 20%,#19171a70 65%,#19171a10 100%); }
+    .une-reportages .article-principal .une-edito { padding: 1rem; }
+    .une-reportages .article-principal .une-edito h3 { font-size: clamp(1.7rem,7vw,2.4rem); line-height: 1.06; color: #fff; overflow-wrap: anywhere; }
+    .une-reportages .article-principal .une-chapeau { color: #f4efe7; font-size: .9rem; }
     .une-reportages .une-rubrique { background: var(--rouge-journal); color: #fff; }
-    .une-reportages article:not(:first-child) .une-couverture { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: .75rem; align-items: start; }
-    .une-reportages article:not(:first-child) .une-couverture img { aspect-ratio: 4/5; border-radius: 4px; }
-    .une-reportages article:not(:first-child) .une-edito { padding: 0; }
-    .une-reportages article:not(:first-child) .une-edito h3 { font-size: clamp(1.15rem,4.7vw,1.55rem); overflow-wrap: anywhere; }
-    .une-reportages article:not(:first-child) .une-rubrique { font-size: .75rem; padding: .3rem .4rem; }
+    .une-reportages .article-secondaire .une-couverture { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: .75rem; align-items: start; }
+    .une-reportages .article-secondaire .une-couverture img { aspect-ratio: 4/5; border-radius: 4px; }
+    .une-reportages .article-secondaire .une-edito { padding: 0; }
+    .une-reportages .article-secondaire .une-edito h3 { font-size: clamp(1.15rem,4.7vw,1.55rem); overflow-wrap: anywhere; }
+    .une-reportages .article-secondaire .une-rubrique { font-size: .75rem; padding: .3rem .4rem; }
     .une-credit { flex-wrap: wrap; font-size: .75rem; }
     .une-credit summary { min-height: 32px; display: flex; align-items: center; justify-content: flex-end; }
   }
@@ -400,18 +421,18 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .ouverture-interieur,.journal-corps{width:100%;min-width:0;padding-inline:clamp(12px,4vw,22px)}
     .une-editoriale,.une-editoriale-grille,.une-reportages,.article-redaction-une{min-width:0;max-width:100%}
     .une-entete h2{font-size:clamp(2rem,8vw,2.5rem);letter-spacing:-.05em}
-    .une-reportages article:first-child .une-couverture{min-height:22rem;border-radius:8px}
-    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518e8 28%,#18151866 58%,transparent 86%)}
-    .une-reportages article:first-child .une-edito{padding:clamp(12px,4vw,20px)}
-    .une-reportages article:first-child .une-edito h3{font-size:clamp(1.55rem,6.6vw,2.2rem)}
-    .une-reportages article:first-child .une-chapeau{font-size:.87rem;line-height:1.5}
+    .une-reportages .article-principal .une-couverture{min-height:22rem;border-radius:8px}
+    .une-reportages .article-principal .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518e8 28%,#18151866 58%,transparent 86%)}
+    .une-reportages .article-principal .une-edito{padding:clamp(12px,4vw,20px)}
+    .une-reportages .article-principal .une-edito h3{font-size:clamp(1.55rem,6.6vw,2.2rem)}
+    .une-reportages .article-principal .une-chapeau{font-size:.87rem;line-height:1.5}
   }
   /* M03 : préserver la photographie au-dessus de la zone de lecture. */
   @media(max-width:40rem){
     .ouverture-interieur{padding-top:.6rem}
     .une-entete{margin-bottom:.55rem}
-    .une-reportages article:first-child .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518eb 30%,#18151880 49%,transparent 73%)}
-    .une-reportages article:first-child .une-edito{background:linear-gradient(0deg,#18151865,transparent);padding:clamp(12px,4vw,20px)}
+    .une-reportages .article-principal .une-couverture::after{background:linear-gradient(0deg,#181518 0%,#181518eb 30%,#18151880 49%,transparent 73%)}
+    .une-reportages .article-principal .une-edito{background:linear-gradient(0deg,#18151865,transparent);padding:clamp(12px,4vw,20px)}
   }
 
   /* Une au format journal : titre fort sur la photo réelle, deux dépêches en regard. */
@@ -419,30 +440,30 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
   .une-entete { border-bottom:2px solid #801d32; margin-bottom:.8rem; }
   .une-entete h2 { font:750 clamp(1.7rem,3vw,2.6rem)/1.1 var(--serif); color:#801d32; letter-spacing:-.025em; text-transform:uppercase; }
   .une-reportages .une-rubrique { background:#801d32; }
-  .une-reportages article:first-child .une-couverture { position:relative; isolation:isolate; display:flex; align-items:flex-end; background:#211a18; color:#fff; border-radius:0; }
-  .une-reportages article:first-child .une-couverture img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
-  .une-reportages article:first-child .une-couverture::after { display:block; background:linear-gradient(0deg,#211a18 0%,#211a18f0 22%,#211a18ad 45%,#211a1820 82%); }
-  .une-reportages article:first-child .une-edito { padding:clamp(1rem,3vw,2.6rem); }
-  .une-reportages article:first-child .une-edito h3 { color:#fffaf1; font-weight:720; text-shadow:0 1px 5px #211a18; overflow-wrap:anywhere; }
-  .une-reportages article:first-child .une-chapeau { color:#fffaf1; }
-  .une-reportages article:first-child .une-edito a { color:inherit; }
-  .une-reportages article:first-child .une-edito a:focus-visible { outline-color:#fff; }
-  .une-reportages article:not(:first-child) { border-bottom:1px solid var(--filet-journal); }
-  .une-reportages article:not(:first-child) h3 { font-weight:700; }
+  .une-reportages .article-principal .une-couverture { position:relative; isolation:isolate; display:flex; align-items:flex-end; background:#211a18; color:#fff; border-radius:0; }
+  .une-reportages .article-principal .une-couverture img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
+  .une-reportages .article-principal .une-couverture::after { display:block; background:linear-gradient(0deg,#211a18 0%,#211a18f0 22%,#211a18ad 45%,#211a1820 82%); }
+  .une-reportages .article-principal .une-edito { padding:clamp(1rem,3vw,2.6rem); }
+  .une-reportages .article-principal .une-edito h3 { color:#fffaf1; font-weight:720; text-shadow:0 1px 5px #211a18; overflow-wrap:anywhere; }
+  .une-reportages .article-principal .une-chapeau { color:#fffaf1; }
+  .une-reportages .article-principal .une-edito a { color:inherit; }
+  .une-reportages .article-principal .une-edito a:focus-visible { outline-color:#fff; }
+  .une-reportages .article-secondaire { border-bottom:1px solid var(--filet-journal); }
+  .une-reportages .article-secondaire h3 { font-weight:700; }
   .journal-corps > section,.journal-corps > .outils-accueil,.fil-du-journal { margin-block:clamp(1.4rem,3.5vw,3rem); }
   .journal-corps h2 { color:var(--encre-journal); font-weight:720; }
   .guide-assises h2 { color:#fff; }
   .rubrique-carte { border-top:2px solid #801d32; }
   .rubrique-carte h3 { color:var(--rouge-journal); }
   @media(min-width:40.01rem) {
-    .une-reportages article:first-child .une-couverture { min-height:clamp(25rem,43vw,40rem); }
-    .une-reportages article:first-child .une-edito h3 { font-size:clamp(2rem,4vw,4.2rem); line-height:1.04; letter-spacing:-.04em; }
-    .une-reportages article:first-child .une-couverture::after { background:linear-gradient(0deg,#211a18 0%,#211a18e8 27%,#211a18a6 52%,transparent 88%); }
+    .une-reportages .article-principal .une-couverture { min-height:clamp(25rem,43vw,40rem); }
+    .une-reportages .article-principal .une-edito h3 { font-size:clamp(2rem,4vw,4.2rem); line-height:1.04; letter-spacing:-.04em; }
+    .une-reportages .article-principal .une-couverture::after { background:linear-gradient(0deg,#211a18 0%,#211a18e8 27%,#211a18a6 52%,transparent 88%); }
   }
   @media(max-width:40rem) {
-    .une-reportages article:first-child .une-couverture { min-height:22rem; }
-    .une-reportages article:first-child .une-edito { padding:clamp(12px,4vw,20px); }
-    .une-reportages article:not(:first-child) .une-couverture img { border-radius:0; }
+    .une-reportages .article-principal .une-couverture { min-height:22rem; }
+    .une-reportages .article-principal .une-edito { padding:clamp(12px,4vw,20px); }
+    .une-reportages .article-secondaire .une-couverture img { border-radius:0; }
   }
 
 
@@ -457,29 +478,29 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .une-entete::after { content:""; flex:1; height:1px; background:#b9a58f; margin-bottom:3px; }
     .une-reportages { gap:0; }
     .article-redaction-une:not([hidden]) + .article-redaction-une:not([hidden]) { margin-top:0; }
-    .une-reportages article:first-child { border-bottom:3px double #b8a590; padding-bottom:4px; }
-    .une-reportages article:first-child .une-couverture {
+    .une-reportages .article-principal { border-bottom:3px double #b8a590; padding-bottom:4px; }
+    .une-reportages .article-principal .une-couverture {
       min-height:clamp(24rem,110vw,32rem); border:1px solid #33251e; overflow:hidden;
       background:#211a18; box-shadow:0 4px 12px #3620141c;
     }
-    .une-reportages article:first-child .une-couverture img { object-position:center 38%; }
-    .une-reportages article:first-child .une-couverture::after {
+    .une-reportages .article-principal .une-couverture img { object-position:center 38%; }
+    .une-reportages .article-principal .une-couverture::after {
       background:linear-gradient(0deg,#211a18 0%,#211a18f8 28%,#211a18ce 48%,#211a1840 73%,transparent 100%);
     }
-    .une-reportages article:first-child .une-edito {
+    .une-reportages .article-principal .une-edito {
       padding:clamp(14px,4.6vw,24px); padding-top:clamp(7rem,34vw,12rem);
       background:none;
     }
-    .une-reportages article:first-child .une-rubrique {
+    .une-reportages .article-principal .une-rubrique {
       font:750 .66rem/1.3 var(--sans); letter-spacing:.055em;
       padding:.35rem .5rem; border-inline-start:3px solid #e6b9a2;
     }
-    .une-reportages article:first-child .une-edito h3 {
+    .une-reportages .article-principal .une-edito h3 {
       font:760 clamp(1.9rem,8.35vw,3.45rem)/.99 var(--serif);
       margin:.65rem 0 .45rem; letter-spacing:-.055em; color:#fffaf0;
       text-wrap:pretty; overflow-wrap:break-word;
     }
-    .une-reportages article:first-child .une-chapeau {
+    .une-reportages .article-principal .une-chapeau {
       border-top:1px solid #e8c9a776; padding-top:.7rem; margin:.85rem 0 0;
       font:470 clamp(.88rem,3.75vw,1.05rem)/1.48 var(--sans); color:#fff8ed;
     }
@@ -487,14 +508,14 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .une-credit details { max-width:100%; }
     .une-credit details[open] { flex-basis:100%; text-align:left; }
     .une-credit summary { min-height:44px; color:#74152b; }
-    .une-reportages article:not(:first-child) { padding:13px 0 2px; border-bottom:1px solid #cdbfae; }
-    .une-reportages article:not(:first-child) .une-couverture { gap:12px; grid-template-columns:minmax(0,34%) minmax(0,1fr); }
-    .une-reportages article:not(:first-child) .une-couverture img { border:1px solid #c8b7a4; }
-    .une-reportages article:not(:first-child) .une-rubrique {
+    .une-reportages .article-secondaire { padding:13px 0 2px; border-bottom:1px solid #cdbfae; }
+    .une-reportages .article-secondaire .une-couverture { gap:12px; grid-template-columns:minmax(0,34%) minmax(0,1fr); }
+    .une-reportages .article-secondaire .une-couverture img { border:1px solid #c8b7a4; }
+    .une-reportages .article-secondaire .une-rubrique {
       font:750 clamp(.56rem,2.35vw,.67rem)/1.2 var(--sans);
       letter-spacing:.035em; padding:.35rem .45rem;
     }
-    .une-reportages article:not(:first-child) .une-edito h3 {
+    .une-reportages .article-secondaire .une-edito h3 {
       font:735 clamp(1.3rem,5.55vw,2rem)/1.04 var(--serif); letter-spacing:-.035em;
       margin:.45rem 0 0; text-wrap:pretty; overflow-wrap:break-word;
     }
@@ -544,6 +565,36 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .outils-accueil { background:#efe5d6; padding:13px; border-top:3px double #801d32; }
     .outils-accueil ul { gap:6px; }
     .outils-accueil a { background:#f8f2e8; border-color:#cbbba8; min-height:50px; }
+  }
+
+  /* La manchette suit le texte et l’image, sans hauteur imposée par les articles voisins. */
+  .une-reportages { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:clamp(1.25rem,2.5vw,2.25rem); align-items:start; }
+  .une-secondaires { display:grid; gap:1.15rem; min-width:0; border-inline-start:1px solid var(--filet-journal); padding-inline-start:clamp(1rem,2vw,1.8rem); }
+  .une-reportages .article-principal { grid-row:auto; grid-column:auto; min-width:0; padding:0; border:0; }
+  .une-reportages .article-principal .une-couverture { display:block; min-height:0; overflow:visible; background:transparent; color:var(--encre-journal); border:0; box-shadow:none; }
+  .une-reportages .article-principal .une-couverture::after { display:none; }
+  .une-reportages .article-principal .une-couverture img { position:static; display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center 42%; }
+  .une-reportages .article-principal .une-edito { padding:clamp(.85rem,1.6vw,1.4rem) 0 0; background:none; }
+  .une-reportages .article-principal .une-edito h3 { max-width:27ch; margin:.55rem 0 .45rem; color:var(--encre-journal); font:720 clamp(1.9rem,3.3vw,3.5rem)/1.07 var(--serif); letter-spacing:-.045em; text-shadow:none; text-wrap:pretty; }
+  .une-reportages .article-principal .une-edito a { color:inherit; }
+  .une-reportages .article-principal .une-edito a:focus-visible { outline-color:var(--rouge-journal); }
+  .une-reportages .article-principal .une-chapeau { color:var(--encre-2); margin:.4rem 0 0; font:480 clamp(.95rem,1.25vw,1.12rem)/1.55 var(--sans); border:0; padding:0; }
+  .une-secondaires .article-redaction-une + .article-redaction-une { margin-top:0; }
+  .une-reportages .article-secondaire { min-width:0; margin:0; padding:0 0 1rem; border:0; border-bottom:1px solid var(--filet-journal); }
+  .une-reportages .article-secondaire .une-couverture { display:grid; grid-template-columns:minmax(0,36%) minmax(0,1fr); align-items:start; gap:clamp(.7rem,1.4vw,1.25rem); min-height:0; }
+  .une-reportages .article-secondaire .une-couverture img { position:static; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border:0; }
+  .une-reportages .article-secondaire .une-edito { padding:0; }
+  .une-reportages .article-secondaire .une-edito h3 { margin:.4rem 0 0; color:var(--encre-journal); font:700 clamp(1.15rem,1.7vw,1.85rem)/1.13 var(--serif); letter-spacing:-.025em; text-wrap:pretty; }
+  .une-reportages .article-secondaire .une-chapeau { display:none; }
+  .une-reportages .une-rubrique { font:750 .68rem/1.3 var(--sans); padding:.3rem .5rem; letter-spacing:.025em; }
+  .une-reportages .une-credit { min-height:0; padding:.35rem 0; font:550 .72rem/1.4 var(--sans); align-items:baseline; }
+  .une-reportages .une-credit summary { min-height:0; }
+  @media(max-width:48rem) {
+    .une-reportages { grid-template-columns:minmax(0,1fr); gap:1.15rem; }
+    .une-secondaires { border:0; padding:0; gap:1rem; }
+    .une-reportages .article-principal .une-edito h3 { font-size:clamp(1.85rem,7vw,2.7rem); }
+    .une-reportages .article-principal .une-couverture img { aspect-ratio:16/10; }
+    .une-reportages .article-secondaire .une-edito h3 { font-size:clamp(1.2rem,4.7vw,1.7rem); }
   }
 
 </style>
