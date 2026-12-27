@@ -3,7 +3,7 @@
 Moteur social unique d'Intime Conviction. Un dossier par réseau.
 
 - `x/` : préparation des messages, liste anti-doublons, envoi vers Buffer puis X, et diagnostics Buffer.
-- `linkedin/` : message plus posé, lien joint en aperçu, envoi vers Buffer puis la page LinkedIn du journal. Case, liste anti-doublons et créneaux séparés de X.
+- `linkedin/` : message accrocheur et professionnel, lien joint en aperçu, envoi vers Buffer puis la page LinkedIn du journal. Case, liste anti-doublons et créneaux séparés de X.
 
 Règles communes : aucune clé dans le dépôt ; seuls les articles validés et déjà en ligne sont diffusés ; jamais deux envois du même article, même modifié.
 
