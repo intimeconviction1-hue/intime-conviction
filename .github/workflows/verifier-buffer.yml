@@ -24,3 +24,8 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_CHANNEL_ID: 6a2e623338b557934593b475
         run: node social-studio/x/verifier-buffer.mjs
+      - name: Vérifier la page LinkedIn
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          LINKEDIN_CHANNEL_ID: 6b313cf1ff36e1dda2fe164b
+        run: node social-studio/linkedin/verifier-linkedin.mjs
