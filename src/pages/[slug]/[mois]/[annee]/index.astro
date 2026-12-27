@@ -15,6 +15,7 @@ import ListeArticles from '../../../../components/ListeArticles.astro';
 import { rubrique } from '../../../../lib/rubriques.mjs';
 import { chapeauArticle, signalerSources } from '../../../../lib/presentation-article.mjs';
 import { corpsAffiche } from '../../../../lib/corps-article.mjs';
+import { dateDeReecriture } from '../../../../lib/reecriture.mjs';
 import { provenanceVerifiee } from '../../../../lib/provenance-archives.mjs';
 import { formatArchiveVerifie } from '../../../../lib/formats-archives.mjs';
 import { tousLesArticles, dateLongue, minutesDeLecture } from '../../../../lib/articles.mjs';
@@ -68,7 +69,10 @@ const territoireSEO = seoLocal(data.chemin);
 const depSEO = DEPARTEMENTS_ASSISES.find(d=>d.code===territoireSEO?.departement);
 const agendaSEO = depSEO && [...SESSIONS_AGENDA,...AUDIENCES_A_RECONFIRMER].some(x=>x.departement===depSEO.departement);
 const chapeau = chapeauArticle(data);
-const contenu = signalerSources(data.verificationEnCours ? corpsAffiche(data.html, data.date) : relierAuGuide(corpsAffiche(data.html, data.date)));
+const reecritLe = dateDeReecriture(data);
+// Les sources d'une archive réécrite sont récentes : pas de renvoi vers une copie d'époque.
+const corpsPret = corpsAffiche(data.html, reecritLe ?? data.date);
+const contenu = signalerSources(data.verificationEnCours ? corpsPret : relierAuGuide(corpsPret));
 const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
 ---
 <Base cheminCanonique={data.chemin} image={photo?.image.src} imageAlt={photo?.lieu} titre={data.titre} titreSeo={data.titreSeo} description={data.extrait} descriptionSeo={data.descriptionSeo} rubriqueActive={data.rubrique} noindex={data.verificationEnCours === true} article={{ headline:data.titre,section:r.libelle,imageDimensions:photo ? {width:photo.image.width,height:photo.image.height} : undefined,imageCredit:photo?.auteur,imageLicence:photo?.lienLicence,datePublished:data.date.toISOString(),dateModified:data.dateMiseAJour?.toISOString(),author:auteurIdentifie, authorType:redaction ? 'Organization' : 'Person', type:redaction && data.rubrique === 'cours-du-jour' ? 'NewsArticle' : 'Article' }}>
@@ -83,14 +87,16 @@ const modulesVisuels = allouerVisuels(modules ?? [], photoPourArticle);
   })} />
   <div class="lecture-progression" aria-hidden="true"></div>
   <nav class="fil-ariane" aria-label="Fil d’Ariane">
-    <a href="/">Accueil</a><span aria-hidden="true">/</span><a href={`/rubrique/${r.slug}/`}>{r.libelle}</a><span aria-hidden="true">/</span><span>Article du {dateLongue(data.date)}</span>
+    <a href="/">Accueil</a><span aria-hidden="true">/</span><a href={`/rubrique/${r.slug}/`}>{r.libelle}</a><span aria-hidden="true">/</span><span>{reecritLe ? `Réécrit le ${dateLongue(reecritLe)}` : `Article du ${dateLongue(data.date)}`}</span>
   </nav>
   <article class="article">
     <p class="etiquette"><a href={`/rubrique/${r.slug}/`}>{r.libelle}</a></p>
     <h1>{data.titre}</h1>
     {chapeau && <p class="chapeau-article">{chapeau}</p>}
     <p class="meta">
-      <time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time>
+      {reecritLe
+        ? <>Réécrit le <time datetime={reecritLe.toISOString()}>{dateLongue(reecritLe)}</time> · Première publication le <time data-origine datetime={data.date.toISOString()}>{dateLongue(data.date)}</time></>
+        : <time datetime={data.date.toISOString()}>{dateLongue(data.date)}</time>}
       {/* Les corrections sont tracées dans dateModified des données structurées, sans second horodatage dans la signature éditoriale. */}
       {auteurIdentifie && <> · <span class="signature-article">{auteurIdentifie}</span></>}
       {' · '}{minutesDeLecture(data.mots)} min de lecture

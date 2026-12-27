@@ -1,9 +1,8 @@
+import { signatureRedaction } from './signature.mjs';
 import { tousLesArticles } from './articles.mjs';
 import { REDIRECTIONS_EDITORIALES } from './adresses-articles.mjs';
 
-export function signatureRedaction(auteur) {
-  return /^rédaction d[’']intime conviction$/iu.test(auteur.trim());
-}
+export { signatureRedaction };
 
 export async function articlesADiffuser() {
   const maintenant = Date.now();
