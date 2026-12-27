@@ -692,7 +692,13 @@
     "99ac6fb6caecddfac691ea45cc696bfd50bb6522486a69dae32012147dc012a8": {
       "baseline": true,
       "fingerprint": "f5b2031917e4fb604757a04c00218d47563c3968a812b6e7317cfc1bbdfa8bb7"
+    },
+    "e70542836fcc01600abd46c4d5bd948d3e07acde4e219d89da7541c4a3a60e61": {
+      "bufferPostId": "6b30bc1a7c55a0d3258365e9",
+      "queuedAt": "2026-12-27T07:19:54.757Z",
+      "fingerprint": "21d5d97fe01221572d45560542c8552114bc85ead1e424fe949b6f3abe5c1a64"
     }
   },
-  "updatesSince": "2026-11-20T00:00:00+01:00"
+  "updatesSince": "2026-11-20T00:00:00+01:00",
+  "dernierCreneau": "2026-12-27T08:00:00.000Z"
 }
