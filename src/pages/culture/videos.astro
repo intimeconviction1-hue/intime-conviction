@@ -1,123 +1,90 @@
 ---
 import Base from '../../layouts/Base.astro';
-const videos = [
-  {
-    titre: 'Dans la tête d’un juré en cour d’assises',
-    type: 'Documentaire · Reconstitution',
-    presentation: 'Un documentaire avec reconstitution proposé par la chaîne Esprit de justice, consacré au point de vue d’un juré en cour d’assises.',
-    videoId: '0hBvQ-IsHdw',
-    source: 'Chaîne YouTube Esprit de justice',
-  },
-  {
-    titre: "Cour d’assises : un juge face au « doute raisonnable »",
-    type: 'Documentaire judiciaire',
-    presentation: 'Un documentaire proposé par VIDOC sous le titre « Cour d’assises : un juge face au doute raisonnable ».',
-    videoId: 'jro0ZEFX2ww',
-    source: 'Chaîne YouTube VIDOC — Documentaires Complets en Français',
-  },
-  {
-    titre: 'Meurtre à Caen : quand un fils tue son père — JEF',
-    type: 'Documentaire judiciaire',
-    presentation: 'Un documentaire de la chaîne Esprit de justice, publié sous le titre « Meurtre à Caen : quand un fils tue son père - JEF ».',
-    videoId: 'ZMCna4ZSrFQ',
-    start: 71,
-    source: 'Chaîne YouTube Esprit de justice',
-  },
-  {
-    titre: 'Au cœur d’un procès d’assises — Envoyé spécial',
-    type: 'Reportage · Envoyé spécial',
-    presentation: 'Un reportage d’Envoyé spécial consacré à un procès d’assises.',
-    videoId: '6ELepzi4Nk4',
-    source: 'Chaîne YouTube Élise Lucet',
-  },
-  {
-    titre: 'Fabrice Da Silva, innocent ou coupable ?',
-    type: 'Reportage judiciaire',
-    presentation: 'Un reportage mis en ligne sous le titre « Fabrice Da Silva, Innocent ou Coupable ? Grand Reportage TF1 ».',
-    videoId: 'HK2oSCtUyl4',
-    source: 'Chaîne YouTube de Michèle Fines',
-  },
-  {
-    titre: 'Attention, Aquitator, Monument d’Argumentation Persuasive !',
-    type: 'Vidéo · Argumentation et persuasion',
-    presentation: 'Une vidéo publiée sous le titre « Attention, Aquitator, Monument d’Argumentation Persuasive ! ».',
-    videoId: 'KT4EKEyaphg',
-    source: 'Chaîne YouTube de Baptiste Leber',
-  },
-  {
-    titre: 'Le jour où j’ai été juré d’assises',
-    type: 'Vidéo · Expérience de juré',
-    presentation: 'Une vidéo consacrée à l’expérience de juré d’assises.',
-    videoId: '5W98asfiWVw',
-    source: 'Chaîne YouTube cnoby',
-  },
-  {
-    titre: 'Un procès en cour d’assises',
-    type: 'Documentaire · Déroulement d’un procès',
-    presentation: 'Une présentation du déroulement d’un procès en cour d’assises, pour observer la salle d’audience et la place de ses acteurs.',
-    videoId: '0w74mODGe3c',
-    source: 'Chaîne YouTube de Pascal Goletto · mise en ligne sous le titre « exemple-assises »',
-  },
-  {
-    titre: 'Justice en France : les meilleures audiences au tribunal',
-    type: 'Émission judiciaire · Rediffusions et direct',
-    presentation: 'Une sélection d’audiences françaises diffusées dans le cadre de l’émission Justice en France. Une ressource audiovisuelle pour observer les échanges à l’audience et les mécanismes du procès.',
-    videoId: 'QPIOAn6chGc',
-    source: 'Justice en France, sur YouTube',
-  },
-  {
-    titre: 'Verdict : l’affaire Rist',
-    type: 'Documentaire judiciaire · Affaire criminelle',
-    presentation: 'Un documentaire de la série Verdict consacré à l’affaire Rist, proposé parmi les ressources audiovisuelles sélectionnées par la rédaction.',
-    videoId: 'yRLSB_Oa5AI',
-    source: 'Verdict, sur YouTube',
-  },
-];
+import CultureVedette from '../../components/CultureVedette.astro';
+import { VIDEOS } from '../../lib/videos-culture.mjs';
+const schema = {
+  '@context':'https://schema.org', '@type':'CollectionPage',
+  name:'Documentaires et vidéos sur la justice criminelle',
+  inLanguage:'fr-FR',
+  mainEntity: {'@type':'ItemList',itemListElement:VIDEOS.map((v,i)=>({
+    '@type':'ListItem',position:i+1,name:v.titre,
+    url:new URL('/culture/videos/#video-'+v.videoId,Astro.site).href
+  }))}
+};
 ---
-<Base titre="Documentaires et vidéos" description="Une sélection de vidéos, documentaires, archives et entretiens consacrés aux audiences et à la justice.">
+<Base titre="Documentaires et vidéos sur les assises" titreSeo="Documentaires sur les assises et la justice · Intime Conviction" descriptionSeo="Découvrez la sélection vidéo d’Intime Conviction sur les cours d’assises, les jurés et les procès criminels, avec les sources de chaque documentaire.">
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   <div class="video-dossier">
     <nav class="fil" aria-label="Fil d’Ariane"><a href="/">Accueil</a> <span aria-hidden="true">›</span> <a href="/rubrique/le-greffe/">Livres, films et histoire</a> <span aria-hidden="true">›</span> Documentaires et vidéos</nav>
     <header class="video-intro">
-      <p class="sur-titre">Analyses &amp; culture</p>
+      <p class="sur-titre">La vidéothèque</p>
       <h1>Documentaires et vidéos</h1>
-      <p>Documentaires, archives, témoignages et émissions : des images et des voix pour éclairer la justice criminelle. Chaque référence est présentée avec sa provenance. Les vidéos extérieures ne sont pas des productions d’Intime Conviction.</p>
+      <p>Les assises à l’écran, les jurés à la parole. Explorez une sélection de documentaires, de reportages et d’archives sur la justice criminelle.</p>
     </header>
-    <section aria-labelledby="selection-video">
-      <h2 id="selection-video">Notre sélection</h2>
+    <section id={'video-'+VIDEOS[0].videoId} aria-label="Vidéo à la une">
+      <CultureVedette lecteur />
+    </section>
+    <section class="autres" aria-labelledby="selection-video">
+      <p class="sur-titre">La sélection de la rédaction</p>
+      <h2 id="selection-video">Poursuivre le regard</h2>
       <ul class="videos">
-        {videos.map(v => <li>
+        {VIDEOS.slice(1).map((v,i) => <li id={'video-'+v.videoId}>
           <article>
-            <div class="video-cadre"><iframe src={`https://www.youtube-nocookie.com/embed/${v.videoId}${v.start ? `?start=${v.start}` : ''}`} title={`Visionner ${v.titre}`} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-            <div class="video-texte">
+            <div class="numero" aria-hidden="true"><span>▶</span>{String(i+2).padStart(2,'0')}</div>
+            <div>
               <p class="nature">{v.type}</p>
               <h3>{v.titre}</h3>
               <p>{v.presentation}</p>
               <p class="source">Source : {v.source}</p>
+              <a class="voir" href={`https://www.youtube.com/watch?v=${v.videoId}`} target="_blank" rel="noopener noreferrer">Voir sur YouTube <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
             </div>
           </article>
         </li>)}
       </ul>
-      <p class="note">Le contenu des diffusions en direct peut évoluer. Les propos tenus dans les vidéos restent ceux de leurs auteurs ou intervenants.</p>
+      <p class="note">Les vidéos sont proposées par des sources extérieures. Leurs propos engagent leurs auteurs. Le contenu des diffusions en direct peut évoluer.</p>
     </section>
   </div>
 </Base>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-lancer-video]').forEach(button => {
+    button.addEventListener('click', () => {
+      const cadre = button.closest('[data-lecteur]');
+      if (!cadre || !button.dataset.lancerVideo) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + button.dataset.lancerVideo + '?autoplay=1';
+      iframe.title = button.dataset.titre || 'Documentaire judiciaire';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allowFullscreen = true;
+      cadre.parentElement?.querySelector('.illustration')?.remove();
+      cadre.replaceChildren(iframe);
+      iframe.tabIndex = 0;
+      iframe.focus();
+    }, {once:true});
+  });
+</script>
 <style>
-.video-dossier{max-width:1080px;margin:0 auto;padding:2.5rem 0 5rem}
-.fil{font:600 .76rem/1.5 var(--sans);display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:2rem;color:var(--encre-2)}
+.video-dossier{max-width:76rem;margin:auto;padding:2rem 0 5rem}
+.fil{font:600 .78rem/1.5 var(--sans);display:flex;gap:.65rem;flex-wrap:wrap;margin-bottom:2rem;color:var(--encre-2)}
 .fil a{text-decoration:underline;text-underline-offset:3px}
-.video-intro{border-top:4px solid currentColor;border-bottom:1px solid var(--filet);padding:2rem 0 2.5rem;margin-bottom:3rem}
-.sur-titre,.nature{font:800 .72rem/1.5 var(--sans);letter-spacing:.08em;text-transform:uppercase}
-.video-intro h1{font-size:clamp(2.3rem,5vw,4.3rem);line-height:1.06;letter-spacing:-.04em;margin:.7rem 0 1rem}
-.video-intro>p:last-child{max-width:780px;font-size:1.15rem;line-height:1.65;color:var(--encre-2)}
-h2{font-size:1.55rem;margin:0 0 1.6rem}
-.videos{list-style:none;margin:0;padding:0}
-.videos article{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,1.25fr);gap:2.2rem;padding:1.4rem 0;border-top:1px solid var(--filet)}
-.video-cadre{background:#17191a;aspect-ratio:16/9;min-width:0;overflow:hidden}
-.video-cadre iframe{display:block;width:100%;height:100%;border:0}
-.video-texte h3{font-size:clamp(1.45rem,2.5vw,2.1rem);line-height:1.2;margin:.5rem 0 1rem}
-.video-texte>p:not(.nature){line-height:1.65;color:var(--encre-2)}
-.source,.note{font:500 .83rem/1.6 var(--sans)}
-.note{margin-top:2rem;color:var(--encre-2)}
+.video-intro{border-top:4px solid var(--action);padding:1.6rem 0 2rem}
+.sur-titre,.nature{font:800 .73rem/1.5 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.sur-titre{margin:0;color:var(--encre-2)}
+.video-intro h1{font-size:clamp(2.5rem,6vw,5.5rem);line-height:1;letter-spacing:-.055em;margin:.5rem 0 1rem}
+.video-intro>p:last-child{max-width:64ch;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.5;color:var(--encre-2);margin:0}
+.autres{margin-top:3rem}
+.autres h2{font-size:clamp(2rem,4vw,3.4rem);margin:.35rem 0 1.5rem}
+.videos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
+.videos li{border-top:1px solid var(--filet);padding:1.3rem 0}
+.videos article{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem}
+.numero{font:800 .9rem/1 var(--sans);color:var(--encre-2);display:flex;flex-direction:column;gap:.6rem}
+.numero span{display:grid;place-items:center;width:2.4rem;height:2.4rem;background:#222;color:#ffe100}
+.nature{margin:0;color:var(--encre-2)}
+.videos h3{font-size:clamp(1.45rem,2.4vw,2rem);margin:.45rem 0}
+.videos article p:not(.nature){font-size:1rem;line-height:1.55;margin:.4rem 0;color:var(--encre-2)}
+.videos article .source,.note{font:500 .8rem/1.6 var(--sans)}
+.voir{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font:700 .8rem/1.4 var(--sans);text-decoration:underline;text-underline-offset:3px}
+.note{color:var(--encre-2);margin-top:2rem}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:700px){.video-dossier{padding:1.5rem 0 3rem}.videos article{grid-template-columns:1fr;gap:1rem}}
+@media(max-width:700px){.video-dossier{padding:1.2rem 0 3rem}.videos{grid-template-columns:1fr}.fil{margin-bottom:1.3rem}}
 </style>
