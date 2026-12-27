@@ -1,17 +1,62 @@
-# Intime Conviction — direction éditoriale
+# Intime Conviction — Direction design
 
-Refonte du 4 novembre 2026 : un journal contemporain, fond papier ivoire, noir
-profond et rouge judiciaire. Grand titre typographique romain, navigation claire,
-une photographique avec source et crédit explicites, deux nouvelles secondaires
-numérotées. La photographie du palais appartient au journal et reste un fond
-fixe de la page ; elle n’est jamais présentée comme la photo de l’affaire citée.
+## Positionnement
 
-Les six rubriques gardent leurs noms. Cartes numérotées et filets noirs structurent
-les entrées ; trois pavés sombres identifient la culture ; l’archive reste
-explorable par année. Newsreader romain et Libre Franklin sont auto-hébergées.
-La lecture des articles, la recherche, les sources et le fil automatique restent
-fonctionnels. La une utilise des titres réels de la revue de presse.
+Journal d’investigation judiciaire sérieux, intelligent et premium.
+Professionnalisme + densité intellectuelle (inspiration forte : *Le Canard Enchaîné*).
+Ambiance immersive et dramatique, strictement française (salles d’audience des cours d’assises).
 
-Sur téléphone, la une, le fil et les rubriques passent sur une colonne.
-Les cibles tactiles et le focus clavier restent visibles. Aucun abonnement ni
-service supplémentaire n’est présenté comme actif.
+## Règles absolues
+
+- **Aucun marteau / gavel** (symbole américain).
+- Uniquement des éléments visuels de **cours d’assises françaises** :
+  - Boiseries sombres
+  - Banc du président
+  - Box des accusés
+  - Banc des jurés
+  - Architecture de palais de justice français (colonnes, volumes solennels, stucs…)
+  - Éclairage cinématographique bas (ombres profondes, reflets chauds sur le bois)
+
+## Direction artistique
+
+### Inspiration principale — Le Canard Enchaîné
+- Typographie serif tranchante et affirmée
+- Densité maîtrisée (beaucoup d’information, mais lisible)
+- Sobriété, intelligence, sérieux, légèreté contrôlée
+- Rouge / bordeaux comme accent fort sur fond clair / noir
+
+### Ambiance de fond — Cours d’assises françaises
+- Intérieurs authentiques de salles d’audience
+- Éclairage dramatique et cinématographique (lumière basse, ombres profondes)
+- Sensation d’être *dans* la salle, sans sensationnalisme
+
+## Palette
+
+- Fond principal : crème / ivoire chaud
+- Accents forts : bordeaux profond (proche du rouge Canard, mais plus sombre et noble)
+- Titres : noir profond
+- Images : vignettes subtiles, contrastes élevés, lumière basse
+
+## Typographie
+
+- Titres : serif forte et tranchante (style journal d’investigation)
+- Corps de texte : très lisible, densifié sans être étouffant
+- Hiérarchie claire et affirmée
+- Polices actuelles (Newsreader + Libre Franklin) à conserver ou faire évoluer dans le même esprit
+
+## Layout & ambiance
+
+- Header et navigation sobres, autoritaires, en bordeaux profond
+- Hero fort et immersif (photo ou illustration de salle d’audience française en lumière dramatique)
+- Cartes d’articles élégantes, avec bon contraste et léger vignettage
+- Espacement généreux mais densifié (on doit sentir l’intelligence et le contenu)
+- Sensation d’être dans la salle d’audience, sans jamais tomber dans le sensationnalisme
+
+## Objectif final
+
+Un site qui inspire confiance, sérieux et intelligence, tout en étant moderne et immersif.
+Il doit donner l’impression d’un journal judiciaire premium français, pas d’un site de true crime américain.
+
+---
+
+*Direction définie le 25-27 décembre 2026 — évolution de la refonte du 4 novembre 2026.*
