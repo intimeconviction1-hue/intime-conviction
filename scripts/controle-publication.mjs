@@ -49,7 +49,9 @@ export function datePublicationArticle(html) {
   // La date de l'en-tête du journal est celle de l'édition courante, pas celle de la page.
   const article = html.match(/<article\b[^>]*\bclass="article"[^>]*>([\s\S]*?)<\/article>/u)?.[1];
   const signature = article?.match(/<p\b[^>]*\bclass="meta"[^>]*>([\s\S]*?)<\/p>/u)?.[1];
-  return signature?.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})T/u)?.[1] ?? null;
+  // Archive réécrite : la date d'origine prime, pour ne pas la compter dans l'édition du jour.
+  const origine = signature?.match(/<time\b[^>]*\bdata-origine\b[^>]*>/u)?.[0];
+  return (origine ?? signature)?.match(/\bdatetime="(\d{4}-\d{2}-\d{2})T/u)?.[1] ?? null;
 }
 
 export function doublonsEdition(articles, jour) {
