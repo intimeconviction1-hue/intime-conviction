@@ -4,6 +4,7 @@ import { photoPourArticle } from '../../../lib/photos-articles.mjs';
 import Base from '../../../layouts/Base.astro';
 import ListeArticles from '../../../components/ListeArticles.astro';
 import Culture from '../../../components/Culture.astro';
+import CultureVedette from '../../../components/CultureVedette.astro';
 import { RUBRIQUES, rubrique } from '../../../lib/rubriques.mjs';
 import { tousLesArticles, dateLongue } from '../../../lib/articles.mjs';
 
@@ -35,6 +36,7 @@ const ressources = {
   ],
   'le-greffe': [
     {titre:'Livres et cinéma',url:'/rubrique/le-greffe/#titre-culture'},
+    {titre:'Documentaires et vidéos',url:'/culture/videos/'},
     {titre:'Archives du journal',url:'/archives/'}
   ]
 };
@@ -47,7 +49,10 @@ const suite = page.data.filter(article => article.data !== chroniqueVedette);
 const pagesDirectes = Array.from({ length: page.lastPage }, (_, i) => i + 1);
 const urlPage = n => n === 1 ? '/rubrique/' + r.slug + '/' : '/rubrique/' + r.slug + '/' + n + '/';
 ---
-<Base titre={titre} description={`${r.libelle}. ${page.total} articles d'Intime Conviction${page.currentPage>1?`, page ${page.currentPage} sur ${page.lastPage}`:''}.`} rubriqueActive={r.slug}>
+<Base titre={titre} {...(r.slug === 'le-greffe' && page.currentPage === 1 ? {
+  titreSeo:'Livres, films et histoire de la justice · Intime Conviction',
+  descriptionSeo:'Explorez la culture judiciaire à travers les films, livres, documentaires et archives consacrés aux cours d’assises et aux procès criminels.'
+} : {})} description={`${r.libelle}. ${page.total} articles d'Intime Conviction${page.currentPage>1?`, page ${page.currentPage} sur ${page.lastPage}`:''}.`} rubriqueActive={r.slug}>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context':'https://schema.org',
     '@type':'CollectionPage',
@@ -65,7 +70,9 @@ const urlPage = n => n === 1 ? '/rubrique/' + r.slug + '/' : '/rubrique/' + r.sl
   <header class="titre-page">
     <div>
     <h1>{r.libelle}</h1>
-    <p class="meta">{page.total.toLocaleString('fr-FR')} articles · page {page.currentPage} sur {page.lastPage}</p>
+    {r.slug === 'le-greffe' && page.currentPage === 1
+      ? <p class="culture-chapeau">Cinéma, littérature, archives et documentaires ouvrent d’autres perspectives sur le procès criminel, ses acteurs et ses histoires.</p>
+      : <p class="meta">{page.total.toLocaleString('fr-FR')} articles · page {page.currentPage} sur {page.lastPage}</p>}
     </div>
   </header>
   {chroniqueVedette && (
@@ -79,6 +86,11 @@ const urlPage = n => n === 1 ? '/rubrique/' + r.slug + '/' : '/rubrique/' + r.sl
         const photo = photoPourArticle(chroniqueVedette);
         return <VisuelAssises image={photo.image} alt={photo.lieu} source={photo.source} credit={photo.auteur} licence={photo.licence} licenceUrl={photo.lienLicence} prioritaire />;
       })()}
+    </section>
+  )}
+  {page.currentPage === 1 && r.slug === 'le-greffe' && (
+    <section class="culture-une" aria-label="Documentaire à la une">
+      <CultureVedette />
     </section>
   )}
   {page.currentPage === 1 && liensRubrique.length > 0 && (
@@ -109,6 +121,8 @@ const urlPage = n => n === 1 ? '/rubrique/' + r.slug + '/' : '/rubrique/' + r.sl
 </Base>
 
 <style>
+  .culture-chapeau{max-width:65ch;color:var(--encre-2);font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.55;margin:.6rem 0 1.4rem}
+  .culture-une{margin:0 0 2rem}
   .pagination{display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;margin:2rem 0;font-family:var(--sans)}
   .pagination ol{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;list-style:none;padding:0;margin:0}
   .pagination a,.pagination [aria-current="page"]{display:inline-flex;align-items:center;justify-content:center;min-width:2.5rem;min-height:2.75rem;padding:.4rem;border:1px solid var(--filet);text-decoration:none}

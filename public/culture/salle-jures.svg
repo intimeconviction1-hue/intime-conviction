@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+<defs>
+ <linearGradient id="fond" x2="1" y2="1"><stop stop-color="#343331"/><stop offset="1" stop-color="#171a1a"/></linearGradient>
+ <linearGradient id="bois" x2="0" y2="1"><stop stop-color="#99745c"/><stop offset="1" stop-color="#48352d"/></linearGradient>
+ <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 6h7M2 2h3" stroke="#fff" stroke-opacity=".045" stroke-width=".7"/></pattern>
+ <g id="siege"><path d="M0 12Q0 0 12 0h46q12 0 12 12v52H0z" fill="#60483b" stroke="#bc9678" stroke-width="2"/><path d="M7 14q0-7 8-7h40q8 0 8 7v36H7z" fill="#493c35"/><path d="M-5 60h80l9 12H-12z" fill="#a77c5e"/><path d="M-6 72v26m79-26v26" stroke="#6b4d3e" stroke-width="6"/><path d="M-6 42v22m82-22v22" stroke="#a58065" stroke-width="5"/></g>
+</defs>
+<path fill="url(#fond)" d="M0 0h800v480H0z"/>
+<path d="M0 0h800L655 72H145z" fill="#292927"/>
+<path d="M145 72h510v228H145z" fill="#504238"/>
+<path d="M0 0l145 72v228L0 430zm800 0L655 72v228l145 130z" fill="#38332e"/>
+<path d="M0 430l145-130h510l145 130v50H0z" fill="#3e3730"/>
+<g stroke="#ad896b" stroke-opacity=".45"><path d="M145 72v228m510-228v228M0 0l145 72h510L800 0M0 430l145-130h510l145 130M400 300v180M145 300L42 480m613-180 103 180M0 399h800M0 445h800"/></g>
+<g fill="#302b27" stroke="#96765d" stroke-width="3">
+<path d="M171 92h59v126h-59zM246 92h59v126h-59zM495 92h59v126h-59zM570 92h59v126h-59z"/>
+<path d="M332 91h136v130H332z"/>
+</g>
+<path d="M345 101h110v108H345z" fill="#695444"/><path d="M355 112h90v85h-90z" fill="#42372e" stroke="#a8886b"/>
+<g stroke="#8f7057" stroke-width="5"><path d="M155 80v210m82-210v210m77-210v210m172-210v210m77-210v210m82-210v210"/></g>
+<path d="M143 228h514v15H143z" fill="#b08a69"/><path d="M155 243h490v64H155z" fill="url(#bois)"/>
+<g stroke="#c69d78" stroke-opacity=".55" stroke-width="2"><path d="M174 253h62v41h-62zM254 253h62v41h-62zM334 253h62v41h-62zM414 253h62v41h-62zM494 253h62v41h-62zM574 253h52v41h-52z"/></g>
+<use href="#siege" transform="translate(191 186) scale(.43)"/><use href="#siege" transform="translate(238 186) scale(.43)"/><use href="#siege" transform="translate(532 186) scale(.43)"/><use href="#siege" transform="translate(579 186) scale(.43)"/>
+<use href="#siege" transform="translate(52 285) scale(1.05)"/><use href="#siege" transform="translate(127 300) scale(1.1)"/><use href="#siege" transform="translate(208 317) scale(1.15)"/>
+<use href="#siege" transform="translate(674 285) scale(1.05)"/><use href="#siege" transform="translate(593 300) scale(1.1)"/><use href="#siege" transform="translate(505 317) scale(1.15)"/>
+<path d="M0 0h800v480H0z" fill="url(#grain)"/>
+</svg>

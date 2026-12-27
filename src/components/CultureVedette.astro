@@ -1,0 +1,52 @@
+---
+import { VIDEOS } from '../lib/videos-culture.mjs';
+const { lecteur = false } = Astro.props;
+const video = VIDEOS[0];
+---
+<div class="vedette">
+  <div class="visuel" data-lecteur>
+    {lecteur ? (
+      <button type="button" class="lancer" data-lancer-video={video.videoId} data-titre={video.titre} aria-label={'Lire la vidéo : '+video.titre}>
+        <img src="/culture/salle-jures.svg" alt="" width="800" height="480" />
+        <span class="lecture" aria-hidden="true">▶</span>
+      </button>
+    ) : (
+      <a class="lancer" href="/culture/videos/#video-MonksDTGyB4" aria-label={'Découvrir : '+video.titre}>
+        <img src="/culture/salle-jures.svg" alt="" width="800" height="480" />
+        <span class="lecture" aria-hidden="true">▶</span>
+      </a>
+    )}
+    <span class="illustration" aria-hidden="true">Illustration · Intime Conviction</span>
+  </div>
+  <div class="texte">
+    <p class="etiquette-vedette">À la une de la vidéothèque</p>
+    <p class="type">{video.type}</p>
+    <h2>{video.titre}</h2>
+    <p class="resume">{video.presentation}</p>
+    <p class="source">{video.source}</p>
+    {lecteur ? <a class="action" href={'https://www.youtube.com/watch?v='+video.videoId} target="_blank" rel="noopener noreferrer">Voir sur YouTube ↗</a>
+      : <a class="action" href="/culture/videos/#video-MonksDTGyB4">Découvrir le documentaire <span aria-hidden="true">→</span></a>}
+  </div>
+</div>
+<style>
+.vedette{display:grid;grid-template-columns:1.15fr 1fr;background:#202222;color:#f8f5ef;overflow:hidden;border-bottom:4px solid #ffe100}
+.visuel{position:relative;min-width:0;min-height:0;aspect-ratio:5/3;background:#252525;align-self:stretch}
+.lancer{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:#252525;overflow:hidden;cursor:pointer}
+.lancer img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.lancer:hover img{transform:scale(1.035)}
+.lecture{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:3.8rem;height:3.8rem;border-radius:50%;display:grid;place-items:center;background:#ffe100;color:#171818;font:800 1.3rem/1 var(--sans);box-shadow:0 3px 20px #0005;padding-left:.2rem}
+.illustration{position:absolute;bottom:.4rem;left:.55rem;color:#fff;background:#151515ba;padding:.15rem .4rem;font:500 .62rem/1.4 var(--sans);pointer-events:none}
+.visuel :global(iframe){width:100%;height:100%;position:absolute;inset:0;border:0}
+.visuel:has(iframe) .illustration{display:none}
+.texte{padding:clamp(1.4rem,3vw,3rem);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.etiquette-vedette,.type,.source,.action{font-family:var(--sans)}
+.etiquette-vedette{background:#ffe100;color:#171818;font-size:.7rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .6rem;margin:0 0 1rem}
+.type{color:#d3d0c8;font-size:.75rem;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:.06em}
+h2{font-size:clamp(1.7rem,3.2vw,3.2rem);line-height:1.07;margin:.55rem 0 .7rem}
+.resume{font-size:1.1rem;line-height:1.5;margin:0 0 .7rem;color:#e3dfd8}
+.source{font-size:.77rem;color:#c5c2bb;margin:0 0 .7rem}
+.action{display:inline-flex;align-items:center;min-height:44px;font-size:.84rem;font-weight:750;color:#ffe100;text-decoration:underline;text-underline-offset:4px}
+.action:hover{color:white}
+@media(max-width:800px){.vedette{grid-template-columns:1fr}.visuel{aspect-ratio:16/9}}
+@media(prefers-reduced-motion:reduce){.lancer img{transition:none}}
+</style>
