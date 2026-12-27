@@ -1,0 +1,76 @@
+name: Diffuser les articles sur LinkedIn
+
+on:
+  workflow_run:
+    workflows: ["Publier le site"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intimeconviction-linkedin-publication
+  cancel-in-progress: false
+
+jobs:
+  buffer:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Code de publication
+        uses: actions/checkout@v4
+
+      - name: Articles originaux privés (lecture seule)
+        uses: actions/checkout@v4
+        with:
+          repository: intimeconviction1-hue/intime-conviction-articles
+          ssh-key: ${{ secrets.ARTICLES_DEPLOY_KEY }}
+          path: articles-prives
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Contrôler l'envoi avant toute publication
+        run: node --test social-studio/linkedin/linkedin.test.mjs social-studio/x/x-publication-state.test.mjs social-studio/x/x-horaires.test.mjs
+
+      - name: Restaurer la liste anti-doublons
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Seule une branche réellement absente vaut premier passage ; toute autre erreur arrête l'envoi.
+          BRANCHES="$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/linkedin-publication-state" --jq '[.[]|select(.ref=="refs/heads/linkedin-publication-state")]|length')"
+          if [ "$BRANCHES" = 0 ]; then
+            echo "Premier passage : les articles existants ne seront pas diffusés."
+          else
+            gh api -H "Accept: application/vnd.github.raw" "repos/$GITHUB_REPOSITORY/contents/linkedin-published.json?ref=linkedin-publication-state" > .linkedin-publications.json
+            cp .linkedin-publications.json /tmp/linkedin-avant.json
+          fi
+
+      - name: Programmer les messages validés
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          LINKEDIN_CHANNEL_ID: A_RENSEIGNER
+          IC_ARTICLES: articles-prives/articles
+          LINKEDIN_STATE: .linkedin-publications.json
+          LINKEDIN_MAX_PER_RUN: '5'
+        run: node social-studio/linkedin/diffuser-linkedin.mjs
+
+      - name: Sauvegarder la liste anti-doublons
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f .linkedin-publications.json || exit 0
+          if test -f /tmp/linkedin-avant.json && cmp -s .linkedin-publications.json /tmp/linkedin-avant.json; then exit 0; fi
+          API="repos/$GITHUB_REPOSITORY"; FICHIER="$API/contents/linkedin-published.json"
+          if ! test -f /tmp/linkedin-avant.json; then
+            gh api -X POST "$API/git/refs" -f ref=refs/heads/linkedin-publication-state -f sha="$GITHUB_SHA" >/dev/null
+          else
+            SHA="$(gh api "$API/contents/?ref=linkedin-publication-state" --jq '.[]|select(.name=="linkedin-published.json")|.sha')"
+          fi
+          # Corps envoyé par fichier : la liste dépasse la taille admise pour un argument.
+          base64 -w0 .linkedin-publications.json | jq -Rs --arg sha "${SHA:-}" \
+            '{message:"Actualiser les articles transmis à LinkedIn",branch:"linkedin-publication-state",content:.}+(if $sha=="" then {} else {sha:$sha} end)' > /tmp/corps.json
+          gh api -X PUT "$FICHIER" --input /tmp/corps.json >/dev/null
