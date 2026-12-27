@@ -1,62 +1,67 @@
-# Intime Conviction — Direction design
+# Intime Conviction — Direction design (premium)
 
 ## Positionnement
 
-Journal d’investigation judiciaire sérieux, intelligent et premium.
-Professionnalisme + densité intellectuelle (inspiration forte : *Le Canard Enchaîné*).
-Ambiance immersive et dramatique, strictement française (salles d’audience des cours d’assises).
+Journal judiciaire français **exclusivement consacré aux cours d’assises**.
+Sérieux, intelligent, premium.
+Densité intellectuelle (esprit *Le Canard Enchaîné*) + immersion dans les salles d’audience françaises.
+
+Aucune invention éditoriale. On part uniquement de ce qui existe déjà :
+- Les 6 rubriques actuelles
+- La photothèque privée (salles d’audience, frontons, boiseries…)
+- Les dessins SVG existants
 
 ## Règles absolues
 
-- **Aucun marteau / gavel** (symbole américain).
-- Uniquement des éléments visuels de **cours d’assises françaises** :
-  - Boiseries sombres
-  - Banc du président
-  - Box des accusés
-  - Banc des jurés
-  - Architecture de palais de justice français (colonnes, volumes solennels, stucs…)
-  - Éclairage cinématographique bas (ombres profondes, reflets chauds sur le bois)
+- **Aucun marteau / gavel**
+- **Aucun style américain** (ni noir Hollywood, ni true crime)
+- Uniquement des éléments visuels de **cours d’assises françaises**
+- Vocabulaire strict : cours d’assises, audience, jurés, président, box, délibéré, greffe…
 
-## Direction artistique
+## Fondations visuelles (déjà dans le repo)
 
-### Inspiration principale — Le Canard Enchaîné
-- Typographie serif tranchante et affirmée
-- Densité maîtrisée (beaucoup d’information, mais lisible)
-- Sobriété, intelligence, sérieux, légèreté contrôlée
-- Rouge / bordeaux comme accent fort sur fond clair / noir
+### Dessins SVG existants
+- Fond papier chaud : `#e9e2d8` / `#e7dfd3`
+- Traits : `#493832`
+- Accent bordeaux : `#8d3440`
+- Style épuré, élégant, français, avec grain subtil
 
-### Ambiance de fond — Cours d’assises françaises
-- Intérieurs authentiques de salles d’audience
-- Éclairage dramatique et cinématographique (lumière basse, ombres profondes)
-- Sensation d’être *dans* la salle, sans sensationnalisme
+### Photothèque
+- Salles d’audience réelles, frontons de palais, boiseries, architecture française
+- Traitement à rester fidèle aux tons chauds des dessins (pas de contraste agressif)
 
-## Palette
+## Direction premium
 
-- Fond principal : crème / ivoire chaud
-- Accents forts : bordeaux profond (proche du rouge Canard, mais plus sombre et noble)
-- Titres : noir profond
-- Images : vignettes subtiles, contrastes élevés, lumière basse
+### Palette
+- Fond principal : papier chaud des SVG (`#e9e2d8`)
+- Accent : bordeaux exact des dessins (`#8d3440`)
+- Titres et traits : brun-noir (`#493832`)
+- Texte courant : noir profond lisible
 
-## Typographie
+### Typographie
+- Titres : serif forte et affirmée (Newsreader ou évolution dans le même esprit)
+- Corps : très lisible, densifié sans étouffer
+- Hiérarchie claire et premium (grand titre / chapô / métadonnées)
+- Interlettrage et rythmes soignés
 
-- Titres : serif forte et tranchante (style journal d’investigation)
-- Corps de texte : très lisible, densifié sans être étouffant
-- Hiérarchie claire et affirmée
-- Polices actuelles (Newsreader + Libre Franklin) à conserver ou faire évoluer dans le même esprit
+### Layout
+- Navigation élégante, poids visuel maîtrisé, accent bordeaux
+- Hero : photo réelle de salle d’audience française, cadrage et lumière qui collent à la palette des dessins
+- Cartes d’articles : filets fins, labels bordeaux, ombres très légères, proportions raffinées
+- Densité intelligente (beaucoup de contenu, respiration contrôlée)
+- Finitions : grain papier subtil, petits filets bordeaux, détails soignés
 
-## Layout & ambiance
-
-- Header et navigation sobres, autoritaires, en bordeaux profond
-- Hero fort et immersif (photo ou illustration de salle d’audience française en lumière dramatique)
-- Cartes d’articles élégantes, avec bon contraste et léger vignettage
-- Espacement généreux mais densifié (on doit sentir l’intelligence et le contenu)
-- Sensation d’être dans la salle d’audience, sans jamais tomber dans le sensationnalisme
+### Ambiance
+- Française, digne, sérieuse
+- Immersive grâce aux vraies salles d’audience
+- Jamais sensationnaliste
+- Sensation de journal judiciaire haut de gamme
 
 ## Objectif final
 
-Un site qui inspire confiance, sérieux et intelligence, tout en étant moderne et immersif.
-Il doit donner l’impression d’un journal judiciaire premium français, pas d’un site de true crime américain.
+Un site qui inspire confiance et intelligence.
+Un journal d’assises premium français, ancré dans ses propres images et dessins, sans aucune concession au style américain.
 
 ---
 
-*Direction définie le 25-27 décembre 2026 — évolution de la refonte du 4 novembre 2026.*
+*Direction précisée le 27 décembre 2026 — basée sur la photothèque et les dessins existants.*
