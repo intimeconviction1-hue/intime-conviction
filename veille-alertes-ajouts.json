@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "titre": "Cour d’appel, cours d’assises… Nos dernières perles judiciaires de l’année 2026",
+      "source": "Paris Normandie",
+      "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnhSeFlXZHJCNUpCMFlrN3JDSU1HajJTMFBoelpYRU83b2pyN2d4RldtSEpiX3VraXF0V3ZtTmZuUmhVWnhHUVZkaTJJTmNNYWlrSXhCb1NqVmZibl9RWlJjTnFzaUJrVTRhNk9VdFRpY3lOc0pKMmZhZjdMdXZGdTVUaVhGQlVWYm1ocWxxam1tR0hOMHNrSUFpdERJSDJDcC1SR2VwOEE3a094M2pMLW4tUzVTX1o1Mi1KUkgxOWRPTmRZNXE2VU54SHFzdw?oc=5",
+      "dateAlerte": "2026-12-27",
+      "publieLe": "2026-12-27T05:52:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Les rendez-vous de 2027 : le dossier de Cédric Jubillar sera entièrement revu lors de son procès en appel",
+      "source": "lanouvellerepublique.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjlfSGpGUno5a050a19VODNVM3JsRXlIeHVrdmRvV0lnMFRYeWswY1RVRGNUbVlITzRBcGJHbW9HcElaak9McGVfMW0tRk03QTdXRFBUTThKalpuWUFZT2s2ZUgtQkZZOHBvQ2tBYVNSM0x6ajNwRGJ0LUg0RGt6SnphS29vQTd6R2dDZXd4Mk5qb2hBVTdUdWVfcUVza2JNSktWWXN5eHB1OFY3azBwUEV0SlBtajVRWWpMUXdiR0FkNklELWJMVGpxVzhLTGpWZzdPZlgwZE1WcEJqTFVkSjZ2NFhwU3V2Q0J2ajB5bFQ?oc=5",
+      "dateAlerte": "2026-12-27",
+      "publieLe": "2026-12-27T05:00:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Mis en cause après l'overdose d'un ami, d'un proche ou d'un invité : contester l'homicide involontaire et réduire la peine",
+      "source": "Hassan KOHEN",
+      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlBIUXJSdS1obENBMVlmajR5aGgwX1BYUFhFaWdwME1GOWtQb1FCWnVrMXhsQ1dmMG1KdVdlTGMxdzlhRXZpVS1hNC1KbnlfWHhxQ2o5c0prYmxsa3E1bEZrRTFMOWRnYkNUaDZhSDVOdV9GWTZJd1UzN1ZURW1QcXZ1RXNuSm5qRnBoRHhxdjJYMUM5cDZhc1ZoeEhBNjVQejIxc2szdFFGOWp6SHNUX2dn?oc=5",
+      "dateAlerte": "2026-12-27",
+      "publieLe": "2026-12-27T03:38:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Pharmacien ou préparateur poursuivi après une erreur de délivrance ou un surdosage : contester l'homicide involontaire et continuer d'exercer",
       "source": "Hassan KOHEN",
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXhCcFlVcVpzdHZzQnpYQk1udFVlT3BFXzZMUm82QVRKbG5MeHJvZnhIbVo3dGV2bkU5WjNKd1NSbHNXbjlUc3VPSmt5M3lZTUJKN1Jwa29NdF9yTmdwR0ZQTWU3NXJwZTgyRXBwTXhxaVR0RjFseTR1by0xSW1iNzAtZWVrQ0lPaDF1YU9fejlSaHZpbEhjT1RHTkplUjVMbU55U2thZGlZREFTUUNzQXAzU25ldHZ5UXhVWTNn?oc=5",
@@ -2801,6 +2831,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-26T23:58:36.051Z",
-  "importeLe": "2026-12-26T23:58:36.051Z"
+  "releveLe": "2026-12-27T06:26:51.332Z",
+  "importeLe": "2026-12-27T06:26:51.332Z"
 }
