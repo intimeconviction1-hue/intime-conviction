@@ -7,16 +7,16 @@ const video = VIDEOS[0];
   <div class="visuel" data-lecteur>
     {lecteur ? (
       <button type="button" class="lancer" data-lancer-video={video.videoId} data-titre={video.titre} aria-label={'Lire la vidéo : '+video.titre}>
-        <img src="/culture/salle-jures.svg" alt="" width="800" height="480" />
+        <img src={'/culture/miniatures/'+video.videoId+'.webp'} alt="" width="800" height="450" />
         <span class="lecture" aria-hidden="true">▶</span>
       </button>
     ) : (
       <a class="lancer" href="/culture/videos/#video-MonksDTGyB4" aria-label={'Découvrir : '+video.titre}>
-        <img src="/culture/salle-jures.svg" alt="" width="800" height="480" />
+        <img src={'/culture/miniatures/'+video.videoId+'.webp'} alt="" width="800" height="450" />
         <span class="lecture" aria-hidden="true">▶</span>
       </a>
     )}
-    <span class="illustration" aria-hidden="true">Illustration · Intime Conviction</span>
+    <span class="illustration" aria-hidden="true">Miniature · YouTube</span>
   </div>
   <div class="texte">
     <p class="etiquette-vedette">À la une de la vidéothèque</p>
@@ -29,11 +29,11 @@ const video = VIDEOS[0];
   </div>
 </div>
 <style>
-.vedette{display:grid;grid-template-columns:1.15fr 1fr;background:#202222;color:#f8f5ef;overflow:hidden;border-bottom:4px solid #ffe100}
-.visuel{position:relative;min-width:0;min-height:0;aspect-ratio:5/3;background:#252525;align-self:stretch}
+.vedette{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;background:#202222;color:#f8f5ef;overflow:hidden;border-bottom:4px solid #ffe100}
+.visuel{position:relative;min-width:0;aspect-ratio:16/9;background:#252525;align-self:center}
 .lancer{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:#252525;overflow:hidden;cursor:pointer}
-.lancer img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.lancer:hover img{transform:scale(1.035)}
+.lancer img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .35s ease}
+.lancer:hover img{filter:brightness(.92)}
 .lecture{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:3.8rem;height:3.8rem;border-radius:50%;display:grid;place-items:center;background:#ffe100;color:#171818;font:800 1.3rem/1 var(--sans);box-shadow:0 3px 20px #0005;padding-left:.2rem}
 .illustration{position:absolute;bottom:.4rem;left:.55rem;color:#fff;background:#151515ba;padding:.15rem .4rem;font:500 .62rem/1.4 var(--sans);pointer-events:none}
 .visuel :global(iframe){width:100%;height:100%;position:absolute;inset:0;border:0}
@@ -47,6 +47,6 @@ h2{font-size:clamp(1.7rem,3.2vw,3.2rem);line-height:1.07;margin:.55rem 0 .7rem}
 .source{font-size:.77rem;color:#c5c2bb;margin:0 0 .7rem}
 .action{display:inline-flex;align-items:center;min-height:44px;font-size:.84rem;font-weight:750;color:#ffe100;text-decoration:underline;text-underline-offset:4px}
 .action:hover{color:white}
-@media(max-width:800px){.vedette{grid-template-columns:1fr}.visuel{aspect-ratio:16/9}}
+@media(max-width:800px){.vedette{grid-template-columns:minmax(0,1fr)}.visuel{aspect-ratio:16/9}}
 @media(prefers-reduced-motion:reduce){.lancer img{transition:none}}
 </style>
