@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-27T06:26:51.332Z",
+  "releveLe": "2026-12-27T13:54:50.105Z",
   "reference": "2026-12-27",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -26,7 +26,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T05:52:00.000Z",
       "premiereReference": "2026-12-27T05:52:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T05:00:00.000Z",
       "premiereReference": "2026-12-27T05:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T03:38:00.000Z",
       "premiereReference": "2026-12-27T03:38:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -100,6 +100,27 @@
           "source": "Hassan KOHEN",
           "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXhCcFlVcVpzdHZzQnpYQk1udFVlT3BFXzZMUm82QVRKbG5MeHJvZnhIbVo3dGV2bkU5WjNKd1NSbHNXbjlUc3VPSmt5M3lZTUJKN1Jwa29NdF9yTmdwR0ZQTWU3NXJwZTgyRXBwTXhxaVR0RjFseTR1by0xSW1iNzAtZWVrQ0lPaDF1YU9fejlSaHZpbEhjT1RHTkplUjVMbU55U2thZGlZREFTUUNzQXAzU25ldHZ5UXhVWTNn?oc=5",
           "date": "2026-12-26T22:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7f8a96a56d0ab6f0621d",
+      "titre": "Condamné en correctionnelle pour des faits relevant de la cour d'assises : faire annuler la condamnation et mesurer le risque",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-26T22:12:00.000Z",
+      "premiereReference": "2026-12-26T22:12:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Condamné en correctionnelle pour des faits relevant de la cour d'assises : faire annuler la condamnation et mesurer le risque",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmZSN0FFM1I4MWtaN0N2aE5PdHlhQWNkQXlsR3M3N2pIZEQ5TDFiaTdMalRtM3RERWVEMnJyRFNVb0xHakZIRUgtcnJuRGNsMVpBbm5YYXd1TlF5M1VsMmtPZzB2MU83ZHhqc0VoRkxBR2FvZjhEZDB6N1Nkb0psSTFYYkJqbmZJcFdCS1VCS3J5NDlpRF9Md0pqWTlITU8xZmhYTXNtLWtNRHRFNXBJTUsyOXhFY1NXM3NSVw?oc=5",
+          "date": "2026-12-26T22:12:00.000Z"
         }
       ]
     },
