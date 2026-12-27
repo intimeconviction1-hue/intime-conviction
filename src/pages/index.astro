@@ -122,7 +122,7 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
               {articlesUne.slice(0, 1).map(({data, photo, repere, titre}, i) => (
                 <article class="article-redaction-une" id={`article-une-${i}`}>
                   <div class="une-couverture">
-                    <img src={photo.image.src} srcset={imagesResponsivesUne[i]} sizes={i === 0 ? "(max-width: 768px) 100vw, 62vw" : "(max-width: 480px) 100vw, (max-width: 768px) 50vw, 38vw"} width={photo.image.width} height={photo.image.height}
+                    <img src={photo.image.src} srcset={imagesResponsivesUne[i]} sizes="(max-width: 768px) 100vw, 42vw" width={photo.image.width} height={photo.image.height}
                       alt={photo.lieu} loading={i === 0 ? 'eager' : 'lazy'} decoding="async"
                       fetchpriority={i === 0 ? 'high' : undefined} />
                     <div class="une-edito">
@@ -595,6 +595,41 @@ const imagesResponsivesUne = articlesUne.map(({photo}) =>
     .une-reportages > .article-redaction-une .une-edito h3 { font-size:clamp(1.85rem,7vw,2.7rem); }
     .une-reportages > .article-redaction-une .une-couverture img { aspect-ratio:16/10; }
     .une-reportages .une-secondaires > .article-redaction-une .une-edito h3 { font-size:clamp(1.2rem,4.7vw,1.7rem); }
+  }
+
+  /* La manchette occupe toute la largeur. Les deux autres sujets suivent. */
+  .une-reportages { display:block; }
+  .une-reportages > .article-redaction-une { margin:0; padding:0; }
+  .une-reportages > .article-redaction-une .une-couverture {
+    display:grid; grid-template-columns:minmax(0,46%) minmax(0,1fr);
+    position:relative; min-height:clamp(15rem,23vw,22rem);
+    background:var(--surface-journal); overflow:hidden; align-items:center;
+  }
+  .une-reportages > .article-redaction-une .une-couverture img {
+    position:absolute; inset:0 auto 0 0; width:46%; height:100%;
+    aspect-ratio:auto; object-fit:cover; object-position:center 42%; z-index:0;
+  }
+  .une-reportages > .article-redaction-une .une-edito {
+    grid-column:2; position:relative; z-index:1; padding:clamp(1.25rem,2.7vw,3rem);
+  }
+  .une-reportages > .article-redaction-une .une-edito h3 {
+    font:720 clamp(1.9rem,3.15vw,3.45rem)/1.07 var(--serif);
+    margin:.55rem 0 .45rem; max-width:27ch;
+  }
+  .une-reportages > .article-redaction-une .une-chapeau { margin:.5rem 0 0; }
+  .une-secondaires {
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,2.5vw,2rem);
+    border:0; padding:0; margin-top:1.2rem;
+  }
+  .une-reportages .une-secondaires > .article-redaction-une { border-top:1px solid var(--filet-journal); border-bottom:0; padding:1rem 0 0; }
+  .une-reportages .une-secondaires > .article-redaction-une .une-couverture { grid-template-columns:minmax(0,32%) minmax(0,1fr); }
+  @media(max-width:48rem) {
+    .une-reportages > .article-redaction-une .une-couverture { display:block; min-height:0; }
+    .une-reportages > .article-redaction-une .une-couverture img { position:static; width:100%; height:auto; aspect-ratio:16/10; }
+    .une-reportages > .article-redaction-une .une-edito { padding:1rem; }
+    .une-reportages > .article-redaction-une .une-edito h3 { font-size:clamp(1.85rem,7vw,2.7rem); }
+    .une-secondaires { grid-template-columns:minmax(0,1fr); gap:.7rem; margin-top:.7rem; }
+    .une-reportages .une-secondaires > .article-redaction-une { padding:.7rem 0 0; }
   }
 
 </style>
