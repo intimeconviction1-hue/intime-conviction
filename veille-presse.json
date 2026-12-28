@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-28T12:20:57.936Z",
+  "releveLe": "2026-12-28T22:56:01.728Z",
   "reference": "2026-12-28",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,158 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 12,
   "affaires": [
+    {
+      "id": "piste-cdcf11f022a5b8c7e5ad",
+      "titre": "Reclassement du père de Mathis devant la cour d'assises pour meurtre",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T20:24:00.000Z",
+      "premiereReference": "2026-12-28T20:24:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Reclassement du père de Mathis devant la cour d'assises pour meurtre",
+          "source": "Head Topics",
+          "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDE0ZWdwQjdxY3g5Z2JwOEhKVTF0TDlSV0dUeXRIekR6b0VmdF9UUXNoR1ZhQVRHLTRGeExhTXBGUlA3UUdodHo1RVk5TXNzaGRnVHp6Y3k1U3FNNGNwQkF5eDhJSFRIS0VZMTg2QWV6NUhvUEZmNnM2SVVYNTkwS1dCa0VXXzRYcFotOURzYVItS1ZYeTNrYkd0Zw?oc=5",
+          "date": "2026-12-28T20:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-73ff9308bffdc0881fe7",
+      "titre": "Disparition de Mathis en 2011 : la justice décide ce mardi si son père sera jugé pour meurtre",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T20:01:38.000Z",
+      "premiereReference": "2026-12-28T20:01:38.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Disparition de Mathis en 2011 : la justice décide ce mardi si son père sera jugé pour meurtre",
+          "source": "CNews",
+          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHV5T1NzdVFYYndBUXUwOHdYeXBIaFpQQXp2NE9PcGRtLTY0NUMzbUQ3b1VsWF80UE93dkxhS3JFMGlFeFNheU1hZ0pGdV9WbUMtaUtRbFRsZFJsYllkZWMtVWlQTC13MW1vNjRDM3I0alk0S0JVNFhlMTN2cWN1VWMtWFdieXJQdjVUaC1FRzZqOWlZZ2pEdnlvUjhNVHN1aExfRXptQV9ROWlmTDV3eUtjZG02bWlRNmc?oc=5",
+          "date": "2026-12-28T20:01:38.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-12b66096044d453e448f",
+      "titre": "Accusé d'avoir poussé quelqu'un au suicide (incitation, harcèlement) : contester le lien avec le décès et limiter la peine",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T19:50:00.000Z",
+      "premiereReference": "2026-12-28T19:50:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Accusé d'avoir poussé quelqu'un au suicide (incitation, harcèlement) : contester le lien avec le décès et limiter la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2p5R1NZTmdEWlJQVFpHdFJSVXp5UTBHc2lZZ1NTZnNmTjE1ZWpDWWZGZm5iR2xwcHlnZUdRanZjQVdXRzFWby1TZkRxMnRGNENpWDR1UV9TeE1GcWVpcjBCMEhqSEh3ZDF3ZXlnNmdRSXdscV9qTENUamE5OXFDQ1hhbk4yNXJUNEpKc19hRUxYc0lHQVJVd05zMXlaUWZyVXJ1eFVYWnZUc2VRU1JvWkFHUEY?oc=5",
+          "date": "2026-12-28T19:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-25a3c3aba239408a406a",
+      "titre": "Mort de deux octogénaires en Sarthe : le parquet fait appel de la condamnation de Stéphanie Valès, les familles des victimes satisfaites",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 2,
+      "derniereReference": "2026-12-28T19:02:00.000Z",
+      "premiereReference": "2026-12-22T14:46:05.000Z",
+      "nouvellesReferences": 4,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mort de deux octogénaires en Sarthe : le parquet fait appel de la condamnation de Stéphanie Valès, les familles des victimes satisfaites",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQNDQ1Qkd6NEx3SndreXZFdktCY3ZPbnFPVHY3RHRRY3lfdVBhWTUyQUEtR1pYeEdjUVRQZzJUN0ZlRG5JYlJaVFVmdlNkaWlIc1FtR3V6d0NMNVdIbVBSWUo3VHVKdXBXa254Ti0zck9FY29vRElfUVRYanVpUXgxZ0ZXeE9xbUxHUE5taWVud1pCS1l2VE5YRzZMazV0OTJjbE1STW1BT1dabGppQXlVNW0ycTZBXzZxTW5JQnltUEJYelEwc3dldXlkQk54TjFlQWlWTGk3MWRNRjdCNmJ2M0FYbnI1T1BlRDd6YnpEU0kwUE1UUi1YZG95VWFCVXZsTS1iU3pGcUN2SUxiTlZXVWVTeWRGYU4xNEZIVw?oc=5",
+          "date": "2026-12-28T19:02:00.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires en Sarthe : le parquet fait appel de la condamnation de Stéphanie Valès, les familles des victimes satisfaites",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPa2ZfdXNnd1VuS0E0M041WElrYll3MjV2RU8td1ZXRXV4Y2lMUThyQVZOR3dlNEpYeWF3VGhRdmdwQUZPSFNvc3lOeVozZWJqeUhxckVzc1VYMFRjN19GOEhuMTBBMnNtQzBnTkYzZ0x0Y205Qk9CZHlLems5Ym9aU2piSXVmWTdPTWd5bmM1b1ZsS3o1eUdFNThYOHduTTZBczVDbFNqdUVkOEtyRDZXUVBHNDVQVEJUOVRiZHpCMFZQa1pvVy1UTGtRbFBDWkZXYk42cWc0el9mZ09qZXhfMXFUVGRHZzk3Nm1pNW1NX0luY2RqUXBrNGFIYXFzZk5iZERFWENMbFR6ZHBDaFluR3JuZ2RHZW5LNDFpM3dvY045enlfRDZlNWVTeW5uTEJlUFVKRkFzdkZDdw?oc=5",
+          "date": "2026-12-28T18:02:33.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires : le parquet fait appel de la condamnation de Stéphanie Valès, l’accusée et Alexandre Pacouret seront rejugés",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSEwtMVRIWkN4MExEOC1aX011eldtZVNoRW55dU1UelFhMmNmSFhXZWhFcTNRNlczaGlyZFBfbW5KYTdOY3ViNGNCU2pvV3lmMHQtZ0g4WjFsTWlrWXJyclA2Q1lNUTZuRklDOF9QZGl3czJ2cjlNNmRoNXhYSlY4Z1pURDFlNE85NVhZRXRpd0c3TGMwaU5YRUFOV1VkbjVqN2ZYVUpCMVdCUzNFUzlBTkhId1Bja1J1dW05T1dIQU5PVUllZV9OUXJXUmxYUmVsV0xCZ0hPSEVOOWVUenl5a2dKOGtVbHIxS0RqSFU5M2MyaHFtQUlhSHNaS0tyX2wzNm42ZFNXMUJNRVhVai1XcHFIcVU2NmViMWNV?oc=5",
+          "date": "2026-12-28T17:42:00.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires : le parquet fait appel de la condamnation de Stéphanie Valès, l’accusée et Alexandre Pacouret seront rejugés",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3ViTmxKajFwVWlwMEo0T0I0eGNrZGtqV0FLaGtRalp2bGpqLXA1ak96NTE0V244blZVZVlmZmZCQ3dPMmpJcEFJR2Z0WGdvOVBDMXVLMEtHRS1ERXdTTjJLclRWMmRvZ1VHNjE3dzd0SUl1QU9YbHhObjhNZ0J4a2dBTnUwdnotdUQ3S1ZGM1ZlalZUUFdyWHR3Smk1ZUl2enJkYnhiOF9pdW42WGd3dkZ3b2FaTm9EcmJRY1gtTDZ3ckh4SElWSHozQk0tM1RGanhSSWdmbk1HanA2TDVkNkVVOS1IUjZTcUZlUXdPS2o0ZTN6U3dKc2JBZGZyUXVwbGZGR3ZvSEtid0VKMkFLZURRTVJlXzE0M25uRHZtWV9lWm04YUhYVUN1bWdrZkF1SGJZMnJXSQ?oc=5",
+          "date": "2026-12-28T16:42:30.000Z"
+        },
+        {
+          "titre": "Mort de deux octogénaires. Condamné pour séquestration ayant entraîné la mort du couple, Alexandre Pacouret fait appel, Stéphanie Valès non",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUWZ2SC0wY0gwVjFBUUVwcTVnY2w2UlFtOVRMTzRlcU40WHVCNEpUUjRtUDcxbm1ncVdEaVdhd3lDQndaS0RIbTk4LVhSMHBuWTZGQUFQY0hpZGRDSlRKeEsxMTdPVkJHdDd2ajU4bWJOdmFDU3ZvNUNLS1FfcmN2ZEtqTmN0TUxGTjNlQi10aXN1WUJza1o3WDIxbTI2cHoySUplMXhYT0dvb1h5MlZoaFRnbnA4OVFkZ1Z1Uzh3ZGlSNFZFNHNwZi1VQThpWWdncXctS2xFUmxqY0puQzZwQ05VdnpDdnVXeXVNZ1dMQm1qUXRpQkhRZ1lrRlY0LW03TTVjQU14MVM1UzM4bmZYazhoSnduSlZrZU1PN01maElwU2xKblVVb0VURk9qZ3V6VnFDN0pMNk4tT1Q2dHc?oc=5",
+          "date": "2026-12-22T14:46:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-5c5f9e0eea128614e12b",
+      "titre": "Chambéry. Carine Guilloux, des barres asymétriques à la présidence des assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T17:42:50.000Z",
+      "premiereReference": "2026-12-28T17:42:50.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Chambéry. Carine Guilloux, des barres asymétriques à la présidence des assises",
+          "source": "Le Dauphiné Libéré",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN2lvQnI5Sl81cFVZdDZmd1BubURscF9yTTduUFBBNUxlWGN6UTcwS19IUWg3VFVMYWFJWHM3QWVGSXVQaU4zRm5BU042ckVtRzlWaWV3ejZWQjNPRW04X2Q0bkRRbkxBYnZXTFRUQThtSVBnOEJ2MEs2dWdhaEVnMG9KemZnNUhJMmRZbW9DZkpyaUVENjE0QUNuTTNTS2pyeFVlaEJkSEJLMDNiMWI5cQ?oc=5",
+          "date": "2026-12-28T17:42:50.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-c39903ba850a6217e91f",
+      "titre": "Disparition de Mathis, 8 ans, en 2011 : Sylvain Jouanneau, le père de l’enfant, bientôt jugé pour meurtre",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T15:30:32.000Z",
+      "premiereReference": "2026-12-28T15:30:32.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Disparition de Mathis, 8 ans, en 2011 : Sylvain Jouanneau, le père de l’enfant, bientôt jugé pour meurtre",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUjRZalBJSXR2ZkJsSV9EdGRoNjRwUjktVjh4enhIOEdVWjR3di1GTFNOcXVBenNIeWVxV0ZHQnI3TlIzMW5zLVM1UHNIZnJRaGRrVmxEVjRtS2htQVdTN2hVM0tjNy1hcFhyUUZBZFQzYXM0WUtzTkxNamV1b0FyTF9ndTU2dHRrTFBqQUpyZDNiTDJlamF4LVBlOHlXLUdTYmxEa1ZUUUIwd0VvVFIzLWRscGZ1QWVua1p0RHI5eVhkRmtDc0xaMW9CQ0FHYXNzR3BYX013U0RVTTM1RlI2OUcxajlzcDhDMTB4bXg2bmdKb1FFQU5CX0RVMXRoLXZadmNqWklFbXFlLU0?oc=5",
+          "date": "2026-12-28T15:30:32.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-4f7b48bc54ca3d802496",
       "titre": "'J’ai une attirance sexuelle pour les petits garçons' : il comparaissait pour viols sur son fils et actes de barbarie, retour sur ce procès qui a secoué la cour d'assises du Lot",
@@ -26,7 +176,7 @@
       "medias": 2,
       "derniereReference": "2026-12-28T10:17:00.000Z",
       "premiereReference": "2026-12-28T10:05:00.000Z",
-      "nouvellesReferences": 2,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -53,7 +203,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T05:32:30.000Z",
       "premiereReference": "2026-12-28T05:32:30.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -74,7 +224,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T04:37:00.000Z",
       "premiereReference": "2026-12-28T04:37:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -175,6 +325,27 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWksxRlNGeVh5Uk1yaDBicmxGVTY1M1JlRFZod295elBCM0RPb25wQ2FkWFFhc0tNenlvbjk0dWhGSFh1ZUN5UUpFOXBMN1JSRE4xMDJ0aVNuR1hodVVtaW9HYmtWeTljTHJpaHY2NmhYeDVwZlJjVFRfblhEODM2QXVBMnZSanExaTBfQWVoTTMtQzNpYmRHWFpmU0hYd2lUWUhFVkhmRXhqN0NOaWZmU2pBMjZ2TUhNdkduN2syX0h6dGprdWQxVTd3Z2loeVdJTGxfT1hhOFlGLTktSWZ4YTdYaDBaenkzSjZ5Qmw4X3pUZXJ0Q1J5eTFNVFFjcFdQZDNUOVUwY1JuTXhDendxLUNpYlpHOER5bFhsbUh3?oc=5",
           "date": "2026-12-27T13:16:05.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-e8224598cd1d8c2e14ab",
+      "titre": "Fin de la Session des assises à la Cours d’Appel de Lomé : 60 dossiers jugés",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-27T12:00:00.000Z",
+      "premiereReference": "2026-12-27T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Fin de la Session des assises à la Cours d’Appel de Lomé : 60 dossiers jugés",
+          "source": "Togo-Presse",
+          "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLTVsMmFtUUg1MzZ2WXJPYTVKQlFXdm10MVRDZi0yTm43ZjA1OUZybXJtOEZMVDhkMGJxendwN04tdGsybWtMcXM3RmxNQ09rQzR3LUpnTVo3bVcyckJhbzRVMEt6QWFNUzgxT1dwSTBsSkpMX2lRa2VZT2FHanRpcFZYdVRqY0hWaFEwMmNmSF9FcXJHdkR2WmVDeF8?oc=5",
+          "date": "2026-12-27T12:00:00.000Z"
         }
       ]
     },
@@ -1060,27 +1231,6 @@
           "source": "Le Nouveau Détective",
           "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkdndXBQZWphMXpLa3hpcjc3S2RwOFpBa1JmQU9DdWNrT0lOUi1ldS13Z1dMZ1FwR2lRY3Y4VnVmRjJubTAySG5LbDZEOVZGUWhYWWp4Zmo1MTRaRm1UckxqZnllNVdKQ3ItQlZXYmJGWllhMXgwYjlnanhUNGY2cDVJVU9FTjZyc1hMbUJnamMzTmpGUnFqWjhMcEhjX3h6SkN3TUZTalNyZEtzTWc?oc=5",
           "date": "2026-12-22T15:20:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2de587536efc9c4b7acd",
-      "titre": "Mort de deux octogénaires. Condamné pour séquestration ayant entraîné la mort du couple, Alexandre Pacouret fait appel, Stéphanie Valès non",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T14:46:05.000Z",
-      "premiereReference": "2026-12-22T14:46:05.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort de deux octogénaires. Condamné pour séquestration ayant entraîné la mort du couple, Alexandre Pacouret fait appel, Stéphanie Valès non",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUWZ2SC0wY0gwVjFBUUVwcTVnY2w2UlFtOVRMTzRlcU40WHVCNEpUUjRtUDcxbm1ncVdEaVdhd3lDQndaS0RIbTk4LVhSMHBuWTZGQUFQY0hpZGRDSlRKeEsxMTdPVkJHdDd2ajU4bWJOdmFDU3ZvNUNLS1FfcmN2ZEtqTmN0TUxGTjNlQi10aXN1WUJza1o3WDIxbTI2cHoySUplMXhYT0dvb1h5MlZoaFRnbnA4OVFkZ1Z1Uzh3ZGlSNFZFNHNwZi1VQThpWWdncXctS2xFUmxqY0puQzZwQ05VdnpDdnVXeXVNZ1dMQm1qUXRpQkhRZ1lrRlY0LW03TTVjQU14MVM1UzM4bmZYazhoSnduSlZrZU1PN01maElwU2xKblVVb0VURk9qZ3V6VnFDN0pMNk4tT1Q2dHc?oc=5",
-          "date": "2026-12-22T14:46:05.000Z"
         }
       ]
     },
