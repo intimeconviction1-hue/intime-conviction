@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-28T03:14:24.513Z",
+  "releveLe": "2026-12-28T12:20:57.936Z",
   "reference": "2026-12-28",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,11 +14,80 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 21
+      "nombre": 24
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-4f7b48bc54ca3d802496",
+      "titre": "'J’ai une attirance sexuelle pour les petits garçons' : il comparaissait pour viols sur son fils et actes de barbarie, retour sur ce procès qui a secoué la cour d'assises du Lot",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-28T10:17:00.000Z",
+      "premiereReference": "2026-12-28T10:05:00.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "'J’ai une attirance sexuelle pour les petits garçons' : il comparaissait pour viols sur son fils et actes de barbarie, retour sur ce procès qui a secoué la cour d'assises du Lot",
+          "source": "Head Topics",
+          "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM01oQXN3cUJObjhUcUxlejNwdEtQZlNhaWVBYnVpZ082VUNsUGRSYWVVX3JyaG9FaGJ1aDlWLVhCdGw0ek9BRmZuWWZCUHNJd3ZZV2NzMk9QZFotT2Z1RER2bnVjVk5vdHB3MUJyTFNzRXNGME5XVzFrVmhrMUozOXVMRG92UnhZeTFZc1haRnpmN2huaW5wZkd3?oc=5",
+          "date": "2026-12-28T10:17:00.000Z"
+        },
+        {
+          "titre": "\"J’ai une attirance sexuelle pour les petits garçons\" : il comparaissait pour viols sur son fils et actes de barbarie, retour sur ce procès qui a secoué la cour d'assises du Lot",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNX3BqclpSWFN2LXhxbFdHNFFEczI3aC03Z25rcW9sQU1MQXlPYmNLRVJIZlJYSkJ5ZzZHdXJZOTdUdEk3OE1vdXpzVDFRbmZacFRCdXJXYU5pNzZSOXBDZlo3MUNSR0c4ZGVBc0JtemFUYmdtWjhfRVcxU3RHdUw5Z25qNjc1UkJDdzNBUXJMQXVXX0dqVGZKOWZZUHA3Y2RCTjhva0o4eVpDMjRDQ01qZm1Rd0R0bDQ5MXRFYVE2NlNDNGIxeUc5bDlTcWxxd0xEc1M4RjhHNVp2VUtQNmVXdDhsUTJuZ2VDUWhrVkV3MXpfaEExdXA4eC1WSV9ZRUlHQ3p2aV9pYVZMc2p1amcxTGdzcXBoWVZTT0tveXEtNFFvNV80?oc=5",
+          "date": "2026-12-28T10:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a10e8b2359449ec40456",
+      "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T05:32:30.000Z",
+      "premiereReference": "2026-12-28T05:32:30.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa0s1Z0xCR3NsTWlKNHM0UlJXN3VPS3VlYURVVUg1UG1yXy1KQ1JiMlQwV0gtWkZObnYtSW5qQ2k5LW1KWnVId3JfUXI2TGRNb0tCaThVdUtpcGhKSmk5STY1QWNxOHBHUExfWnFsWlpDblFkdTVxS3JnTDYzcDk4cmxybmFDYmlqbW1sZmlrXzE2S0NIUDgtZURYZ042Q1pqMzEwazQ5WGZNZFB5Y193dTFuTFRSeXl6SlFSR1lJTlpCTGtMMHdzY1MxOUpXYzFSNHJXWlNZMDVFR3NHSXpTaDV5OTlmNllPMF90cHViN1N3X3JmYXhXTkxtZjhtSmNNdV8zYjN0SFE4bjA?oc=5",
+          "date": "2026-12-28T05:32:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-319f32e848007dd69597",
+      "titre": "Mon mari ou mon compagnon a porté plainte contre moi pour violences conjugales : contester l'accusation et limiter la peine",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T04:37:00.000Z",
+      "premiereReference": "2026-12-28T04:37:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mon mari ou mon compagnon a porté plainte contre moi pour violences conjugales : contester l'accusation et limiter la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEZiMWhmTjNPZnViSm0yenNfSkhSdlBycnNVOVdGMUlJT3I4ZEttVFRmN240NG1lSDRXUVFuZmxYV1ZUS3ltc1ptT0Vfdzd4NlF2UWlYNGpQLTFxWGIxdUI3Z0owSVFVd3Q0LWs0OGJxbUcwSVZDVzlYSnZKN1N4M051d25ob1poU1U0RElvcmRRdVZDQmdOVy0wRlpRbjIwbkhZNGpubEFNMnNLa0VvUVBmSEwwOXU5UmxFeA?oc=5",
+          "date": "2026-12-28T04:37:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-e5a1d339e08b75e17596",
       "titre": "Ma fille ou mon fils a porté plainte contre moi (violences, agression sexuelle, argent) : contester les accusations et éviter une condamnation",
@@ -26,7 +95,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T01:36:00.000Z",
       "premiereReference": "2026-12-28T01:36:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
