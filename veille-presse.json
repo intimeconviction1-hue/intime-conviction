@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-27T23:13:17.091Z",
+  "releveLe": "2026-12-28T03:14:24.513Z",
   "reference": "2026-12-28",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,29 @@
       "nombre": 21
     }
   ],
-  "nouveauxArticles": 4,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-e5a1d339e08b75e17596",
+      "titre": "Ma fille ou mon fils a porté plainte contre moi (violences, agression sexuelle, argent) : contester les accusations et éviter une condamnation",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T01:36:00.000Z",
+      "premiereReference": "2026-12-28T01:36:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Ma fille ou mon fils a porté plainte contre moi (violences, agression sexuelle, argent) : contester les accusations et éviter une condamnation",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFlOT3pna3Z6UkZNb29RQ3VVM19WYnNIcVhlaEJOaVY3QmFac3lRWGU0VThsVW9xNHd6ZHVFSTAzVUpfR1BPb3FScHo0MDV3V2ZORTVZOWY4aEN6anpNMVpmbTZCS21HZ0pVemgyNEgxQmg1UndkTkdoLUF2WkZRVjBKUG5EXzAzU29tS3BOSVZnSmEzM3BOZmdLYUNKODc5UUxvdQ?oc=5",
+          "date": "2026-12-28T01:36:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-4ada63c16eafe2c9a5ac",
       "titre": "Accusé de séquestration par votre conjoint, un débiteur ou un proche : contester la plainte, éviter la cour d'assises et limiter la peine",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T21:52:00.000Z",
       "premiereReference": "2026-12-27T21:52:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-27T21:51:00.000Z",
       "premiereReference": "2026-12-27T03:38:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -284,7 +305,7 @@
       "medias": 4,
       "derniereReference": "2026-12-25T16:34:29.000Z",
       "premiereReference": "2026-12-25T16:13:55.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
