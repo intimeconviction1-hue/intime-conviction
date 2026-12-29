@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-28T22:56:01.728Z",
-  "reference": "2026-12-28",
+  "releveLe": "2026-12-29T04:53:51.557Z",
+  "reference": "2026-12-29",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -17,8 +17,29 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 12,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-ebf7e4555d74189f6a20",
+      "titre": "Edwige Alessandri condamnée trois fois : combien de temps en prison et que peut donner sa demande de révision en 2027",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-29T04:21:00.000Z",
+      "premiereReference": "2026-12-29T04:21:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Edwige Alessandri condamnée trois fois : combien de temps en prison et que peut donner sa demande de révision en 2027",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck9jSmN6bUNVV3l4SlVpenBrT0FvT2wzd0pCZ2NGTUdhWUN6YkwwbjdrRWV6TzJodWUxMzQ1RnJjTjdCb0pXYjBBbFRWZXplZUdoWWZpdEd3UjA2XzhtSHhfT2pHS0NPVTM1UUhjQVlSYTNGdXhHdXBwTldQdjVFOFlwdW9NM2FZeVJJU2g0dmtpSTdRRkFycmJzS3RqaTZhX0lMRDlJRjNaaGxhYXVLeXhuaEdJWUg3M0c2OVV2TEt3NnM4WEtINE5SR2E2Qk0?oc=5",
+          "date": "2026-12-29T04:21:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-cdcf11f022a5b8c7e5ad",
       "titre": "Reclassement du père de Mathis devant la cour d'assises pour meurtre",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T20:24:00.000Z",
       "premiereReference": "2026-12-28T20:24:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T20:01:38.000Z",
       "premiereReference": "2026-12-28T20:01:38.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -68,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T19:50:00.000Z",
       "premiereReference": "2026-12-28T19:50:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -88,8 +109,8 @@
       "rapprochement": "similarité de titres, à confirmer",
       "medias": 2,
       "derniereReference": "2026-12-28T19:02:00.000Z",
-      "premiereReference": "2026-12-22T14:46:05.000Z",
-      "nouvellesReferences": 4,
+      "premiereReference": "2026-12-28T16:42:30.000Z",
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -118,12 +139,6 @@
           "source": "Ouest-France",
           "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOY3ViTmxKajFwVWlwMEo0T0I0eGNrZGtqV0FLaGtRalp2bGpqLXA1ak96NTE0V244blZVZVlmZmZCQ3dPMmpJcEFJR2Z0WGdvOVBDMXVLMEtHRS1ERXdTTjJLclRWMmRvZ1VHNjE3dzd0SUl1QU9YbHhObjhNZ0J4a2dBTnUwdnotdUQ3S1ZGM1ZlalZUUFdyWHR3Smk1ZUl2enJkYnhiOF9pdW42WGd3dkZ3b2FaTm9EcmJRY1gtTDZ3ckh4SElWSHozQk0tM1RGanhSSWdmbk1HanA2TDVkNkVVOS1IUjZTcUZlUXdPS2o0ZTN6U3dKc2JBZGZyUXVwbGZGR3ZvSEtid0VKMkFLZURRTVJlXzE0M25uRHZtWV9lWm04YUhYVUN1bWdrZkF1SGJZMnJXSQ?oc=5",
           "date": "2026-12-28T16:42:30.000Z"
-        },
-        {
-          "titre": "Mort de deux octogénaires. Condamné pour séquestration ayant entraîné la mort du couple, Alexandre Pacouret fait appel, Stéphanie Valès non",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUWZ2SC0wY0gwVjFBUUVwcTVnY2w2UlFtOVRMTzRlcU40WHVCNEpUUjRtUDcxbm1ncVdEaVdhd3lDQndaS0RIbTk4LVhSMHBuWTZGQUFQY0hpZGRDSlRKeEsxMTdPVkJHdDd2ajU4bWJOdmFDU3ZvNUNLS1FfcmN2ZEtqTmN0TUxGTjNlQi10aXN1WUJza1o3WDIxbTI2cHoySUplMXhYT0dvb1h5MlZoaFRnbnA4OVFkZ1Z1Uzh3ZGlSNFZFNHNwZi1VQThpWWdncXctS2xFUmxqY0puQzZwQ05VdnpDdnVXeXVNZ1dMQm1qUXRpQkhRZ1lrRlY0LW03TTVjQU14MVM1UzM4bmZYazhoSnduSlZrZU1PN01maElwU2xKblVVb0VURk9qZ3V6VnFDN0pMNk4tT1Q2dHc?oc=5",
-          "date": "2026-12-22T14:46:05.000Z"
         }
       ]
     },
@@ -134,7 +149,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T17:42:50.000Z",
       "premiereReference": "2026-12-28T17:42:50.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -155,7 +170,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T15:30:32.000Z",
       "premiereReference": "2026-12-28T15:30:32.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -193,6 +208,27 @@
           "source": "ladepeche.fr",
           "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNX3BqclpSWFN2LXhxbFdHNFFEczI3aC03Z25rcW9sQU1MQXlPYmNLRVJIZlJYSkJ5ZzZHdXJZOTdUdEk3OE1vdXpzVDFRbmZacFRCdXJXYU5pNzZSOXBDZlo3MUNSR0c4ZGVBc0JtemFUYmdtWjhfRVcxU3RHdUw5Z25qNjc1UkJDdzNBUXJMQXVXX0dqVGZKOWZZUHA3Y2RCTjhva0o4eVpDMjRDQ01qZm1Rd0R0bDQ5MXRFYVE2NlNDNGIxeUc5bDlTcWxxd0xEc1M4RjhHNVp2VUtQNmVXdDhsUTJuZ2VDUWhrVkV3MXpfaEExdXA4eC1WSV9ZRUlHQ3p2aV9pYVZMc2p1amcxTGdzcXBoWVZTT0tveXEtNFFvNV80?oc=5",
           "date": "2026-12-28T10:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a4cbd5b1a049ae526fc3",
+      "titre": "Le procès qui a marqué 2026 | “Bonne nuit ma chérie” : le dernier texto de Stéphane Ragon avant d’être tué par sa compagne à Riom",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T06:30:00.000Z",
+      "premiereReference": "2026-12-28T06:30:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le procès qui a marqué 2026 | “Bonne nuit ma chérie” : le dernier texto de Stéphane Ragon avant d’être tué par sa compagne à Riom",
+          "source": "La Montagne",
+          "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSm5McDBEaURtM2lBTFVRQ1VrRmpXSUl0NWhnRVZBWmlEZy03TGdSUmdubFFBT2RpZEdkcnJOanlYdU9YUU90WHpmVGVQRWxmMHYzTGh4QTRPdWJ3V3lOZThZMFNieWxBb21VSzBaV25zWTVZelVPNmxkVTFGRVl0RDRRVmNzQmc2anJJemZzOUEwblhBendDZlc5eGhIcEN4dDc5TlQwbGpSOVBrQUhtajR2NnpmSlU?oc=5",
+          "date": "2026-12-28T06:30:00.000Z"
         }
       ]
     },
@@ -1000,411 +1036,6 @@
           "source": "La Voix du Nord",
           "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHlyVWhWX2tJaGJDTnNtYV9PTDFnY1ZVQkE4bWpKOUl1WW5BLUM5NTlacDNNS1YyOUpKeTB3cnZIR0tlNzFvVThQbXhqcmN6Q1EwU0VfeTRGeEVWWVRSRS12YXduTHVKbTJlTzB4b1pEcVlxa1BUaVZacHFQR2RkV2JCMWo1YkQyMDNPTnRhN0l5SkhoYXNiSWV2WTFHN1E4WEFLdFBReVBzNkp4UUZhWHRWbWxNbFVQWEZFRy1RNA?oc=5",
           "date": "2026-12-23T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-06c5bcbc3379b5f2beb5",
-      "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-22T18:57:00.000Z",
-      "premiereReference": "2026-12-22T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPekRkbHU0UWRXRUp0MW82VGJ0ZmdJOUt2UWFlQUVkN25xWDFxN3R0VXQ5UXEwNm9NcFpsVWVTdUhlZk01S2xRZU5ycExJUkpBbGxCYWc0WmZFWGZKa3ZFTXY3RS1IVF84Yi1uWk1hd244Q1o3eEx2Nm1meEtJTmJ0R1NJVFlzRVJZWElTUTZxSWtMUWs4UGhfR0t2cGVYRU1YZ2k1WTBSWlFsSldaTW4wX04tczRpSkhTVWtxQmlYc05DUDloSmNMOUNlNVBMVnlfWGw0LUdOb2hXaXJsMnJSMDhMbkdmSnNVZDJmaF9QY2s5SWlrZXJteEVQckY2bl91bUo2RzM5R081S21S?oc=5",
-          "date": "2026-12-22T18:57:00.000Z"
-        },
-        {
-          "titre": "Mort de deux octogénaires en Sarthe. Condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOandIS2ZyZlBKTGZKSndtLTdsckxIdm03dVpZTk50bllDNks5RTFZUG9ub21RR25OejVBcFRNVFMtNlcwM0ZHQXFhUndrVXVUdnppbEV4WUFlX2JzYVJPS3czSklVQmNadnM3NnZpcmpJcFZRX3RSUkhfdnYyZEdwNkx2RndBY3JSTlJTTEFZY1ZpNUVvbktQNHZtUTRqSjdIWDJ3R2E5VTNna25iTlgzaUhKQU1DcXdrbWpmWDBESXVmOTJGUHVSZW9sSjlrUThhOEhiaVRzdEJUbGF1dGg3cmRsMUhzMUZzN1NUQk5UV2g0ZWgyc2F5TW9DZzBjLUlMdEhxVjVrNWZ5RVR1NDh0WmhMWkh6YmhxemttempkWHpaX2RF?oc=5",
-          "date": "2026-12-22T17:57:03.000Z"
-        },
-        {
-          "titre": "Mort de deux octogénaires en Sarthe : condamné à vingt ans de réclusion criminelle, le fils d’une des victimes fait appel",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDN3Qko2SzFPTXF6UEJyZ0RTTHlqTFZwbERVSlFYNEU3Zk5zbmRVZXh4dERCVFVrblhHek1sSEZFczNTQXZJcmRkYVVxd2xLSHdZc19FMkp0Uk05eHhWN0phVW1COGh6MG1OcjM5SlZLMkZuem00blRlNWxGbU1LNmJoRThTSHpwVS1HTGVPWXJaZm41dXQzc3VFSVJLVUlRc1dGYVNaTU5MelBKVWtDUHlFb2FLNFl0RVZSSl96MVY1V3NfMmdPVnlwdFdhdVN6SGhoS1M2U0pQR3REWHhqamlVSTR1NG5qR1d4UEx5Qmg1VWZoSy1WX3hkRTVHUXhEdjAwQ2czZTBYTVFVQThXcjhR?oc=5",
-          "date": "2026-12-22T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-19e901905e958f55821b",
-      "titre": "De Raqqa aux assises, le long retour de Margaux Dubreuil",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T18:53:05.000Z",
-      "premiereReference": "2026-12-22T18:53:05.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "De Raqqa aux assises, le long retour de Margaux Dubreuil",
-          "source": "Le Singulier",
-          "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzNDUWpiV21HN2tNdDBFNFBudUd2WTM1UG1FQU9Bb1lPeVNIQnNlZGNYM24tQ3MzRjFFcUhHOHAtVldCM3owS0dUbHlFZ2ljbUQ4emRlb3JiYWx4WVB3MnNYYnp2WDJjNlhlczBEd2s5Z3lKN3M4Z2ZESUFvOUFNNFhpYzdwNWRVMjcw?oc=5",
-          "date": "2026-12-22T18:53:05.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-6bcd5b28754ebb2fe33e",
-      "titre": "Meurtre d'un couple de retraités à Chahaignes en Sarthe : l'un des accusés fait appel, il y aura donc un deuxième procès",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T18:12:21.000Z",
-      "premiereReference": "2026-12-22T18:12:21.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre d'un couple de retraités à Chahaignes en Sarthe : l'un des accusés fait appel, il y aura donc un deuxième procès",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUjJvOW1JSExsRjY3VTN1LVB3YmxXM0xJaGd2ektHNlVsaUxqXzdrZkpXOHRQMDBwa1A4Tlp3cUd0N01ldlBqTmo3UTcxSWRWWUQwMmhDN0k3TDRfempub3VOXzlsLUo5ZmJrdllXWXlOdFpSQ2NIQ19iekxrSGhVOXd1RVYyQ25GbkpKVEcweml3YVFpa2NlektMQV9RdEM4dzNSTW9Cdzh5QTNJOVVMWDVFdnpGQ3RRczR0SThQWDZfbUtvVUp5Y1RXa0ljRFpPemxRU016NUxYX3B0bW9mXzVhOUY5VTNfczRnZWttaUFQSlNxeklWMHZ4OWFTeEw1TVlmcjkzdWNuVnVfcEE?oc=5",
-          "date": "2026-12-22T18:12:21.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-0a52f21cd10ebf844543",
-      "titre": "Le parquet antiterroriste demande un procès pour Margaux Dubreuil",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 6,
-      "derniereReference": "2026-12-22T18:05:46.000Z",
-      "premiereReference": "2026-12-22T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Margaux Dubreuil : le Pnat demande son renvoi aux assises spéciales",
-          "source": "Sud Radio",
-          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ042QWFmRG5sOGFnbHROM0p3R05WeXZwUU5qbkNqSnpqWDVIcFk3OHpwWC1VVHZuOEtGdWk4VGV5UnJrNGZ3aC1jckNJX2dSVHJxMHNncTV2Y2R0YnJEY3JWSEp3ZWFYN1RNU2w2T0xTdzdkZERRUVVCOVBzWDlZdVJYNFczOUowYUpGRGxsZ3hmT28zNFJlSEdMQXE3dWxpYzQyMkRPNk5rbWV1VDAw?oc=5",
-          "date": "2026-12-22T18:05:46.000Z"
-        },
-        {
-          "titre": "Le parquet antiterroriste demande un procès pour Margaux Dubreuil",
-          "source": "www.prudencia.media",
-          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdldmYkpJZzFMWEtuRmMtTkdJeXpJcTRZVDBrY3V1NGpSXzkwY0pqLWktUzBBN0hSMDJXYnlzbHY5NkdxcW5nN0hIYnl5MWVxXzlwUUprdmx1RmdmRG16dlB5N0lMaEJqRlRRX1lrMnc5dzNkMFpLY25NVHZ4UnRQMnFSSjRnRkRsNy1vZnBlSVdPSFVESGhiXzExai1pdy11QmgwNlJOY0FKU00zQXp0dA?oc=5",
-          "date": "2026-12-22T17:30:53.000Z"
-        },
-        {
-          "titre": "Le parquet national antiterroriste demande le renvoi devant la cour d'assises spéciale de la Nantaise Margaux Dubreuil, une \"revenante\" djihadiste",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPclFJanNwTEFlMWNQNDA3WUF5M3VLTGJWaDJFNUxZMG0yUkRlOGRLTm9ySXJGdlNvSS02MWFxZVhTLXBndWJxQlhzZGRCb05hY3dpZ1M2RndVZ1VyT2cxbFZJbHg3TmRyc1dSWWxfc244X3lmTEdzVER3d1FvOThLQzBIRGJpR3gycjVEcTRMYTZSeUJpa3NHSTdOWlRnSTFXS0xqTVpHMGtZemQ2dlEwaW5fRFFBLUVONUtNeTBsUUlnTnlCdkdxOEhKRFdTTl9BUHJabGlabW1pSjVFbzVtQWIwMnNuTVRSS2dGOUYyUjFZNGRERzVFN0JjMXFOcTdLaTJVUVI3dWRyZElOT0tjenZkN254NDhRdjU1enNidWEtUVFIbzF4ZTdYTEdKNHhBdXd4Z1JaRXh3UFpXZTBmYUJkN0NIYnUxNUFRV2V3aW1UTnpfS1E?oc=5",
-          "date": "2026-12-22T14:56:27.000Z"
-        },
-        {
-          "titre": "Etat islamique : procès requis pour Margaux Dubreuil, figure des «revenantes» du jihadisme",
-          "source": "Libération",
-          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSW15UEUxS2RaYW9nWkpkTFVjU0FLZmVYSUNGWnR4VTM5djVueGdFNkRJeFktSDVYcUp5Y1FQMFBfZ2hILUFrMmJBb0ZiQUM4cFBBeEFxWlYzVU9MbGp3ald0d2ZuV0UwTUZjd25BTzhoWUxxQlVTdVFxTlN0LW9tTlFnWHdTSERHUVlKTHJQNFFxLWJoUmNJcmcxdHNmaG5oM18zVGZEYmQ0V3J1eGZ5dWVhMHJUTmZFUnY0dWpubEZmR0NsM3FGSl9iU1dVcURQMzhhTElyc0Q1NThkMy1HTW9rMEJ6aU1Bd29ILTJBc1N5UkpSTzVQUWRUWVRfOUpE?oc=5",
-          "date": "2026-12-22T14:18:00.000Z"
-        },
-        {
-          "titre": "Djihadisme : le parquet antiterroriste demande un procès pour Margaux Dubreuil, rapatriée de Syrie",
-          "source": "Europe 1",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTEJObmRsaXU3czZ0SnNEQXViMW1KanJwRnhvS2dobmE0RE9WUlFKRWxzZzI2eWd2OGNDSTVDQmk3R0l5S2Z2Q0JqWU5PTHFOenJvTVp1WEt2cVZnelhlU01mR1ROVjhpd2czeDBIVkEyLWRTdFlZbDlnOU5UTU8xMTVqTTlaUjk1RGlIeHd1bUVOMXFmbEpudm1YcXJRNGdKdm5POTBzVjFXbDZtVTN3Qi01MWtWSExwc3dMZmI3ZkFmUF9RR0hGbUl5T2xnZnBSQlFLbDU5WnI?oc=5",
-          "date": "2026-12-22T12:31:07.000Z"
-        },
-        {
-          "titre": "Le parquet antiterroriste demande un procès pour Margaux Dubreuil, figure des « revenantes » de Daesh",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOanVWSkNHMFVtRVJjcU9Pb3l3ZTBTdjI0QWdnRmVsUFhkMUxiREVSX1lDb2J0OWpWNW1DWUFFaklfVlVVUVhZMF9nV3gwYlUyMkI3M0piRnZwTWppRWZNYzd5V3dGMFBIdm9Jdk9VUUVzY19Rc3BXc0JvMXM2VzU5U1dXOVNDYmczYngxS1ZwLVBsUXNYNEl6N3p0YlRlQWdNNjA5VWZVd0dXWmoxZDRIa3NYOEtqenZIWVlkT3piY3p2QVNQY0otOHg5cklhbjhMb3E5YXZISnFVTmt4emttalhzZEdvQUVC?oc=5",
-          "date": "2026-12-22T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-afb8b7538972e15f3fc6",
-      "titre": "Scandale pédocriminel au sein de l'aide sociale à l'enfance de Montauban, un homme et son ex-compagne renvoyés devant la Cour d'Assises",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T17:39:59.000Z",
-      "premiereReference": "2026-12-22T17:39:59.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Scandale pédocriminel au sein de l'aide sociale à l'enfance de Montauban, un homme et son ex-compagne renvoyés devant la Cour d'Assises",
-          "source": "France 3 Régions",
-          "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWk9ZWENYeXozTkpyLTMzQUVVWVMtRDN3SU9ENWJmTzlxRDNkdlJNOEdxU0czNlM0MnVOOXFjM0Flekp3aXZNMkR0WWRGX3BZc296TXRCaEhvc1ZLUExxN3BWWGhRbHpmYm5DeEFpLWFwNnN3MHhlY24zMGNIMFI5cVpCZ3FhNXdhQTZ0dGJHcXlhd2FBa1JGSW56NTI4Z2tyYlU3bmxLLUpSeklXSERfLXlOY0Q1dWZRUGhHUDZGZTFSaWVfb3JLZ3l3UG55RDBtSXlHYkQ2Y0J6ZVhHaTczOWl2Znp2ZEl1RWcyZldpRzYyaDU0N18tWUNOZVBsUFp5cGJEWGY0Tm0ybFFnOHktR2d3bzQ5T21xaHRIa29yZzk4YnlxbGRYUnJGQ3JDV0xacXlVVkhZTnBVb0RqTFBab0lTTQ?oc=5",
-          "date": "2026-12-22T17:39:59.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-5b86850562a12a547b98",
-      "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T16:12:32.000Z",
-      "premiereReference": "2026-12-22T16:12:32.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Durée du procès, retransmission : comment va se dérouler le procès en appel du meurtrier présumé de Justine Vayrac",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV1RxTjFVNHhST0ZkWjJOYWFYdk5vVW45UzlYNHVBNHA0Z3lZYmJEOEJBRUxZSlV3RXZXaV9qc1ZvdjlObEI5TnBzX2ZUVmNfcGFlY3ZlLWhXaDl5STNvZUpIWWszS2g4eFoxU09LeWE1MDVXNjQ4ZGo3NVZxaWs3bEI1NkQwYnlhUXlEN1IyOTJHbVhadnpHbFhHbUs2TGhGVW9sTTlwMlJlUGNCNzVJOWdhR0FiTEJFRmNJMC12Ykc1SzBlVHpkQWRpdEUxby0zR2dMTktXNy03MWVIYkNVR2lzeVBhYXhDdHlMN1lhRkFvYzZfNWg0cThfLUVLVXlzcDJB?oc=5",
-          "date": "2026-12-22T16:12:32.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-465045e8f7df41187d8a",
-      "titre": "A l’issue d’un mois de procès, « l’hyperviolence » qui a ensanglanté La Duchère hante toujours les habitants",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T16:00:06.000Z",
-      "premiereReference": "2026-12-22T16:00:06.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "A l’issue d’un mois de procès, « l’hyperviolence » qui a ensanglanté La Duchère hante toujours les habitants",
-          "source": "Mediacités",
-          "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEFtY3RsbVhPLWNkNHRpdXNFa3VOblRacmttVi1BUkE3MkZXYld4UlFZXzJzb2hiZEJMWGRsMk5nOFR5dTBZOXh0YXhPU0lxQnVHaS1jX0hPOEk1dE5xYmcyNEEwZm1VcWZyd1lCQUN0UU5ENEZGSFYyZFRSZVBaS1FDRDZtMjdVbDdOZ2dNdTVuYlJ2dFpIeUNuMEdBd3JGTDhnNU1ZU3FhUEhjZzZSa3ZVTGM3TWhPU2lob0tQdV9fcjV1N2FwbS1jVzdqaDBTd2dQVUVnZ2FUbV9reDVRT3NHQVhOb3lj?oc=5",
-          "date": "2026-12-22T16:00:06.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a9446179d6b18432e249",
-      "titre": "Après plus de 40 ans de violences sexuelles sur des fillettes de son entourage, un homme condamné à dix ans de réclusion en Seine-et-Marne",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T15:35:04.000Z",
-      "premiereReference": "2026-12-22T15:35:04.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Après plus de 40 ans de violences sexuelles sur des fillettes de son entourage, un homme condamné à dix ans de réclusion en Seine-et-Marne",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQWkFuVkpySzZvV3lKQlZSZ2E0T1dsN2x2SWxkbmROUVJjOVp4TjMtalZZWWhhS3Z3cUdGTEpiMnNDc0NfVklOUWNfd1dnVUFqSHpZOW50T3VtSFBRTmRFZEozeVZaTnd2YVBCV0I0eFhqS3gtUWRyal9WNTBRT2pYTEk0N2tSbjVtalEyQVJ3b1lNQWpYbm14OGJkUnhMYVpScV9WWGo4aEJ2QnNyNzNxRWd5YmRlNkpTeU9FWnJzdGpieTNsWU5aVmU3ZDdvN0xPMzMzWEhGTldOREE0MHdBa0hpRWROcXRwR2czTERpNTRVS203SEhMNHNGM3hlbGdXam5FdDJUUkFXUkhzZ2tYYW80TGR5WVplRV9qMWNTT0k3bC1rR1ZGZF9haW1fOXVuRjhyWUpkSTROUHBUZTlwd2lCUFpOLVdQNS1iaWxLSHI?oc=5",
-          "date": "2026-12-22T15:35:04.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-ee2c68f344f132add7f4",
-      "titre": "Meurtre de Vanesa à Tonneins : Romain Chevrel condamné à perpétuité",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T15:20:00.000Z",
-      "premiereReference": "2026-12-22T15:20:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre de Vanesa à Tonneins : Romain Chevrel condamné à perpétuité",
-          "source": "Le Nouveau Détective",
-          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkdndXBQZWphMXpLa3hpcjc3S2RwOFpBa1JmQU9DdWNrT0lOUi1ldS13Z1dMZ1FwR2lRY3Y4VnVmRjJubTAySG5LbDZEOVZGUWhYWWp4Zmo1MTRaRm1UckxqZnllNVdKQ3ItQlZXYmJGWllhMXgwYjlnanhUNGY2cDVJVU9FTjZyc1hMbUJnamMzTmpGUnFqWjhMcEhjX3h6SkN3TUZTalNyZEtzTWc?oc=5",
-          "date": "2026-12-22T15:20:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-2fd8dcb410182067e9d0",
-      "titre": "Meurtre d'Aline Tricoire, en 2023, en Vendée : son ex-conjoint, condamné à la perpétuité, ne fait pas appel",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T13:51:56.000Z",
-      "premiereReference": "2026-12-22T13:51:56.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Meurtre d'Aline Tricoire, en 2023, en Vendée : son ex-conjoint, condamné à la perpétuité, ne fait pas appel",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbGVsazNLYjQtN01ZdFdYVjhCbmdVS2ZPdUtrM29TQ1JVZnBkS3NJVlBiWVFobmNDY2Vld25CZFFiQVNkUWJuSGNHSzdqYVFqM01OVHBBb0pwbUFpYzB6UEgtVUt5SEc1bDdXY3RjV1hCRDMzbjVKRHkyMDZfekE2S2lIbzNhRktTd3VfLUgycW9oSkg2ZkNzTVdieEZOaHhpZE9XZ1hRVTNoRXhyNGIxdU43VnlfTzVWcHpfX0wtbzdXVVMzV09PRlJPU0pyclR0U0NHRzZlb0pGd01qSDRydWNEWE85SEZTZzBOR244c0lHNkZVWkYweWhZWHBjODBT?oc=5",
-          "date": "2026-12-22T13:51:56.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-0fb71343ab62a8413ca1",
-      "titre": "Un homme condamné à 23 ans de prison pour avoir tué son épouse, elle avait porté plainte pour violences conjugales quelques mois avant",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T13:45:58.000Z",
-      "premiereReference": "2026-12-22T13:45:58.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un homme condamné à 23 ans de prison pour avoir tué son épouse, elle avait porté plainte pour violences conjugales quelques mois avant",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOR25VZHV3WHdlUXR1S0xCTXZ0MmdhSU1PRzB1N25Jc3lPbDN1SjhVM3dCU2NDY1BRYlFpVndYSk9JS0c4NmRISC1zV1NNRG5KbGJycEVpMkp3YXB6VE9hdlNUVXFrNUNJbUtxeE1NMHQ3RDBnU0N0UjRKRFJxX1ZURlE1NHFwUkp3TTJzejNVOGRlbW52cjhKQUdLLTdsbUZzUW9aR1dXaEszaWJ4Y1FMcnM0cW13MHhkRVZfbFRocDE0MGlfX2RrLThyOFBCMjVWeVhGcm94bTFMVEdoSjFQOFljT1c3Mk1PZU1VYjE4bVZHSTEzSWdXanJGS0xaQVgtUDlhWmpKNnNNaTktVi1YYUdJdk5sOVBTSzRGV3YwQ2RIdjZtU1RNd25vblFjaV8yek92MlpyZms1aV9xUFgxS1ZTa0E?oc=5",
-          "date": "2026-12-22T13:45:58.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a1c795c6d8ee25442c7b",
-      "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-22T12:00:00.000Z",
-      "premiereReference": "2026-12-22T07:36:08.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
-          "source": "France 24",
-          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUpPb2RkV3Z6WDNyWEdTUEJIYTBEVzJUNXE3OG5TbWR0RGZqMWNHS21rSlJ4MjZGWENGcEJvb3c3SWg2VEtOZnVaUXh0M0tRaEFERmxaWHFvN3A4SWJ6WnNHQ0g3X1VHY1JGZzBOdHVBNHJEeklzLTVFZzd3TnJRSjF3eE9MRHNlTlVqUm1qVWFtaHoyN3F2Y0praTBVRmpoUFUtV25laUlubmNfTTgzN3hMSEpydnN4RnFpWEVTcjZHM3JDUWItVUYzeGZKOE9aa21ueA?oc=5",
-          "date": "2026-12-22T12:00:00.000Z"
-        },
-        {
-          "titre": "\"Formidable, éprouvant, sordide\" : être juré populaire aux assises en France",
-          "source": "Notre Temps",
-          "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3VKdmt3LVdTeUMtX2oyaEFGNkExYlNGc1BDX2xSemJfMU1xNXJoS2lyaWp1MzVtQzRKbUJfTFZFTWFROS1KUENOay1NMmtCYnBTTjZSRUF0NXhRYmtrNVBEaE82dDhsRWpyd2xKUWhBc3FBTGFPYkxNTGlHR1Z5eE95Vk1MV2JUbkpzMmdpNzdXQ19ybUpROElOVkg5YnFGOE1xOGpoeXNYVzk1UTRkQ05iSQ?oc=5",
-          "date": "2026-12-22T07:36:08.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-201cf57166358f33b03a",
-      "titre": "Justice : à quoi ressemble l’expérience marquante et éprouvante des jurés populaires aux assises ?",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T12:00:00.000Z",
-      "premiereReference": "2026-12-22T12:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Justice : à quoi ressemble l’expérience marquante et éprouvante des jurés populaires aux assises ?",
-          "source": "Sud Ouest",
-          "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbEdtUG9jbUVaNkpvcG9MZ0hzcnZ3SkpQYzUtcWtVS3FYTi10T0U5cDJOT1A2aXJNZFZZSVlQYnphTm9GdHl2X0EwSTFNb3d4M2h1aWw2WktYSGRIN3JQWmxabWp0S210LWczcExRcm01Z29rMEt5aXFCbk5qR2Zlc2NVcFU3VHBfUjE0TjZ1bEZZT3ItTXFYYmhpOG9EZWFTY1haT2FoZWs5ZFJJMGdQMkVLZll2bGNhZy0xVmloNUM5Mk14ZjdYRE5tbHFpblZuRG4zblNn?oc=5",
-          "date": "2026-12-22T12:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-3632ca28060df6806fd1",
-      "titre": "Vers un procès devant la cour d'assises spéciale pour Margaux Dubreuil, Nantaise partie en Syrie pour rejoindre Daesh",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T11:50:04.000Z",
-      "premiereReference": "2026-12-22T11:50:04.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Vers un procès devant la cour d'assises spéciale pour Margaux Dubreuil, Nantaise partie en Syrie pour rejoindre Daesh",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObUlKdHJ3ZWx0TzJaRUxwSjRxeWVTcE10M1ZKeEpuQW9lQ0FscjdDSVlDMW9rd3A5ek40VXJ2bktrc3ZvZi1VY01IWDJWT2V6MlZ2T2lQSlFSdWZVbk5TeExjd2hxeE9EakJFcVYwRXNqUGhJNXlHVHJoNjI2YlRCMEt4Mk8tUzRFOUpWdW9GYmZKV0puaVVQYndlOXJac3lvbkJ6SnhHUXY5cGNodGNhVTUyMUkzZjMzU0dhU1hFSmVhcTIzaXpjQmYwT1lNOVR2RVdLWGNRdXNRYVNZSGlwQ3hBZW1WQlE2WmFueFJxcTFDc2xLY1YxS3kxcHpuR1ROUzJySnc5YXpIRkU3TnR5SHdMUnNnZw?oc=5",
-          "date": "2026-12-22T11:50:04.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-38386b1024e758b41ef9",
-      "titre": "Qui est Margaux Dubreuil, cette figure djihadiste revenue en France ?",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T11:47:00.000Z",
-      "premiereReference": "2026-12-22T11:47:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Qui est Margaux Dubreuil, cette figure djihadiste revenue en France ?",
-          "source": "20 Minutes",
-          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNckxteEFsSXhWWVJtNTF1ZWVDSVU3cUx3VVk0dmVnWEV0akpaLVlrZ01FSXdQWng5RFJERk9sVG0tQm1ERTVMek8zXzk0Y1RMNDBOTmp6b2lyWnVhT1k2LU5CZ1M3S2FXTVlNTVN0dlM3dUJQVHljTTl5V1VNS3NrN05MU0tlNGJjSTFfZFVmYkFBTzFEd0tjTVFSb1FjTWtjQTVwalBia1RiUTEyRFA0QmRkNlhUT1VfTnBhRjFyV1U3LV9LWUNpLXlMd3h2MHpQdGc?oc=5",
-          "date": "2026-12-22T11:47:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-ae36ad4d1bb0d7b1b9c0",
-      "titre": "« Pendant 40 ans, il a pu croire au crime parfait » : l’oncle violeur de Dammartin-en-Goële écope de 10 ans de prison",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T06:00:02.000Z",
-      "premiereReference": "2026-12-22T06:00:02.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "« Pendant 40 ans, il a pu croire au crime parfait » : l’oncle violeur de Dammartin-en-Goële écope de 10 ans de prison",
-          "source": "Actu.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMkw0WVNVY3d6emhoTGotTVZxTTRwMFByWVZBajVZQmo0MXJRVUl1cVBNRzl2ZlhDTVlMRm9WZHY4c1VrTk5qZVR2OE8wZVdrMExBalljR1JaTV9qeEU1eWlQdUFCcUVmQWZ4cVAwT29UX0F2dXhuN0ZpbG11S0FsM0tSV2R5Q0gwa3g2ZHNINXBkRG4xcDFSQndzNjNIWWlBMV9iODZSS2p1MU5uN1hlcFpaaE1YLXNJX0duOFI4bGRKY2lpWm1MLS1WRGkwaG5PNjJOWjV1TFd1MWRfcmUzYUZDRWVPa01JRFJHZkRzR3M1VVpnRnNoWGhwMVRRdG43MEI5MFRaUUUzZw?oc=5",
-          "date": "2026-12-22T06:00:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-6ac19839e903b4c85f6b",
-      "titre": "Rétrospective Brabant wallon – mars 2026 | Procès d'assises Lancini-Simaz: 30 ans de réclusion",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-22T06:00:00.000Z",
-      "premiereReference": "2026-12-22T06:00:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Rétrospective Brabant wallon – mars 2026 | Procès d'assises Lancini-Simaz: 30 ans de réclusion",
-          "source": "L'Avenir",
-          "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNjUwQlAzRVE1MHlRQW5FMjB0d0wwYTVNcU5QZkJKQU9WTkxaMTRXcWFzclY5WUJhLWZ0U210QXhmRENJUFFvdC11YjF4MXVzWTdGRXh1QXZqdDVqak5SWkxVQlBJNXZtTl8tOHRxcXZsMVk0b3JRWm13MTVQNUtiMV9hREpaWjA5a1pKZFB0dVRuNHpNOWtvcDdzY0F5U0dOdlhhUmFmN01pMDFoc2hvT21KZ3k5MXBXLXNjNEY2ZkEySV9pLWlOTnJhUEJ5dG84TEFrU09KZ1ZIemx4VVN4blBOZExHSkhydmZnajlFMUhfQm4zaWg0Qk40UmZvQjlTSzc4?oc=5",
-          "date": "2026-12-22T06:00:00.000Z"
         }
       ]
     }
