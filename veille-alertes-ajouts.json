@@ -1,6 +1,156 @@
 {
   "articles": [
     {
+      "titre": "Mathis Jouanneau : la cour d’appel de Caen envoie son père aux assises pour meurtre",
+      "source": "Stéphane Larue News",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmxhT2Ntd3NWR2RaR3RGNjctVUxCR19kdkV6c2ZKNHcwcUR2bmYwV25zdWJPTWpRc2JtWnlUWW52VGxhRUVuZElidzhfalVrNDRZNFYtWFF6RnVCWHNfVFQwMW9WeGNFZkdzY21nY0d5R3ZsbHNVbk00U3F3MW5pN0NUYm54WExIcUJsc3JIa3hncWpOaWV5WHBIeHNoSjlWNDMzVHZJYkUzLTBV?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T20:27:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "VIDÉO. « Aucune trace depuis 15 ans » : comment le petit Mathis Jouanneau, enlevé par son père à Caen, reste introuvable",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcS04LTRyeTgtZ0FpUmZRN2dzSEtCemU4ZERLTHhUX0x5VmtneDVIaHBkZ1hzc2xoNnJDSUZ1d2o3NTN2SHBxY21Mc21ZV0RyN1I3enM5aWFkYTBZampmSkFhZ1Jjc3Ayc1FlbFV1SmhpRzZVZzJMeFVoZjh1aXQ5U3hiNENsNlloMDR5UHhOeXNkUFBrMkU4RElGREx0UHlGVjlkWHBJUkVtcTFSRmFyU203V0FTRXg0MXdSNWcxQmdSM0J0Q0JRdVlmQlRJWFNjdldTU0lTV2JORy1vaG5lSFZmeElOSjV0eGVTbnB6Q1JEVWJvV001WmZtSmNWc0tCVjFtVzRZMUg4eXM0aHM4eDRLZVJnc25HV0dLRjF3?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T19:07:42.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Le procès de l'assassinat d'Yvan Colonna s'ouvrira le 22 novembre 2027 à Paris",
+      "source": "Corse Matin",
+      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGh4cTZrekdpUHVPeWFvS1JCVG9KeV9hQUt6VU5jUkdJd0Z6Qm1Ib3VjdDRtNFRsSTA4dEpCY25iX2FFdE9vZUZsVXFRdWx0X3ROSnNkU2VaMm1jV19RT0pfeXp2a0JBMktORGlONlNTb0Fmbi1LMHpGaU1MM3AwXzhkTWgzd0s2RjB4Ym5xREpiLXBQeTJuQ0xwSDVmTFZCZnlRU01vZjBOVDRWY1VURjRlZ3ZQR3J3YzluV1J2LVh0X2FoRW1SYzJiMU55UDhESzZXeWlEQlNMTW5F?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T19:00:55.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Disparition de Mathis en 2011 à Caen : son père est renvoyé devant la cour d'assises pour meurtre sur mineur",
+      "source": "Radio France",
+      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenBDbWJHVjhoZzNBZ3N3bDdyWS1adlk2Q0xRaDJMUVkydFFIYV9lUnJJWGVyT1RjcUNiWm9veDBKOHdWODBrRHVwU0J5WlN0QlBUa2ZyNjBHRnZDZVE1dm9VbzRnZW5kZFV5azlwbGtRWHA5aXUydXVSemlBZjFORk1yQWxkNTRHcXg5Ql8telo3U0V0OXBucWpkaldSSnZlTlVKZ0pqcjFVMEJpTUI4Zl9jbmZXYlNfTHZqVTd3YlRsQlR3LWE4?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T18:33:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Joseph Menconi, figure du grand banditisme corse, tué par balles à Cannes",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ1NrOG5MQUMydy03MHY3VVlYT2lYcUhjcFFJOVA1T09BSDFuREFId0xxekFaRmpCMjVLbTh0X2F6WHJmbHZXNTRyNV9KdmZobklxejVWTGtOVldQOHgtOE5sNGlMc3dISGF2NmNXdWZDcEFVSEI2dzV4N3JjeGFWclBYOXRJaEJkZFNfUHdRNnRFb20xVUx2NWJkLWlsQktYWlRmRlhKUTdlczA5TVF1anFpeVF6dWNYWUFHaGlLRGlhdlgwSHpIbHItX0JfUk5pTW96c0dBSTBRYUFSc25lQUFQNkxRdXd2YUlpRHh3?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T17:40:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Sylvain Jouanneau renvoyé aux assises pour le meurtre de son fils",
+      "source": "www.prudencia.media",
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWE9JVHgyVjlYMHdtZ3d4aXRlYld3bHZ1aTVsTWtTTzRDMjE5b2x1MjNNVktUQW1iYU55dzZMS2U3OURQNDlYTHhJYmxFblVPWlFKOG1ub082ZnlPbXJNcHZEejNabjI4T3VBQktVNXlJNDRGOEJjdGhCRlJSaXhBR0JUYWhwU0RGM3NPaWZ4VlRZcEFIT2hJRHozMGpSTmRCR0FKY0lZUHdVNndhYlF5Ug?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T17:16:49.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Meurtre de l’avocate Claudia Van Der Stichelen: l’enquête est bouclée, un suspect de 72 ans renvoyé aux assises",
+      "source": "7sur7.be",
+      "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjJGRXNyS2tIaF9BX3M2SHJkV3lZZkk5Z0dybnVMNzRvR2YwcDltalk4blpiTGl6ODhtSFkyNmN0WEF6MFMwWTVIV0pZbXFGamlQSFZrUFl1MEdhS21vU3ptdHBhSUVrcURZNXJqc0pLM05NVUhxYmJUQ0gzVVdiLWZQV1ZsTk8zaTlZWEMzc2sxb1VzNWNnM2lXWUdmNEpWWFF3S1huWF9VSzcxWm5uOG82SV9MSk5YeXEySjU4YzN1dzdBWDdpeDVGM3FFa3dVekJkeEhaYzBkNmxmdTNucA?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T16:51:47.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Disparition de Mathis en Normandie : son père Sylvain Jouanneau sera bien jugé pour meurtre",
+      "source": "Paris Normandie",
+      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGl0T0xGNmV6ekVGS3czUlA2M1JiQXhTOU13LXcteW5icms5Y2ZNS19oNUI0MkR3YUUzNkRDOWUtamltUUxRQjhtTDJqTm9qQks5d0NUYmJtdnoxNnBsRzZkeGlncmQtWUp1Zm1SOXhKS2xLYTUwWVhEWEh2RzVGc1hQOFA2V0xDcndrVld3aFRkTXNBLXY5TlRPMlNWeHZXMkZfeFBfR1k4dk5sUGN4MUhSNG1EUkR4bkN3UXhPQTdLeHFRVlNIelFvdjNzbmFD?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T15:27:49.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Disparition de Mathis : déjà condamné pour enlèvement et séquestration, Sylvain Jouanneau sera jugé pour meurtre",
+      "source": "France 3 Régions",
+      "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQREpteTV6M1NwMG1yRkhxSC1NLW1WN3B4MXVVTVdsTTRPeVRVNkxMYUV3SF9QQV9xLTRubmFjQXFZWFJEdmhCVXlUWEd0SFJxbzFPTWRxZEQ5WnFrV3phSENjWHU1LWo1czJubUVRNFVlQzRrMEFOV3pGREdMRHpGN0lRbkpNLWR1bHdOSm9tak4zYXhRSEdQTUk1bWZnTU9jaU5qSVBxMUtpRWVUa0RRRVpzeXVwRVhsMWZkaUFlak9KLWR6blJkV3BHNnRFQWZac0NBS0xVMWFTUUdJUGFnbk4xaGxDU1F1VVU2NVZCc2VjTHBKcjBxR1h2Rlhxei1mRXNibF83cTROdWNHZGM1UmN3?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T14:47:48.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Pourquoi Charles Manson a été condamné pour le meurtre de Sharon Tate sans l'avoir tuée : donneur d'ordre, emprise et peine, ce que dit la loi",
+      "source": "Hassan KOHEN",
+      "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZk5ZWUhyTnozMkpHRHZwVzhGRjIzR1RXTjUzNjN3NDRTNTRrdW5PcVRaVGdiQ0xjRkRBRnRmQ2h3WHpCWjRUWHhRNmtkZmhSSFRRR2t2MEo1UXZ3c2p0NEdkQVhLcUtpYURtcEpwYUFic2VwUXdDd2VBLWVULW91Vm9RbWFGSzZBVXM2eFVMeTEyVWdIT24xZ1V5VlJqbTAxT0dGdjYtWDRhRzhHNXh2MHFPSzNRajN3cXhUYXZ4RmxwS1plaEo2aWtvdUotQQ?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T14:42:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Le père du petit Mathis, disparu il y a 15 ans à Caen, sera de nouveau jugé : cette fois pour meurtre",
+      "source": "Actu.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLV9aOGVwbVJhWFFyd2tZNEFiZGZxZTMwR0JOSGs5X1dEY1Zvc28wTHVsZ2dMZzc3SlNmTFNHUGFIdFg1OE9uMmVVdzNEeVhBX0M0a1djb09TZnpNdEhrd1ZoNGJoVVREX1FQTDYyS1JLODdIclFJd3VRNFhFa2FJa1NjRWpxbVFzRDRGVmpjekxYSUZ1V2wwZ0dmeXlvWkc1TFFFUF9zZGVIQ1FrdG44SDctcktheTRHUU9kaV9SYzAycHNvdFVLaFB6LWRMV0hiT3pvSUFtU215aUswc1AwY0J3?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T14:31:04.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Renvoi du père de Mathis Jouanneau pour meurtre aux assises",
+      "source": "Head Topics",
+      "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUWt1VURWTmpGLTVKanc5VTFaVHZySWpOcjZsMWpzdHFtMWtzOFlldGFtZDZ4eFBFaUlPR3JCTDNRMWhCamlQeEJRbnNDMEdFZmVkbC04dm9wbU43QzdlT1dVUFQ0V183TnNreV9qZ1hzQ1ctYnJMeG5pUTc1X0VuR2JQOVN3OHc0TVZ6aXJsVmJGWlRyMXdKOVZBekJSYUdW?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T14:26:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Disparition de Mathis Jouanneau : déjà condamné pour enlèvement et séquestration, son père bientôt jugé pour meurtre",
+      "source": "Libération",
+      "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbF9TNDdBbE5Xdk5ycmFDLU1SWmh6T19TZlB0MWI3YjA5UHRORVpWWWxCMnhwc0VaRGtHem5ZTTNLR1I3V0dZNnFEZ0x6YTV3cGpaaHJiM3VJdTZZS3VHZWViRXpQSzVlR09XcjNobTJPRlFaTThTSTdURzlqdFVmby1SOV9JT0RmYXNHM2NlY2FuWXUwbEo2a1F5QlVXQXkxLU4wNktucmxIYXhvbXVLNjFUTUxxWjFlSmtGN0VDb205TFNuS1BPaDR1Q3kxem5tUUhYc3pUX1NtNkwwOVRuaUpOSC1YMklLWlNCYjRoQWxHLVE3Yk9GdVBuQmg5Z1paNG1OVy1tZk81RnQwbGdDeWxSSHhRbHFXdnd4TjBiRTJmRUwySUE?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T14:01:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "“Quarante ans dans la noirceur”, Christian Pasta, président de la cour d’assises du Gard",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaFJXeWZDWGZ6R3pIUFlNbUdreUxTdFB6SlJEUFBOaVRxc2U3T2wzZzZjdlNQY0JxSGx4d1FvT2VwcGVpWlRhd1ctdGtzODRoUno4VEE5THN1UW9FRFdoVjE4aEFDbmRyOFk5MlV2SjdUcl9qa2NNa1BtWDFxMkF0V1F0UnUxMXlvdWNuSmlRWnhvVUFxVmRabkV3ZmxiVW44eW9yWFZvSm5HVFlNVlNCUkxaaUpoQ3kyc2kzT3pTLTJKVWdiRU4xTEFERTFCYnRMd0RBY2xCX2hieWFIbzZXeEVxaDNNakcwT2wtcThkQTlUanRQMElBN1Zld3JSSXM?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T05:32:30.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Un père de famille de 43 ans condamné à 16 ans de prison à Montauban pour « a minima » 285 viols incestueux sur sa fille",
+      "source": "Le Parisien",
+      "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNVGdSOWV3T1ZOU01Bam9QUk1ubWkxS201QVNWNGV4TTlsTFU1QllUc1d2eGdieHlIS0tfa0tDeEJtRzZ2d1o2d3FWem10WTdiV05oYnVadVVvZDNxeFZSNVpsTnFxQ3BSUEt0bU5PRVZQYVJOeGt3a1d1Q1haOFRVbnNYdFF3MnVpUE1mQUJKNklaTGU4QlFYYTRYNFhnZ3o0OHBRWkd2WFNQT1NIWlFFWVROWVk2QnRvdUFaY1ZkRVdoY0lxQUE4Q1c1U0RrNkk3WTBDWE4wZWNwRkFxMi1pckc3d251a00wLThvQUxCa1Jjb2gzWS1USlpoa2oyY2R2aVpvWGtpREVYQXNWdTdfREFXTDV1akZoWlZsazBWRFRrVVE?oc=5",
+      "dateAlerte": "2026-12-02",
+      "publieLe": "2026-12-02T08:00:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour criminelle départementale\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Caen. Affaire Mathis Jouanneau : son père renvoyé devant les assises pour le meurtre de son fils",
       "source": "tendanceouest.com",
       "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkxBanpxYXE0eU1hZjM5WGY1d25UOUVEMHJMcHk5aDEyVDBibHpkeDh5UWpNcnNLdXNtSWw0NkpOX3NjMnVkOWF5TVRVaG5ZWngxR3YxZExpa09YQ2pubXZVTmlMWUlwNHpuREZmb2x6dmw1d0h1T19BNHo5NWFybXN2UWJyZE9OWC1yOUJUVV9sNXBRbXRhWmJDMnQzR2lULXJ3ZmphaDRjdURvSWxiQVYtTmc5TEZrTVNWbXBsWUpIRVUyVGdpU0NoQ1RkQ3E1Nmh5NWpVNA?oc=5",
@@ -3231,6 +3381,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-29T13:54:28.067Z",
-  "importeLe": "2026-12-29T13:54:28.067Z"
+  "releveLe": "2026-12-29T21:29:47.858Z",
+  "importeLe": "2026-12-29T21:29:47.858Z"
 }
