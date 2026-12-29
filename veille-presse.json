@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-29T04:53:51.557Z",
+  "releveLe": "2026-12-29T13:54:28.067Z",
   "reference": "2026-12-29",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,239 @@
       "nombre": 24
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 10,
   "affaires": [
+    {
+      "id": "piste-07ab659294ba64db501b",
+      "titre": "Caen. Affaire Mathis Jouanneau : son père renvoyé devant les assises pour le meurtre de son fils",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 3,
+      "derniereReference": "2026-12-29T13:39:00.000Z",
+      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "nouvellesReferences": 2,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Caen. Affaire Mathis Jouanneau : son père renvoyé devant les assises pour le meurtre de son fils",
+          "source": "tendanceouest.com",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkxBanpxYXE0eU1hZjM5WGY1d25UOUVEMHJMcHk5aDEyVDBibHpkeDh5UWpNcnNLdXNtSWw0NkpOX3NjMnVkOWF5TVRVaG5ZWngxR3YxZExpa09YQ2pubXZVTmlMWUlwNHpuREZmb2x6dmw1d0h1T19BNHo5NWFybXN2UWJyZE9OWC1yOUJUVV9sNXBRbXRhWmJDMnQzR2lULXJ3ZmphaDRjdURvSWxiQVYtTmc5TEZrTVNWbXBsWUpIRVUyVGdpU0NoQ1RkQ3E1Nmh5NWpVNA?oc=5",
+          "date": "2026-12-29T13:39:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQzNkdkt3dmpjaXhKTXdHZzZ6MVQ0ZTRSSVBROFBEd3BPNExYNUFhbnNfU0Q3WFVRSmV6OXE3SWZiNURSaERjVEZjUkdSdTNPSzdzTEZwVjk3MlBDMXJ3dC1Hal90QTczVXBpZ01SMjMtdllYZ3RLbEdRVkpIX2hyU3Bzc0MwX3JYejNXR0hLSVo4cGw5SDV5RFdsOWg1RGZHckVRTG01dEp6ZjV3LUQ2ZEI1dmxNSExFbkhMNmJDSVptTnZqUEZRNWVXMXlBZmZlVW9aVkUtaEdERDJLQnVuRW9wcERuQWlBd3ZESThLVWxkckgwY0lYMTQ2ZHcxTXNqaUsyRkx6SERpVlNkZm9RMzAxRzBJb0lHYU5nb2ZVOU1KWFE?oc=5",
+          "date": "2026-12-29T13:33:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+          "source": "Franceinfo",
+          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNXJqQW1vUTd6dEdjZ0k3TGt5OExZNV9JVnQyMDQxUEluVmlUb2FlaTBaX3VHT0dOS0c5Z1ZCcTgtTXZnOXdJZUZTNy11dDJSM2t4RVVOcXBQR2lUbVFaSjFWM095R3FBTUNmQlJqMnY2NEF5aXplOXkwVkhUQ2x1dUpvQlR6cGRXckladGtoaWdrSnpES3dsR0R4UU1lSGVGSmI4Vnc1ZDBRbERaVk95WmtVRE1iRHBZODBIal9vQkh4TjRzRVFYQ1l4d19ZUm9HNl9YWlRwMVozejdleHJOemZUWENHVEZRcVZMazhXX1UzLVdOM3RUMkw1aVBLWE02QnZ0Sg?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-205c0fa8cb4e366528a6",
+      "titre": "Le père du petit Mathis sera bien jugé pour meurtre aux assises",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-29T13:37:00.000Z",
+      "premiereReference": "2026-12-29T13:37:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le père du petit Mathis sera bien jugé pour meurtre aux assises",
+          "source": "20 Minutes",
+          "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0VBY2o2bWNicW55eHVrMmpzZGhWYkE3ZmRWNXZ6cXg2S24xZkR4bWRJTUtiR0JpbGNtTlVvcFZFXy1rVDJEdFFicWNjSDctS2JVLVhBNjkzc3hybFNIcHoyWWlHbUVuT3hpREZwZXBISG9LV3QtWE9zbzZtYWY4QjhIcUYtalZYa2FIZ3BDdEYyZWFFZzN4dmpPcWU3RDZTQ0dFenZQNVhDRlh5MjBaNktUeFZSdVRtUEtKZ1hPdWc?oc=5",
+          "date": "2026-12-29T13:37:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-094e6b282850902820bd",
+      "titre": "Disparition de Mathis Jouanneau : le père sera jugé pour meurtre",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 10,
+      "derniereReference": "2026-12-29T13:14:53.000Z",
+      "premiereReference": "2026-12-28T15:30:32.000Z",
+      "nouvellesReferences": 5,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Disparition de Mathis Jouanneau : le père de l'enfant sera jugé aux assises pour meurtre",
+          "source": "La Provence",
+          "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMi1QVEJqRldqY3ZxVjlQTkFCNTZkZFNnYWU0LWVHeWZ5Y1NzS0dLUWkwbURrZ3E0SGtna0NQM3pBSUFlT1JJSzhBWHMxYmJqNkNPdDRuZ0g5WHd5ZE9mWGpyNks2RGpycU1iblRleUVLNUZUM3llNURmRWgtaHFGMFdVeHExLTE2UXlDN2xpdHl5WWk4aWtxZk51MVg3RlBvZzAyU2lUVVprX3lxcTVtZkNtZXRtclRPbllpQ0hHYnlzZWlKbUE5TmtCOUU4WFVrSE5QRUgtQURhR2lzazZ2X2NzR0ZRM1l3cUJqNQ?oc=5",
+          "date": "2026-12-29T13:14:53.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
+          "source": "Head Topics",
+          "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmZ5NUlvLXYtc1RVWV9NVUI0VW4zRThKTmZYOGpOOWdoUXpXcF9qRUdRMHd3bUhTSDIzcVVLSnE3dGhpN0stSjB6ZVVnNEcxM1hlUWdkbXYtNmNrWUVMQjJJWXlvQlEtVDQzSzY0M3VnM3llcFZiams5MXMxSTFia0h4TnVfNm9ONjlKekNtLWxQdG13UWc?oc=5",
+          "date": "2026-12-29T13:10:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZVV5VUZzdmthTjNpZnlKWk9icDZmTTY4UVdrVmc0LXFLRmZyNkUxVHIyY2NvWkpLaXhFYWdUa1dWOWgzZUwyOFRxczFZN1M4NzBzME9HQnY5bmt4dkpkV183X3JrRDJ6STFQcUpsU044Y3dEYk9sMDl4V2NrYnF5eVUtcHl4aXBTZEt6MEZJWkVWMVdLbTBWT0JxanNpZTlyRnQxbEViX0taQkZmWHJqeU5xcTFvbS1mRzBsR1M0aHJPdF80dm5PMlN2cjlvQXlJQ1hWSWtXNm1YeHVHc0pyQXdR?oc=5",
+          "date": "2026-12-29T13:00:47.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau : le père sera jugé pour meurtre",
+          "source": "Head Topics",
+          "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnpRaFZ2UUZ3VXlaUG82bl9UUDlpcFV5aGozWmZEUnhxNU96Y0cwc2doR3BlalV6MDR6WWdfRWQyRUlDWk1FQXZTOXZ0Zl8tUHdWSGs1T2dZSVlPRmJ1R3hwNmpsUWxiWTgwaXdhMEN4U25YenM4REcwc3lER1hJdGlxZ2x4dlNBOWFRNE0zbWx2dURTRVA3cHF3?oc=5",
+          "date": "2026-12-29T12:54:00.000Z"
+        },
+        {
+          "titre": "Le père de Mathis Jouanneau, ce jeune garçon disparu en 2011 à Caen et qui n’a jamais été retrouvé, sera jugé pour meurtre",
+          "source": "Le Télégramme",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORmVNZF9wUklvYkxrRVVtT0E5OFFSOWZ5QUM0cTN1Smt4NjdEZUtoQnNqb3J5TkJ4anFPVy1TTVRaSUlFZ0ZLUTBvTlZ5YmxDLXpoYW5KOUI4V0gydXhTLTNRUXNva3ktdExrTnBhYzlFVU1PekM2aUFFdGt2TER3bjhGVG8zak5YbmJhLUtESlZMVG5FOUl6elVNV0dLak1kWjgtZnhfTTlRcTNaYXZIRFRxdWdLZE9rR1VpclFLOEx3THJlVGlTTXNFNG54S3RhaWpkLU5CbC1ScmpkUW0zSFlaaUl2VFhyMGlKZUQ4RC12ZkJvdklQY2Zn?oc=5",
+          "date": "2026-12-29T12:33:27.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau : le père sera jugé pour meurtre",
+          "source": "Notre Temps",
+          "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE5SN0U4dWE4REJUSzBmamRXNTVMY0otMWlJUDFCYkZvaDRWLW11dFJiN1d3b0tMdXRDN3VzTE1Fc3pjRGZxNnZxSGZKeS0tZ0VLRzd5cG5LdDBTRnNNUG5yMk5hX0o4X2p4M2NXS1FSelA5MWd4YkFxVXJWZ1lPMjh6dHJuUU9TbkF1MjVvdVNNUy1fRllDMVZkYk9HbUVWN0tHMXhpVVY?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis à Caen en 2011 : son père Sylvain Jouanneau sera jugé pour meurtre",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSTB0aEJaUERyR2JsOUhvdTItYWVvR05DQjVuSW9oZW1VMGh4Qm5mbjMycXh1cHV3Mm9zb1luNm9RdGtSZzBiTWt2NGdwQmMtclAwUDhxWDlsT3Y0QThCV21CQ2tldkFsQndyc1Y5XzM1anppNVItZkVCVFJzWnp3emtJSzRYTmhVUU5sUV9DakxONjNfcDg4UjdyN2Q5MVNTaXNHUGNpcjhRSC1vSWhWYTE0RlJBU1FwSzVjRm5xSGdkTnQxbkprUkpLUGlmTTI4ZUQ1N21Faw?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 : son père, Sylvain Jouanneau, sera bien jugé pour meurtre",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbTRhMTlEOGwtNEc2bVd4UzVKeGlQZjh2NUpiU3JYdmlVYW53dkw1RDFGS2xaSlJ4QXpoY2ZhMmFNM2JGTzk0YWwxLVBJZ1IycFM3WWhJRVVqMzc5QXEtdkl1WkdFblRyQUltQVJsWFRUQXcyaFJ1U1JEaGRfM0lpVF9pSVY2d2kxR0FmbWFlVUdLdzZtcEhhVTlVWmwtbnpKTGFTTzNNVW9lWXh4ZXptZzhrOU1DREZEV2hUM1h1QnpwaDBFYnB4MV91Q3FFR1pjTENtMkJucTZMLWNPSmpZX0lFdUxoN0FZeTZselhFVF9BcnNZS2ZMVA?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père, Sylvain Jouanneau, tout proche d’un deuxième procès pour le meurtre de son fils",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQYmx0ZnVJWFZDaXJpeU9jdGpHYTZxZDB0LWxmbFBGdzZaQ3loRmRzbXRaNnQzUUg5MjlUdVJaNGhxb1VzOFdRZEx2TVFrcTRNTFFGM2ZSV0hfamQ1NWhGZ1ZqUjYwdnBhYXJnczBjQkRHVzFaUk5icVdyeTgyQXdpWXlLSEJITk45aXJTNkNnVk5neWFsMFRpQ3ZuLXk4RHJKdVhURWhURXpjSWx5UGpMUkRhZkFqUl9EMERSN2dJQVJDaU1IZnl5OVYwUTVYNF8walJnajN1VGJUM3NqczRGel9DS3U2eDNod1RHNEh2X1pIMHB6NVVqem52a2tMeWVTa2lHOHk1S1ZhRlFxaldPbkozUnhWOWpQU0xDTnJtTnpPMnNLR21GYTBXbmZBYUpkNlhNWA?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau : son père sera jugé pour le meurtre de son fils disparu depuis 2011",
+          "source": "Sud Ouest",
+          "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ01FbGlsQ1VDZy1SMmxHZFpzZnpDeGhETjRSejdJQUs5MnNobGdubDBJMm4yM1lyc3ZwQW9wSFYzcmdXTXFUYTBGMktYcDN2VTNFZzlWakdCeEcyYnRPRFFDaUNCX1hRUWI0eEl0SG1xRkNfcWNoN3c1ejNTSzJFZUFtQTlqdWNpQ01NaGthS2tDbWE4alN4R1kzMlFadXFIaHlrUHBDMlh4VFlSdnFYSS0xcjhuLWhkcnNGOUhzQkJNSmhtVWlieGJjRjM3Sm52Q3ZNeC00UGk0ODNnUkRiNzV3?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 : la justice décide ce mardi si son père sera jugé pour meurtre",
+          "source": "CNews",
+          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHV5T1NzdVFYYndBUXUwOHdYeXBIaFpQQXp2NE9PcGRtLTY0NUMzbUQ3b1VsWF80UE93dkxhS3JFMGlFeFNheU1hZ0pGdV9WbUMtaUtRbFRsZFJsYllkZWMtVWlQTC13MW1vNjRDM3I0alk0S0JVNFhlMTN2cWN1VWMtWFdieXJQdjVUaC1FRzZqOWlZZ2pEdnlvUjhNVHN1aExfRXptQV9ROWlmTDV3eUtjZG02bWlRNmc?oc=5",
+          "date": "2026-12-28T20:01:38.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis, 8 ans, en 2011 : Sylvain Jouanneau, le père de l’enfant, bientôt jugé pour meurtre",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUjRZalBJSXR2ZkJsSV9EdGRoNjRwUjktVjh4enhIOEdVWjR3di1GTFNOcXVBenNIeWVxV0ZHQnI3TlIzMW5zLVM1UHNIZnJRaGRrVmxEVjRtS2htQVdTN2hVM0tjNy1hcFhyUUZBZFQzYXM0WUtzTkxNamV1b0FyTF9ndTU2dHRrTFBqQUpyZDNiTDJlamF4LVBlOHlXLUdTYmxEa1ZUUUIwd0VvVFIzLWRscGZ1QWVua1p0RHI5eVhkRmtDc0xaMW9CQ0FHYXNzR3BYX013U0RVTTM1RlI2OUcxajlzcDhDMTB4bXg2bmdKb1FFQU5CX0RVMXRoLXZadmNqWklFbXFlLU0?oc=5",
+          "date": "2026-12-28T15:30:32.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-a476ffc5c6efc449c195",
+      "titre": "Déjà condamné puis renvoyé aux assises pour meurtre : peut-on être jugé deux fois pour la même affaire, et comment contester",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-29T12:33:00.000Z",
+      "premiereReference": "2026-12-29T12:33:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Déjà condamné puis renvoyé aux assises pour meurtre : peut-on être jugé deux fois pour la même affaire, et comment contester",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1p5VTZqdTltN19ESDM5azI0cHVkRzZYWEsza0k4U3ozWkJqbjgzaVRIX2RMUkxMc1RMWlNxbVZHXzhURzhkZDg5RHlZeDNqZlBRcnI5OVl3SGpVQzhtYnE0Zm4tZkxhSDRtbUZReTdhMUUzZjRoOEVfaGxOWGl0bENPb1Y0c1JNVzJZNUlTYWtvSGdkZ1lMc2ZPZUZKOGoyWkxN?oc=5",
+          "date": "2026-12-29T12:33:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-026cdd0e899a1cb3ae48",
+      "titre": "Le procès de l'affaire Leslie et Kévin en 2027 devant les Assises des Deux-Sèvres",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 1,
+      "derniereReference": "2026-12-29T12:00:00.000Z",
+      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Le procès de l'affaire Leslie et Kévin en 2027 devant les Assises des Deux-Sèvres",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeUFPMFZ4cndYR2ZGZ2RNbWdpM21vaFMwbW5hQjdoYU9peThURnpIXy12U3JPMlN1YkhJNlF1YU9SVkN1TllPNE9rM01HNXpGVUpBTnRYOWFPbnp1enRYdGZaRnlNN1ctQ0d1UXFXa2F6TWhfLXBVS21namxLUTQ0VGgzOVRoUDFxTW9rRmZwZE9SQ3pEdXFZaVRrakhMQ1N2Y1kwS2gxVXJadnV0VGxMRHp1ZEhFbUZOT0dHWDRlVkUtQXFrekFWanpqZTd5QXdkeWJJVWdJQnBrYUxXZjl5c0pUSFBXZmZVcnJHMFZRUVJyRXBTX01JZEdR?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Ça va se passer ici en 2027 : les bourreaux présumés de Leslie et Kevin devant les assises des Deux-Sèvres",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN055Y2ZfN0d1TjllWlhoUldoODZfazhpaVljU2lGRUVMRUlMSE1XT1RrSFNyVGpEU25ILXR3MVE4MGNhaWl2ZldyRG55SERVWEVQc3VXbUlfdnpDWlVKSktOZkZ4czRBcThURHhaam5ZSk9LTWhGcl9Pa1FqcjJpTHNBMFF2d3lCdGNVYmZYSU0tQUFWSEw3aS0zTVZqQ1ktM29WdHhTdk4yOEZyUlByYWVieW91MzZ5dGFQWnJ6RXlVSmUycnhIcmRRa2xwdGpZbXlHc2J5ZDg1VzlPd1NpYlBxeFk5R1o3V1FIUEJhc3E5MHRPRmhjeW9OendIWmM?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-488d4ff843fa137b8955",
+      "titre": "Christelle Blétry : 18 ans d’attente, une avancée décisive grâce à l’ADN, puis le verdict",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-29T12:00:00.000Z",
+      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Christelle Blétry : 18 ans d’attente, une avancée décisive grâce à l’ADN, puis le verdict",
+          "source": "L'infoRmateur de Bourgogne",
+          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlJWMzRzbGJqMHZ6djJvbW4xcjkzLWNlYWwzSmUtSkl3U3Mtc0RDNzVBWFVnMmM0endRaUtWVjlLODlQX1JHY2JRa3lXN0J2a3dzUElYcWpQbnhWalRaMTlheXBwOGw5dFBLOUVNcDVmYTUwenFNV1M0MFMxV21velVQRklJeGd5UDJ6NjdINTFtbzY4NHJlRi1sVWFJUG5McHptb3ZWd0tNcU9Qd0JmVUdJTXgxdk5Kb2xQRg?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-af2a8af629b3348e6bab",
+      "titre": "Assassinat d’octogénaires de Chahaignes: Valès et Pacouret de retour sur le banc des accusés, un second procès aura lieu",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-29T12:00:00.000Z",
+      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assassinat d’octogénaires de Chahaignes: Valès et Pacouret de retour sur le banc des accusés, un second procès aura lieu",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaEtndXNBU3hRUEtWRkpoNmstOWhjRy1PNXV2ZTZWSFF4WWtPQlNfTnlDbXUwLWI0QWVVMXExVVJEU1NJMmpjeV9xV1NiLVA0Y1NxTHdCOWdqb0JWOUxyWVo2UjJ4aHRuZ091RVVqTkczMlVsU2kxQk9yOENWUWJqMjZoOGhSNlhwbWlROWVOYmEyWkthU0dtZkoxVWFFUEpnMnotMm93M1p4c09PYktzZ3dpTVBMSGNBVjBiSEN5cjVnSGc0OGh3U1hmZl9IbU90dDZZalNhWTZ5QkpEdFNtWlJkWkdubWpoalhfbmdLUnhFVG95Nlh0MEwyWGxPNVRCdVJoNEYwNktkbEFrdmc?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-ebf7e4555d74189f6a20",
       "titre": "Edwige Alessandri condamnée trois fois : combien de temps en prison et que peut donner sa demande de révision en 2027",
@@ -26,7 +257,7 @@
       "medias": 1,
       "derniereReference": "2026-12-29T04:21:00.000Z",
       "premiereReference": "2026-12-29T04:21:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -58,27 +289,6 @@
           "source": "Head Topics",
           "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDE0ZWdwQjdxY3g5Z2JwOEhKVTF0TDlSV0dUeXRIekR6b0VmdF9UUXNoR1ZhQVRHLTRGeExhTXBGUlA3UUdodHo1RVk5TXNzaGRnVHp6Y3k1U3FNNGNwQkF5eDhJSFRIS0VZMTg2QWV6NUhvUEZmNnM2SVVYNTkwS1dCa0VXXzRYcFotOURzYVItS1ZYeTNrYkd0Zw?oc=5",
           "date": "2026-12-28T20:24:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-73ff9308bffdc0881fe7",
-      "titre": "Disparition de Mathis en 2011 : la justice décide ce mardi si son père sera jugé pour meurtre",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-28T20:01:38.000Z",
-      "premiereReference": "2026-12-28T20:01:38.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Disparition de Mathis en 2011 : la justice décide ce mardi si son père sera jugé pour meurtre",
-          "source": "CNews",
-          "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHV5T1NzdVFYYndBUXUwOHdYeXBIaFpQQXp2NE9PcGRtLTY0NUMzbUQ3b1VsWF80UE93dkxhS3JFMGlFeFNheU1hZ0pGdV9WbUMtaUtRbFRsZFJsYllkZWMtVWlQTC13MW1vNjRDM3I0alk0S0JVNFhlMTN2cWN1VWMtWFdieXJQdjVUaC1FRzZqOWlZZ2pEdnlvUjhNVHN1aExfRXptQV9ROWlmTDV3eUtjZG02bWlRNmc?oc=5",
-          "date": "2026-12-28T20:01:38.000Z"
         }
       ]
     },
@@ -164,12 +374,33 @@
       ]
     },
     {
-      "id": "piste-c39903ba850a6217e91f",
-      "titre": "Disparition de Mathis, 8 ans, en 2011 : Sylvain Jouanneau, le père de l’enfant, bientôt jugé pour meurtre",
+      "id": "piste-493a3b6f28968281cd9b",
+      "titre": "Rétro judiciaire dans l’Aisne : de l’homicide routier à l’enquête visant José Beaurain, zoom sur cette année 2026",
       "rapprochement": "titre exact",
       "medias": 1,
-      "derniereReference": "2026-12-28T15:30:32.000Z",
-      "premiereReference": "2026-12-28T15:30:32.000Z",
+      "derniereReference": "2026-12-28T12:16:00.000Z",
+      "premiereReference": "2026-12-28T12:16:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Rétro judiciaire dans l’Aisne : de l’homicide routier à l’enquête visant José Beaurain, zoom sur cette année 2026",
+          "source": "L'Aisne nouvelle",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0NpWjEwSWxzMkZqbmVwdzlHeHVHZjV4MVVIQ1l2TGtYaVNtWmxoSlJlSTlqSmRQems1bEVZN29DRnBCM19uMEZWZnduQlUxdHJ4NnczaUZfRDVSMlJYZmc2Q3BtdDYzTC01OEJicmVHVWNlLWlsU2VFNUxpQXpLSkQ1ZF9WUGtJb3dEZVJtdDhlaGF6UnlrUl96ckxGanQzaUsteUNvcEk3c1g4NGxGV2JWemQxejl2OXh5bWoyTmkyZTQ5ZW02NWFxdFVETEJxWnc?oc=5",
+          "date": "2026-12-28T12:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0e7d5261d9cda41f84b7",
+      "titre": "Cour d’assises : crimes jugés, déroulement, verdict et appel",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T12:00:00.000Z",
+      "premiereReference": "2026-12-28T12:00:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -177,10 +408,31 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "Disparition de Mathis, 8 ans, en 2011 : Sylvain Jouanneau, le père de l’enfant, bientôt jugé pour meurtre",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUjRZalBJSXR2ZkJsSV9EdGRoNjRwUjktVjh4enhIOEdVWjR3di1GTFNOcXVBenNIeWVxV0ZHQnI3TlIzMW5zLVM1UHNIZnJRaGRrVmxEVjRtS2htQVdTN2hVM0tjNy1hcFhyUUZBZFQzYXM0WUtzTkxNamV1b0FyTF9ndTU2dHRrTFBqQUpyZDNiTDJlamF4LVBlOHlXLUdTYmxEa1ZUUUIwd0VvVFIzLWRscGZ1QWVua1p0RHI5eVhkRmtDc0xaMW9CQ0FHYXNzR3BYX013U0RVTTM1RlI2OUcxajlzcDhDMTB4bXg2bmdKb1FFQU5CX0RVMXRoLXZadmNqWklFbXFlLU0?oc=5",
-          "date": "2026-12-28T15:30:32.000Z"
+          "titre": "Cour d’assises : crimes jugés, déroulement, verdict et appel",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GeDJGVV9tak44X3hPeU5ZaWRrVVFzX1lYbkI5MGE0ZFpjYWRsQ3kxNFp1ZlpuZzdpdkNidjlvbjBYMGsxdkh2UkRMSU1pWnZPVkZpX1Fwb3J4R28?oc=5",
+          "date": "2026-12-28T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-65d683172fe4d4eb0f96",
+      "titre": "Frévent : L’audience aux assises du Pas-de-Calais est programmée à la mi-janvier - Jugé pour viol et agression sexuelle",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-28T12:00:00.000Z",
+      "premiereReference": "2026-12-28T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Frévent : L’audience aux assises du Pas-de-Calais est programmée à la mi-janvier - Jugé pour viol et agression sexuelle",
+          "source": "L'Abeille de la Ternoise",
+          "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU2Rhc2RrTFU3cDU5a3VjWXp0RVMxS3JkS01ZczJVc1d0MnFwUHc3aXQ3RWJ4TEhRMW1kZzZLSnl0QzhzZF9LRk83THBVclpmZEdnUFFuRm9mVl9PeVpBa2x6TUNnOTFhMnROazdOcy1qM3F1bElESlkxNWNwa1NXMlY5cGRneEVRVVFiTzJaeVVfeWd5XzhEeFdVNXVEX2dxcXltZEd3Y3ZDNHExYzZRZGtOQ2tnSmlrT0tBSnMzMEg5MWtJLVM0blBZN3IyR1FuenltVlpEajVPblQzNzgwWQ?oc=5",
+          "date": "2026-12-28T12:00:00.000Z"
         }
       ]
     },
@@ -218,7 +470,7 @@
       "medias": 1,
       "derniereReference": "2026-12-28T06:30:00.000Z",
       "premiereReference": "2026-12-28T06:30:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
