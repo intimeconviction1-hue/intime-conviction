@@ -5,6 +5,7 @@ import { setTimeout as attendre } from 'node:timers/promises';
 const base = process.env.IC_VISUAL_BASE_URL ?? 'https://www.intimeconviction.fr';
 const folder = 'controle-mobile-accueil';
 const resultats = [];
+const selecteurUne = '.une-reportages .article-redaction-une';
 const erreurs = [];
 const manifeste = process.env.IC_PUBLICATION_MANIFEST ? JSON.parse(await readFile(process.env.IC_PUBLICATION_MANIFEST, 'utf8')) : null;
 const attendus = manifeste?.priorityPaths ?? manifeste?.paths ?? null;
@@ -21,8 +22,11 @@ async function ouvrirAccueil(page) {
     const url = new URL(base);
     url.searchParams.set('controle-visuel', String(Date.now()));
     const response = await page.goto(url.href, { waitUntil: 'domcontentloaded', timeout: 30_000 });
-    const nombre = await page.locator('.une-reportages > article:not([hidden])').count();
-    if (response?.ok() && nombre === 3) return;
+    const nombre = await page.locator(selecteurUne + ':visible').count();
+    if (response?.ok() && nombre === 3) {
+      const chemins = await page.locator(`${selecteurUne} h3 a, .dernieres-publications .articles-illustres > li h3 a`).evaluateAll(els => els.map(a => new URL(a.href).pathname));
+      if (!attendus?.length || attendus.every(p => chemins.includes(p))) return;
+    }
     // Un aperçu statique local ne va pas changer après sa compilation : échec
     // immédiat et diagnostic explicite, sans attendre trois minutes.
     if (['localhost', '127.0.0.1'].includes(url.hostname))
@@ -99,17 +103,22 @@ async function mesurer(article, nom, largeurAttendue) {
   if (lien.x < -2 || lien.right > largeurAttendue + 2 || !contient(couverture, lien) || !contient(couverture, image) || image.width <= 0 || image.height <= 0) {
     erreurs.push(`${nom}: image ou titre hors de la couverture`);
   }
-  if (principale) {
-    // Une : titre superposé à la photographie principale sur ordinateur et mobile.
-    if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.height - couverture.height) > 2 || !contient(image, lien) || image.height < 350)
-      erreurs.push(`${nom}: couverture principale ou titre superposé incorrect`);
-  } else if (mobile) {
-    // Une mobile : vignette portrait à gauche du titre.
-    if (Math.abs(image.width / image.height - 4 / 5) > .04 || lien.left < image.right - 2 || Math.abs(image.width / couverture.width - .34) > .03)
-      erreurs.push(`${nom}: vignette portrait ou titre latéral incorrect`);
+  // La PR #130 place le titre à côté de la manchette sur ordinateur,
+  // sous l'image sur mobile ; les deux secondaires sont des cartes latérales.
+  const ratio = image.width / image.height;
+  const proche = (observé, attendu, tolérance=.04) => Math.abs(observé-attendu) <= tolérance;
+  if (principale && mobile) {
+    if (!proche(image.width / couverture.width, 1, .02) || !proche(ratio, 16/10) ||
+        lien.top < image.bottom - 2 || image.height < 130)
+      erreurs.push(`${nom}: manchette mobile, photo pleine largeur ou titre sous la photo incorrect`);
+  } else if (principale) {
+    if (!proche(image.width / couverture.width, .46, .025) || Math.abs(image.height-couverture.height)>3 ||
+        lien.left < image.right - 2 || couverture.height < 230)
+      erreurs.push(`${nom}: manchette desktop, photo latérale ou titre à droite incorrect`);
   } else {
-    if (Math.abs(image.width - couverture.width) > 2 || Math.abs(image.width / image.height - 16 / 10) > .04 || lien.y < image.bottom - 2)
-      erreurs.push(`${nom}: dimensions de la photo ou position du titre inattendues`);
+    if (!proche(ratio, 4/3, .06) || !proche(image.width / couverture.width, .32, .03) ||
+        lien.left < image.right - 2)
+      erreurs.push(`${nom}: vignette secondaire 4/3 ou titre latéral incorrect`);
   }
 }
 
@@ -125,7 +134,7 @@ try {
     if (await refus.isVisible()) await refus.click();
     await page.evaluate(() => Promise.race([document.fonts.ready, new Promise(resolve => setTimeout(resolve, 5000))]));
     if (!(await page.evaluate(() => document.fonts.status === 'loaded'))) erreurs.push(`Viewport ${largeur}: polices non chargées après 5 s`);
-    const articles = page.locator('.une-reportages > article');
+    const articles = page.locator(selecteurUne + ':visible');
     const nombre = await articles.count();
     if (nombre !== 3) erreurs.push(`Viewport ${largeur}: ${nombre} articles au lieu de trois`);
     const photos = await articles.locator('img').evaluateAll(images => images.map(image => image.getAttribute('src')));
