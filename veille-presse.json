@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-30T09:49:56.384Z",
+  "releveLe": "2026-12-30T17:57:47.924Z",
   "reference": "2026-12-30",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,18 +14,18 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 18
+      "nombre": 22
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 7,
   "affaires": [
     {
-      "id": "piste-786b6412b32a50e6ec51",
-      "titre": "\"Ce procès est nécessaire, même si je ne crois pas qu'il parlera un jour\" - Aline Lebret, avocate de la mère de Mathis",
+      "id": "piste-01d42a6a387bfb92bca2",
+      "titre": "Justice. Trois procès pour meurtre très attendus devant les assises des Vosges en 2027",
       "rapprochement": "titre exact",
       "medias": 1,
-      "derniereReference": "2026-12-30T06:45:00.000Z",
-      "premiereReference": "2026-12-30T06:45:00.000Z",
+      "derniereReference": "2026-12-30T17:00:54.000Z",
+      "premiereReference": "2026-12-30T17:00:54.000Z",
       "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -33,73 +33,10 @@
       "articlesCouvrants": [],
       "references": [
         {
-          "titre": "\"Ce procès est nécessaire, même si je ne crois pas qu'il parlera un jour\" - Aline Lebret, avocate de la mère de Mathis",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORzFtbUFKNlJjS2F5Y3Y3ZF9mMi1pVW9fMlRBeVFVYU5hbHFINjdlSEpkX3VjUFE2NS00SmpNbnhIWDIyZ1V5bUJmYjdidE1wOV85dG14YjJ2aG9EVGRHdDdFWGJWbXdFTkJ3TEk2UGZXRjkzZlBwU1hYcXllaExPSGVyalBQX3hYRFJES29sYUU4ZlprWnpaUjZvOEp2YjQwQVRUY2x0UVZmUUlDcXUzeFp6Rms3WXg0djZ0WURLNlIxNndpY05jRFItWllYcktJUXRENUVBeGQ1YkpWTWNPUm1aUDE4b0M1UG5BU2F1cV9La2liZTdaMFZXNUNnOHR4WjhtT1JIWUJ0dw?oc=5",
-          "date": "2026-12-30T06:45:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-7bcf10509b5084409e62",
-      "titre": "Bruno Joushomme est-il libre ? Accident de voiture ou assassinat, perpétuité, révision refusée et héritage : ce que dit la loi",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-30T06:40:00.000Z",
-      "premiereReference": "2026-12-30T06:40:00.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Bruno Joushomme est-il libre ? Accident de voiture ou assassinat, perpétuité, révision refusée et héritage : ce que dit la loi",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSnNYTHoyRlpNXzJ4MGREUjNJVGhuVUcxVzdaczBQSWV1Q0JwbW5nYzFYSXp1cnBNYVk2MVpHTjNzWHlPdWsxbFRFZTNJV3AtQnZITG1nT21LSTAxZkN6SjVpSEZ3S2Jha3lLem5OWW14MTM5ZXpBZ1FCMWhnNWQ1NlhOSXkzVFJnUW1YcFlLQWM2Rzh2YkdWREtnaFdqZ2N5UEZOTjc5N2VWa1Q0ZTlnaFNvd1NpVnlONl9BME9zTzQxOU40YktNWmZqbWFXSGpJS2htMWdpdw?oc=5",
-          "date": "2026-12-30T06:40:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-da353ebaa6c62aa195c8",
-      "titre": "Assassinat d’Yvan Colonna : les dates du procès connues",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-30T06:04:58.000Z",
-      "premiereReference": "2026-12-30T06:04:58.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Assassinat d’Yvan Colonna : les dates du procès connues",
-          "source": "Alta Frequenza",
-          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalZIU2Y0eUs4ZGJKTm1PVHhScEVkTmxfcmhwaDRLU3lmMkxYZW5MZExIbUpBZTY2bVZJN2ZaczU2NWpRUU1CU2NidFJRLWc4TFpvNGpKdXpON21LVTF3R1JMTWtRbTVUZFM2MU5ZMXdXcGVPU3F1d0JXN0JfN2ltdXItSWVkRTloV09FWEczVG4?oc=5",
-          "date": "2026-12-30T06:04:58.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-4c9e0cb37cebf185a66d",
-      "titre": "RÉTRO 2026 : les 10 faits divers et grands procès qui ont marqué l’année dans le Var",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-30T05:15:04.000Z",
-      "premiereReference": "2026-12-30T05:15:04.000Z",
-      "nouvellesReferences": 1,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "RÉTRO 2026 : les 10 faits divers et grands procès qui ont marqué l’année dans le Var",
-          "source": "Nice-Matin",
-          "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUVjdExEbm5WX0RLd2RsN0kxWUZWVlNpVTdIRHNQX3U5SXJUVVlCZXlhd0hoUmxEWGZXT0lYNDgzai1qdS1YcmZ5ZUppaUlTcXdjaERRSkFnRnRlUkF0WEVYU3FmR3ZSSkpBak1BT1N0cE1TR2VrVEtFTHRoZGt3UkVueUh0dEtzOVhGMmRZTFBfNnF3V29oSmZ4N3RsZWl4cjUxeW15QXRBazJDcURlNkdabkdkb05FS1NMdEhrdm02TEMzaHZXSjN3?oc=5",
-          "date": "2026-12-30T05:15:04.000Z"
+          "titre": "Justice. Trois procès pour meurtre très attendus devant les assises des Vosges en 2027",
+          "source": "Vosges Matin",
+          "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNU9ORHFBcVNoVElVa29iX1pnZDl1Tm9hTVNtSk9BS1pIUEhGaEZ5b3FBVTJ2b3pweE91Z2hJUzlQQkMxNE5yRE5yVzA5di1CWmRRb0JXR2NnUGlSRWJiYkFxajBhbDNOZF84LUxLT1ZMSnJyLWxhalNhVnBnLVJwc3IxUGF2STliX2RDenQtb0otclpOU2V5WWsyQ3V2VVB4RVdLOWVVdVR3cjh5NE5oUjd3Y3lxS2tsZ19EeFljYjZtcm1yYzFiRHdIeVJyeWV5V1E?oc=5",
+          "date": "2026-12-30T17:00:54.000Z"
         }
       ]
     },
@@ -107,15 +44,21 @@
       "id": "piste-07ab659294ba64db501b",
       "titre": "Caen. Affaire Mathis Jouanneau : son père renvoyé devant les assises pour le meurtre de son fils",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 6,
-      "derniereReference": "2026-12-29T20:27:00.000Z",
+      "medias": 7,
+      "derniereReference": "2026-12-30T17:00:00.000Z",
       "premiereReference": "2026-12-29T12:00:00.000Z",
-      "nouvellesReferences": 0,
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
       "articlesCouvrants": [],
       "references": [
+        {
+          "titre": "Calvados. Quinze ans après les faits, le père de Mathis Jouanneau renvoyé devant la cour d'assises pour homicide",
+          "source": "lamanchelibre.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPclNxb0ZueEJJV1hxX0tyTmdnZXZZa0xIemlLdzhkS3ZlbkxDcG9WTW50VHB2aEpMVk9Fc0I0Nkp1djBnMDNaM2U3X3l3S1p5NzZkSm1lU2V6bmZvR0dTVDJlUlZNcGRTbVVZa08zQkxiNi1WT1FwWW8tU1BGNzZMYmJLa1lyVE9nX0Z4MVVxYkU5eFVfRDRsekdWVGpBNlU3U3VPZXFaM3ZpTGZIT0xIYm1fdDAxRnNIRTB5eUdWSlRELTAyVFhqektseUNYeHdDU0ZVOUtqb0dHY1Vwa2lVWDFqQ1hkZGwxcUk4eldn?oc=5",
+          "date": "2026-12-30T17:00:00.000Z"
+        },
         {
           "titre": "Mathis Jouanneau : la cour d’appel de Caen envoie son père aux assises pour meurtre",
           "source": "Stéphane Larue News",
@@ -151,6 +94,249 @@
           "source": "Franceinfo",
           "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNXJqQW1vUTd6dEdjZ0k3TGt5OExZNV9JVnQyMDQxUEluVmlUb2FlaTBaX3VHT0dOS0c5Z1ZCcTgtTXZnOXdJZUZTNy11dDJSM2t4RVVOcXBQR2lUbVFaSjFWM095R3FBTUNmQlJqMnY2NEF5aXplOXkwVkhUQ2x1dUpvQlR6cGRXckladGtoaWdrSnpES3dsR0R4UU1lSGVGSmI4Vnc1ZDBRbERaVk95WmtVRE1iRHBZODBIal9vQkh4TjRzRVFYQ1l4d19ZUm9HNl9YWlRwMVozejdleHJOemZUWENHVEZRcVZMazhXX1UzLVdOM3RUMkw1aVBLWE02QnZ0Sg?oc=5",
           "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSXZkalFXejRNdl9fMjg1X3NZT3VISWNQRTFjakJMQjdtZXBNVjFJN1V0N0FfS2Z6U2REc3pJaWlhNm9WdmRmMkJ3OWgxNHRYRnJxRnlMZ0JLdjd2Um1MNTU1ZktQdGNDTDJRX2VMS29Id085Rm44LVNiaER0RFVrWWFSZjBfUlBrZHY2R0N0UkRMdG0td05STDluVTdHMUVBMnlidGtORDdpbVc4aEVGZ0hpTVFoYmstN21iMkVzYy1aRnFORjBWZE9uRDJTUDM5NFZOVTROVU9KaTE1MmttRzI5aUROZ05nZFlFX1NlTjBFaExDN3BUal9RcFltNTY3RVdVdFJLaXNEREtHRG9CUVo5THJGUENyeEZRZlR2N0dEc0lpUHdZ?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2e6f120a2319713d9fb6",
+      "titre": "\"Tant qu'il ne dit rien, il continue à faire du mal\" : jugé pour meurtre à Caen, Sylvain Jouanneau parlera-t-il ?",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T16:37:50.000Z",
+      "premiereReference": "2026-12-30T16:37:50.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Tant qu'il ne dit rien, il continue à faire du mal\" : jugé pour meurtre à Caen, Sylvain Jouanneau parlera-t-il ?",
+          "source": "Actu.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOd015Rm5uLVVBaGVueVozMzhXWUxpaHJwOUlVX3IzWDZwdWQzNk90R1duS29kYUJ1bzNJZ2IxbVVXYldSZmtqdFFlWGRmazhYSmNfZVhPNTU5QXBSQ1NFam1ybTB0Unh4UDIzczJjRnBlbmdGaTNyLXlYRlJSaXNUWi0tT0o5V1ZIUlBzdGlnQm5oaDFxYnVsQjZ0M0ZGdzFDMjJDcXA4LWJKem9MRTVXV2J0UmJ3SnRfRzJGamd4dzh6eGNIV1ZYVWdkZzdKTmtQczJCVlRTLWJFSnJyUjNSbXhTNjdNMm11ZTdR?oc=5",
+          "date": "2026-12-30T16:37:50.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-c8bd547850afa3dc540e",
+      "titre": "Meurtre de Marie-Thérèse Bonfanti : un non-lieu bientôt prononcé malgré les aveux du meurtrier",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T15:47:58.000Z",
+      "premiereReference": "2026-12-30T15:47:58.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Meurtre de Marie-Thérèse Bonfanti : un non-lieu bientôt prononcé malgré les aveux du meurtrier",
+          "source": "Le Figaro",
+          "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnI1V1RadDdaRlBhb0ZrcXNwOGtnWUZadWFXSzFvVzRjVE5aMGNCQVVTaG5ZT3NteUJzR3pwcmFmVVd5a3VReTVkWThWZk83Z2h4a256endJRzhybWJOYktvMmRUdjdSV0pBdm1aM19fTFdWY1RtSUJYSF96cUpJenlhOHZvSlozLXA4dXdvZEhwNGhzT2ZaSVBkZ0trdGRJZlljLUc4VTdRWVVqUzM2QldidldXMFRwOU42a244c01Kb1M1T3l5d3FGSmRjb19vWTVYZQ?oc=5",
+          "date": "2026-12-30T15:47:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0eed87d50ee79c83abe0",
+      "titre": "Mis en examen pour violences ayant entraîné la mort après une bagarre ou un coup de poing : contester le lien avec le décès et réduire la peine",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T13:17:00.000Z",
+      "premiereReference": "2026-12-30T13:17:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mis en examen pour violences ayant entraîné la mort après une bagarre ou un coup de poing : contester le lien avec le décès et réduire la peine",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ05nbXFFUlpXMjZMVklpS1FXYVFPWm1jdDZFNEU4c0taTXFoOGxhb2dZNVNZcDY1TlY2YUM3QklPU3AzSFRBSTRvb3d2a2RJc3hqM3o5OWJNVTBHRVhVa3pfRkdPRktQX0tiTEI4X2VvMGtnZFNSandUQnZFVEpKclJtSG5RTlU3TFdiVGp3cVc5ZzFmLUxadXRUeHNlQ3pnNnZmSjNpNnVObm5NVlNF?oc=5",
+          "date": "2026-12-30T13:17:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-61b0e46433b11494fff3",
+      "titre": "Féminicide de Laure Feuillet en Normandie : son ex-conjoint renonce à faire appel de sa condamnation à la réclusion criminelle à perpétuité",
+      "rapprochement": "titre exact",
+      "medias": 2,
+      "derniereReference": "2026-12-30T12:00:00.000Z",
+      "premiereReference": "2026-12-30T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Féminicide de Laure Feuillet en Normandie : son ex-conjoint renonce à faire appel de sa condamnation à la réclusion criminelle à perpétuité",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNZ3p4WXdIS1I3c3BxS0NIU211WTV4M3VCZWJRSWxCZzFWeFFwYUhsdGh5VGVSR2FJQXRRQmI1QXNMbUptbGNzRUh5S21ET1Y4Y1Z1UTJiSm9JWkdGVi01XzlhZk5iNFZQcHhJWG1MekRKd3o4SU5mS094NnkyNUw3Q2NSNUVSbk5ydnBUbzlrd1cxSzhtWGVVZG1Ici1hXzZDWHR1TG9xb0VuUktRQjdobEJURFF2RHRUeVExd1ZuYU01N2FwT2kwVTVLLWFRMUQ1R2ppTmxmZTB3T0pjaVNXSE9uZjU3bmtXdU9UUFVmUFAwS19DSEI2OHR2RTdmdW1KS3pZOUw3cEY3cWZSUlowaVFJb2xZeExPZ1dCOGpkcG9kQm95ZHFZ?oc=5",
+          "date": "2026-12-30T12:00:00.000Z"
+        },
+        {
+          "titre": "Féminicide de Laure Feuillet en Normandie : son ex-conjoint renonce à faire appel de sa condamnation à la réclusion criminelle à perpétuité",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORDlUc3ZxNlJhSHlwM05EQXRPZjg1QTVtZGFycWNfcXdZa2FtSFNBanVPX3dXNzBNMjF6T1YwMnNlVHIwSFBiMGYtazJkbmFUNGFQUHh5ZUVtSFhlTmR2a0VZcXFEenVuanBlTk10LW92RDRVOWpHeUhKdUxETDJDZTJQR2JTYUE0WU5NZFFrRHYwTkQxOXVHTHdUaDNOUFg2ckxuZ3I1S1dJejlVTVM3YXhTdzNWQXRLdS14MlRPSnVsZUc1MS16dWRiTTRjMDdjS3JkOGdBZDZmNkdta3JqSHBWaHlHQldTeGxjWHE1NEZCTDBUMHltRndGd182RURQcG1PNGNaTHVNdmdMOF9sejF4aXRGMklQUVYyNmQ1QVZzdjMtNGEyeEFKZVNrVE94X3FzbjR5Vm55bFF5YTZSNEoxeTg1SkZfWlE?oc=5",
+          "date": "2026-12-30T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-2fb10ff25ba23ac8478b",
+      "titre": "Alexandre Bayot, la mort de Denis Gheys, un règlement de comptes ville haute… Voici les affaires de la région de Charleroi qui seront jugées par la cour d’assises en 2027",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T12:00:00.000Z",
+      "premiereReference": "2026-12-30T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Alexandre Bayot, la mort de Denis Gheys, un règlement de comptes ville haute… Voici les affaires de la région de Charleroi qui seront jugées par la cour d’assises en 2027",
+          "source": "Sudinfo",
+          "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMllmbXB6cTZHTi1TZk9Lc0xfcXctNnZ3UXA3clZzWU9tc1NzSFFBd2FGWEx2RTNiRWNHVV9sMmhDSEI4ZkMteUVHSFNKclRhaVpSYTh6RHdLMVh6amN1RUpXdmYwZzFiQnlDd3VoZmR2ZzQtMWRYaldybE51OUhfRkhGNFhib3R1ejI5ZkRySF9vZE9hakZybGY4ZEprWi1pQXhVZUVrQWFZUUpZd21nUzZMWGxsUWNrSjFMUFJ5c1Myd2JUYkk0VzYwcWk?oc=5",
+          "date": "2026-12-30T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-0cd1965eaf60500556e5",
+      "titre": "\"Il n'y a rien à attendre de cet homme\", estime l'avocate de la mère de Mathis, disparu en 2011 à Caen",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T07:58:01.000Z",
+      "premiereReference": "2026-12-30T07:58:01.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Il n'y a rien à attendre de cet homme\", estime l'avocate de la mère de Mathis, disparu en 2011 à Caen",
+          "source": "Franceinfo",
+          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeWFDeXpzaGgxeUtrdzFLenViRS1BQW9sdUg4ZS1nSFQtcnh5TExmRWZyYWxxeFFoT2Z4RlA3WnQ2WlVxVjR0SEZMcmgwX3p0cFF0LXVxM1lzYjlJZHFLOGxxeGVRazVhcGxKcHV5TExoUWJEVlZhMUl6Rl9fcy1ZWmpTNkpkSmc4RE9rbDRabmw1Q0dOY3NiM2lUYjd6ZnFsMDRERC1jNHItTzJrVU96ME1HRTBYbTdTbHB1cEJ6bENTVWFOakp4WmhOYVZONFZoSmdubUtmUlVQVy1QUnJNeV85YnNiLXRTMnNGcy1hOGd6dWVsNXBlQjR5dmYtUzA?oc=5",
+          "date": "2026-12-30T07:58:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-786b6412b32a50e6ec51",
+      "titre": "\"Ce procès est nécessaire, même si je ne crois pas qu'il parlera un jour\" - Aline Lebret, avocate de la mère de Mathis",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T06:45:00.000Z",
+      "premiereReference": "2026-12-30T06:45:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"Ce procès est nécessaire, même si je ne crois pas qu'il parlera un jour\" - Aline Lebret, avocate de la mère de Mathis",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORzFtbUFKNlJjS2F5Y3Y3ZF9mMi1pVW9fMlRBeVFVYU5hbHFINjdlSEpkX3VjUFE2NS00SmpNbnhIWDIyZ1V5bUJmYjdidE1wOV85dG14YjJ2aG9EVGRHdDdFWGJWbXdFTkJ3TEk2UGZXRjkzZlBwU1hYcXllaExPSGVyalBQX3hYRFJES29sYUU4ZlprWnpaUjZvOEp2YjQwQVRUY2x0UVZmUUlDcXUzeFp6Rms3WXg0djZ0WURLNlIxNndpY05jRFItWllYcktJUXRENUVBeGQ1YkpWTWNPUm1aUDE4b0M1UG5BU2F1cV9La2liZTdaMFZXNUNnOHR4WjhtT1JIWUJ0dw?oc=5",
+          "date": "2026-12-30T06:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-7bcf10509b5084409e62",
+      "titre": "Bruno Joushomme est-il libre ? Accident de voiture ou assassinat, perpétuité, révision refusée et héritage : ce que dit la loi",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T06:40:00.000Z",
+      "premiereReference": "2026-12-30T06:40:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Bruno Joushomme est-il libre ? Accident de voiture ou assassinat, perpétuité, révision refusée et héritage : ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSnNYTHoyRlpNXzJ4MGREUjNJVGhuVUcxVzdaczBQSWV1Q0JwbW5nYzFYSXp1cnBNYVk2MVpHTjNzWHlPdWsxbFRFZTNJV3AtQnZITG1nT21LSTAxZkN6SjVpSEZ3S2Jha3lLem5OWW14MTM5ZXpBZ1FCMWhnNWQ1NlhOSXkzVFJnUW1YcFlLQWM2Rzh2YkdWREtnaFdqZ2N5UEZOTjc5N2VWa1Q0ZTlnaFNvd1NpVnlONl9BME9zTzQxOU40YktNWmZqbWFXSGpJS2htMWdpdw?oc=5",
+          "date": "2026-12-30T06:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-da353ebaa6c62aa195c8",
+      "titre": "Assassinat d’Yvan Colonna : les dates du procès connues",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T06:04:58.000Z",
+      "premiereReference": "2026-12-30T06:04:58.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Assassinat d’Yvan Colonna : les dates du procès connues",
+          "source": "Alta Frequenza",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalZIU2Y0eUs4ZGJKTm1PVHhScEVkTmxfcmhwaDRLU3lmMkxYZW5MZExIbUpBZTY2bVZJN2ZaczU2NWpRUU1CU2NidFJRLWc4TFpvNGpKdXpON21LVTF3R1JMTWtRbTVUZFM2MU5ZMXdXcGVPU3F1d0JXN0JfN2ltdXItSWVkRTloV09FWEczVG4?oc=5",
+          "date": "2026-12-30T06:04:58.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-4c9e0cb37cebf185a66d",
+      "titre": "RÉTRO 2026 : les 10 faits divers et grands procès qui ont marqué l’année dans le Var",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T05:15:04.000Z",
+      "premiereReference": "2026-12-30T05:15:04.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "RÉTRO 2026 : les 10 faits divers et grands procès qui ont marqué l’année dans le Var",
+          "source": "Nice-Matin",
+          "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUVjdExEbm5WX0RLd2RsN0kxWUZWVlNpVTdIRHNQX3U5SXJUVVlCZXlhd0hoUmxEWGZXT0lYNDgzai1qdS1YcmZ5ZUppaUlTcXdjaERRSkFnRnRlUkF0WEVYU3FmR3ZSSkpBak1BT1N0cE1TR2VrVEtFTHRoZGt3UkVueUh0dEtzOVhGMmRZTFBfNnF3V29oSmZ4N3RsZWl4cjUxeW15QXRBazJDcURlNkdabkdkb05FS1NMdEhrdm02TEMzaHZXSjN3?oc=5",
+          "date": "2026-12-30T05:15:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-6da90472d9e179982796",
+      "titre": "Simone Weber condamnée à vingt ans sans aveu : combien de temps en prison ? Faux mariage, héritage, ce que dit la loi",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T02:28:00.000Z",
+      "premiereReference": "2026-12-30T02:28:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Simone Weber condamnée à vingt ans sans aveu : combien de temps en prison ? Faux mariage, héritage, ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFZqUUJQWk5jeWZIMzJCazVhamp5aHdQTGFieEYtVk84aDh6YWIzNlZ2SjE3VHYzQWtvMUMwRXdBbU9vOVV2bUJfOEUwN0NWLXV6TEY1dVpTakFBMEFHWEVTUy1ocXNWQlFMTUtXdEV0bHpHaEtjaXRBdXQ4Z0tSZy1DWmh4cnN2U3lXcGZHcmNzSUxrNV9UVTYzcS1XU3lHS1ZNbUlfVGkwSUMzZ1dTcHY4VGlJOUV5OXhrQTZlVndIanhlWndPTW1ab3kzUjRB?oc=5",
+          "date": "2026-12-30T02:28:00.000Z"
         }
       ]
     },
@@ -245,7 +431,7 @@
       "medias": 1,
       "derniereReference": "2026-12-29T16:37:01.000Z",
       "premiereReference": "2026-12-29T16:37:01.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
