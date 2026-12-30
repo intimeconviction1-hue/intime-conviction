@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-30T17:57:47.924Z",
-  "reference": "2026-12-30",
+  "releveLe": "2026-12-30T23:58:17.942Z",
+  "reference": "2026-12-31",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -14,11 +14,32 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 22
+      "nombre": 23
     }
   ],
-  "nouveauxArticles": 7,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-4cdcbef7df4241f2349c",
+      "titre": "Athanor, Narumi, Jonathan… Ces dix procès criminels qui ont marqué 2026",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T18:00:00.000Z",
+      "premiereReference": "2026-12-30T18:00:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Athanor, Narumi, Jonathan… Ces dix procès criminels qui ont marqué 2026",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRlZxbnNpY19Ed3dESUl2d0RldHZhOVktdFJYNURrc2dpdGxzbHhxYklueXRXVkM4NGtOT1o0bkt4ZGYxYTdGQnRBODFnVmVjVHA2S09xSi1meGJxa0pZLTNCT3hvMV9vN21kTXpERjh4YlJyVGs2a0dLOUxZOF9mSHc5ZHVuaTN4WDlxbmg3ZERsek5GeGprWW1Da21jbWEzc0tYZE4yUHFOOXhjN0ZDR3k0Z1gtQjR5bW14QzJLVXRKY2hkQl9Ob1hsTXBwbEFpenMtODhvUXUwRkd0OG50NnpaVQ?oc=5",
+          "date": "2026-12-30T18:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-01d42a6a387bfb92bca2",
       "titre": "Justice. Trois procès pour meurtre très attendus devant les assises des Vosges en 2027",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T17:00:54.000Z",
       "premiereReference": "2026-12-30T17:00:54.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +68,7 @@
       "medias": 7,
       "derniereReference": "2026-12-30T17:00:00.000Z",
       "premiereReference": "2026-12-29T12:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -110,7 +131,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T16:37:50.000Z",
       "premiereReference": "2026-12-30T16:37:50.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -131,7 +152,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T15:47:58.000Z",
       "premiereReference": "2026-12-30T15:47:58.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -152,7 +173,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T13:17:00.000Z",
       "premiereReference": "2026-12-30T13:17:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -221,7 +242,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T07:58:01.000Z",
       "premiereReference": "2026-12-30T07:58:01.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -326,7 +347,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T02:28:00.000Z",
       "premiereReference": "2026-12-30T02:28:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1402,150 +1423,6 @@
           "source": "Hassan KOHEN",
           "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFJ2dnd5cnJ2UllzYmZVOUtwSXNackpMVFVBZW1rQzRlTW9hTWU3ak5ncmJTX0V4VFU3My10R0RrUGZVaUl4anp6NXQ5V2NnT2VsYUU1eHM0NVEwM3NvOERJbWM5WlpyYTNxQ0V1by1DUDhFTWQ3eWdoN3J3bHJ1Y0pMeEx5eFZucUFyY3pCMXBJbFcyMmo3RVZJR0lmc1ZMZ0RRWlNQb0hZVWowMTF1RGhTVW5iUQ?oc=5",
           "date": "2026-12-25T04:38:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-e3c5383d2f1c5f9de09f",
-      "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-24T17:08:47.000Z",
-      "premiereReference": "2026-12-24T17:08:47.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Condamné pour viols à 15 ans de prison à Quimper et en fuite depuis deux ans, un médecin arrêté à Lille",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEZyUWhYNDlxNWotT0xINlVQOGhzTy1pWUNnM01NZzBNcDlnNVB6UU9vR0hTaEtmemh2Z2R1dWlRRVc1NmNYT2RFNnUxdHpWUGtYTEhTQlBJcjRiR21uMDVqLXktMllxR0J4RkpsT3p3VHJlOFJNV0JSY3ZnSkxzZUNzWTFEQUxnNkRMdDlGZXM2czhUazNqM3l5aEozMjRtYnhZZ2pOSEVwNU8yeTJ5VE1rcDZyOVRoLW5mVjN1MTRwN0g1RmpPLUJsZ1RSY1JxNzZVa2ZCZ2d5dFZjemdobnVkZndrWjVmaWhVMGxn?oc=5",
-          "date": "2026-12-24T17:08:47.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-72b849f8ac074f959ae3",
-      "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-      "rapprochement": "titre exact",
-      "medias": 2,
-      "derniereReference": "2026-12-24T12:40:00.000Z",
-      "premiereReference": "2026-12-24T11:40:03.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY0xOLTAyQ0l6bjYyNVdkeWVVSXkyV0lCbGZDd0JBanZCZ181QUtoU29yVGFhdW5qSV9YcTFHNFhndGlRMEFKUVhiZFdraG8xdENzblJzbzhkZ0pTTTJTMzBYYkRWZ1VfTVB5NDVFOFV4cFVGYUZIWGJDTE5Ob1FzV2VKM1B1MU04RzRRVmFybzJDTnQtYUVvb1ZXYmJ5SmVBOC1Fc29WRGlhY1ZBZ2tkNlpnbTd3ZWRLY25YQ0tFdFhONktBQ05Ua1U2WGlkQ2F3eUpHVS1lcEl4Rnh5Q2pTeTJEYzBQcnNsTV81b1d0ZVVLbWdwSmtRY1JYaElnblNycURXWXlKUU82d0RRY0tEVEZ6aFBZX2VscUM1dkdHeVJoRDg?oc=5",
-          "date": "2026-12-24T12:40:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQd2cwSjgySlppQXNDYnpsTjE1Y3gtdmhjSC1FS2pHdTE3UllEZGg2bm52cDRadnU3X1JIV28zak5lNEl3S2trcjdRVzhDNHVQRkdYakhadHN1TF9xNXV6dHdKQTRUTjFGczYwX0dvaFpMLXlHNEQ1UmtKMGduWXBwYW1tZjllTTBEbDZrVmlOQVFsWGhhck5NMEgtY3k0b2tOZ0Qxb2xrYVBZYVF4alVjY1hsa0ZreGp5R3ZIVEp5eTNnY3BjcVVCdWNIWEZlYUxTM0xPWm9uVzVqU1Z1LXZXcmwxU1V0ZDJ0Qm04MHpSSTUxTDNMMVhoTWpFenhtRGp6MFc1bW5lczltQjgyblBjdVdId3lmd1dNLXhRbmRBWk1sUQ?oc=5",
-          "date": "2026-12-24T12:00:00.000Z"
-        },
-        {
-          "titre": "INFO OUEST-FRANCE. Condamné à quinze ans de prison pour viols et recherché via Interpol, ce médecin du Finistère a été interpellé à Lille",
-          "source": "Ouest-France",
-          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQYUFTa3Y4ODVtbnQzVHlIall2V24yV1JkNm9YZVRTaGRTYkgwcThtVmQ3emRITGVVMU9KNHZYQ1VNX21wTlZZQk1xZGJlYmprcnVYaFMyZWtOaGJib2hNN0kxeF9oTlZlLTVzdEFRczRST3k2VzNMaEtEdFBGXy15Y29nQXJNM2E0OXpiV3JVM0pORVRYMkNYZEdVWktaRHNsVG9tNG9aTE5ZQTFCZ2dBcWh1dWdLUENPalNsUi1iTVc0YUFWVi1EVE9kYXVrdmFqMGxkbC05UGtfdzk0YU1rOWg0MWVoVWNpaWEtTk4yZXVsLXhoT091T3M0VV9KQmpkRENZcUVuMEJsZ0N6ck9HMWs1bm53VGhLWlZKc3RTTlFTQjBiMHZSUVJyZnJXWDFaQlZ6aVU5X01NSnI1?oc=5",
-          "date": "2026-12-24T11:40:03.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-892ac3187d83f30571ad",
-      "titre": "Condamné à 15 ans de prison pour viols et recherché par Interpol, un médecin breton interpellé après deux ans de cavale",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-24T12:09:00.000Z",
-      "premiereReference": "2026-12-24T12:09:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Condamné à 15 ans de prison pour viols et recherché par Interpol, un médecin breton interpellé après deux ans de cavale",
-          "source": "Whatsupdoc",
-          "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVkxfYXNQOTRJTFlubVBvRFBoUlF4cDc4WFNQNFJSYlhwS0xSMkxGWU5nQV82TkRqWEEwMjZ4MlhpSDJQNEo0RlE3T2VfSmdNVW1fTDBZSlBjU0Z5TWNoa1dZemZ2UzNIUE42ZUFwTHBYUjVLWno1ZFdKOGpiT1hSWG1tdnVWS2laSldpSThYNjZDMUxBUk1JTUppQTVrM2FQYXFjaUk5eFZKTGQ3dHNxUXpGUkIxRjlVT3Ruanc4MUUyZy1MbnQ4NGFiSQ?oc=5",
-          "date": "2026-12-24T12:09:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-3c51b0d38faeffef42a9",
-      "titre": "Chaumont-en-Vexin. L'homme d'affaires, ami de Patrick Bruel, Hervé Taïeb condamné à 7 ans de prison pour viol",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-24T09:02:28.000Z",
-      "premiereReference": "2026-12-24T09:02:28.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Chaumont-en-Vexin. L'homme d'affaires, ami de Patrick Bruel, Hervé Taïeb condamné à 7 ans de prison pour viol",
-          "source": "Oise Hebdo",
-          "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSjM5ZVhrN253Z3FWcUtSR1pyaXdTY3pVcWpLRlNuVFY1Um5ZZzUyVmdTUWNZTGNkX1JPU3MzZlEwTkx4dFlQYlhKT3hGUTQxWE1kLWNYaWF2WXR2ei05Sjlfa2dodHdtUFBFNnBmZHB5dVE2RDFHdDRqVUxjYmtXcHlXWnF0ME05NFNYRnpjZTdyQTVrMGhPYU9kUHpjZTBtVFBfS0RzOWsxQm1xR2lMMy1pZWFud0ZZa0RWWElHcmc4QVdWSnZWUWZRU01XbFoyTURkcVFtRkY?oc=5",
-          "date": "2026-12-24T09:02:28.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-d72543064e5df29fe176",
-      "titre": "Suicide forcé non reconnu, enquête classée sans suite : faire reconnaître les violences du conjoint et indemniser la famille",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-24T05:36:00.000Z",
-      "premiereReference": "2026-12-24T05:36:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Suicide forcé non reconnu, enquête classée sans suite : faire reconnaître les violences du conjoint et indemniser la famille",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQak1WMDlQR21Xem03NTBndTBUZGhuQkUxbEUycmx3Rl82ZW1Qc3RJcVd2NkZndHVQWWZwT0hZYk8wc2pydzZvX25EUkFya0VnRjhuSG1FTnJmc1VhZ1FSS2JPcXFPYnZtWGdpd3VPa3lnVjJWWTZ6QWl4cVFLbHlIYjFENE9KRVE2eUUyUHNCU0xLUE1CQmJFVHZfV3FleTctRnJ3UGROQ294YWhOOGo1Wk1CQkNzNjBGMWVDTDZIMA?oc=5",
-          "date": "2026-12-24T05:36:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-a512b500cec314e8655e",
-      "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-24T00:53:32.000Z",
-      "premiereReference": "2026-12-24T00:53:32.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [
-        {
-          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
-          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
-          "date": "2026-11-15T11:56:00+01:00"
-        }
-      ],
-      "references": [
-        {
-          "titre": "Le parquet général se pourvoit en cassation dans l’affaire de Crépol",
-          "source": "www.prudencia.media",
-          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnlyNHhiaE1kNHQ4bVc3VGpueHQ3M1NBYngxdU9UcmY2YldkYUlqZTFwMHRpUGJHa1dyZjFsbHlSR3BZU0dnOHdNVTV1SFJqOXI0amJDWEdlSHdVdlg3dEtQMEhQWHo5cEFMUEowY0xaWlRzXzV0TjNGVGhSblFUMnR2aF9hSlBleDlveDdIdE5TNW1IYWJJQVY3bHVZWGtsUmFNVlVidm5fejhqallYdDZnd00?oc=5",
-          "date": "2026-12-24T00:53:32.000Z"
         }
       ]
     }
