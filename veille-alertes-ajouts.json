@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "titre": "Disparition de Mathis Jouanneau en Normandie : son père sera jugé pour meurtre",
+      "source": "Le Figaro",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREFseklWQU1Obl8wYzhwcTN1VTJEdm5qSG9ycmJFalBPeGdDUzR6MUItSEFKZnRxWXRqM1ZWdnp6ZklUcURYUmRfMW95aGRMTHRWaVc5bVJvTWlTaDFvRkttUEFGSGNERFJGcjFvcU1nZ0h6bFB3eko2X3ZhZmMtb2daVWx4dEszNTRncDE4OVU0ZWp1UGFwMWI1N29Tc3M3c1A2eWRobi1SczBFM29aekJwMmpGRzdmaHVuTTBrdw?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T12:12:43.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Mathis Jouanneau : la cour d’appel de Caen envoie son père aux assises pour meurtre",
       "source": "Stéphane Larue News",
       "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmxhT2Ntd3NWR2RaR3RGNjctVUxCR19kdkV6c2ZKNHcwcUR2bmYwV25zdWJPTWpRc2JtWnlUWW52VGxhRUVuZElidzhfalVrNDRZNFYtWFF6RnVCWHNfVFQwMW9WeGNFZkdzY21nY0d5R3ZsbHNVbk00U3F3MW5pN0NUYm54WExIcUJsc3JIa3hncWpOaWV5WHBIeHNoSjlWNDMzVHZJYkUzLTBV?oc=5",
@@ -3381,6 +3391,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-29T21:29:47.858Z",
-  "importeLe": "2026-12-29T21:29:47.858Z"
+  "releveLe": "2026-12-30T02:10:31.862Z",
+  "importeLe": "2026-12-30T02:10:31.862Z"
 }
