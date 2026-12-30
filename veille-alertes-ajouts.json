@@ -1,6 +1,56 @@
 {
   "articles": [
     {
+      "titre": "\"Ce procès est nécessaire, même si je ne crois pas qu'il parlera un jour\" - Aline Lebret, avocate de la mère de Mathis",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORzFtbUFKNlJjS2F5Y3Y3ZF9mMi1pVW9fMlRBeVFVYU5hbHFINjdlSEpkX3VjUFE2NS00SmpNbnhIWDIyZ1V5bUJmYjdidE1wOV85dG14YjJ2aG9EVGRHdDdFWGJWbXdFTkJ3TEk2UGZXRjkzZlBwU1hYcXllaExPSGVyalBQX3hYRFJES29sYUU4ZlprWnpaUjZvOEp2YjQwQVRUY2x0UVZmUUlDcXUzeFp6Rms3WXg0djZ0WURLNlIxNndpY05jRFItWllYcktJUXRENUVBeGQ1YkpWTWNPUm1aUDE4b0M1UG5BU2F1cV9La2liZTdaMFZXNUNnOHR4WjhtT1JIWUJ0dw?oc=5",
+      "dateAlerte": "2026-12-30",
+      "publieLe": "2026-12-30T06:45:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Bruno Joushomme est-il libre ? Accident de voiture ou assassinat, perpétuité, révision refusée et héritage : ce que dit la loi",
+      "source": "Hassan KOHEN",
+      "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSnNYTHoyRlpNXzJ4MGREUjNJVGhuVUcxVzdaczBQSWV1Q0JwbW5nYzFYSXp1cnBNYVk2MVpHTjNzWHlPdWsxbFRFZTNJV3AtQnZITG1nT21LSTAxZkN6SjVpSEZ3S2Jha3lLem5OWW14MTM5ZXpBZ1FCMWhnNWQ1NlhOSXkzVFJnUW1YcFlLQWM2Rzh2YkdWREtnaFdqZ2N5UEZOTjc5N2VWa1Q0ZTlnaFNvd1NpVnlONl9BME9zTzQxOU40YktNWmZqbWFXSGpJS2htMWdpdw?oc=5",
+      "dateAlerte": "2026-12-30",
+      "publieLe": "2026-12-30T06:40:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Assassinat d’Yvan Colonna : les dates du procès connues",
+      "source": "Alta Frequenza",
+      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPalZIU2Y0eUs4ZGJKTm1PVHhScEVkTmxfcmhwaDRLU3lmMkxYZW5MZExIbUpBZTY2bVZJN2ZaczU2NWpRUU1CU2NidFJRLWc4TFpvNGpKdXpON21LVTF3R1JMTWtRbTVUZFM2MU5ZMXdXcGVPU3F1d0JXN0JfN2ltdXItSWVkRTloV09FWEczVG4?oc=5",
+      "dateAlerte": "2026-12-30",
+      "publieLe": "2026-12-30T06:04:58.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "RÉTRO 2026 : les 10 faits divers et grands procès qui ont marqué l’année dans le Var",
+      "source": "Nice-Matin",
+      "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUVjdExEbm5WX0RLd2RsN0kxWUZWVlNpVTdIRHNQX3U5SXJUVVlCZXlhd0hoUmxEWGZXT0lYNDgzai1qdS1YcmZ5ZUppaUlTcXdjaERRSkFnRnRlUkF0WEVYU3FmR3ZSSkpBak1BT1N0cE1TR2VrVEtFTHRoZGt3UkVueUh0dEtzOVhGMmRZTFBfNnF3V29oSmZ4N3RsZWl4cjUxeW15QXRBazJDcURlNkdabkdkb05FS1NMdEhrdm02TEMzaHZXSjN3?oc=5",
+      "dateAlerte": "2026-12-30",
+      "publieLe": "2026-12-30T05:15:04.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "Narcotrafic à Toulouse : une année 2026 « apogée » des règlements de comptes dans la Ville rose, selon le procureur de la République",
+      "source": "Le Parisien",
+      "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZTFQaks0WGdMRjRua1BRcW5kV2FqaEMzOHRicVZFNzJfMXV6TWlUd3phVGM1UDVlcmkxU2YwekRnTm9hODB4TVRMWk5nYzVOa3JuS2dpYUZXUDdfc3pyU24xMlJpRUJhRm5PZ2dDcXgwcW9XUEdmdTkwNWVHY2hnMHB5LTZZUEtTbVZuRGtUVEN6cmJKRF9BVVdReGFzTWhYbjRHRnlJcEVzcUF3ekJEUWFYSTM2NUtpdWFYWDhOZjBpdnVFaDRfdmU5dk12WG56TjkydFdkSks0c1laMEVGWGFMZ29IYmVOWnRVNktvb19DZWZ0bUdZa19sVVpsc2ZzZjJBWm1zWGVhTlFNejcxQ2FkaFlpbTJCc214eHhJLW5mUzZScW9McXBjOFE0bjQ?oc=5",
+      "dateAlerte": "2026-12-29",
+      "publieLe": "2026-12-29T16:37:01.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Disparition de Mathis Jouanneau en Normandie : son père sera jugé pour meurtre",
       "source": "Le Figaro",
       "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREFseklWQU1Obl8wYzhwcTN1VTJEdm5qSG9ycmJFalBPeGdDUzR6MUItSEFKZnRxWXRqM1ZWdnp6ZklUcURYUmRfMW95aGRMTHRWaVc5bVJvTWlTaDFvRkttUEFGSGNERFJGcjFvcU1nZ0h6bFB3eko2X3ZhZmMtb2daVWx4dEszNTRncDE4OVU0ZWp1UGFwMWI1N29Tc3M3c1A2eWRobi1SczBFM29aekJwMmpGRzdmaHVuTTBrdw?oc=5",
@@ -3391,6 +3441,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2026-12-30T02:10:31.862Z",
-  "importeLe": "2026-12-30T02:10:31.862Z"
+  "releveLe": "2026-12-30T09:49:56.384Z",
+  "importeLe": "2026-12-30T09:49:56.384Z"
 }
