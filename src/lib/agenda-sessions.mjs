@@ -1,7 +1,7 @@
-// Sessions annoncées sur des pages officielles consultées le 7 novembre 2026.
+// Sessions annoncées sur des pages officielles. Historique du 7 novembre et actualisation partielle du 30 décembre 2026.
 // Une session n'est ni une audience individuelle, ni une confirmation de
 // déroulement. Ne jamais déduire les identités, chefs d'accusation ou verdicts.
-export const DATE_CONTROLE_AGENDA = '2026-11-07';
+export const DATE_CONTROLE_AGENDA = '2026-12-30';
 // « verifieLe » = date de consultation éditoriale du signalement,
 // et NON confirmation de tenue d'une audience individuelle.
 // « publieLe » = date de mise à jour affichée par la source, lorsqu'elle est connue.
@@ -54,7 +54,17 @@ export const SESSIONS_AGENDA = Object.freeze([
     debut:'2026-12-07',fin:'2026-12-18',
     libelle:'11e session d’assises et de cour criminelle',
     source:'https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone'
-  }
+  },
+  // Annonces 2027 vérifiées sur les pages publiques de Lyon et Chambéry.
+  {"id":"lyon-2027-01-11","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-01-11","fin":"2027-01-29","libelle":"Premières sessions annoncées des deux formations","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-02-01","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-02-01","fin":"2027-02-19","libelle":"Deuxièmes sessions annoncées des deux formations","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-02-01-section-2","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-02-01","fin":"2027-02-12","libelle":"Sessions des secondes sections","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-02-22","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises","debut":"2027-02-22","fin":"2027-03-12","libelle":"Troisième session d’assises","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-03-15","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-03-15","fin":"2027-04-02","libelle":"Quatrième session d’assises et session de cour criminelle","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-03-22-section-2","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-03-22","fin":"2027-04-08","libelle":"Deuxièmes sessions des secondes sections","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-04-26","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises","debut":"2027-04-26","fin":"2027-05-14","libelle":"Cinquième session d’assises","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"lyon-2027-05-18","ville":"Lyon","departement":"Rhône","juridiction":"Cour d’assises et cour criminelle départementale","debut":"2027-05-18","fin":"2027-06-04","libelle":"Sixième session d’assises et quatrième session de cour criminelle","source":"https://www.cours-appel.justice.fr/lyon/la-cour-dassises-du-rhone","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"chambery-2027-01-25","ville":"Chambéry","departement":"Savoie","juridiction":"Cour d’assises de la Savoie","debut":"2027-01-25","fin":"2027-02-12","libelle":"Période de session annoncée par le greffe sur la page institutionnelle","source":"https://www.cours-appel.justice.fr/chambery/la-cour-dassises-de-la-savoie","publieLe":"2026-11-26","verifieLe":"2026-12-30"}
 ]);
 
 // Date civile dans le fuseau où se trouvent les juridictions métropolitaines.
@@ -113,7 +123,17 @@ export const AUDIENCES_A_RECONFIRMER = Object.freeze([
   {id:'finistere-2026-12-17',debut:'2026-12-17',fin:'2026-12-18',
     ville:'Quimper',departement:'Finistère',juridiction:'Cour statuant en appel',
     objet:'Viol commis sur un mineur de 15 ans et corruption de mineur',
-    source:'https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere'}
+    source:'https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere'},
+  // Sélection de dates indiquées en clair sur les pages publiques de la cour d’appel de Rennes. Pas de noms ni de confirmation de tenue.
+  {"id":"nantes-2027-01-06","ville":"Nantes","departement":"Loire-Atlantique","juridiction":"Cour d’assises","debut":"2027-01-06","fin":"2027-01-08","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-de-loire-atlantique","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"nantes-2027-01-18","ville":"Nantes","departement":"Loire-Atlantique","juridiction":"Cour criminelle départementale","debut":"2027-01-18","fin":"2027-01-19","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-de-loire-atlantique","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"nantes-2027-01-20","ville":"Nantes","departement":"Loire-Atlantique","juridiction":"Cour d’assises","debut":"2027-01-20","fin":"2027-01-22","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-de-loire-atlantique","publieLe":"2026-12-16","verifieLe":"2026-12-30"},
+  {"id":"rennes-2027-01-11","ville":"Rennes","departement":"Ille-et-Vilaine","juridiction":"Cour criminelle départementale","debut":"2027-01-11","fin":"2027-01-14","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-la-cour-criminelle-departementale-dille-et-vilaine","publieLe":"2026-12-08","verifieLe":"2026-12-30"},
+  {"id":"rennes-2027-01-26","ville":"Rennes","departement":"Ille-et-Vilaine","juridiction":"Cour d’assises","debut":"2027-01-26","fin":"2027-01-29","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-la-cour-criminelle-departementale-dille-et-vilaine","publieLe":"2026-12-08","verifieLe":"2026-12-30"},
+  {"id":"quimper-2027-01-13","ville":"Quimper","departement":"Finistère","juridiction":"Cour d’assises","debut":"2027-01-13","fin":"2027-01-19","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere","publieLe":"2026-12-15","verifieLe":"2026-12-30"},
+  {"id":"quimper-2027-01-20","ville":"Quimper","departement":"Finistère","juridiction":"Cour d’assises d’appel","debut":"2027-01-20","fin":"2027-01-22","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere","publieLe":"2026-12-15","verifieLe":"2026-12-30"},
+  {"id":"quimper-2027-01-25","ville":"Quimper","departement":"Finistère","juridiction":"Cour d’assises","debut":"2027-01-25","fin":"2027-01-27","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere","publieLe":"2026-12-15","verifieLe":"2026-12-30"},
+  {"id":"quimper-2027-01-28","ville":"Quimper","departement":"Finistère","juridiction":"Cour d’assises","debut":"2027-01-28","fin":"2027-01-29","objet":"Affaire inscrite au rôle institutionnel ; modalités d’accès à vérifier auprès du greffe.","source":"https://www.cours-appel.justice.fr/rennes/cour-dassises-et-cour-criminelle-departementale-du-finistere","publieLe":"2026-12-15","verifieLe":"2026-12-30"}
 ]);
 
 // Traçabilité prudente : ne pas fabriquer de date de publication d'un rôle.
@@ -126,9 +146,16 @@ export const PROVENANCE_AGENDA = Object.freeze({
   illeEtVilaine:{niveau:'Audience inscrite à un calendrier ancien, maintien non reconfirmé',publicationSource:'2026-09-16'}
 });
 export function provenancePeriode(entree){
-  if(SESSIONS_AGENDA.some(s=>s.id===entree.id))return PROVENANCE_AGENDA.sessions;
-  if(entree.departement==='Finistère')return PROVENANCE_AGENDA.finistere;
-  if(entree.departement==='Ille-et-Vilaine')return PROVENANCE_AGENDA.illeEtVilaine;
+  const session=SESSIONS_AGENDA.find(s=>s.id===entree.id);
+  const audience=AUDIENCES_A_RECONFIRMER.find(s=>s.id===entree.id);
+  const data=session||audience;
+  if(data?.verifieLe)return {
+    niveau:session?'Période de session annoncée sur une page officielle':'Audience inscrite au rôle, maintien non reconfirmé',
+    publicationSource:data.publieLe??null,dateExamen:data.verifieLe
+  };
+  if(session)return {...PROVENANCE_AGENDA.sessions,dateExamen:PROVENANCE_AGENDA.dateExamen};
+  if(audience?.departement==='Finistère')return {...PROVENANCE_AGENDA.finistere,dateExamen:PROVENANCE_AGENDA.dateExamen};
+  if(audience?.departement==='Ille-et-Vilaine')return {...PROVENANCE_AGENDA.illeEtVilaine,dateExamen:PROVENANCE_AGENDA.dateExamen};
   throw Error('Provenance inconnue pour cette période');
 }
 

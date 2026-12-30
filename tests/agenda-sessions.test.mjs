@@ -4,11 +4,12 @@ import {DATE_CONTROLE_AGENDA,SESSIONS_AGENDA,SOURCES_A_COMPLETER,AUDIENCES_A_REC
 
 test('les périodes publiées ont une source institutionnelle et des dates cohérentes',()=>{
   assert.equal(verifierSessions(),true);
-  assert.equal(DATE_CONTROLE_AGENDA,'2026-11-07');
+  assert.equal(DATE_CONTROLE_AGENDA,'2026-12-30');
   assert.ok(SESSIONS_AGENDA.length>=7);
 });
 test('une date passée ne suffit pas à créer une audience fictive',()=>{
-  assert.equal(sessionsAvenir(SESSIONS_AGENDA,'2027-01-01').length,0);
+  assert.equal(sessionsAvenir(SESSIONS_AGENDA,'2027-06-05').length,0);
+  assert.equal(sessionsAvenir(SESSIONS_AGENDA,'2027-01-01').length,9);
   assert.equal(sessionsAvenir(SESSIONS_AGENDA,'2026-11-07').length,SESSIONS_AGENDA.length);
 });
 test('doublon, période impossible et source tierce sont refusés',()=>{
@@ -21,7 +22,7 @@ test('doublon, période impossible et source tierce sont refusés',()=>{
 test('le filtrage suit la date civile française et expire les sessions terminées',()=>{
   assert.equal(dateLocaleAgenda(new Date('2026-11-07T23:30:00Z')),'2026-11-08');
   assert.ok(sessionsAvenir(SESSIONS_AGENDA,'2026-12-10').every(s=>s.fin>='2026-12-10'));
-  assert.equal(sessionsAvenir(SESSIONS_AGENDA,'2026-12-19').length,0);
+  assert.ok(sessionsAvenir(SESSIONS_AGENDA,'2026-12-19').every(s=>s.debut.startsWith('2027-')));
 });
 
 test('les sources sans date vérifiée restent hors de l’agenda daté',()=>{
@@ -59,17 +60,19 @@ test('Sarthe : un rôle modificatif sans dates vérifiées reste une source non 
 });
 
 test('Finistère : seules les audiences non-mineurs sont consignées comme dates à reconfirmer',()=>{
- assert.equal(AUDIENCES_A_RECONFIRMER.length,7);
- assert.equal(new Set(AUDIENCES_A_RECONFIRMER.map(a=>a.id)).size,7);
- assert.ok(AUDIENCES_A_RECONFIRMER.every(a=>a.ville==='Quimper'||a.ville==='Rennes'));
+ const historique=AUDIENCES_A_RECONFIRMER.filter(a=>a.debut.startsWith('2026-'));
+ assert.equal(historique.length,7);
+ assert.equal(new Set(AUDIENCES_A_RECONFIRMER.map(a=>a.id)).size,AUDIENCES_A_RECONFIRMER.length);
+ assert.ok(historique.every(a=>a.ville==='Quimper'||a.ville==='Rennes'));
  assert.ok(AUDIENCES_A_RECONFIRMER.every(a=>!a.juridiction.toLowerCase().includes('mineurs')));
  assert.ok(AUDIENCES_A_RECONFIRMER.every(a=>a.debut<=a.fin));
  assert.ok(AUDIENCES_A_RECONFIRMER.every(a=>new URL(a.source).hostname==='www.cours-appel.justice.fr'));
- assert.ok(sessionsAvenir(AUDIENCES_A_RECONFIRMER,'2027-01-01').length===0);
+ assert.equal(sessionsAvenir(AUDIENCES_A_RECONFIRMER,'2027-01-01').length,9);
+ assert.equal(sessionsAvenir(AUDIENCES_A_RECONFIRMER,'2027-01-30').length,0);
 });
 
 test('Ille-et-Vilaine : trois dates institutionnelles non reconfirmées, sans assises des mineurs',()=>{
- const rows=AUDIENCES_A_RECONFIRMER.filter(a=>a.departement==='Ille-et-Vilaine');
+ const rows=AUDIENCES_A_RECONFIRMER.filter(a=>a.departement==='Ille-et-Vilaine'&&a.debut.startsWith('2026-'));
  assert.deepEqual(rows.map(a=>[a.debut,a.fin]),[
   ['2026-11-24','2026-11-26'],['2026-11-27','2026-11-30'],['2026-12-01','2026-12-04']
  ]);
@@ -102,4 +105,20 @@ test('Limoges : les rôles initial et modificatif restent sans audience déduite
   assert.equal('debut' in source,false);
   assert.equal('fin' in source,false);
   assert.ok(!SESSIONS_AGENDA.some(s=>s.id.startsWith('limoges')));
+});
+
+test('actualisation partielle du 30 décembre : dates 2027, sources originales et provenance par période',()=>{
+ const s=sessionsAvenir(SESSIONS_AGENDA,'2026-12-30');
+ const a=sessionsAvenir(AUDIENCES_A_RECONFIRMER,'2026-12-30');
+ assert.equal(s.length,9);assert.equal(a.length,9);
+ assert.equal(new Set([...s,...a].map(x=>x.id)).size,18);
+ assert.ok(s.some(x=>x.departement==='Savoie'&&x.debut==='2027-01-25'&&x.fin==='2027-02-12'));
+ assert.ok(s.some(x=>x.departement==='Rhône'&&x.debut==='2027-05-18'&&x.fin==='2027-06-04'));
+ assert.ok(a.some(x=>x.departement==='Loire-Atlantique'&&x.debut==='2027-01-06'&&x.fin==='2027-01-08'));
+ for(const row of [...s,...a]){
+  const p=provenancePeriode(row);assert.equal(p.dateExamen,'2026-12-30');assert.ok(p.publicationSource<=p.dateExamen);
+  assert.equal(new URL(row.source).hostname,'www.cours-appel.justice.fr');
+ }
+ assert.equal(provenancePeriode(SESSIONS_AGENDA[0]).dateExamen,'2026-11-07');
+ assert.ok(a.every(x=>!x.juridiction.includes('mineurs')&&/non reconfirmé/.test(provenancePeriode(x).niveau)));
 });

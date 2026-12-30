@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { DEPARTEMENTS_ASSISES } from '../lib/guide-assises.mjs';
-import {DATE_CONTROLE_AGENDA,SESSIONS_AGENDA,AUDIENCES_A_RECONFIRMER,PROVENANCE_AGENDA,provenancePeriode,sessionsAvenir,dateLocaleAgenda,contactCourAppel} from '../lib/agenda-sessions.mjs';
+import {DATE_CONTROLE_AGENDA,SESSIONS_AGENDA,AUDIENCES_A_RECONFIRMER,provenancePeriode,sessionsAvenir,dateLocaleAgenda,contactCourAppel} from '../lib/agenda-sessions.mjs';
 
 const dateDuJour=dateLocaleAgenda();
 const codesDocumentes = new Set([...SESSIONS_AGENDA,...AUDIENCES_A_RECONFIRMER].map(x=>x.departement));
@@ -32,7 +32,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
     <p>Les dates des prochaines sessions, les procès inscrits au rôle et les juridictions où ils doivent se tenir. Un calendrier des assises à consulter par date et par département.</p>
     <p class="reserve-agenda">Les rôles sont susceptibles de changement. Certaines sources ne sont pas accessibles actuellement : les dates qui en proviennent ne valent pas confirmation de tenue d’audience.</p>
     <p id="alerte-actualite" class="alerte-actualite" data-date-generation={dateDuJour} data-date-verification={DATE_CONTROLE_AGENDA} hidden role="status"></p>
-    <p class="date-controle">Sources vérifiées le <time datetime={DATE_CONTROLE_AGENDA}>{formatDate(DATE_CONTROLE_AGENDA)}</time>. Sessions non terminées au <time datetime={dateDuJour}>{formatDate(dateDuJour)}</time>, date de génération de cette page.</p>
+    <p class="date-controle">Dernière actualisation partielle le <time datetime={DATE_CONTROLE_AGENDA}>{formatDate(DATE_CONTROLE_AGENDA)}</time>. Sessions non terminées au <time datetime={dateDuJour}>{formatDate(dateDuJour)}</time>, date de génération de cette page.</p>
   </header>
   <section aria-labelledby="guide-calendrier" class="guide-calendrier">
     <h2 id="guide-calendrier">Comment trouver les dates des procès d’assises ?</h2>
@@ -78,14 +78,14 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
             <h3 class="ville-agenda">{s.ville}</h3>
             <p class="localisation">{s.departement} · {s.juridiction}</p>
             <p>{s.libelle}</p>
-            <details class="detail-agenda"><summary>Source et précisions sur la session</summary><p><strong>{provenancePeriode(s).niveau}.</strong> Source institutionnelle examinée le <time datetime={PROVENANCE_AGENDA.dateExamen}>{formatDate(PROVENANCE_AGENDA.dateExamen)}</time>. Date de publication du rôle non renseignée. Cette période ne confirme pas la tenue d’une audience individuelle.</p><a href={contactCourAppel(s.source)} target="_blank" rel="noopener noreferrer">Coordonnées de la cour d’appel <span class="sr-only">(nouvel onglet)</span></a></details>
+            <details class="detail-agenda"><summary>Source et précisions sur la session</summary><p><strong>{provenancePeriode(s).niveau}.</strong> Source institutionnelle examinée le <time datetime={provenancePeriode(s).dateExamen}>{formatDate(provenancePeriode(s).dateExamen)}</time>. {provenancePeriode(s).publicationSource ? <>Page institutionnelle mise à jour le <time datetime={provenancePeriode(s).publicationSource}>{formatDate(provenancePeriode(s).publicationSource)}</time>.</> : 'Date de publication du rôle non renseignée.'} Cette période ne confirme pas la tenue d’une audience individuelle.</p><p><a href={s.source} target="_blank" rel="noopener noreferrer">Annonce officielle de la juridiction</a></p><a href={contactCourAppel(s.source)} target="_blank" rel="noopener noreferrer">Coordonnées de la cour d’appel <span class="sr-only">(nouvel onglet)</span></a></details>
           </div>
         </li>
       ))}
     </ol>
   </section>
   <section id="audiences-a-verifier" class="audiences-indicatives" aria-labelledby="titre-audiences-indicatives">
-    <div class="titre-liste"><div><p class="rubrique-agenda">Les affaires inscrites aux calendriers</p><h2 id="titre-audiences-indicatives">Les procès au rôle</h2></div><span>Rennes et Quimper</span></div>
+    <div class="titre-liste"><div><p class="rubrique-agenda">Les affaires inscrites aux calendriers</p><h2 id="titre-audiences-indicatives">Les procès au rôle</h2></div><span>Rennes, Quimper et Nantes</span></div>
     <p>Ces affaires figurent dans les calendriers publiés par la cour d’appel de Rennes. <strong>Leur maintien à ces dates n’a pas pu être reconfirmé.</strong> Elles sont présentées sans identité des personnes concernées. Les audiences devant la cour d’assises des mineurs sont exclues de cette sélection.</p>
     {audiences.length === 0 ? <p>Aucune date non échue ne subsiste dans cette sélection.</p> : (
       <ol>{audiences.map(a=>(
@@ -95,7 +95,7 @@ const moisDisponibles=[...tousLesMois].sort().map(value=>({
             <h3 class="ville-agenda">{a.ville}</h3>
             <p class="localisation">{a.departement} · {a.juridiction}</p>
             <p class="affaire-agenda">{a.objet}</p>
-            <details class="detail-agenda"><summary>Source et précisions sur le rôle</summary><p><strong>{provenancePeriode(a).niveau}.</strong> Dernière mise à jour affichée par la cour : <time datetime={provenancePeriode(a).publicationSource}>{formatDate(provenancePeriode(a).publicationSource)}</time>. Relevé examiné le <time datetime={PROVENANCE_AGENDA.dateExamen}>{formatDate(PROVENANCE_AGENDA.dateExamen)}</time>.</p><a href={contactCourAppel(a.source)} target="_blank" rel="noopener noreferrer">Coordonnées de la cour d’appel <span class="sr-only">(nouvel onglet)</span></a></details>
+            <details class="detail-agenda"><summary>Source et précisions sur le rôle</summary><p><strong>{provenancePeriode(a).niveau}.</strong> Dernière mise à jour affichée par la cour : <time datetime={provenancePeriode(a).publicationSource}>{formatDate(provenancePeriode(a).publicationSource)}</time>. Relevé examiné le <time datetime={provenancePeriode(a).dateExamen}>{formatDate(provenancePeriode(a).dateExamen)}</time>.</p><p><a href={a.source} target="_blank" rel="noopener noreferrer">Calendrier officiel de la juridiction</a></p><a href={contactCourAppel(a.source)} target="_blank" rel="noopener noreferrer">Coordonnées de la cour d’appel <span class="sr-only">(nouvel onglet)</span></a></details>
           </div>
         </li>
       ))}</ol>
