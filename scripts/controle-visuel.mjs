@@ -110,34 +110,57 @@ try {
       const disponibles=await departement.locator('option').evaluateAll(options=>options.map(o=>o.value).filter(Boolean));
       const lignes=page.locator('[data-agenda-ligne]');
       const total=await lignes.count();
-      if(total===0)throw Error('Agenda sans périodes : vérifier les données avant de tester les filtres.');
-      if(disponibles.length===0)throw Error('Aucun département proposé dans l’agenda.');
-      // Une période achevée doit être occultée même si la page HTML est ancienne.
-      const ancienne=page.locator('[data-agenda-ligne]').first();
-      const ancienneFin=await ancienne.getAttribute('data-fin');
-      await ancienne.evaluate(el=>{el.dataset.fin='2001-01-01';});
-      await departement.selectOption(disponibles[0]);
-      if(await ancienne.isVisible())throw Error('Une période expirée reste visible.');
-      await ancienne.evaluate((el,fin)=>{el.dataset.fin=fin;},ancienneFin);
-      await departement.selectOption('');
-      const choix=disponibles[0];
-      await departement.selectOption(choix);
-      const horsDepartement=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,dep)=>rows.filter(row=>row.dataset.departement!==dep).length,choix);
-      if(horsDepartement!==0)throw Error('Le filtre département affiche des résultats étrangers.');
-      const visiblesFiltrees=await page.locator('[data-agenda-ligne]:not([hidden])').count();
-      if(visiblesFiltrees===0)throw Error('Le filtre département ne montre aucun résultat attendu.');
-      const premier=page.locator('[data-agenda-ligne]:not([hidden])').first();
-      const moisActif=(await premier.getAttribute('data-debut')).slice(0,7);
-      await mois.selectOption(moisActif);
-      const erreurMois=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,m)=>rows.some(el=>el.dataset.debut>m+'-31'||el.dataset.fin<m+'-01'),moisActif);
-      if(erreurMois)throw Error('Le filtre mois ne respecte pas le chevauchement des périodes.');
-      await page.locator('#filtres-agenda button[type=reset]').click();
-      await page.waitForFunction(()=>[...document.querySelectorAll('[data-agenda-ligne]')].every(e=>!e.hidden));
-      await page.goto(new URL('/agenda/?departement='+encodeURIComponent(choix),base).href,{waitUntil:'domcontentloaded'});
-      await page.waitForFunction(dep=>document.querySelector('#filtre-departement')?.value===dep,choix);
-      const mauvaisLiens=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,dep)=>rows.some(r=>r.dataset.departement!==dep),choix);
-      if(mauvaisLiens)throw Error('Le lien direct depuis l’annuaire ne filtre pas correctement.');
-      console.log('Filtres agenda validés : '+c.nom+', '+total+' périodes, département '+choix+', mois '+moisActif);
+      if(total===0){
+        // L'absence réelle de dates vérifiées n'est pas une panne du filtre.
+        // Exiger les deux états vides, les compteurs, l'accès aux sources et
+        // aucun faux département ni mois. La fraîcheur reste signalée séparément.
+        if(disponibles.length || await mois.locator('option').count()!==1)
+          throw Error('Agenda vide : options de filtre incohérentes.');
+        if(!(await page.locator('#sessions-annoncees .agenda-vide').isVisible()) ||
+           !(await page.getByText('Aucune date non échue ne subsiste dans cette sélection.',{exact:true}).isVisible()))
+          throw Error('Agenda vide : message explicite absent.');
+        if(!(await page.locator('.precautions a[href="/veille-roles/"]').isVisible()))
+          throw Error('Agenda vide : accès aux rôles officiels absent.');
+        await page.waitForFunction(()=>document.querySelector('#resultats-agenda')?.textContent?.includes('Consulter les rôles officiels'));
+        await page.locator('#filtres-agenda button[type=reset]').click();
+        await page.waitForFunction(()=>document.querySelector('#compteur-sessions')?.textContent?.includes('0 période'));
+        if(await lignes.count()!==0 || await departement.inputValue()!=='' || await mois.inputValue()!=='')
+          throw Error('Agenda vide : remise à zéro incohérente.');
+        const fraicheur=await page.locator('#alerte-actualite').isVisible();
+        const dateSource=await page.locator('#alerte-actualite').getAttribute('data-date-verification');
+        const jourParis=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris'}).format(new Date());
+        if(Date.parse(jourParis)-Date.parse(dateSource)>7*86400000 && !fraicheur)
+          throw Error('Agenda périmé sans avertissement public.');
+        console.warn('::warning::Agenda '+c.nom+' : aucune période actuelle documentée ; révision des rôles nécessaire (dernière vérification '+dateSource+'). État vide contrôlé.');
+      }else{
+        if(disponibles.length===0)throw Error('Aucun département proposé dans l’agenda.');
+        // Une période achevée doit être occultée même si la page HTML est ancienne.
+        const ancienne=page.locator('[data-agenda-ligne]').first();
+        const ancienneFin=await ancienne.getAttribute('data-fin');
+        await ancienne.evaluate(el=>{el.dataset.fin='2001-01-01';});
+        await departement.selectOption(disponibles[0]);
+        if(await ancienne.isVisible())throw Error('Une période expirée reste visible.');
+        await ancienne.evaluate((el,fin)=>{el.dataset.fin=fin;},ancienneFin);
+        await departement.selectOption('');
+        const choix=disponibles[0];
+        await departement.selectOption(choix);
+        const horsDepartement=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,dep)=>rows.filter(row=>row.dataset.departement!==dep).length,choix);
+        if(horsDepartement!==0)throw Error('Le filtre département affiche des résultats étrangers.');
+        const visiblesFiltrees=await page.locator('[data-agenda-ligne]:not([hidden])').count();
+        if(visiblesFiltrees===0)throw Error('Le filtre département ne montre aucun résultat attendu.');
+        const premier=page.locator('[data-agenda-ligne]:not([hidden])').first();
+        const moisActif=(await premier.getAttribute('data-debut')).slice(0,7);
+        await mois.selectOption(moisActif);
+        const erreurMois=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,m)=>rows.some(el=>el.dataset.debut>m+'-31'||el.dataset.fin<m+'-01'),moisActif);
+        if(erreurMois)throw Error('Le filtre mois ne respecte pas le chevauchement des périodes.');
+        await page.locator('#filtres-agenda button[type=reset]').click();
+        await page.waitForFunction(()=>[...document.querySelectorAll('[data-agenda-ligne]')].every(e=>!e.hidden));
+        await page.goto(new URL('/agenda/?departement='+encodeURIComponent(choix),base).href,{waitUntil:'domcontentloaded'});
+        await page.waitForFunction(dep=>document.querySelector('#filtre-departement')?.value===dep,choix);
+        const mauvaisLiens=await page.locator('[data-agenda-ligne]:not([hidden])').evaluateAll((rows,dep)=>rows.some(r=>r.dataset.departement!==dep),choix);
+        if(mauvaisLiens)throw Error('Le lien direct depuis l’annuaire ne filtre pas correctement.');
+        console.log('Filtres agenda validés : '+c.nom+', '+total+' périodes, département '+choix+', mois '+moisActif);
+      }
     }
     if(c.nom.startsWith('recherche-')){
       const requete=page.locator('#requete');

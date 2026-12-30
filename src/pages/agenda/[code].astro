@@ -27,12 +27,12 @@ const formatDate = s => new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'lo
   <section class="local-section">
     <h2>Calendrier des sessions à {d.ville}</h2>
     <p>{sessions.length} période(s) de session répertoriée(s), en cours ou à venir, dans notre sélection au {formatDate(jour)}.</p>
-    {sessions.length ? <ul>{sessions.map(s => <li><strong>{s.juridiction}</strong><p>Du <time datetime={s.debut}>{formatDate(s.debut)}</time> au <time datetime={s.fin}>{formatDate(s.fin)}</time> · {s.ville}</p><p>{s.libelle}</p><p>Annonce examinée le {formatDate(provenancePeriode(s).dateExamen)}. <a href={s.source}>Calendrier officiel</a></p><a href={contactCourAppel(s.source)}Coordonnées de la cour d’appel</a></li>)}</ul> : <p>Aucune période de session future ou en cours dans notre sélection au {formatDate(jour)}. Consultez la juridiction pour connaître les nouvelles dates.</p>}
+    {sessions.length ? <ul>{sessions.map(s => <li><strong>{s.juridiction}</strong><p>Du <time datetime={s.debut}>{formatDate(s.debut)}</time> au <time datetime={s.fin}>{formatDate(s.fin)}</time> · {s.ville}</p><p>{s.libelle}</p><p>Annonce examinée le {formatDate(provenancePeriode(s).dateExamen)}. <a href={s.source}>Calendrier officiel</a></p><a href={contactCourAppel(s.source)}>Coordonnées de la cour d’appel</a></li>)}</ul> : <p>Aucune période de session future ou en cours dans notre sélection au {formatDate(jour)}. Consultez la juridiction pour connaître les nouvelles dates.</p>}
   </section>
   <section class="local-section">
     <h2>Audiences inscrites au rôle, à reconfirmer</h2>
     <p>Les dates ci-dessous proviennent des calendriers examinés. Leur maintien n’a pas été reconfirmé.</p>
-    {audiences.length ? <ul>{audiences.map(a => <li><strong>{a.juridiction}</strong><p>Du <time datetime={a.debut}>{formatDate(a.debut)}</time> au <time datetime={a.fin}>{formatDate(a.fin)}</time> · {a.ville}</p><p>{a.objet}</p><p>Annonce examinée le {formatDate(provenancePeriode(a).dateExamen)}. <a href={a.source}>Rôle officiel</a></p><a href={contactCourAppel(a.source)}Coordonnées de la cour d’appel</a></li>)}</ul> : <p>Aucune audience non échue à afficher dans notre sélection.</p>}
+    {audiences.length ? <ul>{audiences.map(a => <li><strong>{a.juridiction}</strong><p>Du <time datetime={a.debut}>{formatDate(a.debut)}</time> au <time datetime={a.fin}>{formatDate(a.fin)}</time> · {a.ville}</p><p>{a.objet}</p><p>Annonce examinée le {formatDate(provenancePeriode(a).dateExamen)}. <a href={a.source}>Rôle officiel</a></p><a href={contactCourAppel(a.source)}>Coordonnées de la cour d’appel</a></li>)}</ul> : <p>Aucune audience non échue à afficher dans notre sélection.</p>}
   </section>
   <section class="local-section">
     <h2>Où vérifier le calendrier officiel ?</h2>
