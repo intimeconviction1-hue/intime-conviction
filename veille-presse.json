@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-30T23:58:17.942Z",
+  "releveLe": "2026-12-31T15:41:41.064Z",
   "reference": "2026-12-31",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,11 +14,74 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 23
+      "nombre": 19
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-12e8e72f86d110f5632f",
+      "titre": "Frères Menendez, sont-ils toujours en prison ? Libération refusée, nouvelle audience en 2027 ; jugé pour avoir tué un parent violent ou incestueux, faire entendre les violences subies : ce que dit la loi",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-31T15:04:00.000Z",
+      "premiereReference": "2026-12-31T15:04:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Frères Menendez, sont-ils toujours en prison ? Libération refusée, nouvelle audience en 2027 ; jugé pour avoir tué un parent violent ou incestueux, faire entendre les violences subies : ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHZCN2ZmX3RabFI0REVNMm9LZ3VOZzhFSFFrQ1RYYVpzc3BKcmZ4N0ZKaVRMdzVOblZLMnBxWmNTd2k1bWhnWHh5YUQtQUEwSVpteXotWm9iSnMyRVBRS1lfNTJXWkVLd3B1Z2MzNzh3RWlMNEI2NmxaNmd2QUNSVmEzMkMwVEJ0WHlIN3VOQlZXYnVMWVlHblYzZUxFeEZmdi1FT3hLREFaQmFaWGoxYk94ZDVVaFo5RWpiNGtTVUVKZHJ0clFyeEZBcFJzaHkybGNOY2RTVkJjVHV4ckp1NlBxRW5QYWJ1UTVUcGMwcjkzelYwZ19qOWtB?oc=5",
+          "date": "2026-12-31T15:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-aaf60ddc86c50d3c2704",
+      "titre": "Viols et proxénétisme sur mineures en Tarn-et-Garonne : une ex-agente de l'Aide sociale à l'enfance aurait fourni à son conjoint des informations sur ses futures victimes, procès annoncé en 2027",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-31T13:57:00.000Z",
+      "premiereReference": "2026-12-31T13:57:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Viols et proxénétisme sur mineures en Tarn-et-Garonne : une ex-agente de l'Aide sociale à l'enfance aurait fourni à son conjoint des informations sur ses futures victimes, procès annoncé en 2027",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQU3JESzQ2dGd5TGItc1E4aWFWZjJPOU1SWmdTUlpub3UtcUViYmw2Qms3LTdUdHNIZHBtR2ZIMFQzbHFsaXJPVVRyaDhySkNtTXZuSG9fTFJEcE16ck9BNUM1TGV2cEszT3Y5TEt0dUx3NmpTWjVSaDRZZlgxSXhtRUFtMFRoc01GLUVBaDZxNEktWnpwdVptczluMTJqOWhpTVZkeG1xOEdIUGY3TlBDMmFEeGd1ZjlCclg3UXRsVXNqNFNBWEtJX3A4T29PMi1FdWk3MmNNTXp1a2EzaEtkZHF2dTBBX2ozQWNYQ2pjZ3J2dWo5VF9adktVZlhlNURNSTV3dTM0YzZzbmZvSTFFVEpGMl90S0Z0MjR3NDhycldOTEhP?oc=5",
+          "date": "2026-12-31T13:57:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-ede5b9b7b7fd1468883d",
+      "titre": "\"C'est l'anéantissement d'une vie\": Morad Aggoun, un ex-élu en fuite après une condamnation pour viol et agressions sexuelles",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-31T12:00:00.000Z",
+      "premiereReference": "2026-12-31T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "\"C'est l'anéantissement d'une vie\": Morad Aggoun, un ex-élu en fuite après une condamnation pour viol et agressions sexuelles",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzZQaUI2ajBrMUVGTEdFS3NMODZmWG9wd2dUblcxbjU4Z2Z5SV9VRXNJZG5Oc1E2M0JSbVlHZjZEbU5zekpuYnJHNUZxNVZ0bnJZU2lDdkpNQlVFVVdLTmxxSTg0LTRaelRxX2VKX0ZBOEc1em5KcHJ4Y2ZIN0NsT1NQOEZPMXVjU19BYkVpOU80VDZyWXlWaXZsenl0UjBRdjdBUzk5VlREQS1OcWtjRUdxZkNHNmprdzJIbnprVm5GRUZMMjhDVURqR1RoQ3NnSXdWbGxaNWFFWFJSTUo1Wms0Y0toMXNFbnlBVndLMjNEV2pvdUFYR2ZyWkdnVHhqVURTWE8xWlZWaEE?oc=5",
+          "date": "2026-12-31T12:00:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-4cdcbef7df4241f2349c",
       "titre": "Athanor, Narumi, Jonathan… Ces dix procès criminels qui ont marqué 2026",
@@ -26,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T18:00:00.000Z",
       "premiereReference": "2026-12-30T18:00:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -65,9 +128,9 @@
       "id": "piste-07ab659294ba64db501b",
       "titre": "Caen. Affaire Mathis Jouanneau : son père renvoyé devant les assises pour le meurtre de son fils",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 7,
+      "medias": 4,
       "derniereReference": "2026-12-30T17:00:00.000Z",
-      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "premiereReference": "2026-12-29T13:39:00.000Z",
       "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
@@ -87,12 +150,6 @@
           "date": "2026-12-29T20:27:00.000Z"
         },
         {
-          "titre": "Disparition de Mathis en 2011 à Caen : son père est renvoyé devant la cour d'assises pour meurtre sur mineur",
-          "source": "Radio France",
-          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenBDbWJHVjhoZzNBZ3N3bDdyWS1adlk2Q0xRaDJMUVkydFFIYV9lUnJJWGVyT1RjcUNiWm9veDBKOHdWODBrRHVwU0J5WlN0QlBUa2ZyNjBHRnZDZVE1dm9VbzRnZW5kZFV5azlwbGtRWHA5aXUydXVSemlBZjFORk1yQWxkNTRHcXg5Ql8telo3U0V0OXBucWpkaldSSnZlTlVKZ0pqcjFVMEJpTUI4Zl9jbmZXYlNfTHZqVTd3YlRsQlR3LWE4?oc=5",
-          "date": "2026-12-29T18:33:00.000Z"
-        },
-        {
           "titre": "Sylvain Jouanneau renvoyé aux assises pour le meurtre de son fils",
           "source": "www.prudencia.media",
           "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWE9JVHgyVjlYMHdtZ3d4aXRlYld3bHZ1aTVsTWtTTzRDMjE5b2x1MjNNVktUQW1iYU55dzZMS2U3OURQNDlYTHhJYmxFblVPWlFKOG1ub082ZnlPbXJNcHZEejNabjI4T3VBQktVNXlJNDRGOEJjdGhCRlJSaXhBR0JUYWhwU0RGM3NPaWZ4VlRZcEFIT2hJRHozMGpSTmRCR0FKY0lZUHdVNndhYlF5Ug?oc=5",
@@ -103,24 +160,6 @@
           "source": "tendanceouest.com",
           "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkxBanpxYXE0eU1hZjM5WGY1d25UOUVEMHJMcHk5aDEyVDBibHpkeDh5UWpNcnNLdXNtSWw0NkpOX3NjMnVkOWF5TVRVaG5ZWngxR3YxZExpa09YQ2pubXZVTmlMWUlwNHpuREZmb2x6dmw1d0h1T19BNHo5NWFybXN2UWJyZE9OWC1yOUJUVV9sNXBRbXRhWmJDMnQzR2lULXJ3ZmphaDRjdURvSWxiQVYtTmc5TEZrTVNWbXBsWUpIRVUyVGdpU0NoQ1RkQ3E1Nmh5NWpVNA?oc=5",
           "date": "2026-12-29T13:39:00.000Z"
-        },
-        {
-          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQzNkdkt3dmpjaXhKTXdHZzZ6MVQ0ZTRSSVBROFBEd3BPNExYNUFhbnNfU0Q3WFVRSmV6OXE3SWZiNURSaERjVEZjUkdSdTNPSzdzTEZwVjk3MlBDMXJ3dC1Hal90QTczVXBpZ01SMjMtdllYZ3RLbEdRVkpIX2hyU3Bzc0MwX3JYejNXR0hLSVo4cGw5SDV5RFdsOWg1RGZHckVRTG01dEp6ZjV3LUQ2ZEI1dmxNSExFbkhMNmJDSVptTnZqUEZRNWVXMXlBZmZlVW9aVkUtaEdERDJLQnVuRW9wcERuQWlBd3ZESThLVWxkckgwY0lYMTQ2ZHcxTXNqaUsyRkx6SERpVlNkZm9RMzAxRzBJb0lHYU5nb2ZVOU1KWFE?oc=5",
-          "date": "2026-12-29T13:33:00.000Z"
-        },
-        {
-          "titre": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
-          "source": "Franceinfo",
-          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNXJqQW1vUTd6dEdjZ0k3TGt5OExZNV9JVnQyMDQxUEluVmlUb2FlaTBaX3VHT0dOS0c5Z1ZCcTgtTXZnOXdJZUZTNy11dDJSM2t4RVVOcXBQR2lUbVFaSjFWM095R3FBTUNmQlJqMnY2NEF5aXplOXkwVkhUQ2x1dUpvQlR6cGRXckladGtoaWdrSnpES3dsR0R4UU1lSGVGSmI4Vnc1ZDBRbERaVk95WmtVRE1iRHBZODBIal9vQkh4TjRzRVFYQ1l4d19ZUm9HNl9YWlRwMVozejdleHJOemZUWENHVEZRcVZMazhXX1UzLVdOM3RUMkw1aVBLWE02QnZ0Sg?oc=5",
-          "date": "2026-12-29T12:00:00.000Z"
-        },
-        {
-          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
-          "source": "maville.com",
-          "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSXZkalFXejRNdl9fMjg1X3NZT3VISWNQRTFjakJMQjdtZXBNVjFJN1V0N0FfS2Z6U2REc3pJaWlhNm9WdmRmMkJ3OWgxNHRYRnJxRnlMZ0JLdjd2Um1MNTU1ZktQdGNDTDJRX2VMS29Id085Rm44LVNiaER0RFVrWWFSZjBfUlBrZHY2R0N0UkRMdG0td05STDluVTdHMUVBMnlidGtORDdpbVc4aEVGZ0hpTVFoYmstN21iMkVzYy1aRnFORjBWZE9uRDJTUDM5NFZOVTROVU9KaTE1MmttRzI5aUROZ05nZFlFX1NlTjBFaExDN3BUal9RcFltNTY3RVdVdFJLaXNEREtHRG9CUVo5THJGUENyeEZRZlR2N0dEc0lpUHdZ?oc=5",
-          "date": "2026-12-29T12:00:00.000Z"
         }
       ]
     },
@@ -400,6 +439,57 @@
           "source": "Corse Matin",
           "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGh4cTZrekdpUHVPeWFvS1JCVG9KeV9hQUt6VU5jUkdJd0Z6Qm1Ib3VjdDRtNFRsSTA4dEpCY25iX2FFdE9vZUZsVXFRdWx0X3ROSnNkU2VaMm1jV19RT0pfeXp2a0JBMktORGlONlNTb0Fmbi1LMHpGaU1MM3AwXzhkTWgzd0s2RjB4Ym5xREpiLXBQeTJuQ0xwSDVmTFZCZnlRU01vZjBOVDRWY1VURjRlZ3ZQR3J3YzluV1J2LVh0X2FoRW1SYzJiMU55UDhESzZXeWlEQlNMTW5F?oc=5",
           "date": "2026-12-29T19:00:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-035b384fc2c2c8e143c8",
+      "titre": "Disparition de Mathis : son père renvoyé aux assises pour meurtre, la cour d'appel confirme",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 4,
+      "derniereReference": "2026-12-29T18:33:00.000Z",
+      "premiereReference": "2026-12-29T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père est renvoyé devant la cour d'assises pour meurtre sur mineur",
+          "source": "Radio France",
+          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenBDbWJHVjhoZzNBZ3N3bDdyWS1adlk2Q0xRaDJMUVkydFFIYV9lUnJJWGVyT1RjcUNiWm9veDBKOHdWODBrRHVwU0J5WlN0QlBUa2ZyNjBHRnZDZVE1dm9VbzRnZW5kZFV5azlwbGtRWHA5aXUydXVSemlBZjFORk1yQWxkNTRHcXg5Ql8telo3U0V0OXBucWpkaldSSnZlTlVKZ0pqcjFVMEJpTUI4Zl9jbmZXYlNfTHZqVTd3YlRsQlR3LWE4?oc=5",
+          "date": "2026-12-29T18:33:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQzNkdkt3dmpjaXhKTXdHZzZ6MVQ0ZTRSSVBROFBEd3BPNExYNUFhbnNfU0Q3WFVRSmV6OXE3SWZiNURSaERjVEZjUkdSdTNPSzdzTEZwVjk3MlBDMXJ3dC1Hal90QTczVXBpZ01SMjMtdllYZ3RLbEdRVkpIX2hyU3Bzc0MwX3JYejNXR0hLSVo4cGw5SDV5RFdsOWg1RGZHckVRTG01dEp6ZjV3LUQ2ZEI1dmxNSExFbkhMNmJDSVptTnZqUEZRNWVXMXlBZmZlVW9aVkUtaEdERDJLQnVuRW9wcERuQWlBd3ZESThLVWxkckgwY0lYMTQ2ZHcxTXNqaUsyRkx6SERpVlNkZm9RMzAxRzBJb0lHYU5nb2ZVOU1KWFE?oc=5",
+          "date": "2026-12-29T13:33:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis : son père renvoyé aux assises pour meurtre, la cour d'appel confirme",
+          "source": "upday News",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ01ZbkhlMWdnY2d3bzBoU0RHZVdMSEEyV19MM2trbVNkV1ZSaVJmUktwMG9ZZ3JlLTc0YWtQUDdOWGRQb0h4QkNXX29Ka2wyWW1nby1nNDU2R3UwMVFqZ0pwQXZuRTM1cV9oUi1YcFdkVEFtUDBYVndmelljYXNqLWRBQThIajNkMmVZUlJrVXlvUk9uc1R2V21IRlNaZDRpN1hLQlRubDFEWDBkTndncQ?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+          "source": "Franceinfo",
+          "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNXJqQW1vUTd6dEdjZ0k3TGt5OExZNV9JVnQyMDQxUEluVmlUb2FlaTBaX3VHT0dOS0c5Z1ZCcTgtTXZnOXdJZUZTNy11dDJSM2t4RVVOcXBQR2lUbVFaSjFWM095R3FBTUNmQlJqMnY2NEF5aXplOXkwVkhUQ2x1dUpvQlR6cGRXckladGtoaWdrSnpES3dsR0R4UU1lSGVGSmI4Vnc1ZDBRbERaVk95WmtVRE1iRHBZODBIal9vQkh4TjRzRVFYQ1l4d19ZUm9HNl9YWlRwMVozejdleHJOemZUWENHVEZRcVZMazhXX1UzLVdOM3RUMkw1aVBLWE02QnZ0Sg?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOOEZGYWpubC1wdUVhN3VVSmd5V3dHVWZPVHdSVkUtNnBJd0NXbnJ6dy0zMjZqQmJlMkw2LUdKNUxMcXBMc0I2eU5QOVZnWTRKaXM1d0xudjFxUWlzVXdJSXpDWXVOSHNyUVF2RzBxZU9qLUdibV9iN3dnek0zQXd2aHNtWjlrV0dZTEoxOHJ4Y210dXh0NDdpWjlpUXZWV0pKTWRWMmdfMU1NRHdXV0JfMkdtM0dGb0lOQWNsLUZWdWZoOUphdXRNUGlzMnRSUkl4SGJfOVZJMkxQMDg1TjFhNU5KRDR4aXBmdXlTazFDaUozb3d2T3F4MmFfYzRZNWVOZjJfVU8xTy1NN2RWU19EUElGdEtXZ3Z6cG41Mlc5T2p0ZWVYTHpJ?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "source": "maville.com",
+          "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQSXZkalFXejRNdl9fMjg1X3NZT3VISWNQRTFjakJMQjdtZXBNVjFJN1V0N0FfS2Z6U2REc3pJaWlhNm9WdmRmMkJ3OWgxNHRYRnJxRnlMZ0JLdjd2Um1MNTU1ZktQdGNDTDJRX2VMS29Id085Rm44LVNiaER0RFVrWWFSZjBfUlBrZHY2R0N0UkRMdG0td05STDluVTdHMUVBMnlidGtORDdpbVc4aEVGZ0hpTVFoYmstN21iMkVzYy1aRnFORjBWZE9uRDJTUDM5NFZOVTROVU9KaTE1MmttRzI5aUROZ05nZFlFX1NlTjBFaExDN3BUal9RcFltNTY3RVdVdFJLaXNEREtHRG9CUVo5THJGUENyeEZRZlR2N0dEc0lpUHdZ?oc=5",
+          "date": "2026-12-29T12:00:00.000Z"
         }
       ]
     },
