@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-31T15:41:41.064Z",
+  "releveLe": "2026-12-31T22:08:33.043Z",
   "reference": "2026-12-31",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,10 +14,10 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 19
+      "nombre": 17
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 1,
   "affaires": [
     {
       "id": "piste-12e8e72f86d110f5632f",
@@ -26,7 +26,7 @@
       "medias": 1,
       "derniereReference": "2026-12-31T15:04:00.000Z",
       "premiereReference": "2026-12-31T15:04:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2026-12-31T13:57:00.000Z",
       "premiereReference": "2026-12-31T13:57:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -79,6 +79,33 @@
           "source": "BFM",
           "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzZQaUI2ajBrMUVGTEdFS3NMODZmWG9wd2dUblcxbjU4Z2Z5SV9VRXNJZG5Oc1E2M0JSbVlHZjZEbU5zekpuYnJHNUZxNVZ0bnJZU2lDdkpNQlVFVVdLTmxxSTg0LTRaelRxX2VKX0ZBOEc1em5KcHJ4Y2ZIN0NsT1NQOEZPMXVjU19BYkVpOU80VDZyWXlWaXZsenl0UjBRdjdBUzk5VlREQS1OcWtjRUdxZkNHNmprdzJIbnprVm5GRUZMMjhDVURqR1RoQ3NnSXdWbGxaNWFFWFJSTUo1Wms0Y0toMXNFbnlBVndLMjNEV2pvdUFYR2ZyWkdnVHhqVURTWE8xWlZWaEE?oc=5",
           "date": "2026-12-31T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-d0a2ddcdde7dc9252616",
+      "titre": "« Je pressens qu’il n’en a jamais parlé, c’était vertigineux » : elle raconte l’instant où son client est passé aux aveux au procès Ferreira",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-31T06:03:09.000Z",
+      "premiereReference": "2026-12-31T06:03:09.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "François Ferreira : des aveux contradictoires, des recherches infructueuses",
+          "chemin": "/affaire-ferreira-ce-que-les-aveux-permettent-de-verifier/11/2026/",
+          "date": "2026-11-12T15:05:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "« Je pressens qu’il n’en a jamais parlé, c’était vertigineux » : elle raconte l’instant où son client est passé aux aveux au procès Ferreira",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNSVlfamljdUtOQVZsRDRuZGlOdUhReUt3UWYyNzlUVmRKeTVWcXpkenVEazc0c0FQUVg5dEwwSlFreXY1a3N1ZnZwc1paTk9pbi1qXzhzcEZNTjgxZnZoVHdJd3JSME8xRUpaMkNYLTEzQUxBNGNZZmFhZllhUHhVajZaRlhDTHdSQ2dYS2dPM2dSSWhXS2hTakdOblFnUjVwVnZmbFVNNDl4TzBTUXZkX1lhTlg4VHJMNTVOQ0VWTU5GWG96RWpUNS1HbHlrZjR0WGh6VzhOUFNIdzBoQ0loRUVHeHdhWWNNRDJqRExmc0dlbGh2RGRELWp1VkdMUkhjUnVqZ3VYTEdtV0lWd0twb1VBVFlkaUdWR3VwSk1lUVMzSzNxTmhFdFRTRmt2Z1NFa0ZHUA?oc=5",
+          "date": "2026-12-31T06:03:09.000Z"
         }
       ]
     },
