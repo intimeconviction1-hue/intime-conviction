@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "titre": "De la Syrie aux assises : ce que les procès de 2026 changent pour les revenantes",
+      "source": "ELLE",
+      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEVjaWdySGhkNkFIdDY2ZnhuWGhhWTQ5dXk5d0NzeXprbElVMldkaGdJQ0ZvdU9jeFlUVll2RmFOTWxoMkdXR1JNWTFkZGJzQl9jQXhMcnR1ZjRhaHNaTjBzUlhlNzJMam96UTZJdDZXSTRSbVJmVzVDX0luSnZuZlZSNnRKeXVBVW0xSzlKYkF2S1FNeDF2WjFmQ092eG9XUzhtcUFTdTltNTRJalBKdFZyS1B1Y0FqbjV3?oc=5",
+      "dateAlerte": "2027-01-01",
+      "publieLe": "2027-01-01T18:03:00.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "Nuit de Noël sanglante, double assassinat : ces crimes d’autrefois qui ont assombri les fêtes de fin d’année en Tarn-et-Garonne",
       "source": "ladepeche.fr",
       "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUnlHQk9HeTJtOE45dGRJUmFUUzRGUGpiZUdqYTVqWTJlQWpBOUVDUDhJUnduS1VaTWVaREF1elpKZXEzVC1pLWEwVmRDdmw3QjhrZHJyR1ZibTdzb29lNzRJYXZVMGI2ODBNOEZXSHdBZGFZZWtRcmRMTVVSTmZwYTlkbFl1RGtXZVlXemZTNkY4czROSUJ5bWNDNldiUGpOelFHX2o5eFA2X01pNzRWeFZ3eTRsdmUxZHdRUDdWdElEYmFuT2tNTHBTYUNPTG0wc2hmOF9ROWZYRG1mdTVMWWhWVU9aRUdsNkdiZEpkSHNqbVFlMlJGbEZqQmFLLXMy?oc=5",
@@ -3601,6 +3611,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2027-01-01T11:46:33.469Z",
-  "importeLe": "2027-01-01T11:46:33.469Z"
+  "releveLe": "2027-01-01T20:25:24.176Z",
+  "importeLe": "2027-01-01T20:25:24.176Z"
 }

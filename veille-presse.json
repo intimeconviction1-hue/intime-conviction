@@ -1,5 +1,5 @@
 {
-  "releveLe": "2027-01-01T11:46:33.469Z",
+  "releveLe": "2027-01-01T20:25:24.176Z",
   "reference": "2027-01-01",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -17,8 +17,29 @@
       "nombre": 18
     }
   ],
-  "nouveauxArticles": 5,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-2da0bc38a52c7562290a",
+      "titre": "De la Syrie aux assises : ce que les procès de 2026 changent pour les revenantes",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-01T18:03:00.000Z",
+      "premiereReference": "2027-01-01T18:03:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "De la Syrie aux assises : ce que les procès de 2026 changent pour les revenantes",
+          "source": "ELLE",
+          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEVjaWdySGhkNkFIdDY2ZnhuWGhhWTQ5dXk5d0NzeXprbElVMldkaGdJQ0ZvdU9jeFlUVll2RmFOTWxoMkdXR1JNWTFkZGJzQl9jQXhMcnR1ZjRhaHNaTjBzUlhlNzJMam96UTZJdDZXSTRSbVJmVzVDX0luSnZuZlZSNnRKeXVBVW0xSzlKYkF2S1FNeDF2WjFmQ092eG9XUzhtcUFTdTltNTRJalBKdFZyS1B1Y0FqbjV3?oc=5",
+          "date": "2027-01-01T18:03:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-430c51869d13a43d8213",
       "titre": "Nuit de Noël sanglante, double assassinat : ces crimes d’autrefois qui ont assombri les fêtes de fin d’année en Tarn-et-Garonne",
@@ -26,7 +47,7 @@
       "medias": 1,
       "derniereReference": "2027-01-01T06:31:00.000Z",
       "premiereReference": "2027-01-01T06:31:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -47,7 +68,7 @@
       "medias": 1,
       "derniereReference": "2027-01-01T05:32:00.000Z",
       "premiereReference": "2027-01-01T05:32:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -179,7 +200,7 @@
       "medias": 1,
       "derniereReference": "2026-12-30T17:20:10.000Z",
       "premiereReference": "2026-12-30T17:20:10.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -659,7 +680,7 @@
       "medias": 15,
       "derniereReference": "2026-12-29T15:27:49.000Z",
       "premiereReference": "2026-12-28T15:30:32.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -1460,7 +1481,7 @@
       "medias": 1,
       "derniereReference": "2026-12-26T09:35:00.000Z",
       "premiereReference": "2026-12-26T09:35:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
