@@ -1,6 +1,6 @@
 {
-  "releveLe": "2026-12-31T22:08:33.043Z",
-  "reference": "2026-12-31",
+  "releveLe": "2027-01-01T11:46:33.469Z",
+  "reference": "2027-01-01",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -14,11 +14,53 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 17
+      "nombre": 18
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 5,
   "affaires": [
+    {
+      "id": "piste-430c51869d13a43d8213",
+      "titre": "Nuit de Noël sanglante, double assassinat : ces crimes d’autrefois qui ont assombri les fêtes de fin d’année en Tarn-et-Garonne",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-01T06:31:00.000Z",
+      "premiereReference": "2027-01-01T06:31:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Nuit de Noël sanglante, double assassinat : ces crimes d’autrefois qui ont assombri les fêtes de fin d’année en Tarn-et-Garonne",
+          "source": "ladepeche.fr",
+          "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUnlHQk9HeTJtOE45dGRJUmFUUzRGUGpiZUdqYTVqWTJlQWpBOUVDUDhJUnduS1VaTWVaREF1elpKZXEzVC1pLWEwVmRDdmw3QjhrZHJyR1ZibTdzb29lNzRJYXZVMGI2ODBNOEZXSHdBZGFZZWtRcmRMTVVSTmZwYTlkbFl1RGtXZVlXemZTNkY4czROSUJ5bWNDNldiUGpOelFHX2o5eFA2X01pNzRWeFZ3eTRsdmUxZHdRUDdWdElEYmFuT2tNTHBTYUNPTG0wc2hmOF9ROWZYRG1mdTVMWWhWVU9aRUdsNkdiZEpkSHNqbVFlMlJGbEZqQmFLLXMy?oc=5",
+          "date": "2027-01-01T06:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-970c4192c97481e9c185",
+      "titre": "Procès pour viols : le huis clos de moins en moins demandé par les victimes en Haute-Vienne, la honte change bien de camp",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-01T05:32:00.000Z",
+      "premiereReference": "2027-01-01T05:32:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Procès pour viols : le huis clos de moins en moins demandé par les victimes en Haute-Vienne, la honte change bien de camp",
+          "source": "Le Populaire du Centre",
+          "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdmdzc254RTVKRGhReFVBcmFXQ21vb05GQkh5RWVubUJDODZuZENHVjM3aTZfQncyeGwyWXFRNTNndmtOb2tTcWFGTzZVREtzSGdVQWczUS10Rnp1Y1Eyc2hRU3owc2RpcmlWZnVsVDQ1RGpTWTBtWU5UNS1NaVU5aDd6QWdBM2FKZThIMXYxZmdKYzBoaXBTd3p3NHg1VzRNZS1qbzR3V3M2UDcxWTlBb1lnSW1fdDV0T2hBQlFyUGpVUHF3WkROaXpsb0o4OEFFTGFPbUNyVUo0NWxsZEVnUHJodFY4WEp4cU8yZVhqM0RBSDQzaURHUklHT1BOejVZY1VOYnc4SXVYcXhvbGc?oc=5",
+          "date": "2027-01-01T05:32:00.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-12e8e72f86d110f5632f",
       "titre": "Frères Menendez, sont-ils toujours en prison ? Libération refusée, nouvelle audience en 2027 ; jugé pour avoir tué un parent violent ou incestueux, faire entendre les violences subies : ce que dit la loi",
@@ -89,7 +131,7 @@
       "medias": 1,
       "derniereReference": "2026-12-31T06:03:09.000Z",
       "premiereReference": "2026-12-31T06:03:09.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -127,6 +169,33 @@
           "source": "Le Parisien",
           "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRlZxbnNpY19Ed3dESUl2d0RldHZhOVktdFJYNURrc2dpdGxzbHhxYklueXRXVkM4NGtOT1o0bkt4ZGYxYTdGQnRBODFnVmVjVHA2S09xSi1meGJxa0pZLTNCT3hvMV9vN21kTXpERjh4YlJyVGs2a0dLOUxZOF9mSHc5ZHVuaTN4WDlxbmg3ZERsek5GeGprWW1Da21jbWEzc0tYZE4yUHFOOXhjN0ZDR3k0Z1gtQjR5bW14QzJLVXRKY2hkQl9Ob1hsTXBwbEFpenMtODhvUXUwRkd0OG50NnpaVQ?oc=5",
           "date": "2026-12-30T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-b5dc96478b3cb3d27be5",
+      "titre": "Meurtre de Thomas à Crépol : pourquoi la circonstance aggravante de racisme a été confirmée par la chambre de l’instruction",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-30T17:20:10.000Z",
+      "premiereReference": "2026-12-30T17:20:10.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [
+        {
+          "titre": "Crépol : onze mises en accusation et une qualification contestée devant la chambre de l’instruction",
+          "chemin": "/crepol-ce-que-grenoble-reexamine/11/2026/",
+          "date": "2026-11-15T11:56:00+01:00"
+        }
+      ],
+      "references": [
+        {
+          "titre": "Meurtre de Thomas à Crépol : pourquoi la circonstance aggravante de racisme a été confirmée par la chambre de l’instruction",
+          "source": "Le Monde.fr",
+          "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdnFwQ2RucWdOWFJqNHgyTlZoWUMyNmhCM19vY0l3UlcwX0VYSE5rYllTaTBuZzZGNlhoOWRRYzJRdkJIT3dkbU1GM3hMVl9Gb1kyRFBHU1puRE9JZ2l6LWgyeTdQcmhyekZmNVc5RVNuQm1PMXFhTXZsOS1XTGdScTV6YXZmTU9FR0pwQ1JCR2Fpb1NtSDFoLWpWWG5pNFdBUG50ZWFZTlFIQ3pRLU9qVHBFZW5lWFlUU1ZKUjgxNlVYM0lucXUtdkJ6MDhuMW1pcWNWNFRvbklUaTFVc0dJZERkelU3T1ZHVklTaXhDSFlRbFBNTHJlM0g2TFFqVktWZlJEanR5Zmg0T1QwUHNpbkJwb1ZPMnFz?oc=5",
+          "date": "2026-12-30T17:20:10.000Z"
         }
       ]
     },
@@ -584,13 +653,13 @@
       ]
     },
     {
-      "id": "piste-094e6b282850902820bd",
-      "titre": "Disparition de Mathis Jouanneau : le père sera jugé pour meurtre",
+      "id": "piste-765f73e90c6d45a7b528",
+      "titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
       "rapprochement": "similarité de titres, à confirmer",
-      "medias": 14,
+      "medias": 15,
       "derniereReference": "2026-12-29T15:27:49.000Z",
       "premiereReference": "2026-12-28T15:30:32.000Z",
-      "nouvellesReferences": 0,
+      "nouvellesReferences": 1,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -631,6 +700,12 @@
           "source": "Head Topics",
           "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmZ5NUlvLXYtc1RVWV9NVUI0VW4zRThKTmZYOGpOOWdoUXpXcF9qRUdRMHd3bUhTSDIzcVVLSnE3dGhpN0stSjB6ZVVnNEcxM1hlUWdkbXYtNmNrWUVMQjJJWXlvQlEtVDQzSzY0M3VnM3llcFZiams5MXMxSTFia0h4TnVfNm9ONjlKekNtLWxQdG13UWc?oc=5",
           "date": "2026-12-29T13:10:00.000Z"
+        },
+        {
+          "titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
+          "source": "Yahoo Actualités",
+          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHlYclJSYmV0bnZiNVZ5aDZsbEFWR1VyRDRQSkFaUFlFMFlXSUxIdFF5LXFKUzhWUHV5eThTeWpkUm5iWldOZzd3TlQ0TEIxb09OWjR1dDVpb295YUgxbWhYM25nVDRJR2xyaHlqV0NCaE9xNW85WGFNa0x5b2VWSWJkMHRkWHE5UkpZUy1LSTg?oc=5",
+          "date": "2026-12-29T13:00:47.000Z"
         },
         {
           "titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
@@ -1379,6 +1454,27 @@
       ]
     },
     {
+      "id": "piste-e526eb243fcc6d6d5803",
+      "titre": "Mort d’un homme violent à Montélimar : sa conjointe acquittée au nom de la légitime défense devra être rejugée",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2026-12-26T09:35:00.000Z",
+      "premiereReference": "2026-12-26T09:35:00.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Mort d’un homme violent à Montélimar : sa conjointe acquittée au nom de la légitime défense devra être rejugée",
+          "source": "Le Parisien",
+          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeTdtYWtvTmpxNVFnemJfQnpGY2o4TndXMjN6R0kzUGRkMWRwQTJ5elBnRTVKa3VVSkNQVXgtcTM3dWdqbWVPLS1xbzBIek5iWEF0MlFZY2xVOUg1eEZRQlpFSkhpeWVwSmtRUm1wRjVOTklEN29mNnhrakVjcFZBMFpndTEwenZqbkNRUTZiNzYzaFRQTmEtQ3lqSHpFeDAtLUlDTk1fMnFhX3Iza3BsYy1RUFJBYkd3YllqclBOcWlxR040bHJ1WjhGZWgtZnJVaWNBUjVxdTF0MjlJRUE1OUVhMzNHZ1BTR3h0NFgwOU1wbEhkX3lhWWNtQk83by1rZ2NnUl9DN0gwWllCTE1kZktOSkZ2WVU?oc=5",
+          "date": "2026-12-26T09:35:00.000Z"
+        }
+      ]
+    },
+    {
       "id": "piste-54fc2a1e99cf4a31c5e4",
       "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
       "rapprochement": "titre exact",
@@ -1396,150 +1492,6 @@
           "source": "Hassan KOHEN",
           "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcE92djJZeDFnU1FuRGpWVEZqZzNvN0FWTm02WjZxQVJjMXpFT0RmWGJNZ1NkdUdRcTIzYUhOOVVXd0tRUDFVdzI1dG5oUklKcmdTTVRXbXBuNTBDZzJJbFZBVm54MnN4c3RuU1Y3YkZPVklYWHdhRFVxbUZqQTBxZ25ENXVTQVVub1pTVUI3YWZnN1R3d1B1Vi1rZjVLOUo5QzR2S1d4aV9BUDNELXRaN1V6TlJjSTVnTXB0bGVCS0llbDNp?oc=5",
           "date": "2026-12-26T02:20:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-536a4587e28ef89ea313",
-      "titre": "Antoine Devulder arrêté à Lille : son procès pour viols peut être entièrement refait",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-25T16:53:34.000Z",
-      "premiereReference": "2026-12-25T16:53:34.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Antoine Devulder arrêté à Lille : son procès pour viols peut être entièrement refait",
-          "source": "Stéphane Larue News",
-          "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTBLV2RCbXRuQWR0eUUyTjhLc19LRUNVa2UzOHV4cjBnUlQ3S0UtQ09hdHc1TW1vOG1VWHVfZkRCckJCY1F5OThvYVgzc2xkdWJnRnlxWHZpSTcwNS1URF9QOTNnQ2RxY2I1QkJjYUxwdFpDLU5WcmJfSEMzVGoycTdXNEdMLUhCMTdWNUlVSjA0N3p4X0dLQWNuaGhSWmIyTDlGcmF2My1LbGo2V2c?oc=5",
-          "date": "2026-12-25T16:53:34.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-447b0a2f451d195a1fbe",
-      "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 4,
-      "derniereReference": "2026-12-25T16:34:29.000Z",
-      "premiereReference": "2026-12-25T16:13:55.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Un médecin condamné pour viols a été interpellé à Lille après 2 ans de cavale",
-          "source": "Femme Actuelle",
-          "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ3BLTXJWV0haM3k4OTZXUDU0M05NbC1IWmIwWUIyQjFDZFJtel9BNFdiZ0I1cnZjN1pObkFiempYVnhhNVppdzBPSXZpU3RPTXpfeHZKdndSRW1PT0ZhMG5VeE4tRVJpY3R2YWZvMUN1SGh2VXJ4NWZxMzM5RFlTbHp5cnpvYndyVkJSQTNrajFtQWozS25iNUxFNzM0X3ZzcnptSHhzcWxQOW83enpCazBiRGN5b1BaVGFOUW5WakRzUVZMWjZOWg?oc=5",
-          "date": "2026-12-25T16:34:29.000Z"
-        },
-        {
-          "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
-          "source": "Yahoo Actualités",
-          "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjB4dzlWNWRIYU9GUFQ2dWZQSEVjQm9sekJHUDR2U0ExRkk2OTFwQ1c2Q2ItUk1PVk9ZaVQ1LXE0ZkRvRFpTR3pCSmNXRjZnUGZfaWQ1VHRHbFdROGxLQWptV0N1ejlOLWdORFp1WHpqa1d5QTZWUWVXVVJSV0F6LVBoNA?oc=5",
-          "date": "2026-12-25T16:24:55.000Z"
-        },
-        {
-          "titre": "Un ancien médecin breton condamné pour viols retrouvé à Lille après deux ans de cavale",
-          "source": "BFM",
-          "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkcxZmNrcFFIOWxXa1lod0NuYXkwQjMxa3FzZURYYS1MR1JqRDQySHRMSXMwWnRzalZpVXhpODVoZGF5RVlpVHBoNVozT05yT1ozT1prTHNiMzZRODB4UEhNdnR1S2RSM3lKczdKLVB5MzZxLVNUdmZhNTZmRkcwOV9NOTVwSjRnMnJydVUtcGdrdHY3Y0dHYnRkSXk0Ym9fQ2JsaXhERlNacDc1aEhVVVlSaHlmMmg5UWNtU3ZmRUkzMFRqZVl5ZTQ1dkE1M2swc2k2TWJlLWhfMFlX?oc=5",
-          "date": "2026-12-25T16:24:55.000Z"
-        },
-        {
-          "titre": "Recherché depuis deux ans par la justice, un ancien médecin du Finistère interpellé à Lille",
-          "source": "Alouette",
-          "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzNUeGI2djJWMl9CM1FzRG0xYm91WUluWVlLbDRiNjE2R013anVYMnVicF9qRkhHcEdOU1FNLURoTFE0eFp3X2U4RUVmaVBMT3lKclhPdl96cTNVQkVjZkRDV0NLT1E2SlBJazM3SXV3U0F1aHJNTlI2OUxXdVQ2MHFtbjMzWTZ6cHZlcDl6QXhoaGhwbUs1TWpLWVBvWnpOMUtXV1JrRExHRTljLXRSd2hqQS0?oc=5",
-          "date": "2026-12-25T16:13:55.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-7062368d5ae57173f743",
-      "titre": "Accusé de viols et d'attouchements sur trois de ses enfants, Cosimo D., chauffeur routier à la retraite, est condamné en appel à 14 ans de réclusion criminelle",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-25T16:01:00.000Z",
-      "premiereReference": "2026-12-25T16:01:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Accusé de viols et d'attouchements sur trois de ses enfants, Cosimo D., chauffeur routier à la retraite, est condamné en appel à 14 ans de réclusion criminelle",
-          "source": "ladepeche.fr",
-          "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMWk4Ykg1amNoNHhTODEzek5EU0V0S2loR1VwUDI1RFR2NFRSWWxXeWk2TlQ4Vm5vdU9mWkNjMnNKV2hscV9rZFVwLUszaWFtaFdLVHk2cndVQzNVRFlsUXNtbkVfR0NTNExpZEFOeF9LQW9samFHS01kZHR0bnpKMDdFMDVFUjMzWnZ0TGJSd1V0dG5MUlJoa1dXb2NjUHpTOXg5cUtuQkEzUmE5ZE5hVEpoU19ITTQ2WlJ1cEstdk9qbFdyaWpKeUhaUUxuYVN1RnpwMmNrcE9kMDFzbllEZmNLSTJYZm1Ld1RmZlh4RVNjTDhjMmVlcUlDMGQtVUlmNE5TWHo3WlFjNjFXMTNYbFNKMEQzNzh4OUF5Zw?oc=5",
-          "date": "2026-12-25T16:01:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-0fd9300a174917f6a4a3",
-      "titre": "Accusé de violences avec arme sans avoir touché personne : contester les poursuites, la peine et l'interdiction de détenir une arme",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-25T13:28:00.000Z",
-      "premiereReference": "2026-12-25T13:28:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Accusé de violences avec arme sans avoir touché personne : contester les poursuites, la peine et l'interdiction de détenir une arme",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU1obU1RVHVMZXJJOU5SRTZpd24xUjNwUnpESzQ0SEpuS2dYWmJaUS1vWUNCVEoxN25pejhHU1RwU09BYVN6ZjNxd2dLOE5LR0hvSVdvemV1c05nT2xib3Q0ZTRwYVJ5MFE4aWdxci00cHhNbklraC05RTVlVl91a1JGSWlpMUxWSzdhWFByR0RPanlMUXNwOGNKOTR5OGpFT0YtUEc2Q0ZHMk9NVEswX1hHdVYtb3U2eU5R?oc=5",
-          "date": "2026-12-25T13:28:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-07f826575cc12ff9af47",
-      "titre": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-25T10:02:00.000Z",
-      "premiereReference": "2026-12-25T10:02:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Violence vicariante, votre ex menace vos enfants pour vous atteindre : porter plainte et obtenir leur protection",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFBNMGRZVzN4LVBoNEZUd2J0b0JEOVpLMjZYd3FFdXJFaFA4N0F1N0s3YWN3d3BXZ2NsS2VXRDhwQ2RldGl1bnlnbmJid1pneUNGTkFoT2tUZVZtSkZjbWVfQjVmQkRkQjNGallXeTZDTG9aNjF4MVVoZ3BnVjFnNUxDb0o1M0M4NzRNUlFjWEdScVk?oc=5",
-          "date": "2026-12-25T10:02:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-48f0f51b3870ddd42b4e",
-      "titre": "Tentative de meurtre requalifiée en violences : contester le renvoi devant le tribunal correctionnel et obtenir un procès aux assises",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-25T04:38:00.000Z",
-      "premiereReference": "2026-12-25T04:38:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Tentative de meurtre requalifiée en violences : contester le renvoi devant le tribunal correctionnel et obtenir un procès aux assises",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFJ2dnd5cnJ2UllzYmZVOUtwSXNackpMVFVBZW1rQzRlTW9hTWU3ak5ncmJTX0V4VFU3My10R0RrUGZVaUl4anp6NXQ5V2NnT2VsYUU1eHM0NVEwM3NvOERJbWM5WlpyYTNxQ0V1by1DUDhFTWQ3eWdoN3J3bHJ1Y0pMeEx5eFZucUFyY3pCMXBJbFcyMmo3RVZJR0lmc1ZMZ0RRWlNQb0hZVWowMTF1RGhTVW5iUQ?oc=5",
-          "date": "2026-12-25T04:38:00.000Z"
         }
       ]
     }
