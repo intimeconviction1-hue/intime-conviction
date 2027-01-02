@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "titre": "“Il y a des jours qui changent votre vie\" : Christian Pasta, président de la cour d’assises du Gard",
+      "source": "ici.fr",
+      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY240V1E1MElRUV9lRk1SMWJuaDRIcGt4R0YtUWc4RUlCVGlXNFZGdzlCU3RGVEdsWnhjMFVJazE1YzJidmJBY0MyYlY0X2dySEo1Zi0zcUpiekNlLW9OYW9wQTFEN3FVUjhOTG0yU3llVkhXeXd6VUJXYk8xYld1WHVzSU9RdGNxZ3V2VjhfNndPYmNfNjlIdmtsUlFldGRtY1pGeUgxWTM2dk81UlFfTUpPT3RJZ1FycnZKZGxYR2ZVQ2s3OEY5NGJ0T0hKWlRsSTZkZ3FhckhiR1ExUkNVOWZQSHUxbjV5U1B5UWZpTW54QQ?oc=5",
+      "dateAlerte": "2027-01-02",
+      "publieLe": "2027-01-02T06:32:30.000Z",
+      "rubrique": "cours-du-jour",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
+      "titre": "« Il y avait énormément de tension dans la salle » : Marie Bonhommet revient sur le tournage du film consacré au procès de Thierry Meunier",
+      "source": "Ouest-France",
+      "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTEcxTGJjU2NvbDNVTXpVUmNKZmhueEszR2JKZXAxRFhCT1dTUXBoMnRlY1BTRWl3VGhSSlNkTTJpX3Q5eWdZT0U5c29yRmg5VHZlSW1uc085cDR1WldzNjdxa1hEdElrNjFwc1Ewa25YUHFfb01LYTY5VjY1XzRBTWs5M0s3eGNFVHpYb2pzVXZpNE1PMzZZUTlWektPU09sTDVnQ1hXVWttNUtNQldFc1VmbmNDZWJpS29lNU9KUUEzWGg2ajBXSmZ5dXY1ZXdjZHBWdGd2YWkzMGYwYWtyVTlFUFhYRzRZWDdRUDBkZVI3bC04T0YteGZuSnpTZmdaMHhzNzZvTTQ2MWNWdVZUQzVLbEVTenduX2xrc1lBeEtmdzZJR3hrUDJrbkdKNWhiZHJZaDBydjE?oc=5",
+      "dateAlerte": "2027-01-02",
+      "publieLe": "2027-01-02T06:13:04.000Z",
+      "rubrique": "le-greffe",
+      "requete": "\"cour d'assises\"",
+      "etat": "Collecte RSS : source originale à vérifier"
+    },
+    {
       "titre": "De la Syrie aux assises : ce que les procès de 2026 changent pour les revenantes",
       "source": "ELLE",
       "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEVjaWdySGhkNkFIdDY2ZnhuWGhhWTQ5dXk5d0NzeXprbElVMldkaGdJQ0ZvdU9jeFlUVll2RmFOTWxoMkdXR1JNWTFkZGJzQl9jQXhMcnR1ZjRhaHNaTjBzUlhlNzJMam96UTZJdDZXSTRSbVJmVzVDX0luSnZuZlZSNnRKeXVBVW0xSzlKYkF2S1FNeDF2WjFmQ092eG9XUzhtcUFTdTltNTRJalBKdFZyS1B1Y0FqbjV3?oc=5",
@@ -3611,6 +3631,6 @@
       "etat": "Collecte RSS : source originale à vérifier"
     }
   ],
-  "releveLe": "2027-01-01T20:25:24.176Z",
-  "importeLe": "2027-01-01T20:25:24.176Z"
+  "releveLe": "2027-01-02T08:25:59.204Z",
+  "importeLe": "2027-01-02T08:25:59.204Z"
 }

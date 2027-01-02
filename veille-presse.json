@@ -1,6 +1,6 @@
 {
-  "releveLe": "2027-01-01T20:25:24.176Z",
-  "reference": "2027-01-01",
+  "releveLe": "2027-01-02T08:25:59.204Z",
+  "reference": "2027-01-02",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
   "flux": [
@@ -17,8 +17,62 @@
       "nombre": 18
     }
   ],
-  "nouveauxArticles": 1,
+  "nouveauxArticles": 2,
   "affaires": [
+    {
+      "id": "piste-a10e8b2359449ec40456",
+      "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
+      "rapprochement": "similarité de titres, à confirmer",
+      "medias": 1,
+      "derniereReference": "2027-01-02T06:32:30.000Z",
+      "premiereReference": "2026-12-28T05:32:30.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "“Il y a des jours qui changent votre vie\" : Christian Pasta, président de la cour d’assises du Gard",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY240V1E1MElRUV9lRk1SMWJuaDRIcGt4R0YtUWc4RUlCVGlXNFZGdzlCU3RGVEdsWnhjMFVJazE1YzJidmJBY0MyYlY0X2dySEo1Zi0zcUpiekNlLW9OYW9wQTFEN3FVUjhOTG0yU3llVkhXeXd6VUJXYk8xYld1WHVzSU9RdGNxZ3V2VjhfNndPYmNfNjlIdmtsUlFldGRtY1pGeUgxWTM2dk81UlFfTUpPT3RJZ1FycnZKZGxYR2ZVQ2s3OEY5NGJ0T0hKWlRsSTZkZ3FhckhiR1ExUkNVOWZQSHUxbjV5U1B5UWZpTW54QQ?oc=5",
+          "date": "2027-01-02T06:32:30.000Z"
+        },
+        {
+          "titre": "“Quarante ans dans la noirceur”, Christian Pasta, président de la cour d’assises du Gard",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaFJXeWZDWGZ6R3pIUFlNbUdreUxTdFB6SlJEUFBOaVRxc2U3T2wzZzZjdlNQY0JxSGx4d1FvT2VwcGVpWlRhd1ctdGtzODRoUno4VEE5THN1UW9FRFdoVjE4aEFDbmRyOFk5MlV2SjdUcl9qa2NNa1BtWDFxMkF0V1F0UnUxMXlvdWNuSmlRWnhvVUFxVmRabkV3ZmxiVW44eW9yWFZvSm5HVFlNVlNCUkxaaUpoQ3kyc2kzT3pTLTJKVWdiRU4xTEFERTFCYnRMd0RBY2xCX2hieWFIbzZXeEVxaDNNakcwT2wtcThkQTlUanRQMElBN1Zld3JSSXM?oc=5",
+          "date": "2026-12-29T05:32:30.000Z"
+        },
+        {
+          "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
+          "source": "ici.fr",
+          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa0s1Z0xCR3NsTWlKNHM0UlJXN3VPS3VlYURVVUg1UG1yXy1KQ1JiMlQwV0gtWkZObnYtSW5qQ2k5LW1KWnVId3JfUXI2TGRNb0tCaThVdUtpcGhKSmk5STY1QWNxOHBHUExfWnFsWlpDblFkdTVxS3JnTDYzcDk4cmxybmFDYmlqbW1sZmlrXzE2S0NIUDgtZURYZ042Q1pqMzEwazQ5WGZNZFB5Y193dTFuTFRSeXl6SlFSR1lJTlpCTGtMMHdzY1MxOUpXYzFSNHJXWlNZMDVFR3NHSXpTaDV5OTlmNllPMF90cHViN1N3X3JmYXhXTkxtZjhtSmNNdV8zYjN0SFE4bjA?oc=5",
+          "date": "2026-12-28T05:32:30.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-f0c73316f885d9b280f1",
+      "titre": "« Il y avait énormément de tension dans la salle » : Marie Bonhommet revient sur le tournage du film consacré au procès de Thierry Meunier",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-02T06:13:04.000Z",
+      "premiereReference": "2027-01-02T06:13:04.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "« Il y avait énormément de tension dans la salle » : Marie Bonhommet revient sur le tournage du film consacré au procès de Thierry Meunier",
+          "source": "Ouest-France",
+          "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTEcxTGJjU2NvbDNVTXpVUmNKZmhueEszR2JKZXAxRFhCT1dTUXBoMnRlY1BTRWl3VGhSSlNkTTJpX3Q5eWdZT0U5c29yRmg5VHZlSW1uc085cDR1WldzNjdxa1hEdElrNjFwc1Ewa25YUHFfb01LYTY5VjY1XzRBTWs5M0s3eGNFVHpYb2pzVXZpNE1PMzZZUTlWektPU09sTDVnQ1hXVWttNUtNQldFc1VmbmNDZWJpS29lNU9KUUEzWGg2ajBXSmZ5dXY1ZXdjZHBWdGd2YWkzMGYwYWtyVTlFUFhYRzRZWDdRUDBkZVI3bC04T0YteGZuSnpTZmdaMHhzNzZvTTQ2MWNWdVZUQzVLbEVTenduX2xrc1lBeEtmdzZJR3hrUDJrbkdKNWhiZHJZaDBydjE?oc=5",
+          "date": "2027-01-02T06:13:04.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-2da0bc38a52c7562290a",
       "titre": "De la Syrie aux assises : ce que les procès de 2026 changent pour les revenantes",
@@ -26,7 +80,7 @@
       "medias": 1,
       "derniereReference": "2027-01-01T18:03:00.000Z",
       "premiereReference": "2027-01-01T18:03:00.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -935,33 +989,6 @@
       ]
     },
     {
-      "id": "piste-a10e8b2359449ec40456",
-      "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
-      "rapprochement": "similarité de titres, à confirmer",
-      "medias": 1,
-      "derniereReference": "2026-12-29T05:32:30.000Z",
-      "premiereReference": "2026-12-28T05:32:30.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "“Quarante ans dans la noirceur”, Christian Pasta, président de la cour d’assises du Gard",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaFJXeWZDWGZ6R3pIUFlNbUdreUxTdFB6SlJEUFBOaVRxc2U3T2wzZzZjdlNQY0JxSGx4d1FvT2VwcGVpWlRhd1ctdGtzODRoUno4VEE5THN1UW9FRFdoVjE4aEFDbmRyOFk5MlV2SjdUcl9qa2NNa1BtWDFxMkF0V1F0UnUxMXlvdWNuSmlRWnhvVUFxVmRabkV3ZmxiVW44eW9yWFZvSm5HVFlNVlNCUkxaaUpoQ3kyc2kzT3pTLTJKVWdiRU4xTEFERTFCYnRMd0RBY2xCX2hieWFIbzZXeEVxaDNNakcwT2wtcThkQTlUanRQMElBN1Zld3JSSXM?oc=5",
-          "date": "2026-12-29T05:32:30.000Z"
-        },
-        {
-          "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
-          "source": "ici.fr",
-          "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQa0s1Z0xCR3NsTWlKNHM0UlJXN3VPS3VlYURVVUg1UG1yXy1KQ1JiMlQwV0gtWkZObnYtSW5qQ2k5LW1KWnVId3JfUXI2TGRNb0tCaThVdUtpcGhKSmk5STY1QWNxOHBHUExfWnFsWlpDblFkdTVxS3JnTDYzcDk4cmxybmFDYmlqbW1sZmlrXzE2S0NIUDgtZURYZ042Q1pqMzEwazQ5WGZNZFB5Y193dTFuTFRSeXl6SlFSR1lJTlpCTGtMMHdzY1MxOUpXYzFSNHJXWlNZMDVFR3NHSXpTaDV5OTlmNllPMF90cHViN1N3X3JmYXhXTkxtZjhtSmNNdV8zYjN0SFE4bjA?oc=5",
-          "date": "2026-12-28T05:32:30.000Z"
-        }
-      ]
-    },
-    {
       "id": "piste-ebf7e4555d74189f6a20",
       "titre": "Edwige Alessandri condamnée trois fois : combien de temps en prison et que peut donner sa demande de révision en 2027",
       "rapprochement": "titre exact",
@@ -1366,153 +1393,6 @@
           "source": "lanouvellerepublique.fr",
           "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMjlfSGpGUno5a050a19VODNVM3JsRXlIeHVrdmRvV0lnMFRYeWswY1RVRGNUbVlITzRBcGJHbW9HcElaak9McGVfMW0tRk03QTdXRFBUTThKalpuWUFZT2s2ZUgtQkZZOHBvQ2tBYVNSM0x6ajNwRGJ0LUg0RGt6SnphS29vQTd6R2dDZXd4Mk5qb2hBVTdUdWVfcUVza2JNSktWWXN5eHB1OFY3azBwUEV0SlBtajVRWWpMUXdiR0FkNklELWJMVGpxVzhLTGpWZzdPZlgwZE1WcEJqTFVkSjZ2NFhwU3V2Q0J2ajB5bFQ?oc=5",
           "date": "2026-12-27T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-829cb5219e80b9bd3524",
-      "titre": "Pharmacien ou préparateur poursuivi après une erreur de délivrance ou un surdosage : contester l'homicide involontaire et continuer d'exercer",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T22:33:00.000Z",
-      "premiereReference": "2026-12-26T22:33:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Pharmacien ou préparateur poursuivi après une erreur de délivrance ou un surdosage : contester l'homicide involontaire et continuer d'exercer",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXhCcFlVcVpzdHZzQnpYQk1udFVlT3BFXzZMUm82QVRKbG5MeHJvZnhIbVo3dGV2bkU5WjNKd1NSbHNXbjlUc3VPSmt5M3lZTUJKN1Jwa29NdF9yTmdwR0ZQTWU3NXJwZTgyRXBwTXhxaVR0RjFseTR1by0xSW1iNzAtZWVrQ0lPaDF1YU9fejlSaHZpbEhjT1RHTkplUjVMbU55U2thZGlZREFTUUNzQXAzU25ldHZ5UXhVWTNn?oc=5",
-          "date": "2026-12-26T22:33:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-7f8a96a56d0ab6f0621d",
-      "titre": "Condamné en correctionnelle pour des faits relevant de la cour d'assises : faire annuler la condamnation et mesurer le risque",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T22:12:00.000Z",
-      "premiereReference": "2026-12-26T22:12:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Condamné en correctionnelle pour des faits relevant de la cour d'assises : faire annuler la condamnation et mesurer le risque",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmZSN0FFM1I4MWtaN0N2aE5PdHlhQWNkQXlsR3M3N2pIZEQ5TDFiaTdMalRtM3RERWVEMnJyRFNVb0xHakZIRUgtcnJuRGNsMVpBbm5YYXd1TlF5M1VsMmtPZzB2MU83ZHhqc0VoRkxBR2FvZjhEZDB6N1Nkb0psSTFYYkJqbmZJcFdCS1VCS3J5NDlpRF9Md0pqWTlITU8xZmhYTXNtLWtNRHRFNXBJTUsyOXhFY1NXM3NSVw?oc=5",
-          "date": "2026-12-26T22:12:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-744385da96e15641aeb7",
-      "titre": "EN IMAGES. Des violences à Koumac au féminicide de Joëlla, 2026 a connu son lot de drames mais termine par un appel au calme salutaire aux assises (7/8)",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T21:00:02.000Z",
-      "premiereReference": "2026-12-26T21:00:02.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "EN IMAGES. Des violences à Koumac au féminicide de Joëlla, 2026 a connu son lot de drames mais termine par un appel au calme salutaire aux assises (7/8)",
-          "source": "Outre-mer La 1ère",
-          "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPU2tlVFp2M3Q2QnBGTnQtWHN4S1pLRzFncTlfVzRDMWxtbHZVZXdNTmZKQkM4QVBaMmRtV0U1R0s0ODZLRDZOQzFLSnNZNFItOHhzR3NIbndGa2hsWkxuR1VEV24ySHRra2ZYVDJ3SkpKeGNrXzBjYjR3T25xcV9oWVpzOWxqeGJGZ0dzT2JrOGR3YzBnR2ZFVDBJeVRkbGVua2ktdmc5dDR0bzRsYnVNR0hhMHUzQnRSOGNLMllmM3dOVkQ3MndCUVdaQmYza1I1cWFnRkl6eHFkVTF1U3ZpY0FzNmVraFhBeVJwbWVYVHdENHpfQm8zZjBTZE5YZzZmNHI1Mk03TjRPYWVqS0pnY0RHQV9LRlpUcE51cE0zdFRyNDdRMDRSd19yRUdCVk9peEE?oc=5",
-          "date": "2026-12-26T21:00:02.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-37aa1ee6848bb100baca",
-      "titre": "Victime de violences conjugales poursuivie pour avoir tué son conjoint : faire reconnaître la légitime défense et obtenir l'acquittement",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T16:05:00.000Z",
-      "premiereReference": "2026-12-26T16:05:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Victime de violences conjugales poursuivie pour avoir tué son conjoint : faire reconnaître la légitime défense et obtenir l'acquittement",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWhVZUYyUTlKT180d0dJT3VieVI0dVRlSzNCc29SQWhxcGFlcktNVHU0VUp0eHoxbzY5VWJjZXFYRFhZaEJkQzFraFNjdkVmdU5vVzMzSlQ5ZUVoQXdnZy0tWVh4SWx6UFVpWU5ldjcwZWRDdVY2bzhyNmk3ZjdpeUJ4WVFFZmdnU1RlVlZWZk8?oc=5",
-          "date": "2026-12-26T16:05:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-21db51187fa09e7d52a5",
-      "titre": "Effacement du casier refusé pour agression sexuelle : condamné pour des faits commis entre 18 et 21 ans, demander le retrait du bulletin n° 1",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T14:57:00.000Z",
-      "premiereReference": "2026-12-26T14:57:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Effacement du casier refusé pour agression sexuelle : condamné pour des faits commis entre 18 et 21 ans, demander le retrait du bulletin n° 1",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFg3U2N1bGdqOHhWRzBySnBVSENvOXJ0OWZUVC0xcGJuZHNiR2dqT1NmQzdUc0hUWW4zNEd3Rko2WGxVRTRoWXBNVmk0eVEyX2JlSnB3WkV0bDJIWDlvaFA4NEZqQWNyT0JpazhiNVlaQkg2NGVVRm41ekJ5VVNMU0toRnk0Y0FHZTk2TmZMSHZXcVBpdjlQWTl5V2s1eExjUFRqMmFKNnJWemM?oc=5",
-          "date": "2026-12-26T14:57:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-e526eb243fcc6d6d5803",
-      "titre": "Mort d’un homme violent à Montélimar : sa conjointe acquittée au nom de la légitime défense devra être rejugée",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T09:35:00.000Z",
-      "premiereReference": "2026-12-26T09:35:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Mort d’un homme violent à Montélimar : sa conjointe acquittée au nom de la légitime défense devra être rejugée",
-          "source": "Le Parisien",
-          "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeTdtYWtvTmpxNVFnemJfQnpGY2o4TndXMjN6R0kzUGRkMWRwQTJ5elBnRTVKa3VVSkNQVXgtcTM3dWdqbWVPLS1xbzBIek5iWEF0MlFZY2xVOUg1eEZRQlpFSkhpeWVwSmtRUm1wRjVOTklEN29mNnhrakVjcFZBMFpndTEwenZqbkNRUTZiNzYzaFRQTmEtQ3lqSHpFeDAtLUlDTk1fMnFhX3Iza3BsYy1RUFJBYkd3YllqclBOcWlxR040bHJ1WjhGZWgtZnJVaWNBUjVxdTF0MjlJRUE1OUVhMzNHZ1BTR3h0NFgwOU1wbEhkX3lhWWNtQk83by1rZ2NnUl9DN0gwWllCTE1kZktOSkZ2WVU?oc=5",
-          "date": "2026-12-26T09:35:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "piste-54fc2a1e99cf4a31c5e4",
-      "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
-      "rapprochement": "titre exact",
-      "medias": 1,
-      "derniereReference": "2026-12-26T02:20:00.000Z",
-      "premiereReference": "2026-12-26T02:20:00.000Z",
-      "nouvellesReferences": 0,
-      "actionRadar": "verification",
-      "motifRadar": "Alias non confirmé ou fonds incomplet",
-      "articleCible": null,
-      "articlesCouvrants": [],
-      "references": [
-        {
-          "titre": "Guide ou moniteur de ski mis en cause après une avalanche mortelle : contester l'homicide involontaire et continuer d'exercer",
-          "source": "Hassan KOHEN",
-          "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcE92djJZeDFnU1FuRGpWVEZqZzNvN0FWTm02WjZxQVJjMXpFT0RmWGJNZ1NkdUdRcTIzYUhOOVVXd0tRUDFVdzI1dG5oUklKcmdTTVRXbXBuNTBDZzJJbFZBVm54MnN4c3RuU1Y3YkZPVklYWHdhRFVxbUZqQTBxZ25ENXVTQVVub1pTVUI3YWZnN1R3d1B1Vi1rZjVLOUo5QzR2S1d4aV9BUDNELXRaN1V6TlJjSTVnTXB0bGVCS0llbDNp?oc=5",
-          "date": "2026-12-26T02:20:00.000Z"
         }
       ]
     }
