@@ -1,5 +1,5 @@
 {
-  "releveLe": "2027-01-02T08:25:59.204Z",
+  "releveLe": "2027-01-02T15:46:37.371Z",
   "reference": "2027-01-02",
   "fenetreJours": 7,
   "avertissement": "Titres de presse non vérifiés. Ne jamais republier un article de presse : appliquer redaction/selection-2026-11-07.md et redaction/charte-ecriture-judiciaire.md.",
@@ -14,11 +14,74 @@
       "requete": "\"cour criminelle départementale\"",
       "url": "https://news.google.com/rss/search?q=%22cour%20criminelle%20d%C3%A9partementale%22&hl=fr&gl=FR&ceid=FR:fr",
       "statut": "ok",
-      "nombre": 18
+      "nombre": 16
     }
   ],
-  "nouveauxArticles": 2,
+  "nouveauxArticles": 1,
   "affaires": [
+    {
+      "id": "piste-9957ecbd82f72d3c4c0c",
+      "titre": "Cédric Jubillar, Nicolas Sarkozy ou encore Greg Guillotin… Les grands procès attendus en France en 2027",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-02T12:00:00.000Z",
+      "premiereReference": "2027-01-02T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Cédric Jubillar, Nicolas Sarkozy ou encore Greg Guillotin… Les grands procès attendus en France en 2027",
+          "source": "Courrier picard",
+          "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTzAwMUwyeGlUYmN4cnJkVk1ndDRFN0FnbUhCN0ZwbkF3RUZXV3BqMHlUZnNsc3UtSktrX1BKcjM4OGFQcFJIU19DVTFpMnlzbVNkY2ZVeVNqLTlfWkI0Q1dRdXk3REVUVzllODVyODJGci03Q0NPNmJOUVAzZENGS1YwUlBjdFd3eGY1T2FMOFRjaTJ6MTFLYy0xTF9taVhmb1oxTE9PcDBYd1VWQjZydGpGQWU5RjdVSFJvdlZYUkpIcFpEUWtOMWxiR1doZw?oc=5",
+          "date": "2027-01-02T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-e03d55de4414eab396a8",
+      "titre": "Anatomie d'une chute, fin expliquée, Sandra est-elle coupable, histoire vraie ou pas ; soupçonné d'avoir tué son conjoint mort d'une chute ou d'un suicide : contester l'expertise et obtenir un non-lieu, ce que dit la loi",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-02T12:00:00.000Z",
+      "premiereReference": "2027-01-02T12:00:00.000Z",
+      "nouvellesReferences": 0,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Anatomie d'une chute, fin expliquée, Sandra est-elle coupable, histoire vraie ou pas ; soupçonné d'avoir tué son conjoint mort d'une chute ou d'un suicide : contester l'expertise et obtenir un non-lieu, ce que dit la loi",
+          "source": "Hassan KOHEN",
+          "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVEtvSnNFdzVtZHpuOTFrOFpzeENKVEdwQ040Y2dzMS16NDAwZHlEeWdWRTVHYU0tdXpIcXhfRFpRT0p6YklRRVcwZGJaREMtWW9sT1JDUW94T21qdWNpTktQMkNjaHNNRUJBYU4zSjhPODJUX2Q2TmpmRkFOd3dnWWRKLWFPUkl4TlJlVmFRVnFmWnlfRlJ6d3liNXBBWHBlbUJXZlR0Rk9leDNicjh1Z3NEM0tITkI4UEQtWE85TFpZQ3JURXZYSFN5bWJDTG12T0RuNGNfMnFfTVpUOExjWU9KcTc0NzNybW1SYkp6bDNQRThFV0hWamI0aldhOGZiWnFjUFZWcGV2dVJWZVV5RGNTVEotblNEcUZmLXRqMnBIT1Q4TUFKM2FB?oc=5",
+          "date": "2027-01-02T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "piste-3dde68ea5b795d8b7a3a",
+      "titre": "Attaque au couteau sur des femmes voilées près de la Tour Eiffel, deux personnes bientôt jugées devant la cour d'assises de Paris",
+      "rapprochement": "titre exact",
+      "medias": 1,
+      "derniereReference": "2027-01-02T11:42:22.000Z",
+      "premiereReference": "2027-01-02T11:42:22.000Z",
+      "nouvellesReferences": 1,
+      "actionRadar": "verification",
+      "motifRadar": "Alias non confirmé ou fonds incomplet",
+      "articleCible": null,
+      "articlesCouvrants": [],
+      "references": [
+        {
+          "titre": "Attaque au couteau sur des femmes voilées près de la Tour Eiffel, deux personnes bientôt jugées devant la cour d'assises de Paris",
+          "source": "France 3 Régions",
+          "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPZjBFeFE0VDhRU09lTHptMFltbHhOaURGeE43LTlYc0x1RVNMa09uQ010Q1ozLUVyeFc5Y1BxeHhGWkhKbm03Z2Y4cFluSko3T1hZQ2JfRV9XT2hqNXk1ajg5Yy0xWUtVS0l5c05aOUFTLWNmRW85cGxhNDhNcDF5YmdvdWF3TDI5NThxeVRiRk5nYjVKUDZMOXdfZjdCYlc0Ym03UENZamQtYzRTazU1QUMtc3ZZbWxHMElya0NtM2hmMkF1eF9kdHhLV1c5X2U0RGZybW5LelViM3VsVzRNZU00ZGZUc1JGSi1GZUxrLThTNUpSNGhsWkNMVmlnUDFiRl8wQ3QzSmUtZnhfNVo5Um9pZnNFbzdNMkVzckN3empXRmo3SmgzM1pJTFJuUQ?oc=5",
+          "date": "2027-01-02T11:42:22.000Z"
+        }
+      ]
+    },
     {
       "id": "piste-a10e8b2359449ec40456",
       "titre": "“Il n’y a pas de temps mort aux assises”, Christian Pasta, président de la cour d’assises du Gard",
@@ -26,7 +89,7 @@
       "medias": 1,
       "derniereReference": "2027-01-02T06:32:30.000Z",
       "premiereReference": "2026-12-28T05:32:30.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
@@ -59,7 +122,7 @@
       "medias": 1,
       "derniereReference": "2027-01-02T06:13:04.000Z",
       "premiereReference": "2027-01-02T06:13:04.000Z",
-      "nouvellesReferences": 1,
+      "nouvellesReferences": 0,
       "actionRadar": "verification",
       "motifRadar": "Alias non confirmé ou fonds incomplet",
       "articleCible": null,
